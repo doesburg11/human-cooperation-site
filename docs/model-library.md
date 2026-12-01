@@ -48,7 +48,7 @@ Five thin wrappers over a shared Moran-process engine, one per classical mechani
         <tr>
           <td>Direct Reciprocity</td>
           <td>Evolution</td>
-          <td>Cooperation sustained by repeated encounters: a cooperator can reward or punish the same partner next round, but only if they meet again.</td>
+          <td>Cooperation sustained by repeated encounters: a cooperator can reward or punish the same partner next round, but only if they meet again. A stepwise ladder towards a predator-prey-grass ecology, each rung against a shuffled-memory control, is on <a href="/evolved-cooperation/direct-reciprocity-progress">Direct Reciprocity: Definition and Progress</a> (rungs 1 to 5 met).</td>
           <td><a href="/evolved-cooperation/direct-reciprocity">Direct Reciprocity</a></td>
         </tr>
         <tr>

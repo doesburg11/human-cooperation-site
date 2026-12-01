@@ -1,0 +1,129 @@
+---
+id: direct-reciprocity-progress
+title: "Direct Reciprocity: Definition and Progress"
+sidebar_label: "Direct Reciprocity: Definition and Progress"
+sidebar_position: 1.55
+slug: /evolved-cooperation/direct-reciprocity-progress
+---
+
+<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>This page states what this site counts as direct reciprocity and tracks, rung by rung, how far a stepwise ladder has come from the working Moran model towards direct reciprocity in a PredPreyGrass-style ecology, where predators that hunt alone share catches with partners they remember. The baseline rung 0 was reproduced, and rungs 1 to 5 (the rest of the Moran block) are met. It is built like the <a href="/evolved-cooperation/kin-selection-progress">kin-selection</a> and <a href="/evolved-cooperation/indirect-reciprocity-progress">indirect-reciprocity</a> ladders. The basic model is on the <a href="/evolved-cooperation/direct-reciprocity">Direct Reciprocity</a> page.</div>
+
+## Definition
+
+Direct reciprocity is helping the individual who helped you: the help comes back from the **same partner** in later encounters (Trivers 1971; Axelrod and Hamilton 1981; Nowak 2006). A result counts as **direct reciprocity** on this ladder only if all three of these hold:
+
+1. **A real cost.** Each act of help costs the donor something it does not get back in that act. In the later, ecological rungs the cost is energy the donor could have used itself; a gift that costs nothing (surplus food, food that would spoil) is a by-product, not reciprocity.
+2. **Return through the same partner's own experience.** A donor helps or refuses according to what this recipient previously did *to this donor*. It must not depend on third-party information (that would be indirect reciprocity), on relatedness (kin selection) or on clustering in space (network reciprocity).
+3. **Against a control that removes the personal history.** The registered test compares a test arm with a **shuffled-memory** arm: wherever a reciprocal strategy would read its record of the partner in front of it, it reads instead its own record of a random *other* partner it has met. The individual's own experience is kept; only the link between a record and the current partner is cut.
+
+The ladder's main criterion is **maintenance**: from a common start (about 95% reciprocators and 5% defectors), cooperation must hold against defectors to the end of the run. This follows Nowak's rule for direct reciprocity, which is a stability condition. Maintenance over a finite horizon shows only that, not general resistance to invasion; **spread from rare** is a separate, side question.
+
+**Endpoints and pass rule.** At the end of the run: share of acts that help at least 0.60, reciprocal strategies (TFT, GTFT, WSLS) at least 0.50, defectors (ALLD) at most 0.25. A rung is met if the test arm meets all three in at least 80 of 100 runs and the shuffled-memory control in at most 20 of 100.
+
+**The goal.** A PredPreyGrass-style world with grass, prey and predators on a grid, with energy, births that need energy, starvation and movement, so that population size follows food. Predators hunt alone and share catches with remembered partners. Joint hunting is left out on purpose: a shared hunt is a mutual benefit (the [Cooperative Hunting](/evolved-cooperation/cooperative-hunting) model) and would mix a second mechanism into the test.
+
+**Rules** (as on the other two ladders): one ingredient per rung; a theory screen (a calculation, no simulation) before any code; each rung pre-registered, reviewed and agreed before it is run; fresh seeds per rung; at most two attempts per rung, and a hard stop after that.
+
+## Where It Stands
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+    <table className="site-table site-table--bordered site-table--striped">
+      <thead>
+        <tr><th>Rung</th><th>Ingredient added</th><th>Result</th><th>Achieved</th></tr>
+      </thead>
+      <tbody>
+        <tr><td style={{ textAlign: 'center' }}>0</td><td>Base: the async well-mixed Moran model (200 individuals, partners kept with probability 0.9 per step, pair-specific memory; TFT, GTFT, WSLS, ALLC, ALLD), reproduced without new code</td><td>100/100, identical to the recorded runs; not yet direct reciprocity by the definition, because there is no control</td><td style={{ textAlign: 'center', backgroundColor: '#D6E4F5' }}>✓ (baseline)</td></tr>
+        <tr><td style={{ textAlign: 'center' }}>1</td><td>The shuffled-memory control (the model itself unchanged)</td><td>100/100 against 0/100 shuffled; the first rung that meets the definition</td><td style={{ textAlign: 'center', backgroundColor: '#D6E4F5' }}>✓</td></tr>
+        <tr><td style={{ textAlign: 'center' }}>2</td><td>Donation-game payoffs: helping costs 0.5 and gives the partner 1.5</td><td>100/100 against 0/100</td><td style={{ textAlign: 'center', backgroundColor: '#D6E4F5' }}>✓</td></tr>
+        <tr><td style={{ textAlign: 'center' }}>3</td><td>One-way acts taken in turn, as when a catch is shared: within a pair the two alternate as donor (6 turns per step)</td><td>100/100 against 0/100</td><td style={{ textAlign: 'center', backgroundColor: '#D6E4F5' }}>✓</td></tr>
+        <tr><td style={{ textAlign: 'center' }}>4</td><td>Failed help: an intended gift fails with probability 0.05 and looks like a refusal</td><td>100/100 against 0/100. The forgiving strategy (GTFT) became dominant in the test arm (88.7% on average at the end)</td><td style={{ textAlign: 'center', backgroundColor: '#D6E4F5' }}>✓</td></tr>
+        <tr><td style={{ textAlign: 'center' }}>5</td><td>Mutation among the five strategies (0.01 per offspring), so unconditional cooperators (ALLC) and defectors keep arriving</td><td>100/100 against 0/100. ALLC reached at least 15% in 20 test runs; in one of them defectors rose to 53%, but reciprocators pushed them back to 6% by the end</td><td style={{ textAlign: 'center', backgroundColor: '#D6E4F5' }}>✓</td></tr>
+        <tr><td style={{ textAlign: 'center' }}>6a</td><td>Larger population: 2,000 instead of 200, with the same horizon of 25 population turnovers (50,000 steps)</td><td>Agreed; registered run in progress</td><td style={{ textAlign: 'center', backgroundColor: '#EEEEEE' }}>…</td></tr>
+        <tr><td style={{ textAlign: 'center' }}>6b+</td><td>Planned: bounded memory; an energy store; births that need energy; food from the environment, arriving as rare large catches; starvation; gifts that move energy one to one; population size following food; a grid with movement and local births; grass; prey; the full predator-prey-grass ecology</td><td>Not built</td><td style={{ textAlign: 'center', backgroundColor: '#EEEEEE' }}>–</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption className="site-table-caption"><strong>Display 1:</strong> The direct-reciprocity ladder. Rungs 0 to 5 use a fixed, well-mixed population of 200 with one birth and one death per step, 5,000 steps (25 population turnovers), from about 95% reciprocators and 5% defectors. Counts are test-arm runs meeting all three endpoints against shuffled-memory runs (100 runs each, fresh seeds per rung). All results hold only at the settings tested.</figcaption>
+</figure>
+
+**What has been shown.** In this model, cooperation was maintained against defectors when each record was matched to the partner in front of it; when the same records were read against a random other partner, cooperation collapsed. Because the shuffle also changes how long a record persists, this is a broad test of personal history with a partner, not an isolation of partner identity alone. In the shuffled runs, defectors ended at 61% or more in every run of rungs 1 to 5. The contrast held as the setting moved one step at a time towards food sharing: donation payoffs, one-way acts taken in turn, gifts that fail, and strategies that mutate.
+
+## The Control (Rung 1)
+
+The original Moran result (reciprocators keep a majority against defectors in 100 of 100 runs) had never been compared with a control that removes the personal history. Rung 1 adds that control and nothing else.
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+    <table className="site-table site-table--bordered site-table--striped">
+      <thead>
+        <tr><th>Arm (100 runs each)</th><th>Runs meeting endpoints</th><th>Share of acts that help</th><th>Defectors (ALLD)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Test: records read for the current partner</strong></td><td style={{ textAlign: 'center' }}><strong>100/100</strong></td><td style={{ textAlign: 'center' }}>1.000</td><td style={{ textAlign: 'center' }}>0.000</td></tr>
+        <tr><td><strong>Shuffled memory: records read for a random other partner</strong></td><td style={{ textAlign: 'center' }}><strong>0/100</strong></td><td style={{ textAlign: 'center' }}>0.000</td><td style={{ textAlign: 'center' }}>0.993</td></tr>
+        <tr><td>Reported: no partner persistence (a new partner every step)</td><td style={{ textAlign: 'center' }}>100/100</td><td style={{ textAlign: 'center' }}>0.997</td><td style={{ textAlign: 'center' }}>0.002</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption className="site-table-caption"><strong>Display 2:</strong> Rung 1, final values (means over runs). In the shuffled arm defectors took over completely in 78 runs. The no-persistence arm shows that, in this model, keeping a partner across steps is not needed: three rounds with the same partner within a step and kept records of former partners are enough.</figcaption>
+</figure>
+
+## Failed Help and Forgiveness (Rung 4)
+
+When a gift can fail and the partner cannot tell a failure from a refusal, the strict reciprocal strategies get into trouble. A theory screen ([note](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/direct_reciprocity/ladder/rung4_failed_help/THEORY_SCREEN_RUNG4.md)) identified why failed help is especially damaging to them: after one failure, two TFT players answer refusal with refusal and lock into mutual defection, and two WSLS players fall into a pattern with much defection when they move in turn. GTFT, which sometimes gives despite a refusal, recovers. The screen predicted GTFT rising from 36% to 85%.
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+    <table className="site-table site-table--bordered site-table--striped">
+      <thead>
+        <tr><th>Arm (100 runs each)</th><th>Runs meeting endpoints</th><th>Share of acts that help</th><th>TFT</th><th>GTFT</th><th>WSLS</th><th>ALLD</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Test</strong></td><td style={{ textAlign: 'center' }}><strong>100/100</strong></td><td style={{ textAlign: 'center' }}>0.830</td><td style={{ textAlign: 'center' }}>0.038</td><td style={{ textAlign: 'center' }}>0.887</td><td style={{ textAlign: 'center' }}>0.074</td><td style={{ textAlign: 'center' }}>0.000</td></tr>
+        <tr><td><strong>Shuffled memory</strong></td><td style={{ textAlign: 'center' }}><strong>0/100</strong></td><td style={{ textAlign: 'center' }}>0.002</td><td style={{ textAlign: 'center' }}>0.047</td><td style={{ textAlign: 'center' }}>0.000</td><td style={{ textAlign: 'center' }}>0.000</td><td style={{ textAlign: 'center' }}>0.953</td></tr>
+        <tr><td>Screen prediction for the test arm</td><td style={{ textAlign: 'center' }}>–</td><td style={{ textAlign: 'center' }}>0.83</td><td style={{ textAlign: 'center' }}>0.053</td><td style={{ textAlign: 'center' }}>0.850</td><td style={{ textAlign: 'center' }}>0.097</td><td style={{ textAlign: 'center' }}>0.000</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption className="site-table-caption"><strong>Display 3:</strong> Rung 4: one-way acts in turn, donation payoffs, and a 5% chance that an intended gift fails. Final shares, means over runs. With at most 95% of intended gifts arriving, the share of acts that help cannot average much above 0.95.</figcaption>
+</figure>
+
+As registered, rung 4 is **met**: the test arm kept cooperation by shifting towards the forgiving strategy, as the screen predicted. Whether cooperation would hold without GTFT available was not tested.
+
+## Mutation and Unconditional Cooperators (Rung 5)
+
+With mutation, unconditional cooperators (ALLC) keep arriving. They do not retaliate, so if they become common they can feed defectors. At the theory screen's probe mix ([note](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/direct_reciprocity/ladder/rung5_mutation/THEORY_SCREEN_RUNG5.md)), a single defector earned more than the population average once ALLC exceeded about 14%. This is a threshold for that mix only, not a general one. In the screen, which has no chance fluctuations, ALLC settled at 3-5%. The mutation rate was set to 0.01 per offspring instead of the plan's 0.001 after the screen showed that 0.001 brings only about five mutants per run; this change was recorded before the run.
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+    <table className="site-table site-table--bordered site-table--striped">
+      <thead>
+        <tr><th>Arm (100 runs each)</th><th>Runs meeting endpoints</th><th>Share of acts that help</th><th>ALLC</th><th>ALLD</th><th>Runs where ALLC reached 15%</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Test</strong></td><td style={{ textAlign: 'center' }}><strong>100/100</strong></td><td style={{ textAlign: 'center' }}>0.813</td><td style={{ textAlign: 'center' }}>0.038</td><td style={{ textAlign: 'center' }}>0.007</td><td style={{ textAlign: 'center' }}>20</td></tr>
+        <tr><td><strong>Shuffled memory</strong></td><td style={{ textAlign: 'center' }}><strong>0/100</strong></td><td style={{ textAlign: 'center' }}>0.012</td><td style={{ textAlign: 'center' }}>0.003</td><td style={{ textAlign: 'center' }}>0.919</td><td style={{ textAlign: 'center' }}>0</td></tr>
+        <tr><td>Reported: no partner persistence</td><td style={{ textAlign: 'center' }}>99/100</td><td style={{ textAlign: 'center' }}>0.832</td><td style={{ textAlign: 'center' }}>0.038</td><td style={{ textAlign: 'center' }}>0.015</td><td style={{ textAlign: 'center' }}>16</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption className="site-table-caption"><strong>Display 4:</strong> Rung 5: rung 4 plus mutation at 0.01 per offspring (about 50 mutants per run). Final shares, means over runs. The 15% threshold is a fixed reporting value near the screen's estimate, not a prediction.</figcaption>
+</figure>
+
+As registered, rung 5 is **met**. Drift of unconditional cooperators was a real risk: ALLC reached at least 15% in a fifth of the test runs. In one of them defectors then rose to 53% before the reciprocators pushed them back to 6% by the end. Without partner persistence, one run failed this way (ALLC 27%, then defectors 39% at the end). In the shuffled control ALLC never rose above 4%, because there giving is not rewarded.
+
+## What Is Not Shown Yet
+
+- **Spread from rare.** Every rung starts from a reciprocal majority. Whether reciprocators can take over from a small foothold is a separate side rung, not yet run.
+- **Ecology.** Rungs 0 to 5 are a fixed, well-mixed population with imposed payoffs. Energy, food, starvation, a population size that follows food, space and movement are all still to come, and each may break the result.
+- **Clean partner identity.** The shuffled control cuts the link between a record and the partner, but also how long a record persists. It is a broad test of personal history, not of partner identity alone.
+
+Full pre-registrations, results and reviews: [ladder README](https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/nowak_mechanisms/direct_reciprocity/ladder) and [RESULTS](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/direct_reciprocity/ladder/RESULTS.md).
+
+## References
+
+- Axelrod, R., & Hamilton, W. D. (1981). The evolution of cooperation. *Science*, 211(4489), 1390-1396.
+- Nowak, M. A. (2006). Five rules for the evolution of cooperation. *Science*, 314(5805), 1560-1563.
+- Nowak, M. A., & Sigmund, K. (1994). The alternating Prisoner's Dilemma. *Journal of Theoretical Biology*, 168(2), 219-226.
+- Trivers, R. L. (1971). The evolution of reciprocal altruism. *The Quarterly Review of Biology*, 46(1), 35-57.

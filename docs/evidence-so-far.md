@@ -156,6 +156,13 @@ Use these labels when moving through the site:
           <td><a href="/evolved-cooperation/indirect-reciprocity-progress">Indirect Reciprocity</a></td>
         </tr>
         <tr>
+          <td>Direct-reciprocity ladder (rungs 1-5; rung 0 is a baseline)</td>
+          <td>Met through rung 5 (pre-registered)</td>
+          <td>With partner-specific records, reciprocators kept cooperation against defectors in 100/100 runs at every rung, against 0/100 when each record was read for a random other partner (shuffled memory): with donation payoffs, one-way acts taken in turn, failed help (5%; the forgiving GTFT became dominant) and mutation (0.01 per offspring; unconditional cooperators reached at least 15% in 20 runs; in one, defectors rose to 53%, but reciprocators pushed them back to 6% by the end).</td>
+          <td>Fixed, well-mixed population of 200 with imposed payoffs; maintenance over 25 population turnovers from a 95% reciprocal start, not spread from rare; no ecology yet; the shuffled control also cuts how long a record persists.</td>
+          <td><a href="/evolved-cooperation/direct-reciprocity-progress">Direct Reciprocity</a></td>
+        </tr>
+        <tr>
           <td>Kanwal &amp; Gardner (2022) replication and kin test</td>
           <td>Replicated; test met (pre-registered)</td>
           <td>With density-dependent dispersal, costly help to patch-mates stayed above Taylor's cancellation value 1/<em>n</em> in 20/20 runs; slope on the dispersal rate −0.177 (authors' notebook −0.178). From no helping, it rose above 1/<em>n</em> in 10/10 runs at <em>n</em> = 2 and 5, against 0/10 with juveniles shuffled across patches.</td>
