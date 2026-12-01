@@ -41,6 +41,19 @@ The project studies that human problem with agent-based models, evolutionary sim
 
 A central question concerns motivation: **when does selection favor inherited rewards or predispositions that enable agents to learn cooperation?** Evolution can shape what agents find rewarding, while learning shapes how they pursue it. The project tests when this interaction supports cooperation, competition or exploitation, and how learned behavior changes subsequent selection. This is a research objective; which parts have been demonstrated is set out in [Evidence So Far](/evidence-so-far).
 
+## The Research Map
+
+There is no single straight path to that objective. Evolved behavior and learned behavior are first studied separately, as building blocks, before they are combined. Each block is also studied in worlds of rising realism: simple worlds that isolate one ingredient, ecological worlds with space and resources, and finally PredPreyGrass, the target world. Each row in Display 1 is therefore a ladder from left to right, and the bottom-right cell is the goal.
+
+<figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
+  <img
+    src="/img/the-nature-and-nurture-of-cooperation-and-competition/research-map.svg"
+    alt="Display 1: Research map of building blocks by worlds, with ladders toward PredPreyGrass"
+    style={{ width: '100%' }}
+  />
+  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> The research map: building blocks by worlds, with ladders toward PredPreyGrass.</figcaption>
+</figure>
+
 ## What to Read Next
 
 If you are new to the project, use this path:
