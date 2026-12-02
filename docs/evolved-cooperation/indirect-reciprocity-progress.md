@@ -8,6 +8,8 @@ slug: /evolved-cooperation/indirect-reciprocity-progress
 
 <div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>This page states what this site counts as indirect reciprocity and tracks, rung by rung, how far a stepwise ladder came from Nowak's threshold model towards indirect reciprocity in an ecological setting. The original ladder ended at rung 5a; a separately registered gossip follow-up also did not meet its maintenance criterion. An external check of the authors' own gossip model (Kawakatsu, Kessinger and Plotkin 2024) met its registered replication criteria. It is built like the <a href="/evolved-cooperation/kin-selection-progress">kin-selection ladder</a>. The basic model is on the <a href="/evolved-cooperation/indirect-reciprocity">Indirect Reciprocity</a> page.</div>
 
+<div style={{ backgroundColor: '#F8D7DA', border: '1px solid #E8B4B8', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}><strong>Closed (2026-12-02).</strong> The ladder met its contrast in the abstract setting through rung 17a2; no step towards the predator-prey-grass ecology kept it, and helping there is consistent with kin selection or spatial assortment. See <a href="#conclusion-of-the-ladder-2026-12-02">the conclusion</a>.</div>
+
 ## Definition
 
 Indirect reciprocity is helping guided by reputation: "I help you because you helped others." It is a candidate for a distinctly human route to cooperation, because reputations can be built from observation and spread by gossip. A result counts as **indirect reciprocity** on this ladder only if all three of these hold:
@@ -335,6 +337,15 @@ The ladder is closed. In the abstract setting it met its registered contrast thr
 Even comparing the ladder's lower bound with the predator-prey-grass upper bound, donors in the predator-prey-grass world had fewer direct observations of the individuals they met. This is a plausible reason, not a tested cause, why reputations had little to work with there.
 
 **In short:** indirect reciprocity was maintained in a dense world where help is valuable and acts are seen often. In the predator-prey-grass world, the modelled ecological benefit of help was far below the assumed threefold benefit, acts are rarely seen, and helping is consistent with local assortment, including help to relatives, rather than dependence on reputations. Not tested: emergence from no discrimination at all (17c, left open), and the planned step to learning predators, which was not started because fixed rules showed no role for reputations in that world.
+
+**Closing decision (2026-12-02, the user's decision).** The ladder is closed. Reasons: the core question is answered
+for this project (indirect reciprocity is maintained in a dense abstract world; in the predator-prey-grass world it
+showed no detectable role in five checks); making reputations work there would need further added ingredients
+(observation at a distance, gossip, higher density), and the benefit of help would still have to be assumed, since the
+modelled ecological benefit was about 1.2-1.3 times the cost. Not pursued: 17c (emergence from zero), learning
+predators, and a final PPG screen with random recipients and more information, the one cheap check left of whether
+sparse information was the obstacle. The more promising direction for cooperation in the predator-prey-grass world is
+the one this line ended on: help to neighbours consistent with kin selection or spatial assortment (see the kin ladder).
 
 ## Details and References
 
