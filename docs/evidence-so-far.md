@@ -156,10 +156,10 @@ Use these labels when moving through the site:
           <td><a href="/evolved-cooperation/indirect-reciprocity-progress">Indirect Reciprocity</a></td>
         </tr>
         <tr>
-          <td>Direct-reciprocity ladder (rungs 1-6b; rung 0 is a baseline)</td>
-          <td>Met through rung 6b (pre-registered)</td>
-          <td>With partner-specific records, reciprocators kept cooperation against defectors in 100/100 runs at every rung, against 0/100 when each record was read for a random other partner (shuffled memory): with donation payoffs, one-way acts taken in turn, failed help (5%; the forgiving GTFT became dominant) and mutation (0.01 per offspring; unconditional cooperators reached at least 15% in 20 runs; in one, defectors rose to 53%, but reciprocators pushed them back to 6% by the end). The same held at 2,000 individuals (rung 6a: 100/100 against 0/100; ALLC never reached 15%), and with a memory of only the 5 most recent partners (rung 6b: 100/100 against 0/100).</td>
-          <td>Fixed, well-mixed population of 200 (2,000 in rungs 6a and 6b) with imposed payoffs; maintenance over 25 population turnovers from a 95% reciprocal start, not spread from rare; no ecology yet; the shuffled control also cuts how long a record persists.</td>
+          <td>Direct-reciprocity ladder (rungs 1-7a; rung 0 is a baseline)</td>
+          <td>Met through rung 7a (pre-registered)</td>
+          <td>With partner-specific records, reciprocators kept cooperation against defectors in 100/100 runs at every rung, against 0/100 when each record was read for a random other partner (shuffled memory): with donation payoffs, one-way acts taken in turn, failed help (5%; the forgiving GTFT became dominant) and mutation (0.01 per offspring; unconditional cooperators reached at least 15% in 20 runs; in one, defectors rose to 53%, but reciprocators pushed them back to 6% by the end). The same held at 2,000 individuals (rung 6a: 100/100 against 0/100; ALLC never reached 15%), with a memory of only the 5 most recent partners (rung 6b: 100/100 against 0/100), and with reproduction from an energy store averaged over about 100 steps (rung 7a: 100/100 against 0/100).</td>
+          <td>Fixed, well-mixed population of 200 (2,000 in rungs 6a to 7a) with imposed payoffs; maintenance over 25 population turnovers from a 95% reciprocal start, not spread from rare; no ecology yet; the shuffled control also cuts how long a record persists.</td>
           <td><a href="/evolved-cooperation/direct-reciprocity-progress">Direct Reciprocity</a></td>
         </tr>
         <tr>
