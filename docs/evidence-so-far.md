@@ -163,6 +163,13 @@ Use these labels when moving through the site:
           <td><a href="/evolved-cooperation/direct-reciprocity-progress">Direct Reciprocity</a></td>
         </tr>
         <tr>
+          <td>Pair-bonding line (step 1: rebuild of Gavrilets 2012)</td>
+          <td>Replication not met in full; choice test met (pre-registered)</td>
+          <td>Three of the paper's four published outcomes were reproduced in 10/10 seeds (shift to provisioning and faithfulness in groups of 8: 0.78 and 0.85 against the paper's 0.80 and 0.85); the shift in groups of 16 was under way but unfinished (2/10). With pairs formed at random, the registered choice test found faithfulness at 0.06 against 0.85 and lower mean provisioning (0.34 against 0.78); looked at afterwards, only the three weakest of eight ranks provided.</td>
+          <td>An abstract model with groups and genes, without space or food; rebuilt from the text, slower than the paper throughout; the engine check passed only after an amendment written after its first data; the choice test is one setting. Nothing in PredPreyGrass counts as pair bonding yet; a screen there is registered, not run.</td>
+          <td><a href="/evolved-cooperation/pair-bonding-progress">Pair Bonding</a></td>
+        </tr>
+        <tr>
           <td>Kanwal &amp; Gardner (2022) replication and kin test</td>
           <td>Replicated; test met (pre-registered)</td>
           <td>With density-dependent dispersal, costly help to patch-mates stayed above Taylor's cancellation value 1/<em>n</em> in 20/20 runs; slope on the dispersal rate −0.177 (authors' notebook −0.178). From no helping, it rose above 1/<em>n</em> in 10/10 runs at <em>n</em> = 2 and 5, against 0/10 with juveniles shuffled across patches.</td>
