@@ -64,6 +64,8 @@ Built to resolve one ambiguous Trial 13 result, the project's Hunt (2006)/Lande 
 
 None of this adds up to a finished human-specific model of cooperation and competition — see [Evidence So Far](/evidence-so-far#open-questions) for what's still open. What the survival comparison shows is that evolution and lifetime learning together outperform either alone in the tested World AL task. It supports investigating their interaction in cooperation models; it does not establish that this architecture is necessary or sufficient for human cooperation. Trial 15 adds the other direction of the link: learning, here one policy shared by a species and trained across generations rather than within lifetimes, changing the course of evolution, from two starting points of one training run, consistent with learned behavior making a faster body pay. On the cooperation side, the clearest evolutionary result so far is narrower: in one lattice model, ethnocentrism was much more common when an inherited colour marker tracked descent, and breaking that link sharply reduced it, though the design did not isolate relatedness from every other difference.
 
+A newer line asks when males come to provide for the mothers of their children. It is at an early stage and is not one of the results above: a rebuild of a published model reproduced three of its four outcomes, and nothing in PredPreyGrass counts as pair bonding yet. The account is on [Pair Bonding: Definition and Progress](/evolved-cooperation/pair-bonding-progress).
+
 ## References
 
 - Hammond, R. A., and Axelrod, R. (2006). *The evolution of ethnocentrism*. *Journal of Conflict Resolution*, 50(6), 926–936. https://doi.org/10.1177/0022002706293470

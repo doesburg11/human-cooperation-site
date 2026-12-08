@@ -113,6 +113,9 @@ Cooperation can be favored when repeated interactions or reputation make future 
 ### Spatial and Network Structure
 Limited mixing can protect cooperative clusters from exploitation.
 
+### Pair Bonding
+Cooperation between the sexes: a male provides for a female and her children and fathers most of them. The puzzle is that a male who provides can pay for offspring fathered by others. A line of work on this has started. In a rebuild of the model of Gavrilets (2012), three of the paper's four published outcomes were reproduced and the fourth was unfinished, so the replication was not met in full; in the one setting tested, faithfulness stayed near zero when pairs formed at random. Nothing in an ecological setting counts as pair bonding yet. A stepwise account is on [Pair Bonding: Definition and Progress](/evolved-cooperation/pair-bonding-progress).
+
 ## What the Closed Ladders Establish
 
 Two stepwise lines now give a clearer boundary than either result alone. Costly kin-directed help can spread in fixed-population and empty-site island models, but the project has not yet shown it in a full ecology with energy, limited food, starvation and food-seeking movement. Reputation-guided helping met its maintenance endpoints in the tested public-record setting, but did not reliably meet them in the tested private-view setting. Neither line establishes a general explanation of human cooperation.
@@ -304,6 +307,7 @@ repository has a family of fixed-population models built on [the Moran process](
 ## References
 
 - Hamilton, W. D. (1964). *The genetical evolution of social behaviour. I*. *Journal of Theoretical Biology*, 7(1), 1-16. https://doi.org/10.1016/0022-5193(64)90038-4
+- Gavrilets, S. (2012). *Human origins and the transition from promiscuity to pair-bonding*. *Proceedings of the National Academy of Sciences*, 109(25), 9923-9928. https://doi.org/10.1073/pnas.1200717109
 - Trivers, R. L. (1971). *The evolution of reciprocal altruism*. *The Quarterly Review of Biology*, 46(1), 35-57. https://doi.org/10.1086/406755
 - Axelrod, R., & Hamilton, W. D. (1981). *The evolution of cooperation*. *Science*, 211(4489), 1390-1396. https://doi.org/10.1126/science.7466396
 - Ohtsuki, H., Hauert, C., Lieberman, E., & Nowak, M. A. (2006). *A simple rule for the evolution of cooperation on graphs and social networks*. *Nature*, 441, 502-505. https://doi.org/10.1038/nature04605
