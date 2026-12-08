@@ -207,6 +207,55 @@ A separate line in [PredPreyGrass](https://github.com/doesburg11/PredPreyGrass/t
 
 Against the definition on this page this is not kin selection: helping did not start rare, and the cost to the helper's own reproduction was about zero or mostly not collected, closer to the self-sustaining help that criterion 1 excludes. It shows that in a world with the goal's ecology and movement, help to parents and children can be maintained against controls when it costs little in births. The line was closed on 2026-12-04. Open: a cost that is clearly paid, a rare start, help to relatives other than parents and children, recognition that is not given, and policies that learn with helping switched on.
 
+### PredPreyGrass: food given within families (2026-12-08)
+
+A further line in [PredPreyGrass](https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/non_evolutionary/continuous_space/family_reward_continuous) started from a different idea: instead of letting a helping gene evolve, pay every member of a family for each birth in the family, and then train hunters to see whether they give food to relatives. That is a reward imposed by hand, so it could not have shown kin selection as defined on this page. The training was registered to run only if a screen without training first showed that giving food to family can pay in this world. Two such screens were run; neither was passed, so nothing was trained ([results](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/continuous_space/family_reward_continuous/RESULTS.md)).
+
+In both screens the world started with nine hunters in three families of three, and a newborn belonged to its parent's family. The hunters' movement and hunting policies were trained earlier, without families or giving, and kept frozen. A hunter that gave passed a little energy per step to the nearest family member within reach that was not full, and never gave below a set level of its own energy. Whether it gave was set by a fixed rule, decided anew at each of its decisions. Each screen was pre-registered with its threshold.
+
+**Screen 1: everybody gives.** All hunters followed the same rule, and the measure was the number of hunter births per episode against a world without giving (200 episodes per rule). The bar was 10% more births.
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+    <table className="site-table site-table--bordered site-table--striped">
+      <thead>
+        <tr><th>Rule</th><th>Hunter births per episode</th><th>Difference from no giving (95% interval)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>No giving</td><td>32.1</td><td></td></tr>
+        <tr><td>Always give</td><td>24.6</td><td>−23.4% (−27.4 to −19.3)</td></tr>
+        <tr><td>Give to a hungrier member</td><td>23.5</td><td>−26.6% (−30.4 to −22.7)</td></tr>
+        <tr><td>Give only to a member about to starve</td><td>29.0</td><td>−9.6% (−13.9 to −5.3)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption className="site-table-caption"><strong>Display 6:</strong> Screen 1 (everybody gives): hunter births per episode under three fixed rules of giving food to family, against no giving. Frozen policies, 200 episodes per rule; the registered bar was 10% more births.</figcaption>
+</figure>
+
+Every rule lowered births. With giving, fewer hunters starved and fewer were born, and the mean number of hunters stayed at 12 under every rule. This is consistent with gifts keeping alive hunters that would otherwise have starved, while the number of hunters is set by the prey available; the screen cannot tell this explanation from others.
+
+**Screen 2: one family gives.** The first screen measured whether giving makes the whole population more productive. Kin selection is about something else: whether those that give to relatives do better than those that do not. So in the second screen only one of the three families gave, and the measure was that family's share of the hunters alive at the end of the episode (400 episodes per rule). The bar was a share 10% larger than without giving.
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+    <table className="site-table site-table--bordered site-table--striped">
+      <thead>
+        <tr><th>Rule</th><th>Giving family's share at the end</th><th>Difference from no giving (95% interval)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>No giving</td><td>0.340</td><td></td></tr>
+        <tr><td>Give only to a member about to starve</td><td>0.336</td><td>−1.3% (−9.7 to +8.3)</td></tr>
+        <tr><td>Give to a hungrier member</td><td>0.334</td><td>−1.6% (−12.2 to +10.6)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption className="site-table-caption"><strong>Display 7:</strong> Screen 2 (one family of three gives): that family's share of the hunters alive at the end of the episode, against the same family without giving. Frozen policies, 400 episodes per rule; the registered bar was a share 10% larger.</figcaption>
+</figure>
+
+Neither rule gave the registered gain; the observed differences are near zero, with wide intervals. Under the second rule the giving family had fewer births (7.9 against 10.3 per other family) and fewer deaths by starvation (6.7 against 9.1), and a similar number alive at the end. That is a description, not a registered test.
+
+Both screens are compatible with the obstacle named below (Taylor 1992): relatives live off the same prey, so food moved from one to another might change who lives more than how many. The screens do not show that this is the cause. The limits are those of the screens. The policies never adapted to gifts, only fixed rules and one setting of the gift were tried, and the second screen cannot exclude a gain or a loss of a few percent. The line is closed for giving among adult relatives in this world, for these frozen policies and fixed rules. Not tested here is giving to dependent young; food brought to the mothers of dependent children is followed on the [pair bonding page](/evolved-cooperation/pair-bonding-progress).
+
 ## External check: Kanwal and Gardner (2022)
 
 **Why it was run.** Step 5 failed once births needed free space, possibly because relatives born close together compete for the same space (kin competition). This is the classic obstacle: Taylor (1992) showed that when offspring disperse with a fixed probability, the benefit of living among relatives is exactly cancelled by competing with them, so population viscosity alone does not favour altruism. [Kanwal and Gardner (2022)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8905158/) argue that the cancellation breaks when dispersal depends on density: juveniles leave crowded patches more often, which relieves competition among relatives. To check that claim before building on it, their own simulation code ([jkanwal/viscosity-promotes-altruism](https://github.com/jkanwal/viscosity-promotes-altruism)) was run unchanged on their full grid, with the criteria written down before the runs (2026-11-21).
@@ -233,7 +282,7 @@ Against the definition on this page this is not kin selection: helping did not s
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 6:</strong> Potential for altruism <em>A</em> in the Kanwal and Gardner grid (authors' code, one run per cell, mean of the last 1,000 of 20,000 generations). Columns <em>c</em> = 0.2 and 0.6 are left out for space; they lie in between. With one breeder per patch (<em>n</em> = 1, a check), <em>A</em> was 0.94 to 0.98, close to the expected 1.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 8:</strong> Potential for altruism <em>A</em> in the Kanwal and Gardner grid (authors' code, one run per cell, mean of the last 1,000 of 20,000 generations). Columns <em>c</em> = 0.2 and 0.6 are left out for space; they lie in between. With one breeder per patch (<em>n</em> = 1, a check), <em>A</em> was 0.94 to 0.98, close to the expected 1.</figcaption>
 </figure>
 
 **Result: all criteria set in advance were met.** All 20 runs with $n > 1$ have $A$ above Taylor's $1/n$. The mixed-effects regression of $A$ on the realised dispersal rate from the authors' analysis notebook gives a slope of −0.177 (the notebook's published output: −0.178; the paper's text reports no slope). The permutation test gives $p = 10^{-5}$, and $p = 0.001$ in the notebook's own variant, which shuffles the median-based $A$ (the paper reports $p < 0.001$ from $10^5$ permutations). Beyond the registered test, $A$ rises with $c$ at every $n > 1$; it tracks the analytic curve closely for $n = 2$ and 3 but falls below it at larger $n$ and higher $c$ (for example 0.33 against 0.47 at $n = 10$, $c = 0.8$), while staying well above $1/n$.
@@ -254,7 +303,7 @@ Against the definition on this page this is not kin selection: helping did not s
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 7:</strong> Kanwal and Gardner model from no helping, dispersal cost 0.8, 10 seeds per arm, mean <em>A</em> over the last 1,000 of 20,000 generations. In every T run, all helping was given at a net cost to the helper's own survival.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 9:</strong> Kanwal and Gardner model from no helping, dispersal cost 0.8, 10 seeds per arm, mean <em>A</em> over the last 1,000 of 20,000 generations. In every T run, all helping was given at a net cost to the helper's own survival.</figcaption>
 </figure>
 
 As registered, this is **met** in both cells. Helping rose from none to levels comparable to the authors' random-start runs (0.62 and 0.45), always at a net cost to the helper's own survival, and was about 0.11, close to the predicted mutation-only floor, when juveniles were shuffled across patches. The shuffle changes more than relatedness: dispersal also evolved to about zero there, and the genotype mix and competition within patches change with it, so the result is *consistent with* kin selection among non-offspring relatives, not an isolation of relatedness. The authors' model (density-dependent dispersal) ended with more helping than the fixed-dispersal arm in 10 of 10 seed pairs at both settings, consistent with the paper's mechanism but not a causal test of it, since dispersal also evolves differently under F. Under F, helping also ended above $1/n$, so in these runs fixed dispersal did not bring it down to the cancellation value; why was not tested. Before the final runs, while a faster shuffle was being benchmarked, values at $n = 2$ were seen at 3.5-6.5% of the run: T and F slightly above the endpoint, X near the floor. None were seen for $n = 5$, which gave the same classification; the amendment to the pre-registration discloses this. The population size is fixed, so the row stays in the first block and does not bear on step 5.
