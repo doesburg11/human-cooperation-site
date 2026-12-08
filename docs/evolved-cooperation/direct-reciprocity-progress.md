@@ -65,6 +65,14 @@ The ladder's main criterion is **maintenance**: from a common start (about 95% r
 
 **What has been shown.** In this model, cooperation was maintained against defectors when each record was matched to the partner in front of it; when the same records were read against a random other partner, cooperation collapsed. Because the shuffle also changes how long a record persists, this is a broad test of personal history with a partner, not an isolation of partner identity alone. In the shuffled runs, defectors ended at 57% or more in every run of rungs 1 to 11b (in rung 12 at 42% or more, with cooperation at most 13.5%; in rung 13a at 77% or more; in rung 13b at 74% or more; in rung 13c at 52% or more, with cooperation at most 22.1%; in rung 13d at 80% or more). The contrast held, on fresh seeds at every rung, as the setting moved one step at a time towards food sharing: donation payoffs, one-way acts taken in turn, gifts that fail, strategies that mutate, a larger population, a memory of only a few partners, reproduction from an energy store, births that cost energy, food that arrives at random, food that arrives in large catches, death by starvation, a population size that follows food, partners found by nearness on a grid (rung 11a, registered as one spatial package), newborns that start on the parent's cell (rung 11b), food that grows as grass on the cells and is eaten by those standing on them (rung 12), food that appears as prey on the cells and is caught by an individual on the same cell (rung 13a), prey whose numbers depend on how many the predators leave standing (rung 13b), prey that also move at random (rung 13c), and prey that live on grass and can starve (rung 13d). From rung 11a on the result is reported as consistent with direct reciprocity, because space could add a contribution from clustering or from relatives living together that no registered control rules out. Side rung 11c marks a limit: at a quarter of the movement rate and with newborns on the parent's cell, 92 of 100 shuffled runs also met the reciprocal endpoint and 96 the cooperation-only endpoint, above the registered limit of 20, so in that setting the endpoints no longer isolate memory of the partner.
 
+## The Moran Base (Rung 0)
+
+The ladder starts from a result that already existed: the well-mixed Moran model on the [Direct Reciprocity](/evolved-cooperation/direct-reciprocity) page. It has 200 individuals and one birth and one death per step. Each individual keeps its partner with probability 0.9 per step, plays three rounds of a prisoner's dilemma with that partner per step, and remembers what each partner last did to it. The start is about 95% reciprocators (TFT, GTFT, WSLS) and 5% defectors (ALLD), and a run lasts 5,000 steps.
+
+Rung 0 adds nothing. It reran that setting with the current code, to make sure the ladder stands on the result as recorded. All three endpoints were met in 100 of 100 runs (the registered bar was 95), and defectors were lost in every run. For all 100 seeds the final values equal those in the file recorded in May 2026.
+
+Rung 0 is a **baseline**, not yet direct reciprocity by the definition above: there is no control that removes the personal history. That is rung 1.
+
 ## The Control (Rung 1)
 
 The original Moran result (reciprocators keep a majority against defectors in 100 of 100 runs) had never been compared with a control that removes the personal history. Rung 1 adds that control and nothing else.
@@ -84,6 +92,20 @@ The original Moran result (reciprocators keep a majority against defectors in 10
   </div>
   <figcaption className="site-table-caption"><strong>Display 2:</strong> Rung 1, final values (means over runs). In the shuffled arm defectors took over completely in 78 runs. The no-persistence arm shows that, in this model, keeping a partner across steps is not needed: three rounds with the same partner within a step and kept records of former partners are enough.</figcaption>
 </figure>
+
+## Donation Payoffs (Rung 2)
+
+Rung 2 changed the payoffs to a donation game: helping costs the helper 0.5 and gives the partner 1.5. In the base model, defecting against a cooperator paid 1.7; it now pays 1.5, and nothing else changed. This is the form a shared catch takes, and it fixes the benefit-to-cost ratio of 3 that every later rung keeps. A theory screen ([note](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/direct_reciprocity/ladder/rung2_donation/THEORY_SCREEN_RUNG2.md)) predicted the same outcome as rung 1, with the control collapsing a little less completely because defecting pays slightly less.
+
+As registered, rung 2 is **met**: 100/100 test runs against 0/100 shuffled. In the test arm defectors were lost in all 100 runs. In the shuffled arm defectors ended at 97.0% on average, were at least 75.5% in every run and took over completely in 54 runs (78 in rung 1), in the direction the screen predicted. The reported arm without partner persistence also met the endpoints in 100/100 runs.
+
+## Acts Taken in Turn (Rung 3)
+
+In rungs 0 to 2 the two partners act at the same moment. Sharing a catch is different: one gives and the other receives. Rung 3 made each interaction a series of one-way acts. Each step a coin decides who gives first, and the two then alternate for 6 turns, so each is the donor 3 times. The donor gives (it pays 0.5 and the partner gets 1.5) or refuses, and the partner sees this from the next turn on. The strategies were restated for one-way acts: TFT gives if the partner's last act towards it was a gift, GTFT does the same and otherwise still gives with probability 0.25, and WSLS judges its latest exchange with this partner. Because this changes the game itself and not only a number, the rung has its own model code.
+
+The theory screen ([note](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/direct_reciprocity/ladder/rung3_alternating/THEORY_SCREEN_RUNG3.md)) predicted that taking turns weakens defectors further: against a new TFT partner a defector earns 0.75 per step instead of 1.5, because TFT sees the refusal at once whenever the defector moves first.
+
+As registered, rung 3 is **met**: 100/100 test runs against 0/100 shuffled. In the test arm defectors were lost in all 100 runs. In the shuffled arm defectors ended at 96.3% on average, were at least 61.5% in every run and took over completely in 54 runs. The reported arm without partner persistence met the endpoints in 100/100 runs. The result holds for this schedule and without errors; whether the strict strategies survive failed gifts under turn-taking is the question of rung 4.
 
 ## Failed Help and Forgiveness (Rung 4)
 
