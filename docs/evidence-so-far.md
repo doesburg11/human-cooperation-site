@@ -218,6 +218,13 @@ Use these labels when moving through the site:
           <td><a href="/evolved-cooperation/kin-selection-progress#step-5-through-parental-care-2026-11-26">Definition and Progress</a></td>
         </tr>
         <tr>
+          <td>PredPreyGrass: food given within families (screens)</td>
+          <td>Not passed (pre-registered; two screens, no training)</td>
+          <td>With frozen hunting policies and fixed rules of giving food to family members: when every hunter gave, births per episode were 10 to 27% lower than without giving (bar: 10% higher; 200 episodes per rule); when one family of three gave, its share of the hunters at the end was 1 to 2% lower (bar: 10% higher; 400 episodes per rule).</td>
+          <td>Screens only: the policies never adapted to gifts, and only fixed rules and one setting of the gift were tried; the second screen's intervals are about 10% either way; a reward imposed by hand, so not kin selection by the site's definition even if passed; the planned training was not run.</td>
+          <td><a href="/evolved-cooperation/kin-selection-progress#predpreygrass-food-given-within-families-2026-12-08">Definition and Progress</a></td>
+        </tr>
+        <tr>
           <td>Retained Benefit sweep</td>
           <td>Confirmed (pre-registered, one model)</td>
           <td>In this model, cooperation was associated with how much of its benefit returned to the cooperator and its lineage: at b/c = 3 it fell below neutral without retention (0.090 vs 0.190) and rose to 0.792 with full retention; at b/c = 8 it rose at every retained fraction.</td>
