@@ -6,7 +6,7 @@ sidebar_position: 1.65
 slug: /evolved-cooperation/pair-bonding-progress
 ---
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>This page states what this site counts as pair bonding and tracks, step by step, a line of work that asks when males come to provide food for the mothers of their children. Step 1, a rebuild of the model of Gavrilets (2012), reproduced three of the paper's four published outcomes; the fourth was under way but unfinished, so the replication was not met in full. A test added here was met: without a preference that pairs providers with faithful females, faithfulness stayed near zero and mean provisioning was lower; looked at afterwards, only the weakest males provided. Step 2, a screen in the PredPreyGrass world without training, passed its registered tests: with providers and keepers mixed, providers fathered about twice as many children that grew up per male as keepers when the male who last fed a mother fathered her next child (ratio 2.16), a larger lead than when the nearest male was the father (1.68). The tie between feeding and fathering is a fixed rule there; no male or female learned or evolved it. Status: 2026-12-09.</div>
+<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>This page states what this site counts as pair bonding and tracks, step by step, a line of work that asks when males come to provide food for the mothers of their children. Step 1, a rebuild of the model of Gavrilets (2012), reproduced three of the paper's four published outcomes; the fourth was under way but unfinished, so the replication was not met in full. A test added here was met: without a preference that pairs providers with faithful females, faithfulness stayed near zero and mean provisioning was lower; looked at afterwards, only the weakest males provided. Step 2, a screen in the PredPreyGrass world without training, passed its registered tests: with providers and keepers mixed, providers fathered about twice as many children that grew up per male as keepers when the male who last fed a mother fathered her next child (ratio 2.16), a larger lead than when the nearest male was the father (1.68). The tie between feeding and fathering is a fixed rule there; no male or female learned or evolved it. Step 3 began with a screen in which the mother has to be near that male: it was stopped early, because she seldom was, and the heritable traits were not built. Status: 2026-12-09.</div>
 
 ## Definition
 
@@ -30,7 +30,7 @@ Three steps, agreed in advance, each with a hard stop:
 2. **A screen without training in PredPreyGrass.** In the continuous world with two sexes and dependent children, mix males that bring food home with males that keep it, and compare two rules for who fathers a child.
 3. **Heritable traits.** Only if step 2 passes: the kind of male and the mother's rule become heritable; learning is used only for movement.
 
-Each step is pre-registered and reviewed before it is run, and its open choices are not tuned afterwards. One exception is marked below: the amendment of the engine check was written after its first data. Step 3 is not yet designed.
+Each step is pre-registered and reviewed before it is run, and its open choices are not tuned afterwards. One exception is marked below: the amendment of the engine check was written after its first data. Step 3 was designed after step 2 passed (see below).
 
 ## Where It Stands
 
@@ -45,7 +45,7 @@ Each step is pre-registered and reviewed before it is run, and its open choices 
         <tr><td style={{ textAlign: 'center' }}>1b</td><td>Replication of the pair-bonding model (the paper's Figure 1), four settings, 10 seeds each</td><td>Three settings reproduced in 10 of 10 seeds. The fourth (groups of 16, shift to pair bonding) counted in 2 of 10: the shift was under way but unfinished at the paper's number of generations</td><td style={{ textAlign: 'center' }}>✗ (not in full)</td></tr>
         <tr><td style={{ textAlign: 'center' }}>1c</td><td>Our addition: the shift setting with groups of 8, with pairs formed at random</td><td>Faithfulness stayed low in 10 of 10 seeds (0.06 against 0.85) and provisioning was 0.44 lower (0.34 against 0.78)</td><td style={{ textAlign: 'center', backgroundColor: '#D6E4F5' }}>✓</td></tr>
         <tr><td style={{ textAlign: 'center' }}>2</td><td>PredPreyGrass screen without training: providers and keepers mixed; the father is the nearest male, or the male who last fed her</td><td>Passed (2026-12-09), 300 episodes per arm. Children that grew up per provider against per keeper: 2.16 times (1.91 to 2.45) when the male who last fed her is the father, 1.68 times (1.51 to 1.87) when the nearest male is; the first lead is 1.28 times the second (1.18 to 1.40). Fixed rules, kinds not inherited</td><td style={{ textAlign: 'center', backgroundColor: '#D6E4F5' }}>✓</td></tr>
-        <tr><td style={{ textAlign: 'center' }}>3</td><td>Heritable kind of male and mother's rule in PredPreyGrass</td><td>Not designed yet; step 2 passed, so a design can be written. Nothing is built before it is agreed</td><td style={{ textAlign: 'center' }}>–</td></tr>
+        <tr><td style={{ textAlign: 'center' }}>3</td><td>Heritable kind of male and mother's rule in PredPreyGrass</td><td>Part 3a, a screen without heredity in which the male who fed her is the father only if he is within 100 units of her: stopped by a futility rule after 1,000 of 6,000 episodes (2026-12-09). The rule changed the father in 0.9% of conceptions (bar 2%). Part 3b, the heritable traits, was not built</td><td style={{ textAlign: 'center' }}>✗ (stopped)</td></tr>
       </tbody>
     </table>
   </div>
@@ -165,9 +165,21 @@ By the definition above the three conditions hold in this screen: males differ, 
 
 Limits stated in advance, which still hold: the provider kind also hunts more and walks to the mother, so the part of the lead that comes from the food itself is not separated; the rule assigns a father and is not a behaviour, nobody has to find anybody; it decides the father of a female's next child, not her first, so it is not courtship; each child has one certain father, so the cost of providing is food and time and not offspring fathered by others, unlike in Gavrilets' model; and all males hunt equally well. Giving before a first child (courtship feeding) as a sign of later provisioning is left for a later step.
 
+## Step 3a: The Mother Has to Be Near Him (Stopped)
+
+Step 3 was registered in two parts: first a screen without heredity (3a), then heritable traits over many rounds of episodes (3b), built only if 3a passed. In 3a the rule of step 2 was made local: the male who last fed a mother fathers her next child only if he is within 100 units of her when she conceives. Half of the females, drawn at random, followed that rule (returners) and half took the nearest male, so that the two kinds of female could be compared within the same episodes.
+
+A calculation from step 2's numbers, made before the run, had already suggested that a mother's gain from the rule would be small (2 to 3%), and that providers lead without any rule of the mothers, since each child has one certain father.
+
+The run was stopped after the first 1,000 of 6,000 episodes by a futility rule. That rule was added before the run, after a test on 20 other episodes, and was not part of the agreed text: stop if the rule changes the father in fewer than 2% of the returners' conceptions. It changed the father in 0.9% (69 of 7,796). In about a quarter of their conceptions a returner remembered a male who could be a father; in three quarters of those he was farther than 100 units away, and when he was near he was nearly always the nearest male anyway.
+
+The registered tests were not applied. As a description of the 1,000 episodes: the two kinds of female raised about the same number of children (ratio 1.00, interval 0.94 to 1.07, so a difference of a few percent is not excluded), and providers led keepers by 1.71 on these new seeds, close to step 2's 1.68.
+
+What this suggests, without showing it: in this world nothing keeps a mother and the male who fed her together. The policies were trained without sexes or children, and a provider walks to her only while he carries food. A tie that requires nearness then has few occasions to act. The larger provider lead in step 2 came with a rule that worked at any distance.
+
 ## What Is Not Shown Yet
 
-- **Pair bonding that arises in an ecology.** In PredPreyGrass the tie between feeding and fathering has only been imposed by a fixed rule (step 2). Whether it evolves or is learned, whether providers spread from being rare, and whether the result repeats on new seeds are open.
+- **Pair bonding that arises in an ecology.** In PredPreyGrass the tie between feeding and fathering has only been imposed by a fixed rule (step 2). Whether it evolves or is learned and whether providers spread from being rare are open. With nearness required the rule hardly acted (step 3a), so a lasting tie would first need males and females that stay together.
 - **The paper's speed and its larger groups.** The shift in groups of 16 was not completed within the paper's number of generations, and the rebuild was slower than the paper throughout.
 - **How far the choice result reaches.** It was run at one setting.
 - **Courtship.** Whether what a male gives before any child can tell a female that he will provide later has not been modelled here. Published models of that idea exist (Wachtmeister and Enquist 1999; Sozou and Seymour 2005; McNamara et al. 2009).
