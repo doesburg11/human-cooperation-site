@@ -126,7 +126,7 @@ So in this rebuild weak males provide even without the preference, because fight
 Two earlier lines in PredPreyGrass looked at provisioning by males, without the tie between giving and fathering:
 
 - **Sexual reproduction on the grid** (`predator_sexual_reproduction`). A male and a female mated whenever both had enough energy and stood close. Learned policies differed by sex under some reward settings, and with a learned gift action males asked to give more often when a needy mate was near and visible. A male that gave nothing mated as often as one that gave, and giving that follows the mate's need was not shown.
-- **The fathers world** (`aging_continuous`, continuous space). With dependent children and mothers slowed while they carry a child, a fixed rule in which fathers bring surplus food to the mother made the world viable in 171 of 200 episodes against 109 without it, with 10.6 against 3.2 children growing up per episode. In one pair of training runs, food from fathers reached mothers under learned policies and all three registered tests were met; a second pair met them at an earlier checkpoint under an amended rule. In that world the father is the nearest fertile male at conception, and every male follows the same rule.
+- **The fathers world** (`aging_family_provisioning`, continuous space). With dependent children and mothers slowed while they carry a child, a fixed rule in which fathers bring surplus food to the mother made the world viable in 171 of 200 episodes against 109 without it, with 10.6 against 3.2 children growing up per episode. In one pair of training runs, food from fathers reached mothers under learned policies and all three registered tests were met; a second pair met them at an earlier checkpoint under an amended rule. In that world the father is the nearest fertile male at conception, and every male follows the same rule.
 
 ## Step 2: The Screen in PredPreyGrass
 
@@ -215,7 +215,7 @@ So this hard-coded staying rule did not meet the registered tests, and at this m
 - **Courtship.** Whether what a male gives before any child can tell a female that he will provide later has not been modelled here. Published models of that idea exist (Wachtmeister and Enquist 1999; Sozou and Seymour 2005; McNamara et al. 2009).
 - **Other routes.** Pair bonds may also come from males guarding mates when females are scarce (Schacht and Bell 2016), or from foods that make male and female work complementary (Alger et al. 2020). Neither is tested here.
 
-Full pre-registrations, results and reviews: step 1 [README](https://github.com/doesburg11/EvolvedCooperation/tree/main/pair_bonding/gavrilets2012) and [RESULTS](https://github.com/doesburg11/EvolvedCooperation/blob/main/pair_bonding/gavrilets2012/RESULTS.md); steps 2, 3a and 4 and the fathers world: sections 15, 17 and 18 and sections 11 to 14 of [RESULTS](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/continuous_space/aging_continuous/RESULTS.md).
+Full pre-registrations, results and reviews: step 1 [README](https://github.com/doesburg11/EvolvedCooperation/tree/main/pair_bonding/gavrilets2012) and [RESULTS](https://github.com/doesburg11/EvolvedCooperation/blob/main/pair_bonding/gavrilets2012/RESULTS.md); steps 2, 3a and 4 and the fathers world: sections 15, 17 and 18 and sections 11 to 14 of [RESULTS](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/continuous_space/aging_family_provisioning/RESULTS.md).
 
 ## References
 
