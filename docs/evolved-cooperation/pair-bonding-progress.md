@@ -30,7 +30,7 @@ Three steps, agreed in advance, each with a hard stop:
 2. **A screen without training in PredPreyGrass.** In the continuous world with two sexes and dependent children, mix males that bring food home with males that keep it, and compare two rules for who fathers a child.
 3. **Heritable traits.** Only if step 2 passes: the kind of male and the mother's rule become heritable; learning is used only for movement.
 
-Each step is pre-registered and reviewed before it is run, and its open choices are not tuned afterwards. One exception is marked below: the amendment of the engine check was written after its first data. Step 3 was designed after step 2 passed (see below).
+Each step is pre-registered and reviewed before it is run, and its open choices are not tuned afterwards. One exception is marked below: the amendment of the engine check was written after its first data. Steps 3 and 4 were designed after the step before them (see below).
 
 ## Where It Stands
 
@@ -46,6 +46,7 @@ Each step is pre-registered and reviewed before it is run, and its open choices 
         <tr><td style={{ textAlign: 'center' }}>1c</td><td>Our addition: the shift setting with groups of 8, with pairs formed at random</td><td>Faithfulness stayed low in 10 of 10 seeds (0.06 against 0.85) and provisioning was 0.44 lower (0.34 against 0.78)</td><td style={{ textAlign: 'center', backgroundColor: '#D6E4F5' }}>✓</td></tr>
         <tr><td style={{ textAlign: 'center' }}>2</td><td>PredPreyGrass screen without training: providers and keepers mixed; the father is the nearest male, or the male who last fed her</td><td>Passed (2026-12-09), 300 episodes per arm. Children that grew up per provider against per keeper: 2.16 times (1.91 to 2.45) when the male who last fed her is the father, 1.68 times (1.51 to 1.87) when the nearest male is; the first lead is 1.28 times the second (1.18 to 1.40). Fixed rules, kinds not inherited</td><td style={{ textAlign: 'center', backgroundColor: '#D6E4F5' }}>✓</td></tr>
         <tr><td style={{ textAlign: 'center' }}>3</td><td>Heritable kind of male and mother's rule in PredPreyGrass</td><td>Part 3a, a screen without heredity in which the male who fed her is the father only if he is within 100 units of her: stopped by a futility rule after 1,000 of 6,000 episodes (2026-12-09). The rule changed the father in 0.9% of conceptions (bar 2%). Part 3b, the heritable traits, was not built</td><td style={{ textAlign: 'center' }}>✗ (stopped)</td></tr>
+        <tr><td style={{ textAlign: 'center' }}>4</td><td>PredPreyGrass screen without training: a male that stays near the mother of his dependent child; the father is the nearest male</td><td>Not passed (2026-12-09), 4,000 episodes. After a staying provider the same father recurred somewhat more often (by 0.056, bar 0.10), but a staying provider had 0.56 times (0.53 to 0.59) the children that grew up of a provider that did not stay</td><td style={{ textAlign: 'center' }}>✗</td></tr>
       </tbody>
     </table>
   </div>
@@ -177,15 +178,44 @@ The registered tests were not applied. As a description of the 1,000 episodes: t
 
 What this suggests, without showing it: in this world nothing keeps a mother and the male who fed her together. The policies were trained without sexes or children, and a provider walks to her only while he carries food. A tie that requires nearness then has few occasions to act. The larger provider lead in step 2 came with a rule that worked at any distance.
 
+## Step 4: A Male That Stays (Not Passed)
+
+After step 3a the question became whether a male who stays near the mother of his child would be there when she conceives again. In step 4 the special rule for the father was dropped: the father of every child is the nearest fertile male, as in the fathers world. Four kinds of male were mixed in the same episodes: they give or keep, and they stay or leave. Staying is a fixed rule: while a male has a living dependent child and is more than 100 units from the mother who carries his youngest one, he is steered back to her at top speed. 4,000 episodes, no training, kinds drawn at random and not inherited, hard stop either way.
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+    <table className="site-table site-table--bordered site-table--striped">
+      <thead>
+        <tr><th>Kind of male</th><th>Children that grew up, per male</th><th>Same father at her next conception</th><th>Share of steps with a child more than 100 units from her</th><th>Food handed over, per male</th><th>Mean age at death</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Stays and gives</td><td style={{ textAlign: 'center' }}>0.63</td><td style={{ textAlign: 'center' }}>57%</td><td style={{ textAlign: 'center' }}>36%</td><td style={{ textAlign: 'center' }}>4.3</td><td style={{ textAlign: 'center' }}>5,194</td></tr>
+        <tr><td>Leaves and gives</td><td style={{ textAlign: 'center', backgroundColor: '#D6E4F5' }}>1.14</td><td style={{ textAlign: 'center' }}>52%</td><td style={{ textAlign: 'center' }}>86%</td><td style={{ textAlign: 'center' }}>13.4</td><td style={{ textAlign: 'center' }}>6,003</td></tr>
+        <tr><td>Stays and keeps</td><td style={{ textAlign: 'center' }}>0.44</td><td style={{ textAlign: 'center' }}>52%</td><td style={{ textAlign: 'center' }}>36%</td><td style={{ textAlign: 'center' }}>0</td><td style={{ textAlign: 'center' }}>5,324</td></tr>
+        <tr><td>Leaves and keeps</td><td style={{ textAlign: 'center' }}>0.61</td><td style={{ textAlign: 'center' }}>41%</td><td style={{ textAlign: 'center' }}>95%</td><td style={{ textAlign: 'center' }}>0</td><td style={{ textAlign: 'center' }}>5,993</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption className="site-table-caption"><strong>Display 5:</strong> The step 4 screen, summed over 4,000 episodes (about 6,100 males of each kind). The registered tests asked that after a male who stays and gives the same father recur at least 0.10 more often than after one who leaves and gives (0.056, interval 0.039 to 0.072: not met), and that he have at least 1.10 times the children that grew up of that male (0.56: not met) and 1.20 times those of each kind of keeper (1.04 and 1.45: not met). The last three columns were reported and not tested.</figcaption>
+</figure>
+
+What the rows show beyond the tests, without having been tested:
+
+- **Staying went with fewer children that grew up, for givers and keepers alike.** Males that stayed had a lower mean age at death and ate less per step, and those that gave handed over about a third as much food per male. Two possible reasons, not separated: the rule sends him back at top speed, which may cost energy, and he hunts where she hunts.
+- **Where the pair were still together, the same father recurred more often in the cases where the earlier father had stayed** (82% against 57% when he was alive and fertile and she carried his youngest child). But more of the males who stayed were dead or past fertility by her next conception.
+- **Giving went with more children that grew up** among males that stayed (1.45 times) and among males that left (1.86 times, close to step 2's 1.68).
+
+So this hard-coded staying rule did not meet the registered tests, and at this mix of kinds the males it held near the mother had fewer children that grew up than those that left. Another way of staying, for example one that does not run at top speed or keeps hunting on the way, was not tested.
+
 ## What Is Not Shown Yet
 
-- **Pair bonding that arises in an ecology.** In PredPreyGrass the tie between feeding and fathering has only been imposed by a fixed rule (step 2). Whether it evolves or is learned and whether providers spread from being rare are open. With nearness required the rule hardly acted (step 3a), so a lasting tie would first need males and females that stay together.
+- **Pair bonding that arises in an ecology.** In PredPreyGrass the tie between feeding and fathering has only been imposed by a fixed rule (step 2). Whether it evolves or is learned and whether providers spread from being rare are open. With nearness required the rule hardly acted (step 3a), and in a screen where a fixed rule held a male near the mother, he had fewer children that grew up (step 4).
 - **The paper's speed and its larger groups.** The shift in groups of 16 was not completed within the paper's number of generations, and the rebuild was slower than the paper throughout.
 - **How far the choice result reaches.** It was run at one setting.
 - **Courtship.** Whether what a male gives before any child can tell a female that he will provide later has not been modelled here. Published models of that idea exist (Wachtmeister and Enquist 1999; Sozou and Seymour 2005; McNamara et al. 2009).
 - **Other routes.** Pair bonds may also come from males guarding mates when females are scarce (Schacht and Bell 2016), or from foods that make male and female work complementary (Alger et al. 2020). Neither is tested here.
 
-Full pre-registrations, results and reviews: step 1 [README](https://github.com/doesburg11/EvolvedCooperation/tree/main/pair_bonding/gavrilets2012) and [RESULTS](https://github.com/doesburg11/EvolvedCooperation/blob/main/pair_bonding/gavrilets2012/RESULTS.md); step 2 and the fathers world: section 15 and sections 11 to 14 of [RESULTS](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/continuous_space/aging_continuous/RESULTS.md).
+Full pre-registrations, results and reviews: step 1 [README](https://github.com/doesburg11/EvolvedCooperation/tree/main/pair_bonding/gavrilets2012) and [RESULTS](https://github.com/doesburg11/EvolvedCooperation/blob/main/pair_bonding/gavrilets2012/RESULTS.md); steps 2, 3a and 4 and the fathers world: sections 15, 17 and 18 and sections 11 to 14 of [RESULTS](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/continuous_space/aging_continuous/RESULTS.md).
 
 ## References
 
