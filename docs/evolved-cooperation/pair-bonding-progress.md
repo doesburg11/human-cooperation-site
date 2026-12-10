@@ -30,7 +30,7 @@ Three steps, agreed in advance, each with a hard stop:
 2. **A screen without training in PredPreyGrass.** In the continuous world with two sexes and dependent children, mix males that bring food home with males that keep it, and compare two rules for who fathers a child.
 3. **Heritable traits.** Only if step 2 passes: the kind of male and the mother's rule become heritable; learning is used only for movement.
 
-Each step is pre-registered and reviewed before it is run, and its open choices are not tuned afterwards. One exception is marked below: the amendment of the engine check was written after its first data. Steps 3 and 4 were designed after the step before them (see below).
+Each step is pre-registered and reviewed before it is run, and its open choices are not tuned afterwards. One exception is marked below: the amendment of the engine check was written after its first data. Steps 3, 4 and 5 were designed after the step before them (see below).
 
 ## Where It Stands
 
@@ -47,6 +47,7 @@ Each step is pre-registered and reviewed before it is run, and its open choices 
         <tr><td style={{ textAlign: 'center' }}>2</td><td>PredPreyGrass screen without training: providers and keepers mixed; the father is the nearest male, or the male who last fed her</td><td>Passed (2026-12-09), 300 episodes per arm. Children that grew up per provider against per keeper: 2.16 times (1.91 to 2.45) when the male who last fed her is the father, 1.68 times (1.51 to 1.87) when the nearest male is; the first lead is 1.28 times the second (1.18 to 1.40). Fixed rules, kinds not inherited</td><td style={{ textAlign: 'center', backgroundColor: '#D6E4F5' }}>✓</td></tr>
         <tr><td style={{ textAlign: 'center' }}>3</td><td>Heritable kind of male and mother's rule in PredPreyGrass</td><td>Part 3a, a screen without heredity in which the male who fed her is the father only if he is within 100 units of her: stopped by a futility rule after 1,000 of 6,000 episodes (2026-12-09). The rule changed the father in 0.9% of conceptions (bar 2%). Part 3b, the heritable traits, was not built</td><td style={{ textAlign: 'center' }}>✗ (stopped)</td></tr>
         <tr><td style={{ textAlign: 'center' }}>4</td><td>PredPreyGrass screen without training: a male that stays near the mother of his dependent child; the father is the nearest male</td><td>Not passed (2026-12-09), 4,000 episodes. After a staying provider the same father recurred somewhat more often (by 0.056, bar 0.10), but a staying provider had 0.56 times (0.53 to 0.59) the children that grew up of a provider that did not stay</td><td style={{ textAlign: 'center' }}>✗</td></tr>
+        <tr><td style={{ textAlign: 'center' }}>5</td><td>PredPreyGrass screen without training: step 4's staying male, with a gentler way back (half speed) and, as a check, a way back that costs him no movement energy</td><td>Not met (2026-12-10), 2,000 episodes per arm on the same seeds. At half speed a staying provider had 0.54 times (0.50 to 0.58) the children that grew up of a provider that did not stay (bar 1.10); with a free way back 0.67 times. The fathers line in this module closes, as agreed in advance</td><td style={{ textAlign: 'center' }}>✗</td></tr>
       </tbody>
     </table>
   </div>
@@ -207,15 +208,40 @@ What the rows show beyond the tests, without having been tested:
 
 So this hard-coded staying rule did not meet the registered tests, and at this mix of kinds the males it held near the mother had fewer children that grew up than those that left. Another way of staying, for example one that does not run at top speed or keeps hunting on the way, was not tested.
 
+## Step 5: A Gentler Way Back (Not Met)
+
+Step 4 left open whether the rush back to her was what cost a staying male. Step 5 played step 4's world again with three versions of staying, on the same 2,000 seeds each: step 4's rule (back at top speed), a gentler rule (back at half speed), and, as a check rather than a behaviour, the top-speed rule with the way back free of movement energy. Halving the speed saves no energy on the same path (a distance costs the same at any speed), so the check was added to take that cost away directly. Also agreed in advance: if staying at half speed did not pay a male in his own children that grew up, the fathers line in this module would close.
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+    <table className="site-table site-table--bordered site-table--striped">
+      <thead>
+        <tr><th>Way back</th><th>Children that grew up, staying provider against leaving provider</th><th>Children that grew up per male: stays and gives / leaves and gives</th><th>Share of steps with a child more than 100 units from her (staying provider)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Top speed (step 4's rule)</td><td style={{ textAlign: 'center' }}>0.57 (0.53 to 0.61)</td><td style={{ textAlign: 'center' }}>0.64 / 1.12</td><td style={{ textAlign: 'center' }}>36%</td></tr>
+        <tr><td>Half speed</td><td style={{ textAlign: 'center' }}>0.54 (0.50 to 0.58)</td><td style={{ textAlign: 'center' }}>0.61 / 1.13</td><td style={{ textAlign: 'center' }}>58%</td></tr>
+        <tr><td>Top speed, no movement cost (check)</td><td style={{ textAlign: 'center' }}>0.67 (0.63 to 0.72)</td><td style={{ textAlign: 'center' }}>0.69 / 1.03</td><td style={{ textAlign: 'center' }}>36%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption className="site-table-caption"><strong>Display 6:</strong> The step 5 screen, 2,000 episodes per row on the same seeds, intervals 95% paired bootstrap. The registered tests asked that the free way back and the half-speed way back each raise the first column by at least a fifth against step 4's rule (1.18, interval 1.08 to 1.29, and 0.94: both not met), and that at half speed a staying provider have at least 1.10 times the children of a leaving one (0.54: not met). The last two columns were reported and not tested.</figcaption>
+</figure>
+
+- **The gentler way back did not help.** At half speed a staying male was far from her for more of his time and paid about the same movement energy, spread over more steps.
+- **The free way back helped somewhat, below the bar.** Part of that change came from males that left doing a little worse when staying males paid nothing for the way back (they share the world), and a staying provider was still about a third behind one that left. Which other cost of staying matters most (time steered instead of hunting, hunting where she hunts) is not separated.
+
+So under this hard-coded rule, at this mix of kinds and with frozen policies, staying went with about half as many children that grew up, at either speed. As agreed in advance, the fathers line in this PredPreyGrass module closes here: no further fixed rules, rewards or settings for fathers' giving or staying are proposed. This does not show that staying cannot pay in another form, in a world where children cost more, or under learned behaviour.
+
 ## What Is Not Shown Yet
 
-- **Pair bonding that arises in an ecology.** In PredPreyGrass the tie between feeding and fathering has only been imposed by a fixed rule (step 2). Whether it evolves or is learned and whether providers spread from being rare are open. With nearness required the rule hardly acted (step 3a), and in a screen where a fixed rule held a male near the mother, he had fewer children that grew up (step 4).
+- **Pair bonding that arises in an ecology.** In PredPreyGrass the tie between feeding and fathering has only been imposed by a fixed rule (step 2). Whether it evolves or is learned and whether providers spread from being rare are open. With nearness required the rule hardly acted (step 3a), and in screens where a fixed rule held a male near the mother, he had fewer children that grew up, also when the way back was slower or free of movement cost (steps 4 and 5).
 - **The paper's speed and its larger groups.** The shift in groups of 16 was not completed within the paper's number of generations, and the rebuild was slower than the paper throughout.
 - **How far the choice result reaches.** It was run at one setting.
 - **Courtship.** Whether what a male gives before any child can tell a female that he will provide later has not been modelled here. Published models of that idea exist (Wachtmeister and Enquist 1999; Sozou and Seymour 2005; McNamara et al. 2009).
 - **Other routes.** Pair bonds may also come from males guarding mates when females are scarce (Schacht and Bell 2016), or from foods that make male and female work complementary (Alger et al. 2020). Neither is tested here.
 
-Full pre-registrations, results and reviews: step 1 [README](https://github.com/doesburg11/EvolvedCooperation/tree/main/pair_bonding/gavrilets2012) and [RESULTS](https://github.com/doesburg11/EvolvedCooperation/blob/main/pair_bonding/gavrilets2012/RESULTS.md); steps 2, 3a and 4 and the fathers world: sections 15, 17 and 18 and sections 11 to 14 of [RESULTS](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/continuous_space/aging_family_provisioning/RESULTS.md).
+Full pre-registrations, results and reviews: step 1 [README](https://github.com/doesburg11/EvolvedCooperation/tree/main/pair_bonding/gavrilets2012) and [RESULTS](https://github.com/doesburg11/EvolvedCooperation/blob/main/pair_bonding/gavrilets2012/RESULTS.md); steps 2, 3a, 4 and 5 and the fathers world: sections 15, 17, 18 and 22 and sections 11 to 14 of [RESULTS](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/continuous_space/aging_family_provisioning/RESULTS.md).
 
 ## References
 
