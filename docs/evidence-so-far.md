@@ -225,6 +225,13 @@ Use these labels when moving through the site:
           <td><a href="/evolved-cooperation/kin-selection-progress#predpreygrass-food-given-within-families-2026-12-08">Definition and Progress</a></td>
         </tr>
         <tr>
+          <td>PredPreyGrass: family reward without giving (training)</td>
+          <td>Not met (pre-registered; stopped at the halfway check)</td>
+          <td>Hunters trained with every family member paid for each birth in the family, against hunters paid for their own births only; each run played with true and with fake family inputs. The difference in kin effect (how much more often the nearest hunter is a relative with true inputs than with fake ones) was −0.004 (95% interval −0.015 to +0.007) at iteration 1,500; the halfway check asked for at least 0.015.</td>
+          <td>One pair of runs, stopped halfway; one measure (which hunter stands nearest); a reward imposed by hand, so not kin selection by the site's definition even if met.</td>
+          <td><a href="/evolved-cooperation/kin-selection-progress#predpreygrass-a-family-reward-without-giving-2026-12-10">Definition and Progress</a></td>
+        </tr>
+        <tr>
           <td>Retained Benefit sweep</td>
           <td>Confirmed (pre-registered, one model)</td>
           <td>In this model, cooperation was associated with how much of its benefit returned to the cooperator and its lineage: at b/c = 3 it fell below neutral without retention (0.090 vs 0.190) and rose to 0.792 with full retention; at b/c = 8 it rose at every retained fraction.</td>
