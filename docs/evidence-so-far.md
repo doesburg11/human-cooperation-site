@@ -66,6 +66,7 @@ The site deliberately preserves null results because they narrow the problem.
 - **Direct reciprocity: not established in PredPreyGrass.** With the same assumed threefold benefit, cooperation was maintained against shuffled partner memory through [rung 13d](/evolved-cooperation/direct-reciprocity-progress) (predators on a grid living on prey that breed, move, eat grass and starve). Gifts that only move food failed in three pilots; gifts allowed only in the step after a catch failed in a pilot, while a window of 7 steps after a catch held in a pilot (three runs per arm; not run as a registered rung); the port into the PredPreyGrass world stopped at its first screen. The ladder is closed.
 - **What stood in the way on the two reciprocity lines.** (1) The benefit of help is assumed, not produced by the ecology: on both lines help is worth three times its cost by assumption, and on the direct-reciprocity line food that is only moved from one animal to another did not sustain helping. (2) In the PredPreyGrass ports of both lines, newborns start next to the parent and help went largely to nearby relatives, so the controls could not tell reciprocity or reputation apart from help to kin or spatial clustering. (3) On the direct-reciprocity line, cooperation was lost when a gift was allowed only in the step after a catch.
 - **What stood in the way on the kin line** was different: no model yet has agents that move in search of food, and in PredPreyGrass the help did not carry a real cost in births. In the family screens, food moved between adult relatives did not raise births or a giving family's share; this is compatible with relatives living off the same prey, which the screens do not show to be the cause.
+- **Punishment with group conflict: not met in a grass commons** (2026-12-11, outside PredPreyGrass). Boyd et al.'s (2003) model replicated; with grazing restraint as the cooperative act, punishment held defectors well below the punishment-off control (0.23 against 0.70) and below neutral drift (0.33) in every run, but not by the registered margin in enough runs (9 of 20, 15 needed) ([results](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/altruistic_punishment/RESULTS.md)).
 - **Not attempted in this way:** network reciprocity and group selection have no stepwise ladder; spread of reciprocity from rare was never run as a registered test; no ladder used agents that learn to help.
 - **Earlier nulls, described below:** PredPreyGrass Trials 1 to 10 (no selection-driven drift under a shared policy) and the PPO study (no significant effect).
 
@@ -307,6 +308,13 @@ Use these labels when moving through the site:
           <td>Cultural group selection sustained by a low migration/selection ratio; payoff-biased migration spreads group-beneficial behavior.</td>
           <td>Voting-with-feet's own welfare check shows spreading the behavior label doesn't reliably raise welfare.</td>
           <td><a href="/evolved-cooperation/boyd-richerson-2009-culture">Culture</a>, <a href="/evolved-cooperation/boyd-richerson-2009-voting-with-feet">Voting With Your Feet</a></td>
+        </tr>
+        <tr>
+          <td>Altruistic punishment, Boyd et al. (2003), then a grass commons (2026-12-11)</td>
+          <td>Replication met; commons step not met</td>
+          <td>Replication: without punishment, group conflict kept cooperation only in small groups (0.61 at group size 4, about 0.1 from 32); with punishment 0.69 at 32 and 0.51 at 64. Commons step (restraint in grazing regrowing grass; groups with better grass win conflicts): with punishment, defectors 0.23, against 0.70 with punishment off and 0.33 under neutral drift.</td>
+          <td>The registered maintenance test (defectors at least 0.1 below neutral, jointly with punishers kept) was met in 9 of 20 runs, 15 needed. Transmission is imitation of higher payoffs, not births; not tested in PredPreyGrass.</td>
+          <td><a href="https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/altruistic_punishment/RESULTS.md">results</a></td>
         </tr>
       </tbody>
     </table>
