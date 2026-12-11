@@ -227,8 +227,8 @@ Use these labels when moving through the site:
         <tr>
           <td>PredPreyGrass: family reward without giving (training)</td>
           <td>Not met (pre-registered; stopped at the halfway check)</td>
-          <td>Hunters trained with every family member paid for each birth in the family, against hunters paid for their own births only; each run played with true and with fake family inputs. The difference in kin effect (how much more often the nearest hunter is a relative with true inputs than with fake ones) was −0.004 (95% interval −0.015 to +0.007) at iteration 1,500; the halfway check asked for at least 0.015.</td>
-          <td>One pair of runs, stopped halfway; one measure (which hunter stands nearest); a reward imposed by hand, so not kin selection by the site's definition even if met.</td>
+          <td>Hunters trained with every family member paid for each birth in the family, against hunters paid for their own births only; each run played with true and with fake family inputs. The difference in kin effect (how much more often the nearest hunter is a relative with true inputs than with fake ones) was −0.004 (95% interval −0.015 to +0.007) at iteration 1,500; the halfway check asked for at least 0.015. A second pair, trained to the end outside the registration, gave +0.004 (−0.003 to +0.012) against a bar of 0.03.</td>
+          <td>One registered pair, stopped halfway, and one further pair outside the registration; one measure (which hunter stands nearest); a reward imposed by hand, so not kin selection by the site's definition even if met.</td>
           <td><a href="/evolved-cooperation/kin-selection-progress#predpreygrass-a-family-reward-without-giving-2026-12-10">Definition and Progress</a></td>
         </tr>
         <tr>
