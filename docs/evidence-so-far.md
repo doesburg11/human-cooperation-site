@@ -347,6 +347,13 @@ Use these labels when moving through the site:
           <td>The registered maintenance test (defectors at least 0.1 below neutral, also in the last 200 periods, with punishers kept) was met in 9 of 20 runs with imitation and 12 of 20 with births; 15 needed. The spread is from one whole cooperative group, not from rare mutants. Births ran slower than registered. Fixed group size, no starvation; whole groups are replaced after conflicts; not tested in PredPreyGrass. A step with starvation and variable group size was stopped at the design stage (2026-12-12): design estimates put selection against defectors inside a group at about 4 times the earlier step's, and the designs closest to the earlier steps predicted about an 8% chance of passing, so the line was closed without a run.</td>
           <td><a href="https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/altruistic_punishment/RESULTS.md">results</a></td>
         </tr>
+        <tr>
+          <td>Restrained grazing, Pepper and Smuts (2000) (2026-12-12)</td>
+          <td>Replication met; goal test not yet run</td>
+          <td>Foragers that take half a plant against foragers that take 99%, on plants that regrow. With food in small, well-separated patches, restraint spread to fixation in the paper's cells, with offspring born next to the parent and also with offspring placed at random (10 runs per cell; the paper ran one). In a world with food everywhere, restraint was lost in every run that did not go extinct.</td>
+          <td>In most cells where restraint fixed, over-grazers placed on their own also died out, so restraint's win there may owe something to over-grazers persisting poorly. In 5 cells (offspring next to the parent) and 9 (placed at random), restraint fixed although over-grazers persisted on their own. No mutation yet: the test with over-grazers that keep arising has not been run. Not tested in PredPreyGrass.</td>
+          <td><a href="https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/restrained_grazing/RESULTS.md">results</a></td>
+        </tr>
       </tbody>
     </table>
   </div>
