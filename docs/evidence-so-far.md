@@ -128,7 +128,7 @@ For costly help to last, two things have to be true at once: helping must create
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 1b:</strong> What was missing in each group of lines (a reading, 2026-12-12). Some lines belong in more than one group.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 2:</strong> What was missing in each group of lines (a reading, 2026-12-12). Some lines belong in more than one group.</figcaption>
 </figure>
 
 **What the gift-based successes shared.** In the simpler models where costly gifts held against a control, the benefit was set by hand and was large: three times the cost for reciprocity and reputation, and 14 or 28 times for help to relatives in the island models, where ratios of 3.5 and 5 were not enough. Help also went mainly to other helpers, through memory, reputation or kinship, and cooperation failed in the controls that broke that link (the island controls changed other conditions too, so they are consistent with kin selection rather than isolating it). None of these gift models had to obtain the benefit from the ecology. Costly restraint in grazing did, but held only against the most extreme over-grazer.
@@ -385,7 +385,7 @@ Use these labels when moving through the site:
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 2:</strong> Current status of the site's main evidence tracks.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 3:</strong> Current status of the site's main evidence tracks.</figcaption>
 </figure>
 
 ## References
