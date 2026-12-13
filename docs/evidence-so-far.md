@@ -234,6 +234,7 @@ Concrete next questions include:
 - Does the deeper longitudinal genetic-assimilation result from Ackley & Littman also reproduce in the current implementation?
 - Does the partially built drive-conditioned observation system improve learning, and can it support an evolutionary extension?
 - Can costly cooperation last in PredPreyGrass when cheating pays? Not shown in any line; the search was [closed on 2026-12-13](#costly-cooperation-in-predpreygrass-conclusion).
+- Can a world with two necessary foods, meat and fruit, make giving to a partner worth its cost? Still open. A first screen (2026-12-14) stopped before giving was tested: without giving, predator numbers kept swinging below the registered minimum when newborns were placed at random ([results](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/direct_reciprocity_two_foods/RESULTS.md)).
 - Can kin selection be shown in a full ecological setting? Births into free space are now covered for both sub-cases in a ported island model (step 5, met 2026-11-25/26); still open are energy, limited food, starvation and agents that move, for care of own offspring (goal A) and for costly help to relatives other than offspring (goal B). The kin line paused on 2026-11-26.
 - Which mechanism-level results still hold when explicitly human layers are added, such as social learning, norms, institutions, language, punishment, group identity, and moral cognition?
 
