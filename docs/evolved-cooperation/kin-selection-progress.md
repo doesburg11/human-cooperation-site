@@ -283,6 +283,35 @@ A second pair was later trained to the end at the owner's request, outside the r
 
 **The line was closed on 2026-12-11** ([closing decision](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/continuous_space/family_reward_continuous/RESULTS.md#5-closing-decision-2026-12-11-line-closed-not-met)). Neither giving screen passed; the registered training pair failed its halfway check, and a second pair outside the registration also missed its bar. And even a pass would not have shown cooperation that lasts: the training measured whether a hunter's nearest hunter is a relative; it tested no costly cooperative act and had no defectors or within-group dilemma; and the shared reward was set by hand for every hunter, not selected. One plausible reason the giving screens failed, as sharing screens did in other lines, is that a birth follows when stored energy crosses a threshold, so energy may be worth about as much to the giver as to the receiver. Untested: shares between 0 and 1 in training, other measures (where hunters hunt), training with giving, and a share that evolves.
 
+### PredPreyGrass: costly help by fertile adults, by place (2026-12-15 to 2026-12-16)
+
+The kin line was restarted on 2026-12-15 with new goals, set down in one file ([GOALS_KIN.md](https://github.com/doesburg11/PredPreyGrass/blob/research/kin-selection-ks00-02/predpreygrass/evolutionary/discrete_space/eco_evolutionary_kin_selection/GOALS_KIN.md)). The planned help was costly help by fertile predators, so that the helper loses offspring by helping (the screens tested whether such a cost occurs). It goes to neighbours, with no recognition of relatives; relatives are neighbours because newborns start next to their mother. The world is a smaller PredPreyGrass world, so that the tests can finish. A help gene was to be built only after a first milestone showed that one form of help could meet Hamilton's rule, with competition between relatives counted. This work is on a research branch that is not merged into the main code.
+
+- **The small world works** ([results](https://github.com/doesburg11/PredPreyGrass/blob/research/kin-selection-ks00-02/predpreygrass/evolutionary/discrete_space/kin_selection_small_world/RESULTS.md)). Predators persisted in 40 of 40 runs. The planned test of whether rare families grow was estimated to fit in one night. Predators born next to their mother live among relatives (relatedness 0.30, against 0.005 with random birth places).
+- **No gift was shown to meet the bar.** The bar, with competition between relatives counted, was a benefit at least 8.8 times the cost (b/c ≥ 8.8), both counted in descendants 750 steps later. Three screens with copied worlds gave energy to some predators in one copy and took it from fertile adults in another. All three were stopped at halfway by their registered kill rule:
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+    <table className="site-table site-table--bordered site-table--striped">
+      <thead>
+        <tr><th>Gift of 2.5 energy to</th><th>b/c (95% interval)</th><th>Reading</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Newborn neighbours, who hunt for themselves</td><td>2.9 (upper end 34; lower end undefined, because the cost interval included 0)</td><td>Inconclusive</td></tr>
+        <tr><td>A neighbour's dependent infant (a new life history: infants cannot catch prey for 60 steps; about a third starve)</td><td>1.7 (0.6 to 9.3)</td><td>Inconclusive</td></tr>
+        <tr><td>A neighbour's hungry infant (below 2.5 energy)</td><td>1.0 (0.6 to 2.9)</td><td>This gift falls short</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption className="site-table-caption"><strong>Display 9:</strong> Gift screens of the restarted kin line. Bar: b/c ≥ 8.8 (relatedness 0.30 measured, relatedness of competitors 0.21 assumed).</figcaption>
+</figure>
+
+- **Rescuing hungry infants gained too little** ([results](https://github.com/doesburg11/PredPreyGrass/blob/research/kin-selection-ks00-02/predpreygrass/evolutionary/discrete_space/kin_selection_helpless_young/RESULTS.md)). This was a measurement, not a registered test. Rescuing randomly chosen hungry infants (giving them enough energy to wean without feeding; median 1.15 energy) gained about 2.3 descendants per extra infant weaned (interval 1.1 to 3.6). This is a measured gain per extra weaning, not the value of survival alone. Even at the lowest cost measured, the bar needed about 15.
+
+In the two screens with infants, the halfway interval of the cost to fertile adults lay above 0, so a real dilemma appears possible here. The benefit of the gift to hungry infants was too small; the other two screens were inconclusive. One tentative reading, not demonstrated: in this world a saved life is worth roughly as much as the energy it costs, and competition nearby takes part of the gain.
+
+**The line was closed by the owner on 2026-12-16, goal not reached** ([closing decision](https://github.com/doesburg11/PredPreyGrass/blob/research/kin-selection-ks00-02/predpreygrass/evolutionary/discrete_space/eco_evolutionary_kin_selection/GOALS_KIN.md#closing-decision-2026-12-16-line-closed-by-the-user-goal-not-reached)). No help gene was built or tested. The closure covers energy gifts to neighbours chosen by place (and hunger), not every form of help.
+
 ## External check: Kanwal and Gardner (2022)
 
 **Why it was run.** Step 5 failed once births needed free space, possibly because relatives born close together compete for the same space (kin competition). This is the classic obstacle: Taylor (1992) showed that when offspring disperse with a fixed probability, the benefit of living among relatives is exactly cancelled by competing with them, so population viscosity alone does not favour altruism. [Kanwal and Gardner (2022)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8905158/) argue that the cancellation breaks when dispersal depends on density: juveniles leave crowded patches more often, which relieves competition among relatives. To check that claim before building on it, their own simulation code ([jkanwal/viscosity-promotes-altruism](https://github.com/jkanwal/viscosity-promotes-altruism)) was run unchanged on their full grid, with the criteria written down before the runs (2026-11-21).
@@ -309,7 +338,7 @@ A second pair was later trained to the end at the owner's request, outside the r
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 9:</strong> Potential for altruism <em>A</em> in the Kanwal and Gardner grid (authors' code, one run per cell, mean of the last 1,000 of 20,000 generations). Columns <em>c</em> = 0.2 and 0.6 are left out for space; they lie in between. With one breeder per patch (<em>n</em> = 1, a check), <em>A</em> was 0.94 to 0.98, close to the expected 1.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 10:</strong> Potential for altruism <em>A</em> in the Kanwal and Gardner grid (authors' code, one run per cell, mean of the last 1,000 of 20,000 generations). Columns <em>c</em> = 0.2 and 0.6 are left out for space; they lie in between. With one breeder per patch (<em>n</em> = 1, a check), <em>A</em> was 0.94 to 0.98, close to the expected 1.</figcaption>
 </figure>
 
 **Result: all criteria set in advance were met.** All 20 runs with $n > 1$ have $A$ above Taylor's $1/n$. The mixed-effects regression of $A$ on the realised dispersal rate from the authors' analysis notebook gives a slope of −0.177 (the notebook's published output: −0.178; the paper's text reports no slope). The permutation test gives $p = 10^{-5}$, and $p = 0.001$ in the notebook's own variant, which shuffles the median-based $A$ (the paper reports $p < 0.001$ from $10^5$ permutations). Beyond the registered test, $A$ rises with $c$ at every $n > 1$; it tracks the analytic curve closely for $n = 2$ and 3 but falls below it at larger $n$ and higher $c$ (for example 0.33 against 0.47 at $n = 10$, $c = 0.8$), while staying well above $1/n$.
@@ -330,7 +359,7 @@ A second pair was later trained to the end at the owner's request, outside the r
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 10:</strong> Kanwal and Gardner model from no helping, dispersal cost 0.8, 10 seeds per arm, mean <em>A</em> over the last 1,000 of 20,000 generations. In every T run, all helping was given at a net cost to the helper's own survival.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 11:</strong> Kanwal and Gardner model from no helping, dispersal cost 0.8, 10 seeds per arm, mean <em>A</em> over the last 1,000 of 20,000 generations. In every T run, all helping was given at a net cost to the helper's own survival.</figcaption>
 </figure>
 
 As registered, this is **met** in both cells. Helping rose from none to levels comparable to the authors' random-start runs (0.62 and 0.45), always at a net cost to the helper's own survival, and was about 0.11, close to the predicted mutation-only floor, when juveniles were shuffled across patches. The shuffle changes more than relatedness: dispersal also evolved to about zero there, and the genotype mix and competition within patches change with it, so the result is *consistent with* kin selection among non-offspring relatives, not an isolation of relatedness. The authors' model (density-dependent dispersal) ended with more helping than the fixed-dispersal arm in 10 of 10 seed pairs at both settings, consistent with the paper's mechanism but not a causal test of it, since dispersal also evolves differently under F. Under F, helping also ended above $1/n$, so in these runs fixed dispersal did not bring it down to the cancellation value; why was not tested. Before the final runs, while a faster shuffle was being benchmarked, values at $n = 2$ were seen at 3.5-6.5% of the run: T and F slightly above the endpoint, X near the floor. None were seen for $n = 5$, which gave the same classification; the amendment to the pre-registration discloses this. The population size is fixed, so the row stays in the first block and does not bear on step 5.
