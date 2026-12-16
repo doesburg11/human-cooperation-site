@@ -176,6 +176,44 @@ For costly help to last, two things have to be true at once: helping must create
 
 If these readings hold, they predict that a mechanism may be more likely to carry into PredPreyGrass when the ecology itself makes help worth clearly more to the receiver than to the giver, and when its control separates it from help to kin. The joint-harvest and gift results of 2026-12-13 show that such a benefit is not enough by itself; the next section compares what else was missing.
 
+### Moved energy
+
+*Added 2026-12-16. A reading across lines that were each designed for their own question, made after the results; no experiment has tested it.
+The two patterns below are not exhaustive.*
+
+The first reading above (a unit of energy may be worth about as much to the giver as to the receiver) has since come up again in the lines that
+moved energy from one predator to another. No costly gift both passed its registered tests and clearly raised the number of predators.
+
+**In several screens, a costly gift was worth only about one to three times its cost.**
+- *Kin selection with helpless infants* (2026-12-16, on an unmerged research branch, [closing decision](https://github.com/doesburg11/PredPreyGrass/blob/research/kin-selection-ks00-02/predpreygrass/evolutionary/discrete_space/eco_evolutionary_kin_selection/GOALS_KIN.md#closing-decision-2026-12-16-line-closed-by-the-user-goal-not-reached)):
+  - gifts to newborns and to dependent or hungry infants had point estimates of 2.9, 1.7 and 1.0 times their cost (two of these screens
+    inconclusive), while 8.8 was needed;
+  - rescuing hungry infants gained about 2.3 descendants per extra infant weaned, where about 15 was needed.
+- *Gifts to predators close to starving*, in a payoff screen ([results](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/continuous_space/rescue_gift_screen/RESULTS.md),
+  2026-12-13): a gift was worth about its cost with births as they are.
+- *Gifts in a world with two necessary foods* (second run, on a larger grid): 1.3 to 1.6 times the cost where everybody gives
+  ([results](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/direct_reciprocity_two_foods/RESULTS.md)).
+- *Equally able predators* paid a cost and were not shown to be repaid: with a wait between births
+  ([results](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/specialist_exchange/RESULTS.md)), and with seasons and a store of fruit
+  ([results](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/seasonal_exchange/RESULTS.md)).
+
+**Where a gift was worth clearly more than its cost, it fell short in another way.**
+- *No cost to the giver was shown, so no dilemma was demonstrated:*
+  - specialist hunters and gatherers with a wait between births, and with seasons and a store of fruit, where gifts were repaid by a rough guide;
+  - meat gifts in a world with two necessary foods ([results](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/discrete_space/complementary_gift_screen/RESULTS.md)).
+- *Not shown to be repaid:* specialists without the wait, where a gift was worth 2.2 to 2.4 times its cost.
+- *Too seldom, or not stable:* fruit gifts in the same two-food world, worth about 6 to 7 times their cost. Spare fruit next to a predator running
+  out was too seldom (1.8% of predator-steps, 5% needed), and for a predator short of fruit the bars held in 92 of 100 resamples (95 needed).
+- *Little gain for the population:* in a simulation of rescue gifts with shared, fixed food
+  ([results](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/continuous_space/rescue_gift_simulation/RESULTS.md), 2026-12-13):
+  - the receiver's measured benefit was 2.3 to 3.1 times the giver's cost when giving was rare, and 4.4 to 5.1 times when everybody gave;
+  - but gifts let the same food support only about 0.7 to 1.2% more predators, and lives hardly became longer;
+  - this is consistent with a saved predator eating food that another then lacks.
+
+One plausible reading, not demonstrated: energy that is only moved between predators seldom creates new value in these energy rules. What a
+receiver gains is small, or it costs the giver little, or it is lost again to other predators. Help that brings in more food instead of moving it
+is outside this reading; joint harvest is discussed in Display 1.
+
 ### What wore the protection away
 
 *Added 2026-12-13: a comparison of finished lines made after their results, not a test. The lines differ in many ways at once, so no single difference below is shown to be the cause.*
