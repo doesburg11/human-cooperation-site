@@ -333,7 +333,7 @@ Models in which an inherited genome evolves while individuals learn. They are **
         <tr>
           <td>Hinton &amp; Nowlan (1987)</td>
           <td>Evolution + Learning</td>
-          <td>The needle-in-a-haystack landscape that gave the Baldwin effect its modern computational footing: whether within-lifetime learning can manufacture a gradient where genetic search alone has none. Includes an interactive demo.</td>
+          <td>The needle-in-a-haystack landscape that gave the Baldwin effect its modern computational footing: whether within-lifetime learning can manufacture a gradient where genetic search alone has none. The rebuild shows the paper's pattern, but not its final levels: about 75% of the genes end up correct, against about 55% in the paper. Includes an interactive demo.</td>
           <td><a href="/learning-selection-interaction/hinton-nowlan-1987">Hinton &amp; Nowlan (1987)</a></td>
         </tr>
         <tr>
