@@ -1,19 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="200" viewBox="0 0 1600 200" role="img" aria-labelledby="title desc">
   <title id="title">The Nature and Nurture of Cooperation and Competition</title>
-  <desc id="desc">Blue banner with white centered text reading The Nature and Nurture of Cooperation and Competition.</desc>
+  <desc id="desc">Blue banner with white text reading The Nature and Nurture of Cooperation and Competition.</desc>
 
   <rect width="1600" height="200" fill="#0f3368"/>
 
+  <!-- x and textLength keep the title clear of the archer (left 7% of the banner) in every font -->
   <text
-    x="832"
+    x="156"
     y="100"
-    text-anchor="middle"
+    textLength="1400"
+    lengthAdjust="spacing"
     dominant-baseline="middle"
     fill="#ffffff"
     font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif, Helvetica, Arial, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol"
-    font-size="52"
-    font-weight="700"
-    letter-spacing="0.5">
-    The Nature and Nurture of Cooperation and Competition
-  </text>
+    font-size="48"
+    font-weight="700">The Nature and Nurture of Cooperation and Competition</text>
 </svg>

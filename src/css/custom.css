@@ -55,17 +55,12 @@
 .home-hero-banner__logo {
   position: absolute;
   top: 50%;
-  left: clamp(0.3rem, 1vw, 0.9rem);
-  width: clamp(1.9rem, 4.2vw, 3rem);
+  /* Relative to the banner, so the archer keeps clear of the title at every width. */
+  left: 1.5%;
+  width: 5.5%;
   height: auto;
   transform: translateY(-50%);
   pointer-events: none;
-}
-
-@media (max-width: 900px) {
-  .home-hero-banner__logo {
-    display: none;
-  }
 }
 
 /* Blue title/subtitle banner used above diagram figures site-wide. */

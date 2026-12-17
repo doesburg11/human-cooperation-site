@@ -1,23 +1,34 @@
 ---
 id: model-library
 title: Model Library
-description: A catalog of the simulation models that have their own page on this site, organized by family, with what each one tests and a link to explore it.
+description: A catalog of the simulation models that have their own page on this site, sorted by the two questions on the front page, with what each one tests and a link to explore it.
 slug: /model-library
 ---
 
 # Model Library
 
-[Evidence So Far](/evidence-so-far) tracks how confident the site is in each result. This page is the complementary map: the simulation models that have their own page, organized by family, with what each one tests and a link to go read it. Use it to find a specific model rather than to judge how conclusive it is. Smaller screens, and published models rebuilt without a page of their own, such as Boyd et al. (2003) on punishment and Pepper and Smuts (2000) on restrained grazing, are listed only in Evidence So Far. For what the evolved-cooperation models suggest when read together, in plain terms, see [Evolved Cooperation](/evolved-cooperation#in-plain-terms).
+[Evidence So Far](/evidence-so-far) tracks how confident the site is in each result. This page is the complementary map: the simulation models that have their own page, with what each one tests and a link to go read it. Use it to find a specific model rather than to judge how conclusive it is. Smaller screens, and published models rebuilt without a page of their own, such as Boyd et al. (2003) on punishment and Pepper and Smuts (2000) on restrained grazing, are listed only in Evidence So Far. For what the evolved-cooperation models suggest when read together, in plain terms, see [Evolved Cooperation](/evolved-cooperation#in-plain-terms).
 
 ## How to Read This Page
 
-Each table has an **Adaptation** column that says what kind of process the model runs:
+The models are sorted by the two questions of the [research map](/#the-research-map) on the front page:
 
-- **Evolution** — selection on an inherited trait or strategy across generations, with no within-lifetime learning.
-- **Learning** — within-lifetime adaptation only, with no evolutionary component.
-- **Evolution + Learning** — both act in the same model. That the two can work better together than either alone is the site's central two-timescale claim.
+1. **When does cooperation arise and last?** Models of cooperation through evolution alone or through learning alone.
+2. **How do nature and nurture combine?** Models in which evolution and learning act together, about survival, bodies or abstract tasks, not about cooperation.
 
-## Nowak Mechanisms
+After these come the models that work toward the goal, cooperation from both together, and the PredPreyGrass worlds in which experiments on both questions run.
+
+Each table has a **Process** column that says how behavior changes in the model:
+
+- **Evolution**: selection on an inherited trait or strategy across generations, with no within-lifetime learning.
+- **Learning**: within-lifetime adaptation only, with no evolutionary component.
+- **Evolution + Learning**: both act in the same model. That the two can work better together than either alone is the site's central two-timescale claim.
+
+Some tables list **published models rebuilt here** from scratch. Not every one of them reproduces its paper's main claim, and some have not tested it yet; where that is so, the row says it.
+
+## 1. Cooperation Through Evolution
+
+### Nowak Mechanisms {/* #nowak-mechanisms */}
 
 Five models built on shared Moran-process code, one per classical mechanism for the evolution of cooperation identified in Nowak (2006). Four route the benefit of help through the same engine; the main Direct Reciprocity model plays repeated games instead and shares only the step that picks a parent.
 
@@ -25,15 +36,15 @@ Five models built on shared Moran-process code, one per classical mechanism for 
   <div className="site-table-scroll">
     <table className="site-table site-table--bordered site-table--striped">
       <colgroup>
-        <col style={{ width: '13%' }} />
-        <col style={{ width: '23%' }} />
-        <col style={{ width: '44%' }} />
-        <col style={{ width: '20%' }} />
+        <col style={{ width: '18%' }} />
+        <col style={{ width: '15%' }} />
+        <col style={{ width: '48%' }} />
+        <col style={{ width: '19%' }} />
       </colgroup>
       <thead>
         <tr>
           <th>Model</th>
-          <th>Adaptation</th>
+          <th>Process</th>
           <th>What it demonstrates</th>
           <th>Explore</th>
         </tr>
@@ -75,23 +86,23 @@ Five models built on shared Moran-process code, one per classical mechanism for 
   <figcaption className="site-table-caption"><strong>Display 1:</strong> The five Nowak mechanisms, built on code from the shared <a href="/evolved-cooperation/interaction-kernel">Interaction Kernel</a>.</figcaption>
 </figure>
 
-## Ecological Models
+### Ecological Models {/* #ecological-models */}
 
-Three case studies that embed a cooperation problem inside a spatial, ecological setting rather than an abstract Moran process, plus the kin-selection ladder, which rebuilds the Moran kin-selection model step by step towards such a setting. (Spatial Altruism, once a fourth case study here, moved to [Evolved Cooperation's Foundational Replications](/evolved-cooperation/spatial-altruism) — it rebuilds the model of one named paper rather than an original scenario built for this site; see that page's own explanation.)
+Three case studies that embed a cooperation problem inside a spatial, ecological setting rather than an abstract Moran process, plus the kin-selection ladder, which rebuilds the Moran kin-selection model step by step towards such a setting. (Spatial Altruism, once a fourth case study here, is now in Display 3, because it rebuilds the model of one named paper rather than an original scenario built for this site.)
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
     <table className="site-table site-table--bordered site-table--striped">
       <colgroup>
-        <col style={{ width: '13%' }} />
-        <col style={{ width: '23%' }} />
-        <col style={{ width: '44%' }} />
-        <col style={{ width: '20%' }} />
+        <col style={{ width: '18%' }} />
+        <col style={{ width: '15%' }} />
+        <col style={{ width: '48%' }} />
+        <col style={{ width: '19%' }} />
       </colgroup>
       <thead>
         <tr>
           <th>Model</th>
-          <th>Adaptation</th>
+          <th>Process</th>
           <th>What it demonstrates</th>
           <th>Explore</th>
         </tr>
@@ -127,34 +138,250 @@ Three case studies that embed a cooperation problem inside a spatial, ecological
   <figcaption className="site-table-caption"><strong>Display 2:</strong> Ecological evolved-cooperation models; the three case studies each have a browser replay, and the ladder is documented on <a href="/evolved-cooperation/kin-selection-progress#the-ladder-in-detail">Kin Selection: Definition and Progress</a>.</figcaption>
 </figure>
 
-## Learning × Selection Interaction Models
+### Published Models Rebuilt: Evolution
 
-Models that combine within-lifetime learning with selection between generations, together with the learning-only models set in the PredPreyGrass world. The direct tests of the site's central claim, that the two can work better together than either alone, are the Ackley and Littman (1991) rebuild in Display 5 and Trial 14 in the [trial log](/learning-selection-interaction/darwin-baldwin-trial-log). Models 1 to 3 below do not test it: they compare one-shot with repeated interaction and have no version with evolution only or learning only.
+From-scratch rebuilds of named papers in which cooperation, or behavior close to it, changes by selection on inherited or cultural variants.
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
     <table className="site-table site-table--bordered site-table--striped">
       <colgroup>
-        <col style={{ width: '13%' }} />
-        <col style={{ width: '23%' }} />
-        <col style={{ width: '44%' }} />
-        <col style={{ width: '20%' }} />
+        <col style={{ width: '18%' }} />
+        <col style={{ width: '15%' }} />
+        <col style={{ width: '48%' }} />
+        <col style={{ width: '19%' }} />
       </colgroup>
       <thead>
         <tr>
           <th>Model</th>
-          <th>Adaptation</th>
+          <th>Process</th>
           <th>What it demonstrates</th>
           <th>Explore</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td>PredPreyGrass</td>
-          <td>Evolution + Learning</td>
-          <td>A predator-prey-grass ecology on a grid, the project's main world, in which predators stand for humans. Used to test whether the genome needs a direct channel into individual behavior for selection-driven behavioral evolution to become visible, and later whether costly cooperation can last there, which has <a href="/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion">not been shown</a>.</td>
-          <td><a href="/learning-selection-interaction/predpreygrass">PredPreyGrass</a></td>
+          <td>Ackley &amp; Littman (1994)</td>
+          <td>Evolution</td>
+          <td>The same authors' follow-up, with learning dropped entirely: whether costly, honest signaling can evolve and stabilize with no built-in reward, using only population viscosity and communication's naturally short reach to make signalers and listeners relatives. Two of the paper's three cases have been run, once each; strategies with high scores lasted long, but were not shown to depend on signaling as the paper describes.</td>
+          <td><a href="/evolved-cooperation/ackley-littman-1994">Ackley &amp; Littman (1994)</a></td>
         </tr>
+        <tr>
+          <td>Spatial Altruism</td>
+          <td>Evolution</td>
+          <td>Mitteldorf &amp; Wilson's (2000) population-viscosity model: whether an altruistic inherited type can survive local exploitation once reproduction is local and empty space is a competitor. See its own page for how the same result also reads as a group-selection and a kin-selection argument. A later pre-registered test of whether costly help spreads from a rare start was not met (0 of 50 runs).</td>
+          <td><a href="/evolved-cooperation/spatial-altruism">Spatial Altruism</a></td>
+        </tr>
+        <tr>
+          <td>Hammond &amp; Axelrod (2006) — Ethnocentrism</td>
+          <td>Evolution</td>
+          <td>A Python port of the NetLogo Ethnocentrism model, in which agents inherit a colour and rules for helping their own and other colours. The port passed its registered comparison with no large, clear difference from NetLogo across nine experiments; added lineage tracking and pre-registered experiments probe whether inherited colour acts as a cue of shared descent.</td>
+          <td><a href="/evolved-cooperation/kin-selection#kin-cues-the-ethnocentrism-model">Ethnocentrism</a></td>
+        </tr>
+        <tr>
+          <td>Gavrilets (2012) — Pair Bonding</td>
+          <td>Evolution</td>
+          <td>Whether males change from competing for mates to providing for a faithful partner. Three of the paper's four outcomes were reproduced; the fourth was unfinished when the runs ended. The page also covers the follow-up in PredPreyGrass, closed 2026-12-10.</td>
+          <td><a href="/evolved-cooperation/pair-bonding-progress">Pair Bonding: Definition and Progress</a></td>
+        </tr>
+        <tr>
+          <td>Boyd &amp; Richerson (2009) — Culture</td>
+          <td>Evolution</td>
+          <td>Whether culture can sustain a far lower migration/selection ratio than genetics, preserving the between-group variation that group selection needs. The qualitative pattern was reproduced: less migration relative to selection keeps more variation between groups. Two differences remain: the paper's boundary is not a sharp threshold in this rebuild (9 of 20 runs became uniform there), and the groups cluster less than in the paper's figure. The paper gives no exact equations, so the rebuild cannot say where its threshold lies.</td>
+          <td><a href="/evolved-cooperation/boyd-richerson-2009-culture">Boyd &amp; Richerson (2009) — Culture</a></td>
+        </tr>
+        <tr>
+          <td>Boyd &amp; Richerson (2009) — Voting With Your Feet</td>
+          <td>Evolution</td>
+          <td>Whether payoff-biased migration reliably spreads group-beneficial behavior. The paper's result was reproduced: with little migration the group-beneficial behavior spreads, though never completely, and above a threshold the starting sizes decide. In the one setting checked, average payoff below the threshold did not rise along with the behavior.</td>
+          <td><a href="/evolved-cooperation/boyd-richerson-2009-voting-with-feet">Voting With Your Feet</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption className="site-table-caption"><strong>Display 3:</strong> Published models of evolved cooperation, rebuilt from scratch.</figcaption>
+</figure>
+
+## 1. Cooperation Through Learning
+
+### Models Built for This Site
+
+The [Prisoner's Dilemma](/learned-cooperation/prisoners-dilemma) and [Repeated Prisoner's Dilemma](/learned-cooperation/repeated-prisoners-dilemma) pages set up the game-theoretic background; the PPO Study is the model that actually runs it. The other three models are set in the continuous PredPreyGrass world. Nothing evolves in them: behavior changes only through learning.
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+    <table className="site-table site-table--bordered site-table--striped">
+      <colgroup>
+        <col style={{ width: '18%' }} />
+        <col style={{ width: '15%' }} />
+        <col style={{ width: '48%' }} />
+        <col style={{ width: '19%' }} />
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Model</th>
+          <th>Process</th>
+          <th>What it demonstrates</th>
+          <th>Explore</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>PPO Study</td>
+          <td>Learning</td>
+          <td>Two independently trained PPO agents repeatedly play a Prisoner's Dilemma, testing whether learned behavior converges to persistent defection, cooperative conventions, or mixed horizon-dependent patterns.</td>
+          <td><a href="/learned-cooperation/repeated-prisoners-dilemma/ppo-study">PPO Study</a></td>
+        </tr>
+        <tr>
+          <td>Searching for Emergent Cooperation</td>
+          <td>Learning</td>
+          <td>Five tests of whether cooperation arises when animals are rewarded only for births: prey swarming, predators holding back, group hunting, shared catches and large prey. No evidence of learned cooperation was found.</td>
+          <td><a href="/learning-selection-interaction/predpreygrass-continuous/emergent-cooperation">Searching for Emergent Cooperation</a></td>
+        </tr>
+        <tr>
+          <td>Stag Hunt and Restraint</td>
+          <td>Learning</td>
+          <td>Whether hunters learn to hunt together and to leave enough prey for later. Group hunting was learned where it paid; restraint never was.</td>
+          <td><a href="/learning-selection-interaction/predpreygrass-continuous/stag-hunt">The Stag Hunt and Restraint</a></td>
+        </tr>
+        <tr>
+          <td>Deer Stag Hunt</td>
+          <td>Learning</td>
+          <td>A repeat, set in advance, of the one world above where cooperation and coexistence went together: an adult deer can be caught only by two hunters. Hunters approached adult deer with a partner near 12 to 23% more often than chance in all six runs. Both hunters gain, so this is mutual benefit, not a test against cheaters.</td>
+          <td><a href="/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt">A Replicated Stag Hunt</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption className="site-table-caption"><strong>Display 4:</strong> Models of learned cooperation built for this site, with no evolutionary component.</figcaption>
+</figure>
+
+### Published Models Rebuilt: Learning
+
+From-scratch rebuilds of named papers in which agents learn to cooperate or fail to. None of them has an evolutionary component.
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+    <table className="site-table site-table--bordered site-table--striped">
+      <colgroup>
+        <col style={{ width: '18%' }} />
+        <col style={{ width: '15%' }} />
+        <col style={{ width: '48%' }} />
+        <col style={{ width: '19%' }} />
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Model</th>
+          <th>Process</th>
+          <th>What it demonstrates</th>
+          <th>Explore</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Leibo et al. (2017)</td>
+          <td>Learning</td>
+          <td>Whether independent reinforcement learners dropped into spatial, temporally extended social dilemmas still produce policies that behave like a classical matrix-game dilemma once cooperation is measured at the policy level, not the action level. The games and learners are built, but the paper's claim has not been tested at its scale.</td>
+          <td><a href="/learned-cooperation/leibo2017">Leibo et al. (2017)</a></td>
+        </tr>
+        <tr>
+          <td>Foerster et al. (2018)</td>
+          <td>Learning</td>
+          <td>Whether two learners who each take the other's next learning step into account (LOLA) reach cooperation where simple learners end in defection. Two such learners come close to the paper's result; against a simple learner the direction is right, but the size is not.</td>
+          <td><a href="/learned-cooperation/foerster2018">Foerster et al. (2018)</a></td>
+        </tr>
+        <tr>
+          <td>Hughes et al. (2018)</td>
+          <td>Learning</td>
+          <td>Whether an intrinsic aversion to unequal outcomes (inequity aversion) raises cooperation in Cleanup and Harvest. Neither game has had a fair test yet. In Cleanup, aversion to being ahead (guilt) gave no gain, but training was far shorter than in the paper. In Harvest, guilt made no difference and aversion to being behind (envy) raised the group's reward by about 3%, with episodes of 200 steps instead of 1,000. In both games, guilt and envy were also much weaker than in the paper.</td>
+          <td><a href="/learned-cooperation/hughes2018">Hughes et al. (2018)</a></td>
+        </tr>
+        <tr>
+          <td>McKee et al. (2023)</td>
+          <td>Learning</td>
+          <td>Whether an intrinsic reputation motivation — the learned analog of <a href="/evolved-cooperation/indirect-reciprocity">indirect reciprocity</a> — produces less territorial, more turn-taking behavior when agents are identifiable versus anonymous. Training currently collapses before cleaning behavior emerges in either condition, so the claim can't yet be tested.</td>
+          <td><a href="/learned-cooperation/mckee2023">McKee et al. (2023)</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption className="site-table-caption"><strong>Display 5:</strong> Published models of learned cooperation, rebuilt from scratch.</figcaption>
+</figure>
+
+## 2. Nature and Nurture Combined
+
+Models in which an inherited genome evolves while individuals learn. They are **not about cooperation**: they study abstract search tasks, survival and bodies. The first three rebuild published models and are behind the site's two-timescale claim; see [The Baldwin Effect](/learning-selection-interaction/baldwin-effect) for the underlying concept. The direct tests of that claim, that the two can work better together than either alone, are the Ackley and Littman (1991) rebuild in Display 6 and Trial 14 in the [trial log](/learning-selection-interaction/darwin-baldwin-trial-log). The same log covers the other trials with inherited traits in PredPreyGrass, most of which found no reliable effect.
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+    <table className="site-table site-table--bordered site-table--striped">
+      <colgroup>
+        <col style={{ width: '18%' }} />
+        <col style={{ width: '15%' }} />
+        <col style={{ width: '48%' }} />
+        <col style={{ width: '19%' }} />
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Model</th>
+          <th>Process</th>
+          <th>What it demonstrates</th>
+          <th>Explore</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Hinton &amp; Nowlan (1987)</td>
+          <td>Evolution + Learning</td>
+          <td>The needle-in-a-haystack landscape that gave the Baldwin effect its modern computational footing: whether within-lifetime learning can manufacture a gradient where genetic search alone has none. Includes an interactive demo.</td>
+          <td><a href="/learning-selection-interaction/hinton-nowlan-1987">Hinton &amp; Nowlan (1987)</a></td>
+        </tr>
+        <tr>
+          <td>Ackley &amp; Littman (1991)</td>
+          <td>Evolution + Learning</td>
+          <td>A neural-network-controlled creature that senses, moves, eats, fights, and reproduces, testing whether combining an evolving genome with within-lifetime reinforcement learning beats either alone. In the rebuild, which uses a different learning rule and genome encoding, it did: 83 of 100 populations with both lasted the full run, against 37 with learning alone and 33 with evolution alone.</td>
+          <td><a href="/learning-selection-interaction/ackley-littman-1991">Ackley &amp; Littman (1991)</a></td>
+        </tr>
+        <tr>
+          <td>Prosser (2022)</td>
+          <td>Evolution + Learning</td>
+          <td>Tests what changes when learning acts on genetically correlated groups of traits, with the correlation structure itself evolving, instead of on independent single loci. Checked at reduced scale with one seed per condition, where the main qualitative results appeared.</td>
+          <td><a href="/learning-selection-interaction/prosser-2022">Prosser (2022)</a></td>
+        </tr>
+        <tr>
+          <td>Evolving Bodies</td>
+          <td>Evolution + Learning</td>
+          <td>Top speed, view distance and field of view are inherited, while behavior is learned. Asks whether learning changes how bodies evolve; from two starting points in one training run, it did for predator speed.</td>
+          <td><a href="/learning-selection-interaction/predpreygrass-continuous/evolving-bodies">Learning Steers Body Evolution</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption className="site-table-caption"><strong>Display 6:</strong> Models that combine evolution and learning, outside cooperation.</figcaption>
+</figure>
+
+## Goal: Cooperation From Both Together
+
+Models in which cooperation is both learned within a lifetime and shaped by selection between generations. They do not yet reach the goal. Models 1 to 3 do not test whether the two processes work better together than either alone: they compare one-shot with repeated interaction and have no version with evolution only or learning only.
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+    <table className="site-table site-table--bordered site-table--striped">
+      <colgroup>
+        <col style={{ width: '18%' }} />
+        <col style={{ width: '15%' }} />
+        <col style={{ width: '48%' }} />
+        <col style={{ width: '19%' }} />
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Model</th>
+          <th>Process</th>
+          <th>What it demonstrates</th>
+          <th>Explore</th>
+        </tr>
+      </thead>
+      <tbody>
         <tr>
           <td>Model 1: Trust Learning</td>
           <td>Evolution + Learning</td>
@@ -179,180 +406,52 @@ Models that combine within-lifetime learning with selection between generations,
           <td>Not a new model — runs Models 1 through 3 under systematically varied network conditions to test when partner-memory alone stops being enough. One run per condition.</td>
           <td><a href="/learning-selection-interaction/simulations/network-diversity">Network Diversity</a></td>
         </tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption className="site-table-caption"><strong>Display 7:</strong> The two-timescale simulations, in which cooperation is learned and selected.</figcaption>
+</figure>
+
+Two more models combine both processes but have no page here: a [model of households](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/kin_selection/learning/README.md) in which care for kin is learned, and a [hunt](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/stag_hunt_forward_view_nature_nurture/README.md) in PredPreyGrass with a learned choice to join and an inherited tendency to cooperate. The front page says [where they stand](/#where-each-question-stands).
+
+## The PredPreyGrass Worlds
+
+The two versions of the project's main world. Experiments on both questions run in them: the hunts in Display 4 and the evolving bodies in Display 6 use the continuous version.
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+    <table className="site-table site-table--bordered site-table--striped">
+      <colgroup>
+        <col style={{ width: '18%' }} />
+        <col style={{ width: '15%' }} />
+        <col style={{ width: '48%' }} />
+        <col style={{ width: '19%' }} />
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Model</th>
+          <th>Process</th>
+          <th>What it demonstrates</th>
+          <th>Explore</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>PredPreyGrass</td>
+          <td>Evolution + Learning</td>
+          <td>A predator-prey-grass ecology on a grid, the project's main world, in which predators stand for humans. Used to test whether the genome needs a direct channel into individual behavior for selection-driven behavioral evolution to become visible, and later whether costly cooperation can last there, which has <a href="/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion">not been shown</a>.</td>
+          <td><a href="/learning-selection-interaction/predpreygrass">PredPreyGrass</a></td>
+        </tr>
         <tr>
           <td>PredPreyGrassContinuous</td>
           <td>Learning</td>
           <td>The same ecosystem in open space with physical movement. Asks how predators and prey that keep learning against each other develop, and which settings let both survive.</td>
           <td><a href="/learning-selection-interaction/predpreygrass-continuous">PredPreyGrassContinuous</a></td>
         </tr>
-        <tr>
-          <td>Searching for Emergent Cooperation</td>
-          <td>Learning</td>
-          <td>Five tests of whether cooperation arises when animals are rewarded only for births: prey swarming, predators holding back, group hunting, shared catches and large prey. No evidence of learned cooperation was found.</td>
-          <td><a href="/learning-selection-interaction/predpreygrass-continuous/emergent-cooperation">Searching for Emergent Cooperation</a></td>
-        </tr>
-        <tr>
-          <td>Stag Hunt and Restraint</td>
-          <td>Learning</td>
-          <td>Whether hunters learn to hunt together and to leave enough prey for later. Group hunting was learned where it paid; restraint never was.</td>
-          <td><a href="/learning-selection-interaction/predpreygrass-continuous/stag-hunt">The Stag Hunt and Restraint</a></td>
-        </tr>
-        <tr>
-          <td>Deer Stag Hunt</td>
-          <td>Learning</td>
-          <td>A repeat, set in advance, of the one world above where cooperation and coexistence went together: an adult deer can be caught only by two hunters. Hunters approached adult deer with a partner near 12 to 23% more often than chance in all six runs. Both hunters gain, so this is mutual benefit, not a test against cheaters.</td>
-          <td><a href="/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt">A Replicated Stag Hunt</a></td>
-        </tr>
-        <tr>
-          <td>Evolving Bodies</td>
-          <td>Evolution + Learning</td>
-          <td>Top speed, view distance and field of view are inherited, while behavior is learned. Asks whether learning changes how bodies evolve; from two starting points in one training run, it did for predator speed.</td>
-          <td><a href="/learning-selection-interaction/predpreygrass-continuous/evolving-bodies">Learning Steers Body Evolution</a></td>
-        </tr>
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 3:</strong> The two-timescale simulations and the PredPreyGrass models, on a grid and in continuous space.</figcaption>
-</figure>
-
-## Learned Cooperation Models
-
-The [Prisoner's Dilemma](/learned-cooperation/prisoners-dilemma) and [Repeated Prisoner's Dilemma](/learned-cooperation/repeated-prisoners-dilemma) pages set up the game-theoretic background; the PPO Study is the model that actually runs it.
-
-<figure className="site-table-figure">
-  <div className="site-table-scroll">
-    <table className="site-table site-table--bordered site-table--striped">
-      <colgroup>
-        <col style={{ width: '13%' }} />
-        <col style={{ width: '23%' }} />
-        <col style={{ width: '44%' }} />
-        <col style={{ width: '20%' }} />
-      </colgroup>
-      <thead>
-        <tr>
-          <th>Model</th>
-          <th>Adaptation</th>
-          <th>What it demonstrates</th>
-          <th>Explore</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>PPO Study</td>
-          <td>Learning</td>
-          <td>Two independently trained PPO agents repeatedly play a Prisoner's Dilemma, testing whether learned behavior converges to persistent defection, cooperative conventions, or mixed horizon-dependent patterns.</td>
-          <td><a href="/learned-cooperation/repeated-prisoners-dilemma/ppo-study">PPO Study</a></td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-  <figcaption className="site-table-caption"><strong>Display 4:</strong> The learned-cooperation model, with no evolutionary component.</figcaption>
-</figure>
-
-## Foundational Replications
-
-From-scratch replications of specific named papers, kept separate from this site's own original models. The first three are the models behind the site's two-timescale claim (Evolution + Learning); the rest cover pure evolution and pure learning. Not every one of them reproduces its paper's main claim, and some have not tested it yet; where that is so, the row says it. See [Evidence So Far](/evidence-so-far) for the cross-cutting status summary.
-
-<figure className="site-table-figure">
-  <div className="site-table-scroll">
-    <table className="site-table site-table--bordered site-table--striped">
-      <colgroup>
-        <col style={{ width: '17%' }} />
-        <col style={{ width: '23%' }} />
-        <col style={{ width: '40%' }} />
-        <col style={{ width: '20%' }} />
-      </colgroup>
-      <thead>
-        <tr>
-          <th>Model</th>
-          <th>Adaptation</th>
-          <th>What it demonstrates</th>
-          <th>Explore</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Ackley &amp; Littman (1991)</td>
-          <td>Evolution + Learning</td>
-          <td>A neural-network-controlled creature that senses, moves, eats, fights, and reproduces, testing whether combining an evolving genome with within-lifetime reinforcement learning beats either alone. In the rebuild, which uses a different learning rule and genome encoding, it did: 83 of 100 populations with both lasted the full run, against 37 with learning alone and 33 with evolution alone.</td>
-          <td><a href="/learning-selection-interaction/ackley-littman-1991">Ackley &amp; Littman (1991)</a></td>
-        </tr>
-        <tr>
-          <td>Hinton &amp; Nowlan (1987)</td>
-          <td>Evolution + Learning</td>
-          <td>The needle-in-a-haystack landscape that gave the Baldwin effect its modern computational footing: whether within-lifetime learning can manufacture a gradient where genetic search alone has none. Includes an interactive demo.</td>
-          <td><a href="/learning-selection-interaction/hinton-nowlan-1987">Hinton &amp; Nowlan (1987)</a></td>
-        </tr>
-        <tr>
-          <td>Prosser (2022)</td>
-          <td>Evolution + Learning</td>
-          <td>Tests what changes when learning acts on genetically correlated groups of traits, with the correlation structure itself evolving, instead of on independent single loci. Checked at reduced scale with one seed per condition, where the main qualitative results appeared.</td>
-          <td><a href="/learning-selection-interaction/prosser-2022">Prosser (2022)</a></td>
-        </tr>
-        <tr>
-          <td>Ackley &amp; Littman (1994)</td>
-          <td>Evolution</td>
-          <td>The same authors' follow-up, with learning dropped entirely: whether costly, honest signaling can evolve and stabilize with no built-in reward, using only population viscosity and communication's naturally short reach to make signalers and listeners relatives. Two of the paper's three cases have been run, once each; strategies with high scores lasted long, but were not shown to depend on signaling as the paper describes.</td>
-          <td><a href="/evolved-cooperation/ackley-littman-1994">Ackley &amp; Littman (1994)</a></td>
-        </tr>
-        <tr>
-          <td>Spatial Altruism</td>
-          <td>Evolution</td>
-          <td>Mitteldorf &amp; Wilson's (2000) population-viscosity model: whether an altruistic inherited type can survive local exploitation once reproduction is local and empty space is a competitor. See its own page for how the same result also reads as a group-selection and a kin-selection argument. A later pre-registered test of whether costly help spreads from a rare start was not met (0 of 50 runs).</td>
-          <td><a href="/evolved-cooperation/spatial-altruism">Spatial Altruism</a></td>
-        </tr>
-        <tr>
-          <td>Hammond &amp; Axelrod (2006) — Ethnocentrism</td>
-          <td>Evolution</td>
-          <td>A Python port of the NetLogo Ethnocentrism model, in which agents inherit a colour and rules for helping their own and other colours. The port passed its registered comparison with no large, clear difference from NetLogo across nine experiments; added lineage tracking and pre-registered experiments probe whether inherited colour acts as a cue of shared descent.</td>
-          <td><a href="/evolved-cooperation/kin-selection#kin-cues-the-ethnocentrism-model">Ethnocentrism</a></td>
-        </tr>
-        <tr>
-          <td>Leibo et al. (2017)</td>
-          <td>Learning</td>
-          <td>Whether independent reinforcement learners dropped into spatial, temporally extended social dilemmas still produce policies that behave like a classical matrix-game dilemma once cooperation is measured at the policy level, not the action level. The games and learners are built, but the paper's claim has not been tested at its scale.</td>
-          <td><a href="/learned-cooperation/leibo2017">Leibo et al. (2017)</a></td>
-        </tr>
-        <tr>
-          <td>Foerster et al. (2018)</td>
-          <td>Learning</td>
-          <td>Whether two learners who each take the other's next learning step into account (LOLA) reach cooperation where simple learners end in defection. Two such learners come close to the paper's result; against a simple learner the direction is right, but the size is not.</td>
-          <td><a href="/learned-cooperation/foerster2018">Foerster et al. (2018)</a></td>
-        </tr>
-        <tr>
-          <td>Gavrilets (2012) — Pair Bonding</td>
-          <td>Evolution</td>
-          <td>Whether males change from competing for mates to providing for a faithful partner. Three of the paper's four outcomes were reproduced; the fourth was unfinished when the runs ended. The page also covers the follow-up in PredPreyGrass, closed 2026-12-10.</td>
-          <td><a href="/evolved-cooperation/pair-bonding-progress">Pair Bonding: Definition and Progress</a></td>
-        </tr>
-        <tr>
-          <td>Boyd &amp; Richerson (2009) — Culture</td>
-          <td>Evolution</td>
-          <td>Whether culture can sustain a far lower migration/selection ratio than genetics, preserving the between-group variation that group selection needs. The qualitative pattern was reproduced: less migration relative to selection keeps more variation between groups. Two differences remain: the paper's boundary is not a sharp threshold in this rebuild (9 of 20 runs became uniform there), and the groups cluster less than in the paper's figure. The paper gives no exact equations, so the rebuild cannot say where its threshold lies.</td>
-          <td><a href="/evolved-cooperation/boyd-richerson-2009-culture">Boyd &amp; Richerson (2009) — Culture</a></td>
-        </tr>
-        <tr>
-          <td>Boyd &amp; Richerson (2009) — Voting With Your Feet</td>
-          <td>Evolution</td>
-          <td>Whether payoff-biased migration reliably spreads group-beneficial behavior. The paper's result was reproduced: with little migration the group-beneficial behavior spreads, though never completely, and above a threshold the starting sizes decide. In the one setting checked, average payoff below the threshold did not rise along with the behavior.</td>
-          <td><a href="/evolved-cooperation/boyd-richerson-2009-voting-with-feet">Voting With Your Feet</a></td>
-        </tr>
-        <tr>
-          <td>Hughes et al. (2018)</td>
-          <td>Learning</td>
-          <td>Whether an intrinsic aversion to unequal outcomes (inequity aversion) raises cooperation in Cleanup and Harvest. Neither game has had a fair test yet. In Cleanup, aversion to being ahead (guilt) gave no gain, but training was far shorter than in the paper. In Harvest, guilt made no difference and aversion to being behind (envy) raised the group's reward by about 3%, with episodes of 200 steps instead of 1,000. In both games, guilt and envy were also much weaker than in the paper.</td>
-          <td><a href="/learned-cooperation/hughes2018">Hughes et al. (2018)</a></td>
-        </tr>
-        <tr>
-          <td>McKee et al. (2023)</td>
-          <td>Learning</td>
-          <td>Whether an intrinsic reputation motivation — the learned analog of <a href="/evolved-cooperation/indirect-reciprocity">indirect reciprocity</a> — produces less territorial, more turn-taking behavior when agents are identifiable versus anonymous. Training currently collapses before cleaning behavior emerges in either condition, so the claim can't yet be tested.</td>
-          <td><a href="/learned-cooperation/mckee2023">McKee et al. (2023)</a></td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-  <figcaption className="site-table-caption"><strong>Display 5:</strong> From-scratch replications this site's models are built on or checked against. The first three are behind the two-timescale claim; see <a href="/learning-selection-interaction/baldwin-effect">The Baldwin Effect</a> for the underlying concept. For the status of each, see its own row and page, and <a href="/evidence-so-far">Evidence So Far</a>.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 8:</strong> The PredPreyGrass worlds, on a grid and in continuous space.</figcaption>
 </figure>
 
 ## References
