@@ -85,11 +85,11 @@ The reproduction machinery is a standard generational genetic algorithm — fitn
 
 ## 6. The headline finding
 
-Running this for 50 generations produces a specific, reproducible trajectory:
+Running this site's rebuild for 50 generations gives the trajectory below (the numbers are from its default run). The pattern is the paper's, but the final levels are not: the paper's own figure levels off at about 55% correct and 45% plastic alleles from around generation 20 (see §10).
 
 - **Incorrect alleles collapse almost to zero** by around generation 15 — a fixed-wrong gene dooms an individual no matter how well it learns, so selection purges it fast and early.
 - **Correct alleles rise** from ~25% at initialization to ~75% by the end of the run, driven entirely by the fitness gradient learning creates around the single correct genotype.
-- **Plastic alleles decline but never disappear**, settling at roughly 24% rather than trending toward zero. This is the paper's central and most quoted finding: learning smooths the landscape enough for evolution to make real progress, but genetic assimilation — genes taking over what learning used to do — is only ever partial.
+- **Plastic alleles decline but never disappear**, standing at roughly 24% after 50 generations in the rebuild and at about 45% in the paper. This is the paper's central and most quoted finding: learning smooths the landscape enough for evolution to make real progress, but genetic assimilation — genes taking over what learning used to do — is only ever partial.
 - **Mean population fitness** climbs from 1 to roughly 19 over the run, while **best-individual fitness** reaches the maximum of 20 as soon as one low-plasticity, high-fitness individual appears for selection to amplify — typically around generation 15.
 
 ## 7. Why this is a genuine Baldwin effect, not Lamarckism
@@ -113,7 +113,9 @@ The two papers are usually cited together for exactly this reason: Hinton & Nowl
 
 ## 10. This site's from-scratch replication
 
-A from-scratch Python reimplementation of this exact model — matching the paper's population size, generation count, gene count, and initialization probabilities — is available in the [HintonNowlan1987](https://github.com/doesburg11/HintonNowlan1987) repository. It reproduces the paper's reported trajectory: incorrect alleles collapse to near zero by generation 15, correct alleles rise from ~25% to ~75%, and plastic alleles decline but persist at roughly 24% rather than disappearing — matching Hinton & Nowlan's own published figures.
+A from-scratch Python reimplementation of this exact model — matching the paper's population size, generation count, gene count, and initialization probabilities — is available in the [HintonNowlan1987](https://github.com/doesburg11/HintonNowlan1987) repository. It reproduces the paper's pattern: incorrect alleles collapse to near zero, correct alleles spread, and plastic alleles decline but do not disappear.
+
+**The final levels do not match the paper** (checked 2026-12-17; an earlier version of this page said they did). In the paper's Figure 2, correct alleles level off at about 55% and plastic ones at about 45%, both flat from around generation 20. In 20 runs of the rebuild with different seeds, 70 to 81% of alleles were correct and 19 to 30% plastic after 50 generations, and correct alleles were still rising. The paper does not mention mutation, which the rebuild has at a low rate (0.001 per gene). Without it the result was nearly the same: 73 to 81% correct in 20 runs. The reason for the difference has not been found. The script also has no version without learning, while the paper reports that evolution without learning never solved the problem.
 
 One implementation choice worth flagging: fitness evaluation is vectorized using a closed-form geometric-distribution calculation rather than literally simulating up to 1,000 random guesses per individual per generation — statistically equivalent to the paper's procedure and substantially faster to run, not a change to the underlying algorithm.
 

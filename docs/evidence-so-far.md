@@ -535,6 +535,13 @@ These tracks ask how evolution and learning work together, mostly on survival an
           <td><a href="/learning-selection-interaction/theory">Theory</a>, <a href="/learning-selection-interaction/darwin-baldwin-trial-log">Trial Log</a></td>
         </tr>
         <tr>
+          <td>Trial 12's world with predators that depend on prey / Trial 14</td>
+          <td>Confirmed against evolution alone; conditional against learning alone</td>
+          <td>Prey with evolution and learning died out in 1 of 20 runs, against 10 of 20 with evolution alone (p = 0.003). Once no new carnivores were added, carnivores never died out alongside such prey (0 of 230 runs), but sometimes did alongside prey that only learn (16 of 229; three settings pooled).</td>
+          <td>Against learning alone, the prey themselves clearly survived better only in a smaller, harsher world (died out in 3 of 20 runs against 13 of 20). Why the carnivores died out is not known, and it was not shown that learning steers evolution here. About survival, not cooperation.</td>
+          <td><a href="/learning-selection-interaction/darwin-baldwin-trial-log#trial-by-trial-ledger">Trial Log</a>, <a href="https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/eco_evolutionary_erl_coevolution/RESULTS.md">results</a></td>
+        </tr>
+        <tr>
           <td>PredPreyGrass continuous traits / Trial 15</td>
           <td>Confirmed (two branch points of one training run)</td>
           <td>Whether predator behavior keeps learning changes how predator speed evolves: at the first branch point it reversed the direction, at the second it made a rise larger; at each, all six runs with learning predators exceeded all six with frozen ones.</td>
@@ -542,11 +549,32 @@ These tracks ask how evolution and learning work together, mostly on survival an
           <td><a href="/learning-selection-interaction/predpreygrass-continuous/evolving-bodies">Learning Steers Body Evolution</a>, <a href="/learning-selection-interaction/darwin-baldwin-trial-log">Trial Log</a></td>
         </tr>
         <tr>
+          <td>Inherited rewards in PredPreyGrass / Trial 13</td>
+          <td>Mixed: a reward designed by hand won; evolution seldom found one like it</td>
+          <td>Prey inherit what they find rewarding and learn from it. A cautious reward, designed by hand, took over in 9 of 10 runs against a reckless one, and beat a reward given only at reproduction in 27 of 30.</td>
+          <td>The winning reward came from the designer. Rewards left to evolve showed no consistent direction across 30 runs. With a stronger learner, 3 of 30 populations reached something like the cautious reward, and larger populations did not improve that (0 of 10). Not about cooperation.</td>
+          <td><a href="/learning-selection-interaction/darwin-baldwin-trial-log#trial-by-trial-ledger">Trial Log</a>, <a href="https://github.com/doesburg11/PredPreyGrass-archive/blob/main/eco_evolutionary_erl_flagship/README.md">results</a></td>
+        </tr>
+        <tr>
           <td>PredPreyGrass shared-policy trials</td>
           <td>Null / inconclusive</td>
           <td>Trials 1-10 did not show reliable selection-driven drift under the shared-policy design.</td>
           <td>Genome influenced behavior only indirectly, through population-level economics.</td>
           <td><a href="/learning-selection-interaction/evolution-boundary-predpreygrass">Evolution Boundary</a>, <a href="/learning-selection-interaction/darwin-baldwin-trial-log">Trial Log</a></td>
+        </tr>
+        <tr>
+          <td>Hinton &amp; Nowlan (1987) rebuild</td>
+          <td>Reproduced in part</td>
+          <td>On a task that only one combination of 20 genes solves, learning gives evolution a slope to climb. As in the paper, wrong genes disappear, correct genes spread, and some genes stay open to learning.</td>
+          <td>The levels differ from the paper. After 50 generations, 70 to 81% of the genes are correct in 20 runs, against about 55% in the paper's figure. The reason is not known; leaving out mutation did not close the gap. The script has no version without learning. An abstract search task, not cooperation.</td>
+          <td><a href="/learning-selection-interaction/hinton-nowlan-1987">Hinton &amp; Nowlan (1987)</a></td>
+        </tr>
+        <tr>
+          <td>Prosser (2022) rebuild</td>
+          <td>Main pattern reproduced at reduced scale</td>
+          <td>Learning acts here on groups of linked traits. With learning, evolution reached the best possible score and held it (130.0); without learning it ended at 5.0. In a second model, where learning only selects the environment, it ended at 47.7 of 49.0, against 23.9 without learning.</td>
+          <td>One run per condition, with far fewer generations than in the thesis, so it does not show how reliable the effect is. In the second model, the run without learning also reached the best score once. Abstract models, not cooperation.</td>
+          <td><a href="/learning-selection-interaction/prosser-2022">Prosser (2022)</a></td>
         </tr>
       </tbody>
     </table>
