@@ -40,7 +40,7 @@ A from-scratch reproduction of both environments and the inequity-aversion rewar
 
 ## 5. Status: the paper's claims have not had a fair test yet
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>The runs so far neither confirm nor refute the paper. In <strong>Cleanup</strong>, guilt gave no gain, but training was far shorter than in the paper. In <strong>Harvest</strong>, guilt made no difference and envy a small one, but with episodes of 200 steps instead of the paper's 1,000. In both games guilt and envy were also much weaker than in the paper. A Cleanup run at the paper's length, with these faults corrected, started on 17 December 2026.</div>
+<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>The runs so far neither confirm nor refute the paper. In <strong>Cleanup</strong>, guilt gave no gain, but training was far shorter than in the paper. In <strong>Harvest</strong>, guilt made no difference and envy a small one, but with episodes of 200 steps instead of the paper's 1,000. In both games guilt and envy were also much weaker than in the paper. A longer Cleanup run, with these faults corrected, was stopped early and gave no verdict.</div>
 
 **Cleanup.** In the two rounds that could be re-measured, with different environment settings, guilt and the unmodified baseline were each ahead in 3 of 6 seed comparisons. Envy stayed below the baseline in all six. These runs lasted about 4.3 million steps (about 21 million if the steps of all five agents are added up). The paper trained for about 170 million, and most of guilt's lead appears after about 80 million (Fig. 3A). So short training is a plausible reason for seeing no gain, and the headline claim has not been tested at its own scale.
 
@@ -73,7 +73,30 @@ Envy was about 3% ahead of the baseline on average, and ahead in each of the thr
 - In Cleanup, new waste appeared on almost every step instead of on half of them.
 - In Cleanup, the river and the orchard were so far apart that an agent at one could not see the other. In Harvest, the apples grew in one open field instead of separate patches. Earlier versions of this page said that the paper does not publish its maps, but its Fig. 1 shows them.
 
-**What a fair test needs.** For Cleanup, the settings that the paper states and training as long as the paper's. That test is under way, with a different learning algorithm and some settings that the paper leaves open: guilt against the baseline, six seeds each, 170 million steps, with the tests and the pass bars [fixed beforehand](https://github.com/doesburg11/Hughes2018/blob/main/PREREG_CLEANUP.md). It stops halfway if guilt is not ahead by then. For Harvest, episodes of 1,000 steps, the paper's weights and the paper's map, which is not built yet. The repository's [README](https://github.com/doesburg11/Hughes2018#known-gaps-from-the-paper) has the results of every round.
+**A longer Cleanup run, stopped early.** On 17 December 2026 a run started with the differences listed above corrected for Cleanup: guilt against the baseline, six seeds each, 170 million steps. It still used another learning algorithm than the paper and some settings that the paper leaves open. The tests were [fixed beforehand](https://github.com/doesburg11/Hughes2018/blob/main/PREREG_CLEANUP.md). It was stopped the same day, when four of the twelve runs had trained for about 19 million steps. None of the tests was carried out.
+
+The reason was a look at the agents saved at 17 million steps:
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+  <table className="site-table site-table--striped">
+    <thead>
+      <tr><th>Condition</th><th>Seed</th><th>Group return</th><th>Apples eaten</th><th>Agents fined</th><th>Waste cleared</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Baseline</td><td>100</td><td>-34.7</td><td>42.9</td><td>1.5</td><td>146.5</td></tr>
+      <tr><td>Baseline</td><td>200</td><td>-11.1</td><td>47.0</td><td>1.1</td><td>140.0</td></tr>
+      <tr><td>Guilt</td><td>100</td><td>26.3</td><td>26.3</td><td>0.0</td><td>82.4</td></tr>
+      <tr><td>Guilt</td><td>200</td><td>31.4</td><td>31.4</td><td>0.0</td><td>83.9</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <figcaption className="site-table-caption"><strong>Display 2:</strong> Cleanup after 17 of the planned 170 million steps, averages per 1,000-step episode for all five agents together, before any penalty for guilt is subtracted (50 replayed episodes per run).</figcaption>
+</figure>
+
+The guilt agents were ahead, but only because they did not fine each other. They cleaned less and ate fewer apples. Success had therefore become unlikely (estimated at about 10%, down from 30%), and it would have taken about 42 more hours of computing. This work was to end after the run, whatever the result. This does not show that guilt fails: there were only two runs per condition, and in the paper most of guilt's lead appears much later in training. The details are in the repository's [RESULTS.md](https://github.com/doesburg11/Hughes2018/blob/main/RESULTS.md).
+
+**What a fair test still needs.** For Cleanup, the full training length. For Harvest, episodes of 1,000 steps, the paper's weights and the paper's map, which is not built yet. No further runs are planned. The repository's [README](https://github.com/doesburg11/Hughes2018#known-gaps-from-the-paper) has the results of every round.
 
 ## References
 
