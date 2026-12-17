@@ -79,7 +79,7 @@ Read those pages as the current evidential core of the site. Some model pages ar
 
 ## If You Want the Model Library
 
-See the [Model Library](/model-library) for a complete catalog of every model, organized by family. Use this path instead if you want a guided reading order:
+See the [Model Library](/model-library) for a catalog of the models that have their own page, organized by family. Use this path instead if you want a guided reading order:
 
 1. [Evolved Cooperation](/evolved-cooperation) for the evolutionary model overview.
 2. [Nowak Mechanisms](/evolved-cooperation/nowak-mechanisms) for classical routes by which cooperation can spread.

@@ -93,7 +93,7 @@ A pre-registered sweep of the [Retained Benefit](/evolved-cooperation/retained-b
 
 **Not reproduced**
 
-- [Hughes et al. (2018)](/learned-cooperation/hughes2018): guilt did not raise cooperation; the baseline did better in 6 of 6 comparisons. An effect of scale, or a difference between the environments, remains possible.
+- [Hughes et al. (2018)](/learned-cooperation/hughes2018): in the game Cleanup, guilt did not raise cooperation; the baseline did better in 6 of 6 comparisons. A difference in training method or environment remains possible. The second game, Harvest, is undecided.
 
 **Not tested**
 

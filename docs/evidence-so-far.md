@@ -264,7 +264,7 @@ In several recent lines cooperators could keep out a single cheater of one kind,
 
 Two of this site's foundational replications did not reproduce their paper's claim, for different reasons: one gave the opposite direction, and one could not be tested because training collapsed. Both use the same underlying environment.
 
-[Hughes et al. (2018)](/learned-cooperation/hughes2018)'s headline Cleanup claim — that advantageous inequity aversion (guilt) raises collective cooperation over an unmodified baseline — does not reproduce here. Baseline beat the guilt-shaped condition in 6 of 6 individual seed comparisons across two materially different environment configurations, the opposite of the paper's own Fig. 3A. Under-training, miscalibration, and seed noise were each checked directly and ruled out as the explanation; a genuine scale effect or an unidentified environment gap remain open, undecided possibilities. The same paper's Harvest condition is separately inconclusive rather than a clean failure.
+[Hughes et al. (2018)](/learned-cooperation/hughes2018)'s headline Cleanup claim — that advantageous inequity aversion (guilt) raises collective cooperation over an unmodified baseline — does not reproduce here. Baseline beat the guilt-shaped condition in 6 of 6 individual seed comparisons across two materially different environment configurations, the opposite of the paper's own Fig. 3A. Under-training, miscalibration, and seed noise were each checked directly and ruled out as the explanation; a difference in training method or an unidentified environment gap remain open, undecided possibilities. The same paper's Harvest condition is undecided rather than a clean failure: the longest runs there showed no gain from guilt either, but used episodes of 200 steps instead of 1,000.
 
 [McKee et al. (2023)](/learned-cooperation/mckee2023)'s reputation claim can't be tested at all here: training collapses to near-zero cleaning in both the identifiable and anonymous conditions before reputation dynamics could ever matter. A control run with the reputation mechanism entirely disabled collapses the same way, so reputation shaping isn't the cause — the environment's punishment beam is a plausible, unconfirmed hypothesis instead.
 
@@ -474,7 +474,7 @@ Use these labels when moving through the site:
           <td>Hughes et al. (2018) replication</td>
           <td>Non-replication</td>
           <td>Cleanup's headline guilt-raises-cooperation claim does not reproduce; baseline beat the guilt-shaped condition in 6 of 6 seed comparisons.</td>
-          <td>Under-training, miscalibration, and seed noise ruled out; a scale effect or fidelity gap remain undecided.</td>
+          <td>For Cleanup, under-training, miscalibration, and seed noise ruled out; a difference in training method or environment remains possible. Harvest is undecided.</td>
           <td><a href="/learned-cooperation/hughes2018">Hughes et al. (2018)</a></td>
         </tr>
         <tr>
