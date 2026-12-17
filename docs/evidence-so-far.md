@@ -465,9 +465,9 @@ Use these labels when moving through the site:
         </tr>
         <tr>
           <td>Leibo et al. (2017) replication</td>
-          <td>Reproduced (reduced scale)</td>
-          <td>Independent DQN learners in Gathering and Wolfpack produce policies whose induced payoffs satisfy classical dilemma inequalities.</td>
-          <td>No run yet at the paper's own 40M-step training scale.</td>
+          <td>Built; the paper's claim not yet tested at its scale</td>
+          <td>The two games, the independent DQN learners and the analysis scripts run end to end. In one small payoff measurement in Wolfpack (20,000 training steps per policy) the payoffs did not form a dilemma: mutual cooperation paid best, and neither fear nor greed pulled agents away from it.</td>
+          <td>Far below the paper's 40 million steps per condition; one measurement, with the variation between seeds not checked.</td>
           <td><a href="/learned-cooperation/leibo2017">Leibo et al. (2017)</a></td>
         </tr>
         <tr>
