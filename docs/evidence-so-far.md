@@ -256,7 +256,7 @@ In several recent lines cooperators could keep out a single cheater of one kind,
 3. **Cooperation brings in more food**, instead of moving it. With all predators giving, the same food supported only about 1% more of them. That limits the gain for the group; it does not by itself show that givers lose.
 4. **The protection acts many times per life**, and if possible before a cheater has reproduced.
 5. **Strict cooperators do at least as well as lenient ones** among cooperators, with errors included.
-6. **The first screen already has evolving traits and continuing mutation:** cooperation by degrees, every part of the protection, and half-hearted cheaters.
+6. **The first screen already has evolving traits and continuing mutation:** cooperation by degrees, every part of the protection, and half-hearted cheaters. Before it is registered, small steps in each trait are followed from the starting type until they stop paying, to see whether cooperation is left there (added 2026-12-17). With gifts of rotting meat, the check beforehand had tried only one small step towards stinginess and one large jump; givers then came to keep most of a carcass. Whether small steps or large jumps brought them there was not measured.
 7. **Protection that has run down can recover**, for example when nobody has a good reputation left.
 8. **The control loses cooperation**, also when newborns start next to their parent, **and the tests can finish:** neutral trials did not resolve in time in two grazing screens.
 
