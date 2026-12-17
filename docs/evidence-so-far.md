@@ -296,6 +296,10 @@ Use these labels when moving through the site:
 
 ## Experiment Map
 
+The tables below give the current status of the site's main evidence tracks. They are sorted by the two questions of the [research map](/#the-research-map) on the front page, in the same groups as the [Model Library](/model-library): cooperation through evolution or through learning, nature and nurture combined, and the goal that joins the two questions.
+
+### 1. Cooperation Through Evolution
+
 <figure className="site-table-figure">
   <div className="site-table-scroll">
     <table className="site-table site-table--bordered site-table--striped site-table--evidence-map">
@@ -309,20 +313,6 @@ Use these labels when moving through the site:
         </tr>
       </thead>
       <tbody>
-        <tr>
-          <td>Ackley &amp; Littman replication / Trial 12</td>
-          <td>Confirmed</td>
-          <td>Evolution plus learning beats either alone in the reported survival task.</td>
-          <td>Strongest for two-timescale adaptation, not cooperation specifically.</td>
-          <td><a href="/learning-selection-interaction/theory">Theory</a>, <a href="/learning-selection-interaction/darwin-baldwin-trial-log">Trial Log</a></td>
-        </tr>
-        <tr>
-          <td>Abstract two-timescale simulations</td>
-          <td>Confirmed / model-specific</td>
-          <td>Cooperation changes with repeated interaction, learning rules, selection, reputation, partner choice, and forgiveness.</td>
-          <td>Abstract donation-game setting on simplified interaction networks.</td>
-          <td><a href="/learning-selection-interaction/simulations">Simulations</a></td>
-        </tr>
         <tr>
           <td>Nowak mechanisms</td>
           <td>Proof-of-mechanism</td>
@@ -401,20 +391,6 @@ Use these labels when moving through the site:
           <td><a href="/evolved-cooperation/kin-selection-progress#step-5-through-parental-care-2026-11-26">Definition and Progress</a></td>
         </tr>
         <tr>
-          <td>PredPreyGrass: food given within families (screens)</td>
-          <td>Not passed (pre-registered; two screens, no training)</td>
-          <td>With frozen hunting policies and fixed rules of giving food to family members: when every hunter gave, births per episode were 10 to 27% lower than without giving (bar: 10% higher; 200 episodes per rule); when one family of three gave, its share of the hunters at the end was 1 to 2% lower (bar: 10% higher; 400 episodes per rule).</td>
-          <td>Screens only: the policies never adapted to gifts, and only fixed rules and one setting of the gift were tried; the second screen's intervals are about 10% either way; a reward imposed by hand, so not kin selection by the site's definition even if passed; the planned training was not run.</td>
-          <td><a href="/evolved-cooperation/kin-selection-progress#predpreygrass-food-given-within-families-2026-12-08">Definition and Progress</a></td>
-        </tr>
-        <tr>
-          <td>PredPreyGrass: family reward without giving (training)</td>
-          <td>Not met (pre-registered; stopped at the halfway check); line closed 2026-12-11</td>
-          <td>Hunters trained with every family member paid for each birth in the family, against hunters paid for their own births only; each run played with true and with fake family inputs. The difference in kin effect (how much more often the nearest hunter is a relative with true inputs than with fake ones) was −0.004 (95% interval −0.015 to +0.007) at iteration 1,500; the halfway check asked for at least 0.015. A second pair, trained to the end outside the registration, gave +0.004 (−0.003 to +0.012) against a bar of 0.03.</td>
-          <td>One registered pair, stopped halfway, and one further pair outside the registration; one measure (which hunter stands nearest); a reward imposed by hand, so not kin selection by the site's definition even if met.</td>
-          <td><a href="/evolved-cooperation/kin-selection-progress#predpreygrass-a-family-reward-without-giving-2026-12-10">Definition and Progress</a></td>
-        </tr>
-        <tr>
           <td>Retained Benefit sweep</td>
           <td>Confirmed (pre-registered, one model)</td>
           <td>In this model, cooperation was associated with how much of its benefit returned to the cooperator and its lineage: at b/c = 3 it fell below neutral without retention (0.090 vs 0.190) and rose to 0.792 with full retention; at b/c = 8 it rose at every retained fraction.</td>
@@ -427,62 +403,6 @@ Use these labels when moving through the site:
           <td>Spatial and ecological constraints can change cooperation, altruism, hunting, and benefit-retention dynamics.</td>
           <td>Useful model behavior, but not yet a replicated human-evidence layer.</td>
           <td><a href="/evolved-cooperation">Evolved Cooperation</a></td>
-        </tr>
-        <tr>
-          <td>Repeated Prisoner's Dilemma PPO</td>
-          <td>Null / limiting</td>
-          <td>The shown PPO sweep did not produce Holm-significant cooperation results.</td>
-          <td>Narrow reported setup; not a general impossibility result.</td>
-          <td><a href="/learned-cooperation/repeated-prisoners-dilemma/ppo-study">PPO Study</a></td>
-        </tr>
-        <tr>
-          <td>PredPreyGrass continuous traits / Trial 15</td>
-          <td>Confirmed (two branch points of one training run)</td>
-          <td>Whether predator behavior keeps learning changes how predator speed evolves: at the first branch point it reversed the direction, at the second it made a rise larger; at each, all six runs with learning predators exceeded all six with frozen ones.</td>
-          <td>One training run; speed pays more under learned policies, but not shown to be adaptation to speed specifically; learning shared across a species, not individual; no arms race in bodies.</td>
-          <td><a href="/learning-selection-interaction/predpreygrass-continuous/evolving-bodies">Learning Steers Body Evolution</a>, <a href="/learning-selection-interaction/darwin-baldwin-trial-log">Trial Log</a></td>
-        </tr>
-        <tr>
-          <td>PredPreyGrass stag hunt (continuous)</td>
-          <td>Mostly null (one run per world)</td>
-          <td>Hunters learn group hunting readily where it pays, but never restraint; only one world gave both coexistence and cooperation above chance, one where a fat rabbit needs two hunters together, and calls there gained no detectable use.</td>
-          <td>One seed per world; in the one passing world a partner was required by rule, and calls and the rule were changed together; the commons-dilemma reading is untested.</td>
-          <td><a href="/learning-selection-interaction/predpreygrass-continuous/stag-hunt">The Stag Hunt and Restraint</a></td>
-        </tr>
-        <tr>
-          <td>PredPreyGrass deer stag hunt (continuous)</td>
-          <td>Replicated twice (2 × 3 runs, pre-registered)</td>
-          <td>Where an adult deer needs two hunters touching it together, hunters approach adults with a partner near 15-23% more often than chance in all three runs; calls are not needed; two of three runs met every test. With only touching counting, all three new runs met every test (12-21% above chance), and hunters also paired up on large young deer, where a partner pays but is not required (2 of 3 runs).</td>
-          <td>For adults a partner is required by rule (coordination, not the strict stag hunt); the strict-stag-hunt sign is small, its tests were informed by interim checkpoints, and place or generalisation from adults is not ruled out; small effect; adult catches fell late in training; approach with a partner near is not proof of seeking one.</td>
-          <td><a href="/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt">A Replicated Stag Hunt</a></td>
-        </tr>
-        <tr>
-          <td>PredPreyGrass shared-policy trials</td>
-          <td>Null / inconclusive</td>
-          <td>Trials 1-10 did not show reliable selection-driven drift under the shared-policy design.</td>
-          <td>Genome influenced behavior only indirectly, through population-level economics.</td>
-          <td><a href="/learning-selection-interaction/evolution-boundary-predpreygrass">Evolution Boundary</a>, <a href="/learning-selection-interaction/darwin-baldwin-trial-log">Trial Log</a></td>
-        </tr>
-        <tr>
-          <td>Leibo et al. (2017) replication</td>
-          <td>Built; the paper's claim not yet tested at its scale</td>
-          <td>The two games, the independent DQN learners and the analysis scripts run end to end. In one small payoff measurement in Wolfpack (20,000 training steps per policy) the payoffs did not form a dilemma: mutual cooperation paid best, and neither fear nor greed pulled agents away from it.</td>
-          <td>Far below the paper's 40 million steps per condition; one measurement, with the variation between seeds not checked.</td>
-          <td><a href="/learned-cooperation/leibo2017">Leibo et al. (2017)</a></td>
-        </tr>
-        <tr>
-          <td>Hughes et al. (2018) replication</td>
-          <td>Not yet tested at the paper's scale</td>
-          <td>In Cleanup, guilt gave no gain over the baseline (each ahead in 3 of 6 seed comparisons). In Harvest, guilt made no difference and envy raised the return by about 3% on average.</td>
-          <td>Cleanup: about 4.3 million training steps against about 170 million in the paper. Harvest: episodes of 200 steps instead of 1,000. Both: guilt and envy weighted about 5 and 30 times less than in the paper; three seeds per condition.</td>
-          <td><a href="/learned-cooperation/hughes2018">Hughes et al. (2018)</a></td>
-        </tr>
-        <tr>
-          <td>McKee et al. (2023) / reputation</td>
-          <td>Blocked — training collapse</td>
-          <td>Training collapses to near-zero cleaning in both conditions before reputation dynamics can matter; the claim can't yet be tested.</td>
-          <td>Punishment-beam hypothesis for the collapse is plausible but unconfirmed — no ablation run.</td>
-          <td><a href="/learned-cooperation/mckee2023">McKee et al. (2023)</a></td>
         </tr>
         <tr>
           <td>Boyd &amp; Richerson (2009) replications</td>
@@ -508,7 +428,160 @@ Use these labels when moving through the site:
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 4:</strong> Current status of the site's main evidence tracks.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 4:</strong> Status of the tracks on cooperation through evolution.</figcaption>
+</figure>
+
+### 1. Cooperation Through Learning
+
+Nothing evolves in these tracks. The first row is a screen with fixed rules of giving, made to decide whether a training run was worthwhile.
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+    <table className="site-table site-table--bordered site-table--striped site-table--evidence-map">
+      <thead>
+        <tr>
+          <th>Track</th>
+          <th>Current status</th>
+          <th>What it shows</th>
+          <th>Main limitation</th>
+          <th>Read next</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>PredPreyGrass: food given within families (screens)</td>
+          <td>Not passed (pre-registered; two screens, no training)</td>
+          <td>With frozen hunting policies and fixed rules of giving food to family members: when every hunter gave, births per episode were 10 to 27% lower than without giving (bar: 10% higher; 200 episodes per rule); when one family of three gave, its share of the hunters at the end was 1 to 2% lower (bar: 10% higher; 400 episodes per rule).</td>
+          <td>Screens only: the policies never adapted to gifts, and only fixed rules and one setting of the gift were tried; the second screen's intervals are about 10% either way; a reward imposed by hand, so not kin selection by the site's definition even if passed; the planned training was not run.</td>
+          <td><a href="/evolved-cooperation/kin-selection-progress#predpreygrass-food-given-within-families-2026-12-08">Definition and Progress</a></td>
+        </tr>
+        <tr>
+          <td>PredPreyGrass: family reward without giving (training)</td>
+          <td>Not met (pre-registered; stopped at the halfway check); line closed 2026-12-11</td>
+          <td>Hunters trained with every family member paid for each birth in the family, against hunters paid for their own births only; each run played with true and with fake family inputs. The difference in kin effect (how much more often the nearest hunter is a relative with true inputs than with fake ones) was −0.004 (95% interval −0.015 to +0.007) at iteration 1,500; the halfway check asked for at least 0.015. A second pair, trained to the end outside the registration, gave +0.004 (−0.003 to +0.012) against a bar of 0.03.</td>
+          <td>One registered pair, stopped halfway, and one further pair outside the registration; one measure (which hunter stands nearest); a reward imposed by hand, so not kin selection by the site's definition even if met.</td>
+          <td><a href="/evolved-cooperation/kin-selection-progress#predpreygrass-a-family-reward-without-giving-2026-12-10">Definition and Progress</a></td>
+        </tr>
+        <tr>
+          <td>Repeated Prisoner's Dilemma PPO</td>
+          <td>Null / limiting</td>
+          <td>The shown PPO sweep did not produce Holm-significant cooperation results.</td>
+          <td>Narrow reported setup; not a general impossibility result.</td>
+          <td><a href="/learned-cooperation/repeated-prisoners-dilemma/ppo-study">PPO Study</a></td>
+        </tr>
+        <tr>
+          <td>PredPreyGrass stag hunt (continuous)</td>
+          <td>Mostly null (one run per world)</td>
+          <td>Hunters learn group hunting readily where it pays, but never restraint; only one world gave both coexistence and cooperation above chance, one where a fat rabbit needs two hunters together, and calls there gained no detectable use.</td>
+          <td>One seed per world; in the one passing world a partner was required by rule, and calls and the rule were changed together; the commons-dilemma reading is untested.</td>
+          <td><a href="/learning-selection-interaction/predpreygrass-continuous/stag-hunt">The Stag Hunt and Restraint</a></td>
+        </tr>
+        <tr>
+          <td>PredPreyGrass deer stag hunt (continuous)</td>
+          <td>Replicated twice (2 × 3 runs, pre-registered)</td>
+          <td>Where an adult deer needs two hunters touching it together, hunters approach adults with a partner near 15-23% more often than chance in all three runs; calls are not needed; two of three runs met every test. With only touching counting, all three new runs met every test (12-21% above chance), and hunters also paired up on large young deer, where a partner pays but is not required (2 of 3 runs).</td>
+          <td>For adults a partner is required by rule (coordination, not the strict stag hunt); the strict-stag-hunt sign is small, its tests were informed by interim checkpoints, and place or generalisation from adults is not ruled out; small effect; adult catches fell late in training; approach with a partner near is not proof of seeking one.</td>
+          <td><a href="/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt">A Replicated Stag Hunt</a></td>
+        </tr>
+        <tr>
+          <td>Leibo et al. (2017) replication</td>
+          <td>Built; the paper's claim not yet tested at its scale</td>
+          <td>The two games, the independent DQN learners and the analysis scripts run end to end. In one small payoff measurement in Wolfpack (20,000 training steps per policy) the payoffs did not form a dilemma: mutual cooperation paid best, and neither fear nor greed pulled agents away from it.</td>
+          <td>Far below the paper's 40 million steps per condition; one measurement, with the variation between seeds not checked.</td>
+          <td><a href="/learned-cooperation/leibo2017">Leibo et al. (2017)</a></td>
+        </tr>
+        <tr>
+          <td>Hughes et al. (2018) replication</td>
+          <td>Not yet tested at the paper's scale</td>
+          <td>In Cleanup, guilt gave no gain over the baseline (each ahead in 3 of 6 seed comparisons). In Harvest, guilt made no difference and envy raised the return by about 3% on average.</td>
+          <td>Cleanup: about 4.3 million training steps against about 170 million in the paper. Harvest: episodes of 200 steps instead of 1,000. Both: guilt and envy weighted about 5 and 30 times less than in the paper; three seeds per condition.</td>
+          <td><a href="/learned-cooperation/hughes2018">Hughes et al. (2018)</a></td>
+        </tr>
+        <tr>
+          <td>McKee et al. (2023) / reputation</td>
+          <td>Blocked — training collapse</td>
+          <td>Training collapses to near-zero cleaning in both conditions before reputation dynamics can matter; the claim can't yet be tested.</td>
+          <td>Punishment-beam hypothesis for the collapse is plausible but unconfirmed — no ablation run.</td>
+          <td><a href="/learned-cooperation/mckee2023">McKee et al. (2023)</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption className="site-table-caption"><strong>Display 5:</strong> Status of the tracks on cooperation through learning.</figcaption>
+</figure>
+
+### 2. Nature and Nurture Combined
+
+These tracks ask how evolution and learning work together, mostly on survival and bodies and **not on cooperation**. The [trial log](/learning-selection-interaction/darwin-baldwin-trial-log) covers all fifteen trials, including those without a row here.
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+    <table className="site-table site-table--bordered site-table--striped site-table--evidence-map">
+      <thead>
+        <tr>
+          <th>Track</th>
+          <th>Current status</th>
+          <th>What it shows</th>
+          <th>Main limitation</th>
+          <th>Read next</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Ackley &amp; Littman replication / Trial 12</td>
+          <td>Confirmed</td>
+          <td>Evolution plus learning beats either alone in the reported survival task.</td>
+          <td>Strongest for two-timescale adaptation, not cooperation specifically.</td>
+          <td><a href="/learning-selection-interaction/theory">Theory</a>, <a href="/learning-selection-interaction/darwin-baldwin-trial-log">Trial Log</a></td>
+        </tr>
+        <tr>
+          <td>PredPreyGrass continuous traits / Trial 15</td>
+          <td>Confirmed (two branch points of one training run)</td>
+          <td>Whether predator behavior keeps learning changes how predator speed evolves: at the first branch point it reversed the direction, at the second it made a rise larger; at each, all six runs with learning predators exceeded all six with frozen ones.</td>
+          <td>One training run; speed pays more under learned policies, but not shown to be adaptation to speed specifically; learning shared across a species, not individual; no arms race in bodies.</td>
+          <td><a href="/learning-selection-interaction/predpreygrass-continuous/evolving-bodies">Learning Steers Body Evolution</a>, <a href="/learning-selection-interaction/darwin-baldwin-trial-log">Trial Log</a></td>
+        </tr>
+        <tr>
+          <td>PredPreyGrass shared-policy trials</td>
+          <td>Null / inconclusive</td>
+          <td>Trials 1-10 did not show reliable selection-driven drift under the shared-policy design.</td>
+          <td>Genome influenced behavior only indirectly, through population-level economics.</td>
+          <td><a href="/learning-selection-interaction/evolution-boundary-predpreygrass">Evolution Boundary</a>, <a href="/learning-selection-interaction/darwin-baldwin-trial-log">Trial Log</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption className="site-table-caption"><strong>Display 6:</strong> Status of the tracks on nature and nurture combined.</figcaption>
+</figure>
+
+### Goal: Cooperation From Both Together
+
+Only one track with a row here has cooperation that is both learned and selected. The front page says [where the other attempts stand](/#where-each-question-stands).
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+    <table className="site-table site-table--bordered site-table--striped site-table--evidence-map">
+      <thead>
+        <tr>
+          <th>Track</th>
+          <th>Current status</th>
+          <th>What it shows</th>
+          <th>Main limitation</th>
+          <th>Read next</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Abstract two-timescale simulations</td>
+          <td>Confirmed / model-specific</td>
+          <td>Cooperation changes with repeated interaction, learning rules, selection, reputation, partner choice, and forgiveness.</td>
+          <td>Abstract donation-game setting on simplified interaction networks.</td>
+          <td><a href="/learning-selection-interaction/simulations">Simulations</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption className="site-table-caption"><strong>Display 7:</strong> Status of the track on cooperation from evolution and learning together.</figcaption>
 </figure>
 
 ## References
