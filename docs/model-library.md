@@ -340,7 +340,7 @@ From-scratch replications of specific named papers, kept separate from this site
         <tr>
           <td>Hughes et al. (2018)</td>
           <td>Learning</td>
-          <td>Whether an intrinsic aversion to unequal outcomes (inequity aversion) raises cooperation in Cleanup and Harvest. Neither game has had a fair test yet. In Cleanup, aversion to being ahead (guilt) gave no gain, but training was far shorter than in the paper. In Harvest, guilt made no difference and aversion to being behind (envy) raised the group's reward by about 3%, with episodes of 200 steps instead of 1,000.</td>
+          <td>Whether an intrinsic aversion to unequal outcomes (inequity aversion) raises cooperation in Cleanup and Harvest. Neither game has had a fair test yet. In Cleanup, aversion to being ahead (guilt) gave no gain, but training was far shorter than in the paper. In Harvest, guilt made no difference and aversion to being behind (envy) raised the group's reward by about 3%, with episodes of 200 steps instead of 1,000. In both games, guilt and envy were also much weaker than in the paper.</td>
           <td><a href="/learned-cooperation/hughes2018">Hughes et al. (2018)</a></td>
         </tr>
         <tr>

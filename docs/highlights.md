@@ -93,7 +93,7 @@ A pre-registered sweep of the [Retained Benefit](/evolved-cooperation/retained-b
 
 **Not tested properly yet**
 
-- [Hughes et al. (2018)](/learned-cooperation/hughes2018): in the game Cleanup, guilt gave no gain, but training was far shorter than in the paper. In the second game, Harvest, episodes were five times shorter than in the paper.
+- [Hughes et al. (2018)](/learned-cooperation/hughes2018): in the game Cleanup, guilt gave no gain, but training was far shorter than in the paper. In the second game, Harvest, episodes were five times shorter than in the paper. In both, guilt and envy were also much weaker than in the paper.
 - [McKee et al. (2023)](/learned-cooperation/mckee2023): not testable here so far. Training collapsed to almost no cooperation in every run, also with the reputation mechanism switched off.
 - [Leibo et al. (2017)](/learned-cooperation/leibo2017): the games and learners are built, but the paper's claim has not been tested at its scale. One small payoff measurement did not show a dilemma.
 

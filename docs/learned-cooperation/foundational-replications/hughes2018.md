@@ -36,11 +36,11 @@ where the first sum (weighted by `α`) is the *disadvantageous* term — penaliz
 
 A from-scratch reproduction of both environments and the inequity-aversion reward mechanism, with an independent actor-critic training loop (no dependency on any other author's or repository's code), is available in the [Hughes2018](https://github.com/doesburg11/Hughes2018) repository. It's a sibling to [Leibo2017](/learned-cooperation/leibo2017) in build philosophy (from-scratch, paper text only) and shares its environment family with the [SequentialSocialDilemmas](https://github.com/doesburg11/SequentialSocialDilemmas) engineering port, which includes a simpler, opt-in version of the same inequity-aversion mechanism and hosts [this site's McKee et al. (2023) reputation experiment](/learned-cooperation/mckee2023).
 
-**What's matched vs. simplified.** Cross-checked directly against DeepMind's own dmlab2d reference implementation and Eugene Vinitsky's independent open-source port, both environments' core mechanics (action space, observation window, beam) follow the paper. The apple respawn probability in Cleanup follows those two implementations, which agree with each other but not with the paper's text. The subjective-reward formula above is implemented exactly as published, including the intertemporal smoothing. The maps are the repository's own designs, because the paper does not publish its maps.
+**What's matched vs. simplified.** Cross-checked directly against DeepMind's own dmlab2d reference implementation and Eugene Vinitsky's independent open-source port, both environments' core mechanics (action space, observation window, beam) follow the paper. The apple respawn probability in Cleanup follows those two implementations, which agree with each other but not with the paper's text. The subjective-reward formula above is implemented as published, including the intertemporal smoothing. Since 17 December 2026 Cleanup also uses the paper's map (Fig. 1A) and the paper's weights for guilt and envy; before that it did not (see section 5). Harvest still uses the repository's own map.
 
 ## 5. Status: the paper's claims have not had a fair test yet
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>The runs so far neither confirm nor refute the paper. In <strong>Cleanup</strong>, guilt gave no gain, but training was far shorter than in the paper. In <strong>Harvest</strong>, guilt made no difference and envy a small one, but with episodes of 200 steps instead of the paper's 1,000.</div>
+<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>The runs so far neither confirm nor refute the paper. In <strong>Cleanup</strong>, guilt gave no gain, but training was far shorter than in the paper. In <strong>Harvest</strong>, guilt made no difference and envy a small one, but with episodes of 200 steps instead of the paper's 1,000. In both games guilt and envy were also much weaker than in the paper. A Cleanup run at the paper's length, with these faults corrected, started on 17 December 2026.</div>
 
 **Cleanup.** In the two rounds that could be re-measured, with different environment settings, guilt and the unmodified baseline were each ahead in 3 of 6 seed comparisons. Envy stayed below the baseline in all six. These runs lasted about 4.3 million steps (about 21 million if the steps of all five agents are added up). The paper trained for about 170 million, and most of guilt's lead appears after about 80 million (Fig. 3A). So short training is a plausible reason for seeing no gain, and the headline claim has not been tested at its own scale.
 
@@ -66,7 +66,14 @@ Envy was about 3% ahead of the baseline on average, and ahead in each of the thr
 
 **Correction (2026-12-17).** Earlier versions of this page said that the baseline beat guilt in 6 of 6 Cleanup comparisons, that envy lowered returns in Harvest, and that short training had been ruled out. All three were wrong. The first two compared returns after the guilt or envy penalty had been subtracted, which only the baseline does not pay. The third misread the axis of the paper's Fig. 3 by a factor of 100.
 
-**What a fair test needs.** For Cleanup, training as long as the paper's. For Harvest, episodes of 1,000 steps, as in the paper. The repository's [README](https://github.com/doesburg11/Hughes2018#known-gaps-from-the-paper) has the results of every round.
+**More differences from the paper, found on 2026-12-17.** All runs above also differed from the paper in these ways:
+
+- The weight of guilt was about 5 times too small (about 0.01 instead of 0.05), and that of envy about 30 times (about 0.16 instead of 5).
+- A fining beam that hit nobody cost a point. In the paper a miss is free.
+- In Cleanup, new waste appeared on almost every step instead of on half of them.
+- In Cleanup, the river and the orchard were so far apart that an agent at one could not see the other. In Harvest, the apples grew in one open field instead of separate patches. Earlier versions of this page said that the paper does not publish its maps, but its Fig. 1 shows them.
+
+**What a fair test needs.** For Cleanup, the settings that the paper states and training as long as the paper's. That test is under way, with a different learning algorithm and some settings that the paper leaves open: guilt against the baseline, six seeds each, 170 million steps, with the tests and the pass bars [fixed beforehand](https://github.com/doesburg11/Hughes2018/blob/main/PREREG_CLEANUP.md). It stops halfway if guilt is not ahead by then. For Harvest, episodes of 1,000 steps, the paper's weights and the paper's map, which is not built yet. The repository's [README](https://github.com/doesburg11/Hughes2018#known-gaps-from-the-paper) has the results of every round.
 
 ## References
 
