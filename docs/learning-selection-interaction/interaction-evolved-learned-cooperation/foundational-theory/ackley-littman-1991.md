@@ -158,7 +158,7 @@ A ground-up rebuild of World AL and the ERL architecture described above — mat
 
 That replication's learning rule is a standard REINFORCE policy-gradient update rather than the paper's exact CRBP backpropagation scheme, and its genome is real-valued weights with Gaussian mutation rather than the paper's redundant 4-bit-per-weight bit-string — documented simplifications, not attempts to improve on the original design.
 
-The same architecture — an evolved evaluation network paired with a live-learned action network, reproduction reading only from the genome record — was then carried, with further adaptation, into this project's own predator-prey ecology as Trial 12 of the [Darwin/Baldwin Trial Log](/learning-selection-interaction/darwin-baldwin-trial-log): the first trial in that log to produce a statistically decisive positive result after eleven prior trials on a different, shared-policy architecture came back null.
+The same architecture — an evolved evaluation network paired with a live-learned action network, reproduction reading only from the genome record — is used in the [Darwin/Baldwin Trial Log](/learning-selection-interaction/darwin-baldwin-trial-log), where the 500-run study above is Trial 12. It ran in this rebuilt World AL, not in the project's own predator-prey-grass ecology. It was the first trial in that log to produce a statistically decisive positive result, after ten null or inconclusive trials and one positive control with a weak signal, all on a different, shared-policy architecture. Trial 13 later carried the architecture into the project's own ecology, to ask a different question: whether the reward that evolves matches the fitness it is selected for.
 
 ## References
 
