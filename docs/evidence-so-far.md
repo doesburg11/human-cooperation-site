@@ -212,7 +212,7 @@ moved energy from one predator to another. No costly gift both passed its regist
 
 One plausible reading, not demonstrated: energy that is only moved between predators seldom creates new value in these energy rules. What a
 receiver gains is small, or it costs the giver little, or it is lost again to other predators. Help that brings in more food instead of moving it
-is outside this reading; joint harvest is discussed in Display 1.
+is outside this reading; joint harvest is discussed in Display 1, and gifts of meat that would otherwise partly rot in Display 3.
 
 ### What wore the protection away
 
@@ -233,10 +233,11 @@ In several recent lines cooperators could keep out a single cheater of one kind,
         <tr><td>Restraint in grazing, PredPreyGrass layout</td><td>From the grass; ratio not measured</td><td>Five over-grazing types, and an evolving stop level; mutation</td><td>No recognition</td><td>Single over-grazers disappeared in all 30,000 trials, but with mutation four of the five types held 0.26 to 0.32 on average. With an evolving level restraint was kept in 18 of 20 runs, as a mixture (registered test invalid) (<a href="https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/continuous_space/restrained_grazing_map/RESULTS.md">results</a>)</td></tr>
         <tr><td>Joint harvest, work that depends on the partner</td><td>From the harvest curve: 1.5 to 27 times at the best effort for a pair, middle value 4.4; lower efforts not calculated</td><td>Effort, demands and forgiveness all evolve; mutation in 1 of 100 births</td><td>2 to 20 rounds with the same partner</td><td>Kept in no run. With demands and forgiveness both fixed, work lasted in 63% of runs in selected settings (<a href="https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/joint_harvest_reciprocity/RESULTS.md">results</a>)</td></tr>
         <tr><td>Food gifts to predators in good, inherited standing</td><td>From the food, with a birth wait set by hand: 4.4 times when all give, 2.3 when nobody else does</td><td>Never-givers, half-givers and always-givers; mutation in 1 of 100 births</td><td>Asked about 0.3 times per birth</td><td>Single non-givers were kept out (0.6% took over, 1.9% for a neutral mutant). With mutation giving lasted in 0 of 40 runs, and in 1 of 28 after a repair of the rules (<a href="https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/continuous_space/rescue_gift_simulation/RESULTS.md">results</a>)</td></tr>
+        <tr><td>Gifts of meat that rots, between lasting partners who keep count</td><td>From the rotting: 3 to 14 times in a calculation with one fixed type; not measured at the levels that evolved</td><td>How much to keep, how far a partner may fall behind and how fast that is forgotten all evolve; mutation in 1 of 50 births</td><td>2 to 4 gifts per life among generous givers</td><td>Giving held by the registered bar in none of 24 settings (2026-12-17). Never-givers stayed at 3 to 13% in the 8 settings with the best prospects, but givers came to keep most of a carcass. Giving was higher than with shuffled memory in all 24, at 11 to 59% of the generous start (<a href="https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/rotting_meat_exchange/RESULTS.md">results</a>)</td></tr>
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 3:</strong> Benefit, cheaters and protection in lines that held and lines that did not (2026-12-13). Decisions and gifts per life are rough estimates from the reported turnover. The joint-harvest ratio was calculated afterwards: what the partner gains when you work instead of idling, divided by what that costs you.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 3:</strong> Benefit, cheaters and protection in lines that held and lines that did not (2026-12-13; gifts of rotting meat added 2026-12-17). Decisions and gifts per life are rough estimates from the reported turnover. The joint-harvest ratio was calculated afterwards: what the partner gains when you work instead of idling, divided by what that costs you.</figcaption>
 </figure>
 
 **What the comparison suggests**
