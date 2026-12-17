@@ -31,7 +31,12 @@ The two adaptive processes are:
 - **evolution across generations**, which changes inherited tendencies through selection
 - **learning within lifetimes**, which changes behavior through experience
 
-The central research question is how these processes interact: evolution shapes inherited tendencies and learning capacities, learning changes the social and ecological environment, and those changed environments alter what selection favors next. The simulations test particular parts of this proposed feedback loop; their results do not establish that either process alone is insufficient to explain human cooperation.
+The long-term goal is to show how these processes together give rise to cooperation: evolution shapes inherited tendencies and learning capacities, learning changes the social and ecological environment, and those changed environments alter what selection favors next. That is a distant goal, because it joins two questions that are each hard to answer. The experiments therefore fall into two groups:
+
+1. **When does cooperation arise and last?** Here the behavior studied is always cooperation, and it comes from evolution alone or from learning alone.
+2. **How do nature and nurture combine?** Here evolution and learning act in the same model. Most of these experiments are **not about cooperation**, but about survival or about inherited body traits such as speed and view distance.
+
+The simulations test particular parts of the proposed feedback loop; their results do not establish that either process alone is insufficient to explain human cooperation.
 
 ## The Argument in Brief
 
@@ -43,16 +48,35 @@ A central question concerns motivation: **when does selection favor inherited re
 
 ## The Research Map
 
-There is no single straight path to that objective. Evolved behavior and learned behavior are first studied separately, as building blocks, before they are combined. Each block is also studied in worlds of rising realism: simple worlds that isolate one ingredient, ecological worlds with space and resources, and finally PredPreyGrass, the target world. Each row in Display 1 is therefore a ladder from left to right, and the bottom-right cell is the goal.
+Display 1 shows where the experiments belong. Its rows are the two questions, with the goal that joins them at the bottom. Its columns are worlds of rising realism: simple worlds that isolate one ingredient, ecological worlds with space and resources, and finally PredPreyGrass, the project's main world, in which predators stand for humans. Each row is a ladder from left to right, and the bottom-right cell is the goal.
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
   <img
     src="/img/the-nature-and-nurture-of-cooperation-and-competition/research-map.svg"
-    alt="Display 1: Research map of building blocks by worlds, with ladders toward PredPreyGrass"
+    alt="Display 1: Research map with two questions and one goal as rows, and simple worlds, ecological worlds and PredPreyGrass as columns"
     style={{ width: '100%' }}
   />
-  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> The research map: building blocks by worlds, with ladders toward PredPreyGrass.</figcaption>
+  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> The research map: two questions and the goal that joins them, each studied in worlds of rising realism.</figcaption>
 </figure>
+
+### Where Each Question Stands
+
+**1. When does cooperation arise and last?** Partly answered.
+
+- In simpler models, costly help lasted or spread when it was assumed to be worth several times its cost and went mostly to other helpers or to relatives.
+- In PredPreyGrass, learning hunters cooperated where [both of them gain](/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt).
+- Costly cooperation that lasts there when cheating pays [has not been shown](/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion).
+
+**2. How do nature and nurture combine?** This group has the project's strongest results on evolution and learning working together. They are about survival and bodies, not cooperation.
+
+- In a rebuild of the world of [Ackley and Littman (1991)](/learning-selection-interaction/ackley-littman-1991), 83 of 100 populations with both evolution and learning lasted the full run, against 37 with learning alone and 33 with evolution alone.
+- In PredPreyGrass, learning [changed how the speed of predators evolved](/learning-selection-interaction/predpreygrass-continuous/evolving-bodies). Most [earlier trials](/learning-selection-interaction/darwin-baldwin-trial-log) there found no reliable effect.
+
+**Goal: cooperation from both together.** Not reached.
+
+- In the [two-timescale simulations](/learning-selection-interaction/simulations), evolution and learning act together on cooperation, but they were not compared with either process alone.
+- In a [model of households](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/kin_selection/learning/README.md) in which care for kin is learned, populations lasted no better than with a small fixed amount of care.
+- In PredPreyGrass, most attempts stopped early or did not meet their tests. In one [hunt](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/stag_hunt_forward_view_nature_nurture/README.md), predators learn when to join and also inherit a tendency to cooperate, but whether selection favors that tendency was not tested against a control.
 
 ## What to Read Next
 
@@ -66,14 +90,27 @@ If you are new to the project, use this path:
 6. [Evolved Cooperation](/evolved-cooperation) for cooperation shaped by selection across generations.
 7. [Learned Cooperation](/learned-cooperation) for cooperation acquired through experience within a lifetime.
 8. [Interaction Evolved-Learned Cooperation](/learning-selection-interaction/theory) for the two-timescale argument connecting both processes.
+9. [Learning Steers Body Evolution](/learning-selection-interaction/predpreygrass-continuous/evolving-bodies) for an example of nature and nurture combined outside cooperation.
 
 ## If You Want the Evidence First
 
-Start with [Evidence So Far](/evidence-so-far) for the current status of the argument. Then use these source pages:
+Start with [Evidence So Far](/evidence-so-far) for the current status of the argument. Then use the source pages for each question.
 
-- [Interaction Evolved-Learned Cooperation](/learning-selection-interaction/theory) summarizes the replicated finding that combined evolution and learning outperform either mechanism alone in the Ackley & Littman style survival task.
-- [Darwin/Baldwin Trial Log](/learning-selection-interaction/darwin-baldwin-trial-log) gives the trial history behind that result, including what did not work.
-- [Two-Timescale Simulations](/learning-selection-interaction/simulations) documents the cooperation-specific simulation family.
+**1. When does cooperation arise and last?**
+
+- [Kin Selection](/evolved-cooperation/kin-selection-progress), [Direct Reciprocity](/evolved-cooperation/direct-reciprocity-progress) and [Indirect Reciprocity](/evolved-cooperation/indirect-reciprocity-progress) follow three mechanisms step by step from simple models toward an ecology, including the steps that failed.
+- [A Replicated Stag Hunt](/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt) documents learned cooperation in PredPreyGrass where both hunters gain.
+- [Costly Cooperation in PredPreyGrass](/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion) explains what was not shown there.
+
+**2. How do nature and nurture combine?** (survival and bodies, not cooperation)
+
+- [Ackley & Littman (1991)](/learning-selection-interaction/ackley-littman-1991) describes the survival world in which evolution and learning together beat either alone.
+- [Learning Steers Body Evolution](/learning-selection-interaction/predpreygrass-continuous/evolving-bodies) covers the evolution of speed, view distance and field of view under learned behavior.
+- [Darwin/Baldwin Trial Log](/learning-selection-interaction/darwin-baldwin-trial-log) gives the full trial history, including what did not work.
+
+**Goal: cooperation from both together**
+
+- [Two-Timescale Simulations](/learning-selection-interaction/simulations) documents the models in which cooperation is both learned and selected.
 
 Read those pages as the current evidential core of the site. Some model pages are demonstrations or conceptual probes; not every page is a final result.
 
@@ -100,4 +137,6 @@ For a first pass, read concept pages before model pages, and model pages before 
 
 ## References
 
-- No external references cited.
+- Ackley, D. H., and Littman, M. L. (1991). *Interactions between learning and evolution*. In C. G. Langton, C. Taylor, J. D. Farmer, and S. Rasmussen (Eds.), *Artificial Life II*, 487–509. Addison-Wesley.
+- Hinton, G. E., and Nowlan, S. J. (1987). *How learning can guide evolution*. *Complex Systems*, 1(3), 495–502.
+- Nowak, M. A. (2006). *Five rules for the evolution of cooperation*. *Science*, 314(5805), 1560–1563. https://doi.org/10.1126/science.1133755
