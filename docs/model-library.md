@@ -181,7 +181,7 @@ From-scratch rebuilds of named papers in which cooperation, or behavior close to
         <tr>
           <td>Gavrilets (2012) — Pair Bonding</td>
           <td>Evolution</td>
-          <td>Whether males change from competing for mates to providing for a faithful partner. Three of the paper's four outcomes were reproduced; the fourth was unfinished when the runs ended. The page also covers the follow-up in PredPreyGrass, closed 2026-12-10.</td>
+          <td>Whether males change from competing for mates to providing for a faithful partner. Three of the four runs in the paper's main figure were reproduced; in the fourth, with larger groups, the change was far behind the paper when the runs ended. The cause of this slower pace was not found. The page also covers the follow-up in PredPreyGrass, closed 2026-12-10.</td>
           <td><a href="/evolved-cooperation/pair-bonding-progress">Pair Bonding: Definition and Progress</a></td>
         </tr>
         <tr>
