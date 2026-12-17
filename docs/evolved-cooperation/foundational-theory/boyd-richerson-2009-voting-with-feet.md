@@ -23,15 +23,68 @@ Two subpopulations, each with a frequency of behavior 1. Within each, payoffs fo
 
 A from-scratch, independently reviewed reproduction of the paper's model, using its own Fig. 6 parameters, is available in the [BoydRicherson2009](https://github.com/doesburg11/BoydRicherson2009) repository's `voting_with_feet/` module.
 
-Unlike the companion culture model, this paper gives closed-form equations and worked parameter values, so the replication is checked against concrete numbers. Two equations in the available (OCR'd) text of the paper were algebraically inconsistent with its own payoff definitions and were corrected; an independent review (Codex) found the author-hosted version of the paper and re-derived both. With the corrected threshold formula the replication matches the paper's Fig. 6 value (`x_hat = 0.4` at `d = 0.2, h = 0.2, g = 0.4`) exactly, and it matches Fig. 3 (only one-behavior equilibria are stable at `m0/beta = 0.04`) and Fig. 4 (two-behavior equilibria are stable at `m0/beta = 0.01`). It also found that the paper's symmetry statement for unbiased migration (`mu = 0`) holds exactly only when `g = h`, a condition the paper does not state. Details: the module's [README](https://github.com/doesburg11/BoydRicherson2009/blob/main/voting_with_feet/README.md).
+Unlike the companion culture model, this paper gives closed-form equations and worked parameter values, so the replication is checked against concrete numbers. Two equations in the available (OCR'd) text of the paper were algebraically inconsistent with its own payoff definitions and were corrected; an independent review (Codex) found the author-hosted version of the paper and re-derived both. With the corrected formula for the tipping point the replication gives the paper's value for Fig. 6 (`x_hat = 0.4` at `d = 0.2, h = 0.2, g = 0.4`), and it matches Fig. 3 (only one-behavior equilibria are stable at `m0/beta = 0.04`) and Fig. 4 (two-behavior equilibria are stable at `m0/beta = 0.01`). It also found that the paper's symmetry statement for unbiased migration (`mu = 0`) holds exactly only when `g = h`, a condition the paper does not state. Details: the module's [README](https://github.com/doesburg11/BoydRicherson2009/blob/main/voting_with_feet/README.md).
 
-## 4. Result: reproduces the paper's qualitative claim, plus a caveat the paper's own conclusion glosses over
+Display 1 compares the highest migration at which the two societies still differ (`m0/beta`), with the paper's values read by eye from its Figures 6 and 7.
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}><strong>Key message:</strong> if groups retain their own culture well, the attractive institution always gains ground — but never drives the alternative to extinction. If migration dominates, a large, less attractive society can instead swamp a smaller, more attractive one: initial size, not merit, decides the outcome.</div>
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+  <table className="site-table site-table--striped">
+    <thead>
+      <tr>
+        <th>Figure in the paper</th>
+        <th>Source</th>
+        <th><code>mu = 0</code> (no preference)</th>
+        <th><code>mu = 1</code></th>
+        <th><code>mu = 2</code></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Fig. 6 (<code>h = 0.2</code>)</td>
+        <td>Paper</td>
+        <td>0.043</td>
+        <td>0.029</td>
+        <td>0.020</td>
+      </tr>
+      <tr>
+        <td>Fig. 6 (<code>h = 0.2</code>)</td>
+        <td>Rebuild</td>
+        <td>0.041–0.042</td>
+        <td>0.027–0.028</td>
+        <td>0.020</td>
+      </tr>
+      <tr>
+        <td>Fig. 7 (<code>h = 0.7</code>)</td>
+        <td>Paper</td>
+        <td>0.044</td>
+        <td>0.063</td>
+        <td>0.028</td>
+      </tr>
+      <tr>
+        <td>Fig. 7 (<code>h = 0.7</code>)</td>
+        <td>Rebuild</td>
+        <td>0.061–0.063</td>
+        <td>0.087–0.091</td>
+        <td>0.053–0.054</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+<figcaption className="site-table-caption"><strong>Display 1:</strong> The highest migration rate, relative to imitation (<code>m0/beta</code>), at which the two societies keep different behaviors (<code>d = 0.2</code>, <code>g = 0.4</code>). Figure 6 matches. Figure 7 does not.</figcaption>
+</figure>
 
-Below the `m0/beta` threshold, the model reproduces the paper's central claim: the group-beneficial behavior spreads into the other society, monotonically, right up to a sharp threshold — there's no "too little migration" penalty to balance against "too much," just a cliff where the system snaps straight from partial spread to full homogenization. Above that threshold, the outcome instead depends almost entirely on which society started bigger, regardless of which behavior was actually better.
+Figure 6 matches closely. For Figure 7 the order is the same, but the range is 1.4 to 1.9 times as wide in the rebuild. The reason is not known. The printed values may contain a misprint: they give a tipping point of 0.6, while the caption says 0.7.
 
-Checking the model's own payoff structure directly — not just which behavior label is more common — at the Fig. 6 parameters with `mu = 1` and equal starting sizes, surfaces something the paper's own stated conclusion doesn't emphasize: population-wide **welfare** does not rise the same way frequency does. Migration pulls a growing minority of the other society into carrying the "better" behavior, but as long as they remain a minority there, they get the worse minority-carrier payoff — so more migration spreads the *label* further without raising average welfare, right up until the threshold is crossed and the population jumps straight to full homogenization. In this equal-size check it jumps to behavior 1; more generally, which outcome (better or worse) wins above the threshold depends strongly on the societies' starting sizes. The paper's own caution against a naive "more migration = more improvement" story turns out to be even sharper once welfare, not just behavior frequency, is checked directly.
+## 4. Result: the paper's main claim holds for its Figure 6 settings, with a caveat about welfare
+
+<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}><strong>Key message:</strong> if groups keep their own culture well and migrants prefer the better society, the attractive institution ends up the more common one and the alternative survives, from a broad range of starting sizes. If one society starts extremely small, one institution can take over even then. If migration dominates, one institution takes over everywhere. Which one depends both on how attractive it is and on the starting sizes: a large, less attractive society can swamp a small attractive one.</div>
+
+**Below the threshold** the two societies stay different. If migrants prefer the better society, its behavior ends up the more common one. Its final share is the same over a wide range of starting sizes: at `m0/beta = 0.005` it is 50% with no preference, 70% with `mu = 1` and 91% with `mu = 2`. Only extreme starts end differently. If the better society starts with 1% of the people, the worse behavior takes over, and if it starts with nearly everyone, the better behavior does. So the better behavior does not always gain: it loses some ground if it starts above that share. With more migration it spreads a little further into the other society, up to a sharp threshold where the differences disappear at once.
+
+**Above the threshold** one behavior takes over everywhere. The better behavior can win even when its society starts as the smaller one. At `m0/beta = 0.045`, 14% of the population is enough. At high migration it needs about 40%. Below that size, the worse behavior takes over.
+
+Checking the model's own payoff structure directly — not just which behavior label is more common — at the Fig. 6 parameters with `mu = 1` and equal starting sizes, shows something the paper's conclusion does not mention: population-wide **welfare** does not rise the same way frequency does. Migration pulls a growing minority of the other society into carrying the "better" behavior, but as long as they remain a minority there, they get the worse minority-carrier payoff — so more migration spreads the *label* further without raising average welfare, right up until the threshold is crossed and the population jumps straight to full homogenization. In this equal-size check it jumps to behavior 1; more generally, which outcome (better or worse) wins above the threshold depends strongly on the societies' starting sizes.
 
 ## References
 

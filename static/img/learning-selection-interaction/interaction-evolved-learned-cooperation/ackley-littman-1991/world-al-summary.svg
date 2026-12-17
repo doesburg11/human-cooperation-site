@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1560" height="760" viewBox="0 0 1560 760" role="img" aria-labelledby="title desc">
   <title id="title">Summary of World AL (Ackley &amp; Littman, 1991)</title>
-  <desc id="desc">Three-panel recreation of Figure 4: an overview of world entities (walls, trees, plants, carnivores, agents), a closeup grid view of the southwest corner showing how those entities are arranged, and the seven-value observation vector each agent receives (visual detection north/south/east/west, in-tree status, health, energy, plus a constant bias unit), with a unit-value legend showing how magnitude is encoded as dot size.</desc>
+  <desc id="desc">Three-panel recreation of Figure 4: an overview of world entities (walls, trees, plants, carnivores, agents), a closeup grid view of the southwest corner showing how those entities are arranged, and the input each agent receives (the closest object north, south, east and west, with separate inputs for each kind of object in the paper, plus in-tree status, health, energy and a constant bias unit), with a unit-value legend showing how magnitude is encoded as dot size.</desc>
   <defs>
     <style>
       .panel { fill: #ffffff; stroke: #d6e4f5; stroke-width: 2; }
@@ -168,7 +168,8 @@
   <text class="col-head" x="1335" y="156">E</text>
   <text class="col-head" x="1445" y="156">W</text>
 
-  <text class="tiny-muted" x="1055" y="180">Icons: wall / tree / plant / carnivore / agent / empty — see OVERVIEW.</text>
+  <text class="tiny-muted" x="1055" y="175">The paper has these four inputs once for each kind of object:</text>
+  <text class="tiny-muted" x="1055" y="190">wall, tree, plant, carnivore, agent (20 visual inputs).</text>
 
   <text class="small-label" x="1055" y="210">Closeness (0 = nothing seen → 1 = adjacent)</text>
   <circle cx="1115" cy="240" r="8" fill="none" stroke="#506176" stroke-width="1.3"/>

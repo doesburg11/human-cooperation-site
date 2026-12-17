@@ -272,6 +272,8 @@ The distinction is what the page is actually doing:
 - the three Ecological Models pages are original scenarios built for this site, each inspired by the literature but not pinned to reproducing one paper's exact equations
 - this page is a faithful implementation of one specific, named historical paper — Mitteldorf & Wilson (2000) — down to its exact fitness formulas, its exact three canonical variants (`steady_state`, `uniform_culling`, `compact_swath`), and its own parameter names (`harshness` for `eta`, `disease` for `xi`, both traceable to the NetLogo *Altruism* model this paper's authors' own curriculum unit produced)
 
+**How well it matches the paper.** The paper's Table 2 lists, for fifteen settings with empty sites, the benefit at which neither altruists nor selfish individuals win. A check on 2026-12-17 ran the model around those values, from equal numbers of both types ([details](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/spatial_altruism/README.md#check-against-the-paper-2026-12-17)). At 0.9 times the paper's benefit, selfish individuals were the larger group after 4,000 generations in 117 of 120 runs. At 1.1 times, altruists were the larger group in all 120. So the advantage changes sides close to the paper's value in all fifteen settings. The settings of Displays 1 and 2 on this page are the site's own demo settings, not the paper's.
+
 There is no material model addition here beyond what the paper itself already specifies. The "Culling Variants" and "Culling Experiment" sections below extend the site's own analysis of the paper's own disturbance variants; they do not add a new mechanism the paper didn't already describe. That is precisely what "foundational replication" means on this site, and why this page moved out of Ecological Models once that became clear.
 
 ## Culling Variants
@@ -301,9 +303,9 @@ A first culling-only sweep compared `uniform_culling` and `compact_swath` under 
 
 Headline outcome:
 
-- both culling variants produced coexistence regions
-- `uniform_culling` was more robust overall than `compact_swath`
-- the strongest gap appeared at disturbance fraction `0.50`
+- **Who wins:** altruists did better when one compact block was cleared, as the paper reports. They ended as the larger group in 70 of 168 settings with `compact_swath` and in 59 with `uniform_culling` at disturbance fraction `0.50` (57 and 54 at `0.25`). There was no setting in which they won with scattered clearing and lost with compact clearing.
+- **Who survives side by side:** both types lasted together more often with `uniform_culling`. With `compact_swath` one type more often won outright.
+- the gap was largest at disturbance fraction `0.50`
 
 Measured summary from that sweep:
 
@@ -343,7 +345,7 @@ This case study gives a conditional answer to the question of how cooperation ca
 - cooperation becomes more likely when the environment changes who can survive and recover; in the harsher setting on this page, empty space expands and local clusters matter more, which helps groups of cooperators persist better than isolated free-riders
 - the main lesson is that cooperation here is not favored because altruism is always stronger in itself; it is favored when ecological structure makes it harder for selfish individuals to keep exploiting cooperators
 - more broadly, this means the emergence of cooperation depends on context: population structure, local interaction, and environmental pressure can change whether selfishness or cooperation is selected
-- the culling results point in the same direction; disturbance can sometimes preserve coexistence, and scattered clearing was more supportive of coexistence than one large contiguous cleared region in this first sweep
+- the culling results point in the same direction; disturbance can help altruists. Clearing one large block helped them win more often than scattered clearing did, as the paper also found, while scattered clearing more often left both types side by side
 - this is therefore not a claim that cooperation always evolves; it is a claim that cooperation can emerge when the environment and the spatial structure protect cooperative clusters long enough for selection to favor them
 
 ## See Also: Where This Model Sits Among Nowak's Five Mechanisms

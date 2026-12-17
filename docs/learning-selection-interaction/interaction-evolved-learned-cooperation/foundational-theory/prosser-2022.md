@@ -66,13 +66,13 @@ Both models are built on the same underlying object and evaluated against the sa
 
 ## 3. Model A: Correlated Behaviours (CB)
 
-`B` starts as the **identity matrix** — no correlation beyond a trait with itself. Each generation, `n` mutations are tested (not `n²` — the thesis notes this is roughly 100× fewer fitness evaluations than the ESDP model it builds on, from Watson, Mills & Buckley 2011).
+`B` starts as the **identity matrix** — no correlation beyond a trait with itself. Each generation, `n` mutations are tested (not `n²`). At the thesis's problem sizes that is roughly 100× fewer tested mutations than in its own earlier model (Chapter 5, inspired by Watson, Mills & Buckley 2011), although the learning trials need extra evaluations.
 
 **The learning rule.** Within a lifetime, learning runs `η` trial-and-error steps. Each trial picks a random focal behaviour `c`; every other behaviour `y` whose correlation with `c` exceeds a random threshold has its sign flipped to match `c` ("trait flipping"), scaled by the correlation strength. With learning, a trial's change is kept only if it's fitter than what came before; without learning, every trial's change is kept unconditionally — so the no-learning control still *expresses* correlated behaviours, it simply never discards a worse combination once tried.
 
 **Why correlation matters here:** as `B` strengthens through evolution, learning naturally scales up from flipping single behaviours to flipping whole correlated blocks at once. That's what lets it escape local optima that trial-and-error on independent traits, one at a time, cannot — a block stuck on the wrong internal sign can be flipped as a unit rather than needing each of its `k` traits to independently mutate the right way.
 
-**Headline effect: the Baldwin Optimizing Effect.** With learning, evolution *reliably* reaches the global fitness optimum. Without it, only local optima are found, and not consistently — fitness wanders across a wide range run to run rather than converging.
+**Headline effect: the Baldwin Optimizing Effect.** With learning, evolution *reliably* reaches the global fitness optimum. Without it, evolution mostly ends at local optima, and needs about 130,000 generations to get there.
 
 ## 4. Model B: Environment Selection (ES)
 
@@ -82,20 +82,20 @@ Both models are built on the same underlying object and evaluated against the sa
 
 **Why the usual assimilation test doesn't apply.** Genetic correlations and learning operate in genuinely different spaces here — a correlation matrix versus an environment vector — so the standard move of comparing genotype and learnt-phenotype configurations directly, which is how genetic assimilation is normally detected, has no natural analogue. The thesis instead treats the *shrinking diversity of phenotypes* produced over evolutionary time as the relevant signal that learning's influence has been absorbed into the genome.
 
-**Headline effect: the Baldwin Expediting Effect.** Learning accelerates evolution — reaching high fitness markedly faster — but does not guarantee optimality. Evolution alone eventually gets there too on this landscape, just more slowly and less reliably.
+**Headline effect: the Baldwin Expediting Effect.** Learning accelerates evolution — reaching high fitness markedly faster — but does not guarantee optimality. With small enough mutations, evolution alone also reaches the optimum reliably, about seven times more slowly.
 
 ## 5. Why the classical assimilation conditions aren't required
 
-The textbook account of genetic assimilation (see [The Baldwin Effect, §10](/learning-selection-interaction/baldwin-effect#10-the-counter-hypothesis-the-mayr-effect) on the Mayr effect, and Mayley's cost argument) treats three ingredients as more or less necessary: a fitness cost to learning, a correlation between movement in genotype-space and movement in phenotype-space, and a stable target for the learnt trait to be assimilated toward. Both CB and ES depart from at least one of these — CB's no-learning control keeps every trial unconditionally, which is not what a "cost of learning" framing predicts should matter; ES's learning acts in a space (environment choice) structurally decoupled from the genotype it's supposedly informing. Both still show a learning–evolution interaction. The correlation structure itself, evolving as heritable material in its own right, is doing the work the classical conditions were assumed to be necessary for.
+The textbook account of genetic assimilation (see [The Baldwin Effect, §10](/learning-selection-interaction/baldwin-effect#10-the-counter-hypothesis-the-mayr-effect) on the Mayr effect, and Mayley's cost argument) treats three ingredients as more or less necessary: a fitness cost to learning, a correlation between movement in genotype-space and movement in phenotype-space, and a stable target for the learnt trait to be assimilated toward. The thesis argues that its models relax these conditions: learning has no cost, the usual problem of neighbourhood correlation does not arise, and the learnt outcome may change from one lifetime to the next. Both models still show a learning–evolution interaction. In the thesis's account, the evolving correlation structure makes the difference.
 
 ## 6. Why Optimizing differs from Expediting: a causal-space distinction
 
-This is the thesis's sharpest finding, and it's worth stating precisely because it's easy to read the two effects as different strengths of the same thing rather than genuinely different mechanisms.
+The two effects are easy to read as different strengths of the same thing. The thesis interprets them as two different causal routes.
 
-- **CB is direct.** Learning acts on the *same object* evolution modifies — correlated combinations of behaviour. When learning discovers a better combination, that discovery and the evolving correlation structure are operating on identical ground. This tight coupling is what produces a hard **Optimizing Effect**: in this site's own replication (§9 below), the CB model landed on the exact global optimum every time it was tried, not just a fitness improvement.
-- **ES is indirect.** Learning acts on a *different object* — which environment to occupy — than what evolution modifies — the behaviour weights themselves. The two are connected only through the fitness consequences of development within a chosen environment, not through any shared representation. That looser coupling is what produces a softer **Expediting Effect**: faster progress, without a guarantee that evolution alone couldn't eventually match it.
+- **CB is direct.** Evolution changes the correlations; learning uses those correlations to change how the behaviours themselves are expressed. So what learning finds feeds straight back into which correlations are favoured. The thesis links this direct route to the **Optimizing Effect**. In this site's own replication (§8 below), the CB model reached the global optimum in all 30 runs with learning and in none of the 30 runs without it.
+- **ES is indirect.** Learning never changes behaviour. It only chooses the environment in which the behaviour develops, and so changes the selection pressure on the genes. The thesis suggests that this indirect route has a weaker effect on the long-term outcome. It links it to the **Expediting Effect**: faster progress, while evolution alone gets there too in the end.
 
-Whether a given learning mechanism engages the *same* representation evolution is searching, or only an indirect proxy for it, predicts which of these two regimes to expect — a distinction with direct implications for how any future learning-plus-evolution architecture is designed, not just for reading Prosser's own results.
+The two models differ in more than this route, so the comparison does not show that the route causes the difference.
 
 ## 7. Why this is a meaningfully different demonstration than Hinton & Nowlan or Ackley & Littman
 
@@ -104,7 +104,7 @@ All three sit in the same lineage, but each isolates something the others can't:
 - Hinton & Nowlan's genome is a flat 20-bit string over an all-or-nothing single-optimum landscape — no local optima exist at all, only the one spike and a featureless plain. Ackley & Littman's genome specifies two neural networks (goal and policy) embedded in a spatial ecology. Prosser's genome is neither a raw bit-string nor a network — it's a correlation matrix over traits, tested against landscapes (MC, CS) engineered to contain genuine local optima a naive search can get trapped in.
 - This is the first model in the lineage where escaping a local optimum, not merely finding a gradient where none existed, is the thing learning has to accomplish — Hinton & Nowlan's landscape has no local optima to escape, and Ackley & Littman's ecology doesn't isolate the question in landscape terms at all.
 - Because the thesis publishes every equation it uses, this replication is implemented directly from the thesis's own numbered equations (§4.1, §5.3, §6.2–6.3, §7.2–7.3) rather than reconstructed from a verbal description — a higher-fidelity starting point than Ackley & Littman (1991), which leaves most of its own constants unpublished.
-- The repository's own account of its lineage makes the connection explicit: Hinton & Nowlan is "the theoretical precursor both this thesis and Ackley & Littman build on," and Ackley & Littman's per-agent genome/network architecture is "originally motivated by" this thesis's correlation-structure question.
+- The link with the two older papers is in the question, not in the design. The thesis cites Ackley & Littman once, in its literature review, and its models do not build on theirs.
 
 ## 8. This site's from-scratch replication
 
@@ -112,7 +112,7 @@ A from-scratch Python replication of both models — Correlated Behaviours and E
 
 **What's matched vs. simplified.** Every mutation rule, learning-trial rule, and fitness function is implemented directly from the thesis's numbered equations. One genuine correction was made during implementation: the thesis's Modular-Constraints target-phenotype formula is written with 1-indexed notation but only produces the alternating block structure described in the text (and its Figure 4.1) when implemented 0-indexed — confirmed with a dedicated test before anything was built on top of it. Not implemented: the thesis's noise-in-fitness experiments (§5.3.4's `ψ` term), the `rHN-G` connection-density variant beyond the basic version, and the Environment Selection model's analysis of which correlation type (within-block vs. between-block) learning favours over evolutionary time.
 
-**Results at reduced scale** (the thesis itself runs up to 250,000 generations, 30 seeds, at `n=100`/`n=60`; this replication validates the qualitative finding at a scale that runs in seconds to minutes rather than hours):
+**Results at reduced scale** (the thesis itself runs up to 250,000 generations at `n=100`/`n=60`; this rebuild checks the pattern at a scale that runs in minutes):
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
@@ -134,25 +134,30 @@ A from-scratch Python replication of both models — Correlated Behaviours and E
     <tbody>
       <tr>
         <td>Correlated Behaviours (<code>n=25</code>, 4000 generations)</td>
-        <td><strong>130.00 (exact)</strong></td>
-        <td>4.96</td>
+        <td><strong>130.0</strong> (optimum reached in 30 of 30 runs)</td>
+        <td>21.2 (0 of 30)</td>
         <td>130.0</td>
       </tr>
       <tr>
         <td>Environment Selection (<code>n=12</code>, 1500 generations)</td>
-        <td>47.68</td>
-        <td>23.92</td>
+        <td>47.7 (20 of 30)</td>
+        <td>23.9 (6 of 30)</td>
         <td>48.96</td>
       </tr>
     </tbody>
   </table>
 </div>
-<figcaption className="site-table-caption"><strong>Display 2:</strong> Final fitness with and without learning at reduced scale, against the global optimum.</figcaption>
+<figcaption className="site-table-caption"><strong>Display 2:</strong> Median final fitness over 30 runs, with and without learning, at reduced scale. In brackets: runs that reached the global optimum at some point.</figcaption>
 </figure>
 
-Correlated Behaviours converges to and holds the exact global optimum; its no-learning control never stabilizes and ends well below it — a clean reproduction of the thesis's Optimizing Effect. Environment Selection's learning condition reaches a high-fitness plateau markedly faster and more consistently than its control, without a hard optimality guarantee either way — the Expediting Effect. Both figures were independently confirmed by re-running the same configurations through the packaged CLI entry points (`run_cb.py`, `run_es.py`) rather than only the underlying library functions, with a passing 27/27 test suite at the time.
+These are the results of 30 runs per condition (2026-12-17), the number the thesis uses. The first version of this table had one run each, with the same pattern.
 
-**Where this points next.** The repository's own results notes flag the open question directly: if the correlation-structure idea is tested against the [PredPreyGrass ERL Baldwin genome](/learning-selection-interaction/darwin-baldwin-trial-log), which of these two causal routes — CB's direct engagement or ES's indirect one — it structurally resembles should predict how strong an effect to expect. That test hasn't been run; this repository is a faithful, standalone replication baseline, not yet a component of the PredPreyGrass work.
+- **Correlated Behaviours:** with learning every run reached the optimum, and 26 of 30 were exactly at it at the end. Without learning none came close in the same 4,000 generations. This fits the thesis's Optimizing Effect.
+- **Environment Selection:** with learning all 30 runs ended within 5% of the optimum, without learning 2 of 30. This fits the Expediting Effect.
+
+The runs are much shorter than the thesis's. They show that learning is faster, not what evolution alone reaches in the long run.
+
+**Where this points next.** The repository's own results notes flag the open question directly: if the correlation-structure idea is tested against the [PredPreyGrass ERL Baldwin genome](/learning-selection-interaction/darwin-baldwin-trial-log), the thesis's reading suggests that it matters which of the two routes, direct or indirect, it resembles. That test hasn't been run; this repository is a faithful, standalone replication baseline, not yet a component of the PredPreyGrass work.
 
 ## References
 

@@ -13,9 +13,9 @@ import GithubLink from '@site/src/components/GithubLink';
 
 ## 1. The question the paper asks
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>David Ackley and Michael Littman's follow-up to their own 1991 paper, *"Altruism in the Evolution of Communication"* (1994), asks a different question than [Ackley & Littman (1991)](/learning-selection-interaction/ackley-littman-1991) did. That paper was about the interaction of learning and evolution. This one drops learning entirely and asks something else: **can costly, initially arbitrary signaling evolve and stabilize even when it provides no direct benefit to the signaler?**</div>
+<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>David Ackley and Michael Littman's follow-up to their own 1991 paper, *"Altruism in the Evolution of Communication"* (1994), asks a different question than [Ackley & Littman (1991)](/learning-selection-interaction/ackley-littman-1991) did. That paper was about the interaction of learning and evolution. This one drops learning entirely and asks something else: **can arbitrary signals evolve into useful communication, and last, even when the speaker gets no direct benefit from them?**</div>
 
-Genuine communication is a puzzle for Darwinian evolution precisely because a costly, honest signal looks like it should be selected *against* — the signaler pays a price (attention from a predator, energy, lost opportunity) for information that benefits someone else. Existing computational models of the time sidestepped the puzzle by building the payoff in directly: reward the speaker whenever a listener acts correctly on their signal, so "truthful speech" and "right action" simply rain fitness down on both parties by construction. Ackley & Littman set out to show the harder result: that altruistic signaling can emerge *without* any such built-in reward, from initially arbitrary genes, using only a structural fact about populations — that communication tends to reach nearby individuals, and nearby individuals tend to be relatives.
+Communication is a puzzle for Darwinian evolution: a warning call helps the listener, while the speaker gains nothing directly and may even pay a price (attention from a predator, energy, lost opportunity). In this model speaking has no price in the score; the speaker just gets no reward for it. Existing computational models of the time sidestepped the puzzle by building the payoff in directly: reward the speaker whenever a listener acts correctly on their signal, so "truthful speech" and "right action" simply rain fitness down on both parties by construction. Ackley & Littman set out to show the harder result: that altruistic signaling can emerge *without* any such built-in reward, from initially arbitrary genes, using only a structural fact about populations — that communication tends to reach nearby individuals, and nearby individuals tend to be relatives.
 
 ## 2. Individual level: a genome-grown network, and no learning at all
 
@@ -34,7 +34,7 @@ The environment ("World AL," reused and renamed from 1991, but restructured for 
 - Each trial runs 3 steps; an individual may move toward L or R (at a cost) and/or speak, and is scored at the trial's end from a fixed score-vector table keyed by final location and which stimuli were present.
 - At day's end, a **local reproduction** may occur: individuals ranked by score, two parents drawn uniformly from the top half, one offspring produced by crossover, and one of the 8 killed uniformly at random and replaced.
 
-The paper states one number precisely enough to check independently: an individual that never moves at all — by far the most probable outcome of a random genome — scores **exactly -696** over a full day. That number falls out purely from the fixed score-vector table and the Latin-square location-coverage guarantee, with nothing tuned to hit it, which makes it a genuine correctness check rather than a fitted result.
+The paper states two numbers that can be checked independently. The best score anyone can reach *without* using signals is **-12**, so any higher score proves that the individual benefited from the signals of others. And an individual that never moves at all — by far the most probable outcome of a random genome — scores **exactly -696** over a full day. Both follow from the score table and the fixed starting places alone, with nothing tuned to hit them, so they are real checks of a rebuild.
 
 ## 4. Global level: the paper's actual experimental variable
 
@@ -59,23 +59,25 @@ Section 2.3 is where the paper's real content lives. A single subpopulation conv
 
 **Festival** combines migration with reproduction. On a festival day (its own periodic schedule — e.g. every 2nd day), instead of each cell reproducing locally, the grid's 4,096 non-overlapping 2×2 quads each hold their own tournament: the 32 individuals across the quad's 4 cells are ranked together by that day's score, two parents are drawn uniformly from the top quarter, one offspring is produced by crossover, and one of the 32 is killed uniformly at random and replaced — in whichever cell it happened to live in. On successive festival days, the quad grouping itself is **phase-shifted** — the same technique used for the Margolus neighborhood in block cellular automata — so that after 4 festivals, any given cell has been grouped, in some quad, with all 8 of its neighbors.
 
-Both mechanisms exist for the same reason: to make **communication range** (who hears you) and **breeding range** (who you might reproduce with) *mostly, but not always,* the same population. That partial correlation is the entire mechanism the paper's kin-selection argument rests on.
+Both mechanisms exist for the same reason: to make **communication range** (who hears you) and **breeding range** (who you might reproduce with) *mostly, but not always,* the same population. The paper's kin-selection argument rests on that partial overlap.
+
+The runs use **no mutation**: new genomes arise only by crossover. The authors call this the most striking aspect of the study. In their earlier runs, all with wind, even a low mutation rate destroyed communicating groups. They leave open whether some mutation would help with festivals only.
 
 ## 5. Why "mostly, not always" — the theoretical payoff
 
-If communication range and breeding range coincided perfectly, a subpopulation would converge to whatever it started with and never explore further — exactly the degenerate, single-cell failure mode the global level exists to avoid. If they were uncorrelated instead, an individual's costly signal would benefit strangers as often as kin, and ordinary kin selection (Hamilton's rule: help a relative in proportion to relatedness) would have nothing to grab onto — a costly signal that helps random strangers just as often as kin is a pure loss for the signaler's genes, and should be selected against. Migration that's frequent enough to prevent premature convergence, but structured enough that most of an individual's neighbors are still recent relatives, is what lets an initially arbitrary, costly signal get an actual kin-selected foothold — "you'll be talking to family" most of the time, which is enough for the signal's benefit to redound, on average, to the signaler's own genetic line.
+If communication range and breeding range coincided perfectly, a subpopulation would converge to whatever it started with and never explore further — exactly the degenerate, single-cell failure mode the global level exists to avoid. If they were uncorrelated instead, an individual's signal would benefit strangers as often as kin, and ordinary kin selection (Hamilton's rule: help a relative in proportion to relatedness) would have nothing to grab onto: a signal that helps competitors just as much as relatives gives the signaler's genes no advantage. Migration that's frequent enough to prevent premature convergence, but structured enough that most of an individual's neighbors are still recent relatives, is what lets an initially arbitrary signal get a foothold through kin selection — "you'll be talking to family" most of the time, which is enough for the signal's benefit to redound, on average, to the signaler's own genetic line.
 
-The paper is equally about the other side of that coin: **communicating subpopulations are chronically exploitable.** A non-communicating or actively deceptive genotype that happens to invade a communicating group can free-ride on the signal (or worse, exploit it) without paying the signaling cost — an "information parasite." Whether communicators can hold territory against these parasites, and for how long, turned out to depend heavily on *which* migration mechanism was in play.
+The paper is equally about the other side of that coin: **communicating subpopulations are chronically exploitable.** A non-communicating or actively deceptive genotype that happens to invade a communicating group can profit from the signals without giving any, or mislead the others — an "information parasite." Whether communicators can hold territory against these parasites, and for how long, turned out to depend heavily on *which* migration mechanism was in play.
 
 ## 6. Three case studies
 
-The paper reports three long single runs at the full 128×128/131,072-individual scale — their own runs took, in their words, "multiples of weeks" of wall-clock time even on a dedicated parallel machine:
+The paper reports three cases at the full 128×128/131,072-individual scale. The first two are single runs; the third was run twice. The runs took, in the authors' words, "multiples of weeks" even on a dedicated parallel machine:
 
 - **Case 1 — wind-only** (every 5th day windy, run 13,110 days): cautiously communicating subpopulations repeatedly emerge and expand, but are never able to hold more than a handful of cells at once — self-reliant, non-communicating "cheater" genotypes (scoring around -12, the best a non-communicator can do) keep re-invading and squeezing them out. Under pure wind, "you'll be talking to strangers" often enough that kin altruism has a hard time stabilizing.
-- **Case 2 — wind and festival together** (festival every 2nd day, wind every 10th, run 14,580 days): festival's more localized, group-cohesive migration gives communicators noticeably more staying power — for a stretch around day 3,000-5,000, the population-wide *average* behavioral score briefly exceeds -12, meaning the typical subpopulation was, on balance, benefiting from communication. Still an ongoing back-and-forth between competing communicating and non-communicating lineages, not a stable endpoint.
-- **Case 3 — festival-only** (festival every 2nd day, no wind, run 99,980 days): the longest run, with the richest reported dynamics — successive waves of distinct communicating "species" (identified by their behavioral score) rise, spread, get invaded by disruptive non-communicators, and are periodically displaced by newly evolved variants, an ongoing arms race rather than convergence to one dominant strategy.
+- **Case 2 — wind and festival together** (festival every 2nd day, wind every 10th, run 14,580 days): festival's more localized, group-cohesive migration gives communicators noticeably more staying power — for a stretch around day 3,000-5,000, the population-wide *average* behavioral score briefly exceeds -12, the best score possible without signals. Still an ongoing back-and-forth between competing communicating and non-communicating lineages, not a stable endpoint.
+- **Case 3 — festival-only** (festival every 2nd day, no wind, two runs, the longest 99,980 days): the paper's main positive result. Waves of communicating "species" (named by their score) rise, spread, are invaded by parasites and are replaced by better ones. The average score passes -12 around day 5,000 and later reaches almost 100. At the end one communicating type, with score 134, has conquered most of the world. In the authors' words: "Successful communication dominates." A second run of 26,400 days gave similar results.
 
-None of the three cases ends in a fixed, stable population of communicators. The paper's own framing for this is a real long-term evolutionary social dilemma: communication is a genuine, recurring adaptation, and it is also permanently exploitable, and which effect wins locally keeps shifting.
+So the outcome depends on how individuals move and breed. With wind, communicators keep appearing but do not hold much ground. With festivals only, they take over, although parasites keep attacking them along the way.
 
 ## 7. Why this is a different kind of demonstration than Ackley & Littman (1991) or Hinton & Nowlan (1987)
 
@@ -89,22 +91,71 @@ That's why this page is filed under **Evolved Cooperation** rather than alongsid
 
 ## 8. This site's from-scratch replication
 
-A ground-up rebuild of the paper's individual, local, and global levels — matching every exact numeric constant it publishes (the 448-bit genome layout, the 36-trials-per-day structure, the -696 never-moving score, the 128×128/131,072-individual grid scale, the 4,096-quad festival partition) — is available in the [AckleyLittman1994](https://github.com/doesburg11/AckleyLittman1994) repository.
+A ground-up rebuild of the paper's individual, local, and global levels — matching every exact numeric constant it publishes (the 448-bit genome layout, the 36-trials-per-day structure, the scores of -696 for never moving and -12 for the best behavior without signals, the 128×128/131,072-individual grid scale, the 4,096-quad festival partition) — is available in the [AckleyLittman1994](https://github.com/doesburg11/AckleyLittman1994) repository.
 
 **Local level**: unit-tested, including a direct, independent validation against the paper's own stated number — a never-moving individual scores exactly -696 over a full day, computed purely from the score-vector table and the Latin-square location-coverage scheme, with nothing fitted to reach it.
 
-**Global level**: the grid, wind migration, and festival reproduction (with its phase-shifted quad grouping) are implemented and validated with tests (53 tests across both levels and the analysis tools, all passing when rerun on 2026-11-22), including deterministic checks that don't just run the mechanism but assert the specific properties that would only hold if it were implemented correctly — that wind migration is an exact, identity-tracked, population-preserving permutation; that a quad's parent pool is provably restricted to the top quarter; and that a given cell's quad-partners across the 4-phase cycle exactly equal its 8 Moore neighbors, matching the paper's own stated Margolus-neighborhood coverage guarantee.
+**Global level**: the grid, wind migration, and festival reproduction (with its phase-shifted quad grouping) are implemented and validated with tests (57 tests across both levels and the analysis tools, all passing on 2026-12-17), including deterministic checks that don't just run the mechanism but assert the specific properties that would only hold if it were implemented correctly — that wind migration is an exact, identity-tracked, population-preserving permutation; that a quad's parent pool is provably restricted to the top quarter; and that a given cell's quad-partners across the 4-phase cycle exactly equal its 8 Moore neighbors, matching the paper's own stated Margolus-neighborhood coverage guarantee.
 
 Since even a modest-scale run is dominated by 131,072 individuals' worth of per-day scoring, the per-cell scoring step (independent by construction, since each cell owns its own random-number stream) is parallelized across worker processes — measured at a 7.7× wall-clock speedup on a 32-core machine, with byte-identical output to a single-threaded run confirming the parallelization changes nothing about the result.
 
 Cases 1 and 2 have been run at the paper's full scale (one seed each); Case 3 (festival-only, 99,980 days) has not been launched. Both are single runs, so the results below describe one trajectory each, not a replicated pattern. Details are in the repository's [`RESULTS.md`](https://github.com/doesburg11/AckleyLittman1994/blob/main/RESULTS.md).
 
-- **Case 1 (wind-only, 13,110 days).** The population climbed quickly, then one score-defined clone held the best score in the grid (58) for about 4,200 days, while the population mean reached about -17.7, its best. After a contested turnover of about 2,200 days, a lower-scoring clone (24-25) took over and held to the end. After the initial climb, the mean stayed roughly in the -17 to -20 band and never approached the paper's -12, the best score a non-communicator can reach (a never-moving individual scores -696). This is consistent with the paper's account (communicating clones can arise but not hold territory durably under wind alone), but the run predates speech logging, so it cannot confirm that the clones differed in how much they communicated.
-- **Case 2 (wind and festival, 14,580 days), with the complete metric set (speech, lineage, hearing response and snapshots) from day 1.** A best score of exactly 42.0 held for about 12,400 days, roughly three times Case 1's longest era, and the mean crossed -12 around day 8,000 and stayed above it to the end (the paper reports a brief excursion above -12 around days 3,000-5,000). Lineage tracking showed that the 42.0 era was a succession of unrelated lineages reaching the same score, not one clone holding on. Speech was strongly selective, almost only when a predator stimulus was present, and in the checked snapshots the borders between territories were genetically more mismatched than interiors (and, at day 12,000, lower-scoring), as the paper's "mixing zone" account predicts. But the paper's specific "cautious communicator" signature, moving on hearing an alarm, was essentially absent from the run's summary measure: the genome that held the 42.0 era has no network path from hearing to movement at all. The later, shorter-lived 26.0-era genome does show a hearing-driven movement effect at the predator stimulus, found only after an independent review corrected an earlier reading, and the summary measure was too coarse to see it.
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+  <table className="site-table site-table--striped">
+    <colgroup>
+      <col style={{ width: '24%' }} />
+      <col style={{ width: '38%' }} />
+      <col style={{ width: '38%' }} />
+    </colgroup>
+    <thead>
+      <tr>
+        <th>What</th>
+        <th>Paper</th>
+        <th>Rebuild</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Wind only: best score</td>
+        <td>42 until about day 3,300, then 26 from about day 4,150</td>
+        <td>58 until day 6,600, then 24–25 from day 8,800</td>
+      </tr>
+      <tr>
+        <td>Wind only: average score</td>
+        <td>about -19 to -20</td>
+        <td>-17.7 to -20.3</td>
+      </tr>
+      <tr>
+        <td>Wind and festival: best score</td>
+        <td>58 for most of the run</td>
+        <td>42 until about day 13,000, then 26</td>
+      </tr>
+      <tr>
+        <td>Wind and festival: average score</td>
+        <td>above -12 between about days 3,000 and 5,000, later about -20</td>
+        <td>above -12 from about day 8,000 to the end (about -7 to -11)</td>
+      </tr>
+      <tr>
+        <td>Festival only</td>
+        <td>communicators take over; average almost 100</td>
+        <td>not run</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+<figcaption className="site-table-caption"><strong>Display 2:</strong> The paper's three cases and the rebuild, one run each (the paper ran the festival-only case twice). The paper's values are read from its text and Figures 2 and 3. The best score without signals is -12.</figcaption>
+</figure>
 
-So far, festival migration made a score level far more durable, as the paper predicts, but in this run the long-lived champion was not shown to use the paper's cautious-communicator mechanism. A second seed, Case 3, and a finer per-step hearing measure are listed as next steps.
+- **Case 1 (wind-only) follows the paper closely.** One type with a high score leads for thousands of days, then a type with a lower score takes over and lasts. The average stays just below -12.
+- **Case 2 (wind and festival): communicators did better late in the run than in the paper.** The largest group of subpopulations still scored exactly -12, a score that shows no benefit from signals. The main communicators scored 26 and held 10–28% of the subpopulations from day 3,000 on. The type with the best score (42) never held more than 261 of the 16,384. With one run each, chance alone can explain the difference from the paper.
+- **The communicators depend on signals.** A check on 2026-12-17 switched hearing off for genomes from the saved snapshots. The 42's fell to -286. The 26's fell to exactly -12, and their gain came only from trials with a predator at both ends. These are the paper's "cautious communicators". No checked genome scored above -12 without hearing. An earlier version of this page said that the long-lived champion was not shown to use signals. That was wrong: the older check looked at whether hearing starts a move, not at whether it sets the direction.
+- **Speech was selective.** Individuals spoke almost only when a predator was present. Borders between territories were genetically more mixed than their interiors, as the paper describes.
 
-**Against the site's definition of kin selection.** The paper's argument is kin selection among relatives other than offspring: signals reach nearby individuals, who tend to be relatives through local breeding, and wind moves individuals between subpopulations. Measured against the site's [definition](/evolved-cooperation/kin-selection-progress), the replication does not test it: there is no explicit cost for speaking in the score table, so a real net cost to the signaller was not shown; the relatedness of listeners was not measured (lineages were tracked, not relatedness); and the cases are single runs with no endpoint set in advance and no control. Its migration is movement between subpopulations, not movement in search of food, and there is no energy budget. So it is not a row in the kin-selection stepwise table.
+So the rebuild supports the paper's first two cases: types that depend on signals evolved without a reward for the speaker, and did not take over in either run. That is consistent with the paper's account that parasites hold them back, which was not tested separately. The paper's strongest claim, that communicators take over with festivals only, has not been tested here.
+
+**Against the site's definition of kin selection.** The paper's argument is kin selection among relatives other than offspring: signals reach nearby individuals, who tend to be relatives through local breeding, and wind moves individuals between subpopulations. Measured against the site's [definition](/evolved-cooperation/kin-selection-progress), the replication does not test it: as in the paper, there is no explicit cost for speaking in the score table, so a real net cost to the signaller was not shown; the relatedness of listeners was not measured (lineages were tracked, not relatedness); and the cases are single runs with no endpoint set in advance and no control. Its migration is movement between subpopulations, not movement in search of food, and there is no energy budget. So it is not a row in the kin-selection stepwise table.
 
 ## References
 

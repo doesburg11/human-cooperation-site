@@ -30,7 +30,7 @@ The grid also contains three static or semi-static features:
 - **Trees** — shelter. One agent can occupy a tree at a time; carnivores cannot climb into a tree or attack an agent sheltered inside one.
 - **Walls** — permanent obstacles; colliding with one damages the agent that walked into it.
 
-Agents sense **4 cells in each of the four compass directions**; carnivores sense **6** — carnivores are deliberately given a longer perceptual range than their prey. Each agent's observation vector encodes what it can see in each direction, whether it is currently sheltered in a tree, and its own health and energy.
+Agents sense **4 cells in each of the four compass directions**; carnivores sense **6** — carnivores are deliberately given a longer perceptual range than their prey. An agent's input tells it which kind of object is closest in each direction and how close it is, whether it is sheltered in a tree, and its own health and energy. Each kind of object (wall, tree, plant, carnivore, agent) has its own four inputs, so an agent can tell a plant from a carnivore.
 
 **Actions** are the same four-directional move set for both species, with the effect of an action determined entirely by what occupies the target cell: entering an empty cell, eating a plant or corpse, climbing into a tree, taking damage from a wall, or attacking whatever creature is there. Carnivores are structurally incapable of targeting a wall or an occupied tree — the rule is enforced by what the world allows them to attempt, not by a choice they make.
 
@@ -38,15 +38,15 @@ Agents sense **4 cells in each of the four compass directions**; carnivores sens
   <div style={{ width: '100%', maxWidth: '1180px', margin: '0 auto', overflow: 'hidden' }}>
     <div className="blue-banner">
       <div className="blue-banner-title">Summary of World AL</div>
-      <div className="blue-banner-subtitle">Ackley &amp; Littman's (1991) environment: entities, a landscape closeup, and each agent's seven-value observation vector.</div>
+      <div className="blue-banner-subtitle">Ackley &amp; Littman's (1991) environment: entities, a landscape closeup, and the input each agent receives.</div>
     </div>
     <img
       src="/img/learning-selection-interaction/interaction-evolved-learned-cooperation/ackley-littman-1991/world-al-summary.svg"
-      alt="Display 1: Three-panel recreation of Figure 4 — world entities (walls, trees, plants, carnivores, agents), a closeup grid view of the southwest corner showing how those entities are arranged, and the seven-value observation vector each agent receives (visual detection north/south/east/west, in-tree status, health, energy, plus a constant bias unit), with a unit-value legend showing how magnitude is encoded as dot size"
+      alt="Display 1: Three-panel recreation of Figure 4 — world entities (walls, trees, plants, carnivores, agents), a closeup grid view of the southwest corner showing how those entities are arranged, and the input each agent receives (the closest object north, south, east and west, with separate inputs for each kind of object, plus in-tree status, health, energy and a constant bias unit), with a unit-value legend showing how magnitude is encoded as dot size"
       style={{ display: 'block', width: '100%', height: 'auto' }}
     />
   </div>
-  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> Recreated from Ackley &amp; Littman's (1991) Figure 4 — world entities, an example landscape closeup, and the per-agent observation vector, redrawn for legibility rather than copied pixel-for-pixel.</figcaption>
+  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> Recreated from Ackley &amp; Littman's (1991) Figure 4 — world entities, an example landscape closeup, and the input each agent receives, simplified and redrawn for legibility.</figcaption>
 </figure>
 
 ## 3. Agent architecture: two networks, two very different fates
@@ -103,7 +103,7 @@ The paper's own learning algorithm for applying this signal is **CRBP** (Complem
 
 ## 5. The evolutionary layer: what gets inherited
 
-At the genome level, each agent's evaluation-network and action-network weights are the heritable material, encoded in the paper as **redundant 4-bit-per-weight bit strings** rather than raw real numbers — a form of genetic redundancy intended to smooth the fitness landscape, in the same spirit as Hinton & Nowlan's `?` alleles. Reproduction between agents combines and mutates these bit strings in the usual genetic-algorithm way: crossover between two parents' genomes, followed by random mutation.
+At the genome level, each agent's evaluation-network and action-network weights are the heritable material, encoded in the paper as **redundant 4-bit-per-weight bit strings** rather than raw real numbers (84 weights, 336 bits). Reproduction between agents combines and mutates these bit strings in the usual genetic-algorithm way: crossover between two parents' genomes, followed by random mutation.
 
 The critical architectural rule, and the one that makes this a genuine test of the Baldwin effect rather than Lamarckism, is:
 
@@ -117,27 +117,29 @@ To isolate what evolution and learning each contribute, the paper (and later rep
 
 - **ERL** — evolution **and** learning combined: the full mechanism described above.
 - **E** — evolution only: genomes evolve across generations, but the action network is never adjusted within a lifetime.
-- **L** — learning only: every agent starts from the same fixed genome (no heritable variation), and only within-lifetime reinforcement learning operates.
+- **L** — learning only: each founding agent has its own random genome, and offspring copy it without crossover or mutation. Only within-lifetime reinforcement learning changes behaviour.
 - **F** — fixed: neither evolution nor learning. Agents behave according to a static, unadapted network for the entire run.
 - **B** — behave randomly: pure chance, agents choose actions with no learning and no meaningful evolved structure. The luck baseline.
 
-Survival time under this comparative design is the paper's headline dependent variable — how long a population can persist in a world with permanent, growing predation pressure.
+Survival time under this comparative design is the paper's headline dependent variable — how long a population lasts before it dies out, up to 1,000,000 steps. The world is harsh: no more than 18% of all populations reached 10,000 steps, and 1.8% reached the limit (7 of 100 with both evolution and learning).
 
 ## 7. The headline finding, and why it was surprising
 
-**Combined evolution-and-learning (ERL) produced far more long-surviving populations than evolution alone, learning alone, or no adaptation at all.** That part matches the expected story. What was surprising, by the paper's own account, is that **evolution alone did badly** — considerably worse than learning alone.
+**Combined evolution-and-learning (ERL) produced far more long-surviving populations than evolution alone, learning alone, or no adaptation at all.** That part matches the expected story. What was surprising, by the paper's own account, is that **evolution alone did badly**: worse than learning alone, and even worse than agents that moved at random.
 
-Ackley & Littman's explanation is the paper's most quoted insight, because it reframes what genes and learning are each good at:
+Ackley & Littman explain why learning did so well by what genes have to specify. In their words:
 
-> It is much easier to genetically specify a compact **goal** — a single evaluation-network weight amounting to "food is good," "carnivores are bad" — than to specify the full **behavior** needed to act correctly on that goal, which requires many correctly-tuned action-network weights working together.
+> "it can be much easier to specify goals than implementations—assuming, of course, the existence of a search and learning process adequate to fill in the details."
 
-In short: **genes encode *what to want*; learning fills in *how to get it*.** A genome that only has to encode a goal is searching a small, forgiving space. A genome that has to encode a complete, correct behavior policy directly — as the evolution-only condition requires, since nothing adjusts it during life — is searching a much larger and less forgiving one, and evolution alone struggles to find it before the population is wiped out by carnivores.
+One inherited evaluation weight, such as "plants are good", can have the effect of setting the eight action weights involved in responding to plants.
+
+In short: **genes encode *what to want*; learning fills in *how to get it*.** A genome that only has to encode a goal is searching a small, forgiving space. A genome that has to encode a complete, correct behavior policy directly — as the evolution-only condition requires, since nothing adjusts it during life — is searching a much larger and less forgiving one. The paper adds a second reason why evolution alone did badly: most random action networks die quickly, so a population dies out before it can evolve, or descends from a single survivor with little variation left.
 
 ## 8. Two further findings beyond the basic Baldwin effect
 
 The paper goes past demonstrating the effect and probes *how* it shows up mechanistically, using a technique it introduces for the purpose.
 
-**Functional-constraint analysis.** For each genome site (each weight, in each network), the paper tracks how much that site's value changes across a lineage over many generations. A site under strong selective pressure gets *purged* of mutation — its value stays nearly constant across descendants, because deviating from it is costly. A site that doesn't matter for fitness drifts freely instead. Tracking this separately for evaluation-network sites versus action-network sites over the course of a run revealed a shift: **early** in a run, evaluation-network sites were the constrained ones — the learned goal was doing the fitness-relevant work. **Later**, action-network sites became constrained instead — the behavior itself had been genetically assimilated, meaning agents were now approaching food (or avoiding carnivores) instinctively, without needing to learn it each generation. That shift, measured directly rather than inferred, is a functional-constraint signature of genetic assimilation — the Baldwin effect caught in the act.
+**Functional-constraint analysis.** The paper applies this to one long-lived population, which lasted almost 9 million steps. For groups of genes, it measures how fast they change over the generations. A site under strong selective pressure gets *purged* of mutation — its value stays nearly constant across descendants, because deviating from it is costly. A site that doesn't matter for fitness drifts freely instead. Tracking this separately for evaluation-network sites versus action-network sites over the course of a run revealed a shift: **early** in a run, evaluation-network sites were the constrained ones — the learned goal was doing the fitness-relevant work. **Later**, action-network sites became constrained instead — the behavior itself had been genetically assimilated, meaning agents were now approaching food (or avoiding carnivores) instinctively, without needing to learn it each generation. The paper reads this shift, together with fitness models it made by hand for these genes, as the Baldwin effect. It is evidence from a single population, for genes about plants; for the genes about carnivores, the authors say that their data do not make a strong case.
 
 **Shielding.** A second, subtler phenomenon the paper identifies: when an innate ability is critical enough that agents effectively *must* be born with it already working — instinctive predator-avoidance is the paper's example — the corresponding evaluation-network genes for that domain stop mattering for fitness at all, because the action network reflexively avoids danger regardless of what the evaluation network says about it. Those evaluation-network sites can then drift freely; some agents can genuinely evolve to prefer the sight of a carnivore, by their own internal evaluation score, while remaining just as fit as agents that correctly regard carnivores as bad — because their hard-wired action network never gives that preference a chance to matter. Shielding is a Baldwin-effect side-consequence that a purely genotype-level analysis would never surface, and one Hinton & Nowlan's simpler model has no room to produce.
 
@@ -154,9 +156,14 @@ This is why, in the wider literature on computational demonstrations of the Bald
 
 ## 10. This site's from-scratch replication
 
-A ground-up rebuild of World AL and the ERL architecture described above — matching every exact numeric constant the paper actually publishes (grid size, sensing ranges, carnivore spawn interval, plant reseed floor) and clearly marking every constant the paper only describes qualitatively — is available in the [AckleyLittman1991](https://github.com/doesburg11/AckleyLittman1991) repository. Run at the paper's own comparative-study scale (5 conditions × 100 seeds × 1,000,000-step ceiling), it reproduces the paper's central result with real statistical power: combined evolution-and-learning significantly beat evolution alone, learning alone, no adaptation, and pure random behavior (p < 0.00001 against all four, Mann-Whitney U, n = 100 seeds per condition), and internally reproduces the paper's own "surprising" finding that learning-alone beats evolution-alone.
+A ground-up rebuild of World AL and the ERL architecture described above — using the numbers the paper publishes for the world (grid size, sensing ranges, carnivore spawn interval, plant reseed floor) and chosen values where the paper only describes them in words — is available in the [AckleyLittman1991](https://github.com/doesburg11/AckleyLittman1991) repository. Run at the paper's own comparative-study scale (5 conditions × 100 seeds × 1,000,000-step ceiling), it reproduces the paper's central result: evolution and learning together beat evolution alone, learning alone, no adaptation and random behavior (p < 0.00001 against all four, Mann-Whitney U, n = 100 seeds per condition). Learning alone also beat evolution alone (p = 0.004), as in the paper.
 
-That replication's learning rule is a standard REINFORCE policy-gradient update rather than the paper's exact CRBP backpropagation scheme, and its genome is real-valued weights with Gaussian mutation rather than the paper's redundant 4-bit-per-weight bit-string — documented simplifications, not attempts to improve on the original design.
+**Where it differs from the paper** (checked again on 2026-12-17):
+
+- **What agents see.** The paper's agents can tell the kinds of objects apart. Here each direction gives one number, how close the nearest object is, whatever it is. An inherited goal such as "plants are good" cannot be expressed through sight, so the rebuild supports the paper's main outcome but does not test its explanation.
+- **Survival is much easier.** Here 83 of 100 populations with evolution and learning lasted the full million steps, against 7 of 100 in the paper. The paper does not publish its energy, damage and growth values. After a first full study in which no population lasted (0 of 500), several chosen values were changed.
+- **Evolution alone did better than random behavior** (p = 0.0007). In the paper it did worse. The reason is not known.
+- **The learning rule** is a standard REINFORCE update instead of the paper's CRBP, and **the genome** is a list of real numbers with Gaussian mutation instead of 4-bit weights.
 
 The same architecture — an evolved evaluation network paired with a live-learned action network, reproduction reading only from the genome record — is used in the [Darwin/Baldwin Trial Log](/learning-selection-interaction/darwin-baldwin-trial-log), where the 500-run study above is Trial 12. It ran in this rebuilt World AL, not in the project's own predator-prey-grass ecology. It was the first trial in that log to produce a statistically decisive positive result, after ten null or inconclusive trials and one positive control with a weak signal, all on a different, shared-policy architecture. Trial 13 later carried the architecture into the project's own ecology, to ask a different question: whether the reward that evolves matches the fitness it is selected for.
 

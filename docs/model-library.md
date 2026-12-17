@@ -163,13 +163,13 @@ From-scratch rebuilds of named papers in which cooperation, or behavior close to
         <tr>
           <td>Ackley &amp; Littman (1994)</td>
           <td>Evolution</td>
-          <td>The same authors' follow-up, with learning dropped entirely: whether costly, honest signaling can evolve and stabilize with no built-in reward, using only population viscosity and communication's naturally short reach to make signalers and listeners relatives. Two of the paper's three cases have been run, once each; strategies with high scores lasted long, but were not shown to depend on signaling as the paper describes.</td>
+          <td>The same authors' follow-up, without any learning: whether useful signals can evolve and last with no reward for the speaker, when signals mostly reach relatives. Two of the paper's three cases have been run, once each. As in the paper, types that depend on signals evolved and lasted, but did not take over. The third case, in which they do take over in the paper, has not been run.</td>
           <td><a href="/evolved-cooperation/ackley-littman-1994">Ackley &amp; Littman (1994)</a></td>
         </tr>
         <tr>
           <td>Spatial Altruism</td>
           <td>Evolution</td>
-          <td>Mitteldorf &amp; Wilson's (2000) population-viscosity model: whether an altruistic inherited type can survive local exploitation once reproduction is local and empty space is a competitor. See its own page for how the same result also reads as a group-selection and a kin-selection argument. A later pre-registered test of whether costly help spreads from a rare start was not met (0 of 50 runs).</td>
+          <td>Mitteldorf &amp; Wilson's (2000) population-viscosity model: whether an altruistic inherited type can survive local exploitation once reproduction is local and empty space is a competitor. In all fifteen of the paper's settings with empty sites, the advantage passes from selfish to altruist close to the benefit the paper gives. See its own page for how the same result also reads as a group-selection and a kin-selection argument. A later pre-registered test of whether costly help spreads from a rare start was not met (0 of 50 runs).</td>
           <td><a href="/evolved-cooperation/spatial-altruism">Spatial Altruism</a></td>
         </tr>
         <tr>
@@ -187,13 +187,13 @@ From-scratch rebuilds of named papers in which cooperation, or behavior close to
         <tr>
           <td>Boyd &amp; Richerson (2009) — Culture</td>
           <td>Evolution</td>
-          <td>Whether culture can sustain a far lower migration/selection ratio than genetics, preserving the between-group variation that group selection needs. The qualitative pattern was reproduced: less migration relative to selection keeps more variation between groups. Two differences remain: the paper's boundary is not a sharp threshold in this rebuild (9 of 20 runs became uniform there), and the groups cluster less than in the paper's figure. The paper gives no exact equations, so the rebuild cannot say where its threshold lies.</td>
+          <td>Whether culture can sustain a far lower migration/selection ratio than genetics, preserving the between-group variation that group selection needs. The qualitative pattern was reproduced: less migration relative to selection keeps more variation between groups. Two differences remain: the paper's boundary is not a sharp threshold in this rebuild (9 of 20 runs became uniform there), and at low migration the groups are close to a random mix, where the paper's figure shows clear patches. The paper gives no exact equations, so the rebuild cannot say where its threshold lies.</td>
           <td><a href="/evolved-cooperation/boyd-richerson-2009-culture">Boyd &amp; Richerson (2009) — Culture</a></td>
         </tr>
         <tr>
           <td>Boyd &amp; Richerson (2009) — Voting With Your Feet</td>
           <td>Evolution</td>
-          <td>Whether payoff-biased migration reliably spreads group-beneficial behavior. The paper's result was reproduced: with little migration the group-beneficial behavior spreads, though never completely, and above a threshold the starting sizes decide. In the one setting checked, average payoff below the threshold did not rise along with the behavior.</td>
+          <td>Whether payoff-biased migration reliably spreads group-beneficial behavior. The paper's main result was reproduced: with little migration the group-beneficial behavior becomes the more common one, and the other survives unless one society starts extremely small. Above a threshold one behavior takes over, depending on both its quality and the starting sizes. The threshold matches one of the paper's two figures, not the other. In the one setting checked, average payoff below the threshold did not rise along with the behavior.</td>
           <td><a href="/evolved-cooperation/boyd-richerson-2009-voting-with-feet">Voting With Your Feet</a></td>
         </tr>
       </tbody>
@@ -287,7 +287,7 @@ From-scratch rebuilds of named papers in which agents learn to cooperate or fail
         <tr>
           <td>Foerster et al. (2018)</td>
           <td>Learning</td>
-          <td>Whether two learners who each take the other's next learning step into account (LOLA) reach cooperation where simple learners end in defection. Two such learners come close to the paper's result; against a simple learner the direction is right, but the size is not.</td>
+          <td>Whether two learners who each take the other's next learning step into account (LOLA) reach cooperation where simple learners end in defection. Two such learners come close to the paper's result. Against a simple learner the advantage is as large as in the paper, though both learners earn more than they do there.</td>
           <td><a href="/learned-cooperation/foerster2018">Foerster et al. (2018)</a></td>
         </tr>
         <tr>
@@ -339,13 +339,13 @@ Models in which an inherited genome evolves while individuals learn. They are **
         <tr>
           <td>Ackley &amp; Littman (1991)</td>
           <td>Evolution + Learning</td>
-          <td>A neural-network-controlled creature that senses, moves, eats, fights, and reproduces, testing whether combining an evolving genome with within-lifetime reinforcement learning beats either alone. In the rebuild, which uses a different learning rule and genome encoding, it did: 83 of 100 populations with both lasted the full run, against 37 with learning alone and 33 with evolution alone.</td>
+          <td>A neural-network-controlled creature that senses, moves, eats, fights, and reproduces, testing whether combining an evolving genome with within-lifetime reinforcement learning beats either alone. In the rebuild, which uses a different learning rule and genome encoding, it did: 83 of 100 populations with both lasted the full run, against 37 with learning alone and 33 with evolution alone. Surviving is much easier here than in the paper (7 of 100 with both), and agents cannot see what kind of object is near.</td>
           <td><a href="/learning-selection-interaction/ackley-littman-1991">Ackley &amp; Littman (1991)</a></td>
         </tr>
         <tr>
           <td>Prosser (2022)</td>
           <td>Evolution + Learning</td>
-          <td>Tests what changes when learning acts on genetically correlated groups of traits, with the correlation structure itself evolving, instead of on independent single loci. Checked at reduced scale with one seed per condition, where the main qualitative results appeared.</td>
+          <td>Tests what changes when learning acts on genetically correlated groups of traits, with the correlation structure itself evolving, instead of on independent single loci. Checked at reduced scale with 30 runs per condition, where the main pattern appeared.</td>
           <td><a href="/learning-selection-interaction/prosser-2022">Prosser (2022)</a></td>
         </tr>
         <tr>

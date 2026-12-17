@@ -30,7 +30,7 @@ Two terms used below: *pre-registered* means that the test and its pass mark wer
 
 [Trial 12](/learning-selection-interaction/darwin-baldwin-trial-log) tests the main result of [Ackley and Littman (1991)](/learning-selection-interaction/ackley-littman-1991) in a rebuild of the artificial world that paper describes. Of 100 populations with both evolution and learning, 83 lasted the full million steps, against 37 with learning alone and 33 with evolution alone. The combination also beat populations that did not adapt and populations that acted at random (p < 0.00001 in all four comparisons). In a later world whose carnivores depend on their prey (Trial 14), it again beat evolution alone; its lead over learning alone depended on the setting.
 
-**Limits.** This is about survival, not cooperation. The learning rule, the genome encoding and some constants differ from the paper's.
+**Limits.** This is about survival, not cooperation. The learning rule, the genome encoding and some constants differ from the paper's, and agents cannot see what kind of object is near. Surviving is also much easier here: in the paper 7 of 100 populations with both lasted the full run.
 
 ## 2. Learning Changed How a Body Trait Evolved
 
@@ -82,13 +82,16 @@ A pre-registered sweep of the [Retained Benefit](/evolved-cooperation/retained-b
 
 **Reproduced**
 
-- Boyd and Richerson (2009), on [culture](/evolved-cooperation/boyd-richerson-2009-culture) and on [migration](/evolved-cooperation/boyd-richerson-2009-voting-with-feet): the qualitative claims were reproduced. In the migration model, spreading the group-beneficial behavior did not reliably raise welfare.
-- [Boyd et al. (2003)](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/altruistic_punishment/RESULTS.md) on punishment and [Pepper and Smuts (2000)](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/restrained_grazing/RESULTS.md) on restrained grazing: the patterns were reproduced. Follow-up tests did not give stable restraint.
+- Boyd and Richerson (2009), on [culture](/evolved-cooperation/boyd-richerson-2009-culture) and on [migration](/evolved-cooperation/boyd-richerson-2009-voting-with-feet): the main patterns were reproduced, with differences in the details. In the migration model, spreading the group-beneficial behavior did not reliably raise welfare.
+- [Boyd et al. (2003)](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/altruistic_punishment/RESULTS.md) on punishment and [Pepper and Smuts (2000)](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/restrained_grazing/RESULTS.md) on restrained grazing: the patterns were reproduced. For punishment, the levels match the paper's figure only at twice the stated conflict rate. Follow-up tests did not give stable restraint.
 - [Kanwal and Gardner (2022)](/evolved-cooperation/kin-selection-progress#external-check-kanwal-and-gardner-2022), on costly help to patch-mates.
+- [Mitteldorf and Wilson (2000)](/evolved-cooperation/spatial-altruism), on help between neighbors: in all fifteen of the paper's settings with empty sites, the advantage passes from free-riders to helpers close to the benefit the paper gives. Help did not spread from a rare start in a later test.
 
 **Reproduced in part**
 
-- [Foerster et al. (2018)](/learned-cooperation/foerster2018): two learners that anticipate each other come close to the paper's result. Against a simple learner the direction is right, but the size is not.
+- [Ackley and Littman (1994)](/evolved-cooperation/ackley-littman-1994), on the evolution of signals: in the two cases run here, types that depend on signals evolved and lasted, as in the paper. The paper's third case, in which they take over, has not been run.
+- [Foerster et al. (2018)](/learned-cooperation/foerster2018): two learners that anticipate each other come close to the paper's result. Against a simple learner their advantage is as large as in the paper, but both earn more than they do there.
+- [Prosser (2022)](/learning-selection-interaction/prosser-2022), on learning that acts on linked traits: the main pattern appeared in 30 runs per condition, at a much smaller scale.
 - [Gavrilets (2012)](/evolved-cooperation/pair-bonding-progress), on pair bonding: three of four outcomes were reproduced. In PredPreyGrass one screen on males feeding mothers passed and three later ones did not.
 
 **Not tested properly yet**
@@ -110,6 +113,7 @@ The strongest results are about evolution and learning working together, on surv
 ## References
 
 - Ackley, D. H., and Littman, M. L. (1991). *Interactions between learning and evolution*. In C. G. Langton, C. Taylor, J. D. Farmer, and S. Rasmussen (Eds.), *Artificial Life II*, 487–509. Addison-Wesley.
+- Ackley, D. H., and Littman, M. L. (1994). *Altruism in the evolution of communication*. In R. A. Brooks and P. Maes (Eds.), *Artificial Life IV*, 40–48. MIT Press.
 - Boyd, R., Gintis, H., Bowles, S., and Richerson, P. J. (2003). *The evolution of altruistic punishment*. *Proceedings of the National Academy of Sciences*, 100(6), 3531–3535. https://doi.org/10.1073/pnas.0630443100
 - Boyd, R., and Richerson, P. J. (2009). *Culture and the evolution of human cooperation*. *Philosophical Transactions of the Royal Society B*, 364(1533), 3281–3288. https://doi.org/10.1098/rstb.2009.0134
 - Boyd, R., and Richerson, P. J. (2009). *Voting with your feet: payoff biased migration and the evolution of group beneficial behavior*. *Journal of Theoretical Biology*, 257(2), 331–339. https://doi.org/10.1016/j.jtbi.2008.12.007
@@ -122,5 +126,7 @@ The strongest results are about evolution and learning working together, on surv
 - Lande, R. (1976). *Natural selection and random genetic drift in phenotypic evolution*. *Evolution*, 30(2), 314–334. https://doi.org/10.1111/j.1558-5646.1976.tb00911.x
 - Leibo, J. Z., Zambaldi, V., Lanctot, M., Marecki, J., and Graepel, T. (2017). *Multi-agent reinforcement learning in sequential social dilemmas*. *Proceedings of AAMAS 2017*, 464–473. arXiv:1702.03037
 - McKee, K. R., Hughes, E., Zhu, T. O., Chadwick, M. J., Koster, R., Castañeda, A. G., Beattie, C., Graepel, T., Botvinick, M., and Leibo, J. Z. (2023). *A multi-agent reinforcement learning model of reputation and cooperation in human groups*. arXiv:2103.04982
+- Mitteldorf, J., and Wilson, D. S. (2000). *Population viscosity and the evolution of altruism*. *Journal of Theoretical Biology*, 204(4), 481–496. https://doi.org/10.1006/jtbi.2000.2007
 - Pepper, J. W., and Smuts, B. B. (2000). *The evolution of cooperation in an ecological context: an agent-based model*. In T. A. Kohler and G. J. Gumerman (Eds.), *Dynamics in Human and Primate Societies*. Oxford University Press. https://doi.org/10.1093/oso/9780195131673.003.0008
+- Prosser, D. (2022). *The interaction between lifetime learning and evolution*. PhD thesis, University of Southampton.
 - van Doesburg, P. (2026). *PredPreyGrass: reward-shaping investigation, methodology and results*. Project documentation. https://github.com/doesburg11/PredPreyGrass/blob/2563a083bb3feb6401b3830a6c89f293859b0f33/predpreygrass/non_evolutionary/discrete_space/project_reward_shaping/README.md

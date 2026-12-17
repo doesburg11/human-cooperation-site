@@ -37,7 +37,14 @@ A from-scratch reproduction of both the exact-gradient and policy-gradient metho
 
 **What's matched vs. simplified.** The game definitions, the memory-one policy parameterization, the exact value function's role in both update rules, and the paper's own $\gamma$ values are all matched directly from the paper's text. The exact-gradient IPD experiment's step size ($\delta=\eta=0.5$) was corrected mid-project to the value the paper's own Table 4 caption states, after cross-checking against the paper authors' released code narrowed down the right value — see the repository's README for that whole investigation. The policy-gradient version's baseline is a simpler batch-mean/leave-one-out baseline rather than the paper's own learned critic, which is the main suspected cause of its noisier results.
 
-**Status.** On Iterated Matching Pennies, the reproduction is strong: LOLA converges to the Nash equilibrium with near-zero variance while NL cycles with high variance, closely matching the paper's own reported standard deviations. On the IPD under exact gradients, the qualitative story reproduces cleanly — NL-vs-NL converges to mutual defection, LOLA-vs-LOLA converges toward mutual cooperation, and LOLA exploits NL when paired against it — and the symmetric self-play numbers land close to the paper's own. The one piece that doesn't fully close: the asymmetric LOLA-vs-NL exploitation effect is real and correctly directioned here, but smaller in magnitude than the paper's own Table 4 reports, and the policy-gradient version's version of the same asymmetric result is noisier still and only partially, inconsistently reproduces it. None of this is hidden — the repository's README documents the exact numbers, what was cross-checked against the paper authors' own code, and what remains an open gap.
+**Status.** With exact gradients the paper's results are reproduced well. With policy gradients they are noisier.
+
+- **Matching Pennies:** two LOLA learners settle at the Nash equilibrium with almost no spread, while two naive learners keep cycling (spread 0.395, against 0.37 in the paper).
+- **Prisoner's Dilemma, same kind of learner:** two naive learners end in mutual defection (-2.00 per step; paper -1.98). Two LOLA learners come close to mutual cooperation (-1.12 to -1.15; paper -1.06).
+- **Prisoner's Dilemma, LOLA against a naive learner:** LOLA earns on average 0.26 more per step than the naive learner, the same gap as in the paper's Table 4. Both earn about 0.3 more per step than in the paper. An earlier version of this page said that the effect was smaller than the paper's. That was wrong: it compared the levels, not the gap.
+- **Policy gradients:** two LOLA learners come close to the paper (-1.25 to -1.28; paper -1.17). LOLA against a naive learner is noisy, and only some runs show the advantage. The paper does not report this pairing.
+
+One difference is unexplained: in the paper 20.8% of the naive pairs end up playing something like tit-for-tat, here none do. The repository's README gives all numbers and lists what was checked against the authors' own code.
 
 ## References
 
