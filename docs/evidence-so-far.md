@@ -1,7 +1,7 @@
 ---
 id: evidence-so-far
 title: Evidence So Far
-description: A status overview of the current evidence for the site's claims about human cooperation and competition, including confirmed results, non-replications, null results, demonstrations, and open questions.
+description: A status overview of the current evidence for the site's claims about human cooperation and competition, including confirmed results, replications still untested, null results, demonstrations, and open questions.
 sidebar_position: 3
 slug: /evidence-so-far
 ---
@@ -260,15 +260,15 @@ In several recent lines cooperators could keep out a single cheater of one kind,
 7. **Protection that has run down can recover**, for example when nobody has a good reputation left.
 8. **The control loses cooperation**, also when newborns start next to their parent, **and the tests can finish:** neutral trials did not resolve in time in two grazing screens.
 
-## Non-Replications and Blocked Tests {/* #non-replications */}
+## Replications Without a Fair Test Yet {/* #non-replications */}
 
-Two of this site's foundational replications did not reproduce their paper's claim, for different reasons: one gave the opposite direction, and one could not be tested because training collapsed. Both use the same underlying environment.
+Two of this site's foundational replications have not yet been able to test their paper's claim: one was trained far too briefly, and in the other training collapsed. Both use the Cleanup environment, in different implementations.
 
-[Hughes et al. (2018)](/learned-cooperation/hughes2018)'s headline Cleanup claim — that advantageous inequity aversion (guilt) raises collective cooperation over an unmodified baseline — does not reproduce here. Baseline beat the guilt-shaped condition in 6 of 6 individual seed comparisons across two materially different environment configurations, the opposite of the paper's own Fig. 3A. Under-training, miscalibration, and seed noise were each checked directly and ruled out as the explanation; a difference in training method or an unidentified environment gap remain open, undecided possibilities. The same paper's Harvest condition is undecided rather than a clean failure: the longest runs there showed no gain from guilt either, but used episodes of 200 steps instead of 1,000.
+[Hughes et al. (2018)](/learned-cooperation/hughes2018)'s headline claim is that advantageous inequity aversion (guilt) raises cooperation in Cleanup over an unmodified baseline. Here guilt gave no gain: it and the baseline were each ahead in 3 of 6 seed comparisons. But training lasted about 4.3 million steps against about 170 million in the paper, where most of guilt's lead appears after about 80 million. In the paper's second game, Harvest, guilt made no difference, and aversion to being behind (envy) raised the return by about 3% on average, with a gain in each of the three seeds. Those runs used episodes of 200 steps instead of 1,000, which may hide the cost of over-harvesting, so that game is undecided too. (Corrected 2026-12-17: this page used to call Cleanup a non-replication, with the baseline ahead in 6 of 6 comparisons and short training ruled out. Returns had been compared after the guilt penalty was subtracted, and the paper's training length had been misread.)
 
 [McKee et al. (2023)](/learned-cooperation/mckee2023)'s reputation claim can't be tested at all here: training collapses to near-zero cleaning in both the identifiable and anonymous conditions before reputation dynamics could ever matter. A control run with the reputation mechanism entirely disabled collapses the same way, so reputation shaping isn't the cause — the environment's punishment beam is a plausible, unconfirmed hypothesis instead.
 
-Both replications use the Cleanup environment, in different implementations. That neither paper's claim could be confirmed in it is worth noting separately from either individual result: an environment that a plain policy struggles to solve may not give a mechanism layered on top of it a fair test.
+An environment that plain learners struggle to solve may not give a mechanism layered on top of it a fair test.
 
 ## Open Questions
 
@@ -472,9 +472,9 @@ Use these labels when moving through the site:
         </tr>
         <tr>
           <td>Hughes et al. (2018) replication</td>
-          <td>Non-replication</td>
-          <td>Cleanup's headline guilt-raises-cooperation claim does not reproduce; baseline beat the guilt-shaped condition in 6 of 6 seed comparisons.</td>
-          <td>For Cleanup, under-training, miscalibration, and seed noise ruled out; a difference in training method or environment remains possible. Harvest is undecided.</td>
+          <td>Not yet tested at the paper's scale</td>
+          <td>In Cleanup, guilt gave no gain over the baseline (each ahead in 3 of 6 seed comparisons). In Harvest, guilt made no difference and envy raised the return by about 3% on average.</td>
+          <td>Cleanup: about 4.3 million training steps against about 170 million in the paper. Harvest: episodes of 200 steps instead of 1,000. Three seeds per condition.</td>
           <td><a href="/learned-cooperation/hughes2018">Hughes et al. (2018)</a></td>
         </tr>
         <tr>
