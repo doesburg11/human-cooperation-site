@@ -62,7 +62,7 @@ A replication set in advance later took this world without calls, renamed the ra
 
 ## Rabbits that evolve
 
-In every run so far hunters adapted and the prey did not. In the last run each rabbit carried two heritable genes, its flee distance and the energy at which it breeds, passed on with small mutations, alongside a reference run whose genes were carried but had no effect. Three tests were set in advance, and all three failed: coexistence 18 of 50, gene differences from the reference not distinguishable from drift (p = 0.12 and 0.63), and no cooperation. Exploratory, from 14 lineages: lineages whose rabbits bred late, and so stayed fat and out of a lone hunter's reach, starved the hunters, who did not switch to hunting them in pairs.
+In every run so far hunters adapted and the prey did not. In the last run each rabbit carried two heritable genes, its flee distance and the energy at which it breeds, passed on with small mutations, alongside a reference run whose genes were carried but had no effect. Three tests were set in advance, and all three failed: coexistence 18 of 50, gene differences from the reference not distinguishable from drift (p = 0.12 and 0.63), and no cooperation. Exploratory, from the 14 lineages of one run: with the 11 lineages whose rabbits bred late, and so stayed fat and out of a lone hunter's reach, hunters died out in 22 of 39 test episodes (never with 2 of those lineages); with the 3 lineages that bred early, in 0 of 11. Hunters did not switch to hunting the fat rabbits in pairs: catches by more than one hunter were 33% of catches, against 54% in the reference run.
 
 ## What this does and does not show
 

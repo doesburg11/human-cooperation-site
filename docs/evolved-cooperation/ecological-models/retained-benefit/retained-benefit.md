@@ -293,9 +293,9 @@ To test the model's question directly, a sweep was pre-registered and then run (
 
 So at the replay's ratio, cooperation fell without retention and rose to about 0.8 with full retention. That is consistent with cooperation needing enough retained benefit here, though the design does not show that retention is necessary.
 
-Where the rise starts was not a registered test, but it is informative. Every $r$ from 0.3 upward rose at $b/c = 3$, from 0.1 at $b/c = 5$, and from 0 at $b/c = 8$. These onsets line up with the sign of a lone helper's own return from the table in [Self-Return](#self-return-weak-or-strong-altruism): cells declined where that return was clearly below the cost, stayed flat where it roughly equalled it, and rose where it exceeded it. Because the retained share always includes the producer's own site, the sweep does not separate benefit kept by relatives from the helper's own share, and this alignment is descriptive, not a demonstrated cause.
+Where the rise starts was not a registered test, but it is informative. Every $r$ from 0.3 upward rose at $b/c = 3$, from 0.1 at $b/c = 5$, and from 0 at $b/c = 8$. These onsets line up with the sign of a lone helper's own return minus its cost (see [Self-Return](#self-return-weak-or-strong-altruism); per unit of helping it is −0.04 + 0.24 $r$ at $b/c = 3$, 0.40 $r$ at $b/c = 5$ and 0.06 + 0.64 $r$ at $b/c = 8$, from the table in the module's README): cells declined where that return was clearly below the cost, stayed flat where it roughly equalled it, and rose where it exceeded it. Because the retained share always includes the producer's own site, the sweep does not separate benefit kept by relatives from the helper's own share, and this alignment is descriptive, not a demonstrated cause.
 
-Against the site's [definition of kin selection](/evolved-cooperation/kin-selection-progress), which requires a real net cost to the helper, these results do not count as kin selection. Where cooperation rose, the onsets line up with the helper's own return covering its cost (weak altruism), and the design cannot show how much of the retained benefit reaches relatives rather than the helper itself. The model is also a full lattice with a replacement lottery, with no energy, food, free space or movement. In the stepwise table on that page it belongs with step 1, the weak-altruism warm-up.
+Against the site's [definition of kin selection](/evolved-cooperation/kin-selection-progress), which requires a real net cost to the helper, these results do not count as kin selection. Where cooperation rose, the onsets line up with a lone helper's own return covering its cost (weak altruism), and the design cannot show how much of the retained benefit reaches relatives rather than the helper itself. The model is also a full lattice with a replacement lottery, with no energy, food, free space or movement. In the stepwise table on that page it belongs with step 1, the weak-altruism warm-up.
 
 ## Why This Belongs Under Evolved Cooperation
 
@@ -328,7 +328,7 @@ In other words:
 - if cooperation creates value that is lost through evolutionary leakage to unrelated or weakly coupled recipients, cooperation is hard to sustain
 - if enough of that value is routed back toward cooperators or their copies, cooperation can spread
 
-This model is built to test that claim in its most abstract form; the [pre-registered sweep](#a-pre-registered-sweep-of-the-retained-fraction) found cooperation falling without retention and rising with enough of it, and, in an exploratory and descriptive look, where the rise started lined up with whether a helper's own share covers its cost.
+This model is built to test that claim in its most abstract form; the [pre-registered sweep](#a-pre-registered-sweep-of-the-retained-fraction) found, at the replay's ratio ($b/c = 3$), cooperation falling without retention and rising with enough of it (at $b/c = 8$ it rose even without retention), and, in an exploratory and descriptive look, where the rise started lined up with whether a lone helper's own share covers its cost.
 
 ## What "Feedback" Means Here
 
