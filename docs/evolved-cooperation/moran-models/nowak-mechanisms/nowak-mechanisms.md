@@ -116,8 +116,37 @@ The five mechanisms are often described as answers to the question "how does coo
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 2:</strong> The five Nowak conditions mapped to spread from rare and maintenance. All five conditions are ESS (maintenance) conditions. Kin selection reliably spreads cooperation from rare because offspring proximity to parents is a trivial consequence of reproduction. The other mechanisms require additional biological conditions to achieve the same. In the kin-selection runs the helper keeps part of its own benefit, so this spread is weak altruism, and in later, longer tests uniform routing also spread; see Display 3. By the site's <a href="/evolved-cooperation/kin-selection-progress">definition of kin selection</a>, which requires a real net cost, this spread is step 1 of its stepwise table, a warm-up, not kin selection itself.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 2:</strong> The five Nowak conditions mapped to spread from rare and maintenance. All five conditions are ESS (maintenance) conditions. Kin selection reliably spreads cooperation from rare because offspring proximity to parents is a trivial consequence of reproduction. The other mechanisms require additional biological conditions to achieve the same. In the kin-selection runs the helper keeps part of its own benefit, so this spread is weak altruism, and in later, longer tests uniform routing also spread; see Display 4. By the site's <a href="/evolved-cooperation/kin-selection-progress">definition of kin selection</a>, which requires a real net cost, this spread is step 1 of its stepwise table, a warm-up, not kin selection itself.</figcaption>
 </figure>
+
+### Levels: how the site grades cooperation results
+
+The two right-hand columns of Display 2 ask the two parts of the site's first question, *when does cooperation arise, and when does it last?* Spread from rare is the question behind level 3, and resisting invasion once common the question behind level 2. The levels themselves are stricter than the classical conditions: level 2 is tested against a named set of invaders, not as a general ESS. Every cooperation experiment on this site is graded by them:
+
+- **Level 3, arises:** cooperation rises from a rare start, clearly above a control. In evolution: rare cooperators' lineages grow faster than neutral marker lineages introduced the same way. Defectors may stay alongside.
+- **Level 2, lasts:** once cooperation is common, the tested defectors do not pay and do not spread. In evolution: each defector introduced rare grows no faster than neutral markers and fixes less often than they do.
+- **Level 1, arises and lasts:** both, in the same setting, while defectors keep arising. This is the project's target.
+
+Initiation, the first sub-question above, is a precondition rather than a level: in these models mutation supplies the first cooperator, while in learning it is a real question. Cooperation that grows only from a seeded group or cluster has spread from a foothold, which is weaker than arising from rare. Levels 2 and 3 are separate halves, neither included in the other: in Display 2, direct reciprocity is marked Yes for maintenance but No for spread from rare.
+
+A second label says whether cooperating posed a **dilemma**: with the protecting mechanism switched off, a defector inside a mixed group does better than a cooperator, while a group of cooperators does better than a group of defectors. Where cooperating pays the cooperator directly even with no mechanism, it is mutual benefit: it counts, but it is the easy case, because defectors then lose without any mechanism.
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+    <table className="site-table site-table--bordered site-table--striped">
+      <thead>
+        <tr><th></th><th>Level 3: arises</th><th>Level 2: lasts</th><th>Level 1: both</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Dilemma</strong> (the hard case)</td><td>Cooperators rise, defectors stay alongside</td><td>Defectors lose once cooperation is common</td><td><strong>The target</strong></td></tr>
+        <tr><td><strong>No dilemma</strong> (mutual benefit, the easy case)</td><td>Rare: without a temptation, defectors seldom stay alongside</td><td>Defectors earn less, even without a mechanism</td><td>Possible without any mechanism</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption className="site-table-caption"><strong>Display 3:</strong> The two labels of every cooperation result: whether cooperating posed a dilemma, and the highest level reached. A result is reported as, for example, "level 2, no dilemma"; the target is level 1 with a dilemma.</figcaption>
+</figure>
+
+The Yes and No in Display 2 are not level grades. They come from the classical conditions and the simple simulations below, not from tests that meet every requirement of the levels (controls with the mechanism switched off, a named set of invaders, repeated invasions over many seeds). Those requirements, and the definitions for learning, are in the project's [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md).
 
 <figure id="kin-selection-isolation-evidence" style={{ margin: '0 0 1.5rem 0' }}>
   <div style={{ border: '1px solid #D6E4F5', overflow: 'hidden' }}>
@@ -133,7 +162,7 @@ The five mechanisms are often described as answers to the question "how does coo
       </ul>
     </div>
   </div>
-  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 3:</strong> Kin selection simulation evidence. In the 5/5 spread result, local reproduction automatically provides the kin proximity the mechanism requires; the later tests show that this spread is weak altruism (step 1 of the kin-selection page's stepwise table, not kin selection by the site's definition), and that kin-biased routing spread faster than uniform routing without being separated from its extra self-return. The well-mixed control tests kin preference without kin proximity, which has no biological counterpart.</figcaption>
+  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 4:</strong> Kin selection simulation evidence. In the 5/5 spread result, local reproduction automatically provides the kin proximity the mechanism requires; the later tests show that this spread is weak altruism (step 1 of the kin-selection page's stepwise table, not kin selection by the site's definition), and that kin-biased routing spread faster than uniform routing without being separated from its extra self-return. The well-mixed control tests kin preference without kin proximity, which has no biological counterpart.</figcaption>
 </figure>
 
 <figure style={{ margin: '0 0 1.5rem 0' }}>
@@ -148,7 +177,7 @@ The five mechanisms are often described as answers to the question "how does coo
       </ul>
     </div>
   </div>
-  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 4:</strong> Direct reciprocity simulation evidence for the spread and maintenance claims in Display 2.</figcaption>
+  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 5:</strong> Direct reciprocity simulation evidence for the spread and maintenance claims in Display 2.</figcaption>
 </figure>
 
 <figure style={{ margin: '0 0 1.5rem 0' }}>
@@ -163,7 +192,7 @@ The five mechanisms are often described as answers to the question "how does coo
       </ul>
     </div>
   </div>
-  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 5:</strong> Indirect reciprocity simulation evidence for the spread and maintenance claims in Display 2.</figcaption>
+  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 6:</strong> Indirect reciprocity simulation evidence for the spread and maintenance claims in Display 2.</figcaption>
 </figure>
 
 **Boundary from the indirect-reciprocity ladder (2026-11-26).** The public-reputation evidence above is a maintenance result under a shared record. In a separately registered fixed-population test from a cooperative start, over 2,000 generations and on the rebased q = 0.8 setting, the ladder met both endpoints through partial observation, execution and assessment error, unconditional cooperators and mutation (rung 4b: 96/100 versus 0/100 shuffled controls). Its next, private-views rung did not meet the registered bar (45/100 against 80 required; control 0/100). Thus the ladder did not meet its private-assessment endpoint under the tested conditions. [Full ladder and protocol](/evolved-cooperation/indirect-reciprocity-progress).
@@ -180,7 +209,7 @@ The five mechanisms are often described as answers to the question "how does coo
       </ul>
     </div>
   </div>
-  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 6:</strong> Network reciprocity simulation evidence for the spread and maintenance claims in Display 2.</figcaption>
+  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 7:</strong> Network reciprocity simulation evidence for the spread and maintenance claims in Display 2.</figcaption>
 </figure>
 
 <figure style={{ margin: '0 0 1.5rem 0' }}>
@@ -195,14 +224,14 @@ The five mechanisms are often described as answers to the question "how does coo
       </ul>
     </div>
   </div>
-  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 7:</strong> Group selection simulation evidence for the spread and maintenance claims in Display 2.</figcaption>
+  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 8:</strong> Group selection simulation evidence for the spread and maintenance claims in Display 2.</figcaption>
 </figure>
 
 The direct implication: demonstrating that a mechanism *maintains* cooperation is not the same as demonstrating that it *produces* cooperation. The simulation results in this section test both, and the distinction shows up clearly in every mechanism.
 
 ### Threshold tests of the five conditions
 
-The models above show each mechanism at work in the shared engine, where a helper keeps part of its own benefit. A second set of models tests each condition on its own terms: one small model per mechanism, with no self-benefit, a threshold written down before the run, and a pass rule fixed in advance. Each model asks whether selection changes sign where the theory says it should. Display 8 lists the five tests and which question, spread or maintenance, each one answers.
+The models above show each mechanism at work in the shared engine, where a helper keeps part of its own benefit. A second set of models tests each condition on its own terms: one small model per mechanism, with no self-benefit, a threshold written down before the run, and a pass rule fixed in advance. Each model asks whether selection changes sign where the theory says it should. Display 9 lists the five tests and which question, spread or maintenance, each one answers.
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
@@ -225,7 +254,7 @@ The models above show each mechanism at work in the shared engine, where a helpe
     </tbody>
   </table>
 </div>
-<figcaption className="site-table-caption"><strong>Display 8:</strong> Threshold tests of the five Nowak conditions, one minimal model per mechanism, each pre-registered and run without self-benefit. The thresholds are the finite-population versions of the conditions in Display 2. The reciprocity tests answer the maintenance question and confirm the "No" for spread in Display 2; the network and group tests measure spread from a single cooperator. Code, pre-registrations and full results: <a href="https://github.com/doesburg11/EvolvedCooperation/tree/main/threshold_models">threshold_models</a>.</figcaption>
+<figcaption className="site-table-caption"><strong>Display 9:</strong> Threshold tests of the five Nowak conditions, one minimal model per mechanism, each pre-registered and run without self-benefit. The thresholds are the finite-population versions of the conditions in Display 2. The reciprocity tests answer the maintenance question and confirm the "No" for spread in Display 2; the network and group tests measure spread from a single cooperator. Code, pre-registrations and full results: <a href="https://github.com/doesburg11/EvolvedCooperation/tree/main/threshold_models">threshold_models</a>.</figcaption>
 </figure>
 
 ## The origin of cooperation
@@ -234,7 +263,7 @@ The five Nowak conditions are maintenance conditions. Of the five, only kin sele
 
 **Kin selection and local reproduction are inseparable.** Kin selection works because offspring inherit the parent's cooperative trait and stay nearby, automatically clustering same-lineage cooperators together. This spatial clustering is not an extra assumption of the model — local reproduction supplies it. In this model you cannot have the effect without offspring proximity, and offspring proximity follows from local reproduction. The local grid structure in the spatial model is not a confound; it is what kin reproduction looks like.
 
-This is confirmed by the well-mixed control (Display 3): kin preference without kin proximity — offspring scattered globally — produces no benefit at all (0/5, indistinguishable from a no-kin-bias control). Not because kin selection is weak, but because the scenario is biologically incoherent. In this model the load-bearing part is local reproduction: removing it removes the effect, whereas without the relatedness bias, uniform routing still spread in later, longer runs (see the qualification below).
+This is confirmed by the well-mixed control (Display 4): kin preference without kin proximity — offspring scattered globally — produces no benefit at all (0/5, indistinguishable from a no-kin-bias control). Not because kin selection is weak, but because the scenario is biologically incoherent. In this model the load-bearing part is local reproduction: removing it removes the effect, whereas without the relatedness bias, uniform routing still spread in later, longer runs (see the qualification below).
 
 **The other mechanisms are not as automatic.** Direct reciprocity also spreads cooperation reliably from rare when given spatial structure (100% success with a spatial scaffold). But spatial structure is not trivially given for direct reciprocity — it additionally requires partner stability, memory of past interactions, and repeated encounters with the same individuals. These are real biological requirements that are not automatically satisfied by reproduction alone. Direct reciprocity needs a stable community structure to have something to reciprocate.
 
@@ -321,7 +350,7 @@ The five mechanisms above are implemented here as fixed evolutionary rules — b
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 9:</strong> Kin selection is the most nature-heavy of the five; indirect reciprocity and group selection are the most nurture/culture-heavy in humans. Direct and network reciprocity sit in between. None of the five is purely nature or purely nurture.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 10:</strong> Kin selection is the most nature-heavy of the five; indirect reciprocity and group selection are the most nurture/culture-heavy in humans. Direct and network reciprocity sit in between. None of the five is purely nature or purely nurture.</figcaption>
 </figure>
 
 A more useful division cuts across the five mechanisms rather than ranking them:
@@ -365,7 +394,7 @@ A more useful division cuts across the five mechanisms rather than ranking them:
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 10:</strong> Evolutionary selection does not produce a fixed rule such as "always cooperate" — too rigid, too easily exploited. Instead it favors learning systems that let humans become cooperative under the right conditions: help kin, reciprocate with reliable partners, track reputation, cluster with cooperators, follow group norms, and punish or avoid exploiters. See the [interaction between learning and selection](/learning-selection-interaction/theory) for how this site models that coupling directly.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 11:</strong> Evolutionary selection does not produce a fixed rule such as "always cooperate" — too rigid, too easily exploited. Instead it favors learning systems that let humans become cooperative under the right conditions: help kin, reciprocate with reliable partners, track reputation, cluster with cooperators, follow group norms, and punish or avoid exploiters. See the [interaction between learning and selection](/learning-selection-interaction/theory) for how this site models that coupling directly.</figcaption>
 </figure>
 
 ## References

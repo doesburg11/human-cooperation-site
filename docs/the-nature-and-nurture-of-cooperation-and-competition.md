@@ -33,7 +33,7 @@ The two adaptive processes are:
 
 The long-term goal is to show how these processes together give rise to cooperation: evolution shapes inherited tendencies and learning capacities, learning changes the social and ecological environment, and those changed environments alter what selection favors next. That is a distant goal, because it joins two questions that are each hard to answer. The experiments therefore fall into two groups:
 
-1. **When does cooperation arise and last?** Here the behavior studied is always cooperation, and it comes from evolution alone or from learning alone.
+1. **When does cooperation arise, and when does it last?** Here the behavior studied is always cooperation, and it comes from evolution alone or from learning alone. Results on it are graded by its two parts: **level 3** when cooperation arises from rare, **level 2** when it lasts against defectors once common, and **level 1**, the target, when it does both while defectors keep arising. A second label says whether cooperating was a real dilemma or a mutual benefit, the easier case.
 2. **How do nature and nurture combine?** Here evolution and learning act in the same model. Most of these experiments are **not about cooperation**, but about survival or about inherited body traits such as speed and view distance.
 
 The simulations test particular parts of the proposed feedback loop; their results do not establish that either process alone is insufficient to explain human cooperation.
@@ -63,7 +63,7 @@ The same map with every experiment placed in its cell, coloured by outcome (gree
 
 ### Where Each Question Stands
 
-**1. When does cooperation arise and last?** Partly answered.
+**1. When does cooperation arise, and when does it last?** Partly answered.
 
 - In simpler models, costly help lasted or spread when it was assumed to be worth several times its cost and went mostly to other helpers or to relatives.
 - In PredPreyGrass, learning hunters cooperated where [both of them gain](/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt).
@@ -98,7 +98,7 @@ If you are new to the project, use this path:
 
 Start with [Evidence So Far](/evidence-so-far) for the current status of the argument. Then use the source pages for each question.
 
-**1. When does cooperation arise and last?**
+**1. When does cooperation arise, and when does it last?**
 
 - [Kin Selection](/evolved-cooperation/kin-selection-progress), [Direct Reciprocity](/evolved-cooperation/direct-reciprocity-progress) and [Indirect Reciprocity](/evolved-cooperation/indirect-reciprocity-progress) follow three mechanisms step by step from simple models toward an ecology, including the steps that failed.
 - [A Replicated Stag Hunt](/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt) documents learned cooperation in PredPreyGrass where both hunters gain.

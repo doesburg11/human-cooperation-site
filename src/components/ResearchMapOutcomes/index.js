@@ -10,8 +10,8 @@ import styles from './styles.module.css';
 // serve several entries, e.g. a ladder split by the world its rungs reached).
 
 const PROCESSES = [
-  ['evo', 'Through evolution', '1. When does cooperation arise and last?'],
-  ['learn', 'Through learning', '1. When does cooperation arise and last?'],
+  ['evo', 'Through evolution', '1. When does cooperation arise, and when does it last?'],
+  ['learn', 'Through learning', '1. When does cooperation arise, and when does it last?'],
   ['both', 'Both; not only cooperation', '2. How do nature and nurture combine?'],
   ['goal', 'Cooperation from both', 'Goal: 1 and 2 together'],
 ];

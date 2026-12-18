@@ -13,7 +13,7 @@ slug: /model-library
 
 The models are sorted by the two questions of the [research map](/#the-research-map) on the front page:
 
-1. **When does cooperation arise and last?** Models of cooperation through evolution alone or through learning alone.
+1. **When does cooperation arise, and when does it last?** Models of cooperation through evolution alone or through learning alone.
 2. **How do nature and nurture combine?** Models in which evolution and learning act together, about survival, bodies or abstract tasks, not about cooperation.
 
 After these come the models that work toward the goal, cooperation from both together, and the PredPreyGrass worlds in which experiments on both questions run.
