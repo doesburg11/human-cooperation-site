@@ -709,7 +709,7 @@
    "result": "Costly help spread with local settlement; island step 5 met 20/20 in three variants.",
    "badges": [
     "pre-registered",
-    "benefit assumed 14–28×"
+    "assumed 14–28×"
    ],
    "rows": [
     "bdeccb",
@@ -738,7 +738,7 @@
    "name": "Indirect reciprocity, rungs 2 to 8",
    "result": "Reputation kept helping 17-20/20 against 0/20 shuffled; help assumed worth 3x its cost.",
    "badges": [
-    "assumed 3× benefit"
+    "assumed 3×"
    ],
    "rows": [
     "f0a865"
@@ -752,7 +752,7 @@
    "result": "100/100 against 0/100 with shuffled memory at every rung; assumed 3x benefit.",
    "badges": [
     "pre-registered",
-    "assumed 3× benefit"
+    "assumed 3×"
    ],
    "rows": [
     "27933c"
@@ -913,7 +913,7 @@
    "name": "Indirect reciprocity, rungs 9 to 17a2",
    "result": "Energy, food, starvation and a grid added; 100/100 against 0/100 shuffled.",
    "badges": [
-    "assumed 3× benefit"
+    "assumed 3×"
    ],
    "rows": [
     "f0a865"
@@ -927,7 +927,7 @@
    "result": "Grid, grass, breeding prey: 100/100 against 0/100 each; assumed 3x benefit.",
    "badges": [
     "pre-registered",
-    "assumed 3× benefit"
+    "assumed 3×"
    ],
    "rows": [
     "27933c"
@@ -1006,7 +1006,7 @@
    "name": "Indirect reciprocity, PPG port",
    "result": "Helping lasted with shuffled reputations too, so reputation not shown to be needed.",
    "badges": [
-    "assumed 3× benefit"
+    "assumed 3×"
    ],
    "rows": [
     "f0a865"
@@ -1020,7 +1020,7 @@
    "result": "Stopped at its first screen.",
    "badges": [
     "pre-registered",
-    "assumed 3× benefit"
+    "assumed 3×"
    ],
    "rows": [
     "27933c"

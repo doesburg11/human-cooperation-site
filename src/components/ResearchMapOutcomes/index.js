@@ -69,8 +69,11 @@ function Entry({entry, open}) {
         <span className={styles.result}>{entry.result}</span>
         {entry.badges.length > 0 && (
           <span className={styles.badges}>
-            {entry.badges.map((b) => (
-              <em key={b}>{b}</em>
+            {entry.badges.map((b, i) => (
+              <React.Fragment key={b}>
+                {i > 0 && ' · '}
+                <span className={styles.badge}>{b}</span>
+              </React.Fragment>
             ))}
           </span>
         )}

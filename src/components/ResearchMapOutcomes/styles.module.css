@@ -185,20 +185,15 @@
 }
 
 .badges {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px;
-  margin-top: 5px;
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ifm-font-color-base);
+  opacity: 0.8;
 }
 
-.badges em {
-  font-style: normal;
-  font-size: 13px;
-  padding: 1px 7px;
-  border-radius: 10px;
-  background: var(--rm-card);
-  border: 1px solid var(--rm-line);
-}
+.badge { white-space: nowrap; }
 
 .more {
   background: var(--rm-card);
