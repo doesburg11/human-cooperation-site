@@ -1,0 +1,1434 @@
+{
+ "rows": {
+  "8b2bc5": {
+   "src": "",
+   "status": "Proof-of-mechanism",
+   "shows": "Classical cooperation mechanisms can maintain, spread, or fail under clearly separated conditions; origin from rare is harder than maintenance, and kin selection was the most robust initiator.",
+   "limit": "Mechanism isolation is not the same as a full human explanation; the kin-selection spread was weak altruism (no net cost to the helper), which the site's definition does not count as kin selection (step 1, a warm-up).",
+   "links": [
+    [
+     "/evolved-cooperation/nowak-mechanisms",
+     "Nowak Mechanisms"
+    ]
+   ]
+  },
+  "bdeccb": {
+   "src": "",
+   "status": "Mixed (pre-registered steps)",
+   "shows": "Costly help to neighbours spread with local settlement (b/c 12 and 24) and failed at b/c 12 under global-competitor replacement; care for own young spread at every tested ecological step (R1-R4).",
+   "limit": "The care result is kin selection through parental care (broad definition), on an almost-full grid, not among non-offspring relatives; an earlier ecological model could not separate helping from population survival; the step with substantial empty space did not reach its endpoint on the lattice, nor did its 2026-11-24 restart (it was later met in the island model, rows below); costly help to relatives has not been shown with agents that move in search of food, so both goals (A and B) are still open; the line was closed on 2026-12-16.",
+   "links": [
+    [
+     "/evolved-cooperation/kin-selection-progress",
+     "Kin Selection"
+    ]
+   ]
+  },
+  "b62314": {
+   "src": "",
+   "status": "Met (pre-registered; consistent with)",
+   "shows": "Costly help to patch-mates (benefit-to-cost 14) spread from a low-helping start to the endpoint in 20/20 runs, above the neutral reference in 19/20 seed pairs; with the gift shared among everyone, 0/20; at benefit-to-cost 3.5 (below the predicted break-even of about 7-10), helping ended below neutral in 20/20 pairs.",
+   "limit": "Own offspring not excluded (the exclusion arm reached the endpoint in 14/20, short of its bar; the sub-cases were separated in the two follow-ups below); the control changes several things at once; islands rather than a grid; no energy, limited food or movement.",
+   "links": [
+    [
+     "/evolved-cooperation/kin-selection-progress#step-5-in-empty-site-islands-2026-11-25",
+     "Definition and Progress"
+    ]
+   ]
+  },
+  "62b446": {
+   "src": "",
+   "status": "Met (pre-registered; consistent with)",
+   "shows": "Costly help to patch-mates other than own offspring (benefit-to-cost 28, set by a theory screen) spread from a low-helping start to the endpoint in 20/20 runs, above neutral in 20/20 seed pairs; with the gift pooled to breeders in other patches of the same size, 0/20 reached the endpoint; at benefit-to-cost 5, below neutral in 18/20 pairs.",
+   "limit": "The control also removes a patch's benefit from its own gifts; relatedness from limited dispersal, not kin recognition; islands rather than a grid; no energy, limited food or movement.",
+   "links": [
+    [
+     "/evolved-cooperation/kin-selection-progress#step-5-among-non-offspring-relatives-2026-11-26",
+     "Definition and Progress"
+    ]
+   ]
+  },
+  "dec619": {
+   "src": "",
+   "status": "Met (pre-registered; consistent with)",
+   "shows": "Costly help to own offspring that settled at home (benefit-to-cost 14) spread from a low-helping start to the endpoint in 20/20 runs, above neutral in 20/20 seed pairs, although about 81% of the gift amount found no recipient; with the gift pooled to breeders in other patches of the same size, 0/20 reached the endpoint; at benefit-to-cost 3.5, below neutral in 16/20 pairs.",
+   "limit": "Help to offspring after they settle, not care of dependent young (no juvenile stage); near-clonal offspring; the control also removes a patch's benefit from its own gifts; islands rather than a grid; no energy, limited food or movement.",
+   "links": [
+    [
+     "/evolved-cooperation/kin-selection-progress#step-5-through-parental-care-2026-11-26",
+     "Definition and Progress"
+    ]
+   ]
+  },
+  "290ee3": {
+   "src": "",
+   "status": "Replicated; test met (pre-registered)",
+   "shows": "With density-dependent dispersal, costly help to patch-mates stayed above Taylor's cancellation value 1/n in 20/20 runs; slope on the dispersal rate −0.177 (authors' notebook −0.178). From no helping, it rose above 1/n in 10/10 runs at n = 2 and 5, against 0/10 with juveniles shuffled across patches.",
+   "limit": "Fixed number of breeders (first block); the shuffle control also changes dispersal evolution and competition, so consistent with kin selection among non-offspring relatives, not an isolation of relatedness; early values at n = 2 were seen before the final runs (disclosed).",
+   "links": [
+    [
+     "/evolved-cooperation/kin-selection-progress#external-check-kanwal-and-gardner-2022",
+     "External check"
+    ]
+   ]
+  },
+  "f0a865": {
+   "src": "",
+   "status": "Met through rung 17a2, with some rungs missed on the way; not established in PredPreyGrass; ladder closed 2026-12-02",
+   "shows": "Rungs 2-3b met on the original setting (reputation earned by actions; partial observation; execution and assessment errors; 17-20/20 against 0/20 shuffled). Rung 4a (unconditional cooperators) failed both permitted attempts there (14/20 and 11/20), then met after a separately agreed rebase to q = 0.8 (100/100 against 0/100 shuffled); with mutation (rung 4b) at rate 0.001 on the rebased setting, 96/100 met both endpoints against 0/100 for the shuffled-reputation control over 2,000 generations. With private views (rung 5a), 45/100 test runs met both endpoints against a bar of 80 (shuffled control: 0/100), and the original line ended there, as agreed in advance. Separately registered follow-ups went further. With private views the bar was met when onlookers judged a refusal by the donor's view of the recipient (rung 5b′: 95/100). Energy stores, food, starvation and a grid were then added step by step, and at rung 17a2 helping was kept in 100/100 runs against 0/100 with shuffled reputations.",
+   "limit": "Help is assumed to be worth three times its cost; as a plain transfer of energy, cooperation collapsed (rung 16b, screen only). Maintenance from a cooperative start, not spread from rare; population size fixed up to rung 8; the rebase was chosen after the two failures. In the PredPreyGrass port (a screen) helping also lasted with shuffled reputations, so reputations were not shown to be needed there; in the screen with living prey (rung 18a) it lasted with shuffled reputations in one of two prey settings (corrected 2026-12-18).",
+   "links": [
+    [
+     "/evolved-cooperation/indirect-reciprocity-progress",
+     "Indirect Reciprocity"
+    ]
+   ]
+  },
+  "27933c": {
+   "src": "",
+   "status": "Met through rung 13d (pre-registered); not established in PredPreyGrass; ladder closed 2026-12-08",
+   "shows": "With partner-specific records, reciprocators kept cooperation against defectors in 100/100 runs at every rung, against 0/100 when each record was read for a random other partner (shuffled memory): with donation payoffs, one-way acts taken in turn, failed help (5%; the forgiving GTFT became dominant) and mutation (0.01 per offspring; unconditional cooperators reached at least 15% in 20 runs; in one, defectors rose to 53%, but reciprocators pushed them back to 6% by the end). The same held at 2,000 individuals (rung 6a: 100/100 against 0/100; ALLC never reached 15%), with a memory of only the 5 most recent partners (rung 6b: 100/100 against 0/100), with reproduction from an energy store averaged over about 100 steps (rung 7a: 100/100 against 0/100), and with births that cost the parent energy (rung 7b: 100/100 against 0/100; a population of only unconditional sharers lost its sharing in 100/100 runs), with food dealt out at random each step in place of the fixed income (rung 8a: 100/100 against 0/100), with the same food arriving as catches of 20 units (rung 8b: 100/100 against 0/100), and with death by starvation below a store of 25 (rung 9a: 100/100 against 0/100; starvation was rare in the test arm: 0.9 deaths per run on average, at most 3). The later rungs were met too, 100/100 against 0/100 each: a population size that follows food (rung 10), a grid with random movement (11a, 11b), food from grass (12), and predators that catch prey which breed, move, eat grass and starve (13a to 13d); from rung 11a on reported as consistent with direct reciprocity. Side rung 11c (slower movement) was not met.",
+   "limit": "Fixed, well-mixed population of 200 (2,000 in rungs 6a to 9a) with imposed payoffs; from rung 10 on a population that follows food, from 11a on a grid; maintenance from a 95% reciprocal start, not spread from rare; the shuffled control also cuts how long a record persists. Every met rung assumes a gift worth three times its cost: gifts that only move energy lost to defectors in three pilots, and the predator-prey-grass implementation was not built. A port into the PredPreyGrass world then stopped at its first screen, and a further rung, gifts tied to a catch (14a), was piloted only: gifts allowed only in the step after a catch or within 3 steps did not hold, a 7-step window held in 3 of 3 runs per arm, and the registered run was not made. Direct reciprocity is not established in the PredPreyGrass world.",
+   "links": [
+    [
+     "/evolved-cooperation/direct-reciprocity-progress",
+     "Direct Reciprocity"
+    ]
+   ]
+  },
+  "f03d21": {
+   "src": "",
+   "status": "Main patterns reproduced, with differences",
+   "shows": "Culture: less migration relative to selection keeps more variation between groups. Migration: when groups keep their own culture well, the group-beneficial behavior becomes the more common one and the other survives, unless one society starts extremely small. The thresholds match the paper's Figure 6.",
+   "limit": "Culture: the model shows variation between groups, not group selection itself. The paper's boundary is not a sharp threshold here (9 of 20 runs became uniform there), and at low migration the groups are close to a random mix, where the paper shows clear patches. Migration: the thresholds do not match the paper's Figure 7 (1.4 to 1.9 times as high here, cause unknown), and more of the group-beneficial behavior did not mean a higher average payoff.",
+   "links": [
+    [
+     "/evolved-cooperation/boyd-richerson-2009-culture",
+     "Culture"
+    ],
+    [
+     "/evolved-cooperation/boyd-richerson-2009-voting-with-feet",
+     "Voting With Your Feet"
+    ]
+   ]
+  },
+  "0c9a6b": {
+   "src": "",
+   "status": "Replication met (pattern); maintenance test not met twice; spread from one cooperative group met (with births)",
+   "shows": "Replication: without punishment, group conflict kept cooperation only in small groups (0.61 at group size 4, about 0.1 from 32); with punishment 0.69 at 32 and 0.51 at 64. The paper's figure shows more cooperation (about 0.83 and 0.80); at twice the stated conflict rate the rebuild follows all six of its curves closely (checked 2026-12-17). Commons steps (restraint in grazing regrowing grass; groups with better grass tend to win conflicts): defectors about 0.2 with punishment, against 0.70 to 0.76 with punishment off and 0.33 under neutral drift, both when types pass by imitation and when they pass by births at an energy threshold. With births, one punisher group among 127 defector groups spread in 16 of 20 runs (15 needed; 0 of 20 with punishment off).",
+   "limit": "The registered maintenance test (defectors at least 0.1 below neutral, also in the last 200 periods, with punishers kept) was met in 9 of 20 runs with imitation and 12 of 20 with births; 15 needed. The spread is from one whole cooperative group, not from rare mutants. Births ran slower than registered. Fixed group size, no starvation; whole groups are replaced after conflicts; not tested in PredPreyGrass. A step with starvation and variable group size was stopped at the design stage (2026-12-12): design estimates put selection against defectors inside a group at about 4 times the earlier step's, and the designs closest to the earlier steps predicted about an 8% chance of passing, so the line was closed without a run.",
+   "links": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/altruistic_punishment/RESULTS.md",
+     "results"
+    ]
+   ]
+  },
+  "07f8ec": {
+   "src": "",
+   "status": "Replication not met in full; choice test met (pre-registered); PredPreyGrass part closed 2026-12-10",
+   "shows": "Three of the four runs in the paper's main figure were reproduced in 10/10 seeds (shift to provisioning and faithfulness in groups of 8: 0.78 and 0.85 against the paper's 0.80 and 0.85); the shift in groups of 16 was under way but far behind the paper (2/10). With pairs formed at random, the registered choice test found faithfulness at 0.06 against 0.85 and lower mean provisioning (0.34 against 0.78); the same test was met again with the gene copies added instead of averaged. Looked at afterwards, only the two to four weakest of eight ranks provided.",
+   "limit": "An abstract model with groups and genes, without space or food; rebuilt from the text; four of the paper's 162 published settings tested; traits rise more slowly than in the paper, and a change tried afterwards (gene copies added, not averaged) reproduced all four runs but made groups of 8 about twice as fast as in the paper; the engine check passed only after an amendment written after its first data; the choice test is one setting. In PredPreyGrass a screen with fixed rules passed (providers fathered 2.16 times as many children that grew up per male as keepers when the male who last fed a mother fathered her next child, 1.68 times under the nearest-male rule); the tie is imposed there, not learned or evolved. Three later screens did not pass. One, which required the mother to be near the male who fed her, was stopped early. In the other two a fixed rule held the male near her, and he had fewer children that grew up than a provider that did not stay.",
+   "links": [
+    [
+     "/evolved-cooperation/pair-bonding-progress",
+     "Pair Bonding"
+    ]
+   ]
+  },
+  "43a2c2": {
+   "src": "From Display 3 above and the line's records in the PredPreyGrass repository",
+   "status": "Not passed (three screens, each closed)",
+   "shows": "Payoff screen without prey (joint_harvest_screen, 2026-12-12): at kinship 0.2 with half of competition local (assumed), 0 of 1,350 ecologies were robust (68 needed); where joint work held (513), 481 had no dilemma. With the option to leave a slacker (joint_harvest_partner_choice, choosiness evolving): 0 of 1,296 robust (65 needed). With work that depends on the partner's last act (joint_harvest_reciprocity, 2026-12-13, all traits evolving): 0 of 414 robust (83 needed); work kept in no run.",
+   "limit": "Diagnostic: work lasted in 63% of runs when demand and forgiveness were both frozen, in at most 0.2% when either could evolve (241 selected settings). Benefit from the harvest curve 1.5 to 27 times at the best effort for a pair; lower efforts not calculated.",
+   "links": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/joint_harvest_screen",
+     "Screen"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/joint_harvest_partner_choice",
+     "Partner choice"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/joint_harvest_reciprocity",
+     "Reciprocity"
+    ]
+   ]
+  },
+  "9535b6": {
+   "src": "From \"Three follow-up screens\" above",
+   "status": "Not passed (one screen, hard stop)",
+   "shows": "Calling others to short-lived food, in a simple model outside PredPreyGrass, rebuilt after Torney et al. (2011). Calling lasted only as a small minority, about 6%, in the one setting tested further. When everybody called, foragers that never called spread.",
+   "limit": "",
+   "links": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/food_calls/RESULTS.md",
+     "results"
+    ]
+   ]
+  },
+  "6d4d3c": {
+   "src": "From the page A Replicated Stag Hunt, \"Two follow-ups: instincts and sharing\"",
+   "status": "Neither rule passes (theory screen); the line ends at the screen",
+   "shows": "A theory screen in the stag hunt model with 14 groups and two rules: the worst group replaced by a copy of the best, or a growing group splitting into a weaker neighbour. Neither let stag hunting take over, at any payoff ratio up to 1.75.",
+   "limit": "When a hunt that needs two often fails and a missed meal costs more than a big one gains, even a group of only stag hunters is less fit than a group of hare hunters, so selection between groups has nothing to favour. Pooling the catch within the group would remove that cost; the two together were not tested.",
+   "links": [
+    [
+     "/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt",
+     "A Replicated Stag Hunt"
+    ]
+   ]
+  },
+  "80be1d": {
+   "src": "",
+   "status": "Confirmed (pre-registered, one model)",
+   "shows": "Ethnocentrism fell sharply when colour no longer tracked descent: random colour cut it from 75.5% to 12.9%, though how often help was given hardly changed; shuffling positions, which removed excess relatedness among neighbours, went with cooperation falling from 75.6% to 11.0%; a Hamilton's-rule prediction got the direction right far from the threshold (8/8).",
+   "limit": "One lattice model, where kin selection and network reciprocity coincide; near the threshold 6/8 correct and 2 unclear; other differences between conditions narrowed, not removed.",
+   "links": [
+    [
+     "/evolved-cooperation/kin-selection#kin-cues-the-ethnocentrism-model",
+     "Kin cues"
+    ]
+   ]
+  },
+  "082082": {
+   "src": "",
+   "status": "Confirmed (pre-registered, one model)",
+   "shows": "In this model, cooperation was associated with how much of its benefit returned to the cooperator and its lineage: at b/c = 3 it fell below neutral without retention (0.090 vs 0.190) and rose to 0.792 with full retention; at b/c = 8 it rose at every retained fraction.",
+   "limit": "One abstract lattice model; consistent with, not proof of, retention being necessary; the retained share includes the helper's own, so self-return and benefit to relatives are not separated; by the site's definition not kin selection (sits with step 1).",
+   "links": [
+    [
+     "/evolved-cooperation/retained-benefit#a-pre-registered-sweep-of-the-retained-fraction",
+     "Retained Benefit"
+    ]
+   ]
+  },
+  "1e9736": {
+   "src": "",
+   "status": "Not met (pre-registered)",
+   "shows": "From a rare start, costly help (benefit-to-cost 3) reached the endpoint in 0/50 runs at the nearest setting where all-selfish populations persist; help that pays for itself spread in 50/50. The rebuild itself agrees with the paper: in all fifteen settings of its Table 2 the advantage passes from selfish to altruist between 0.9 and 1.1 times the printed benefit (checked 2026-12-17).",
+   "limit": "At the site's demo setting, harsher than any the paper tested, all-selfish populations die out on their own, so it could not be tested there; the tested benefit was below the paper's stalemate value for that cost; two fixed types, no mutation, 1,000 steps.",
+   "links": [
+    [
+     "/evolved-cooperation/spatial-altruism",
+     "Spatial Altruism"
+    ]
+   ]
+  },
+  "279743": {
+   "src": "",
+   "status": "Two of three cases match in outline; main positive case not run",
+   "shows": "Signals evolved without any reward for the speaker. Types that score above -12, the best score possible without signals, lasted for thousands of days. With hearing switched off they fell to -12 or far lower. As in the paper's first two cases, they did not take over.",
+   "limit": "One run per case. With wind and festival, signal users did better late in the run than in the paper. In the paper's third case (festival only) they take over; that case has not been run. The relatedness of listeners was not measured, and speaking has no cost.",
+   "links": [
+    [
+     "/evolved-cooperation/ackley-littman-1994",
+     "Ackley & Littman (1994)"
+    ]
+   ]
+  },
+  "2e3519": {
+   "src": "",
+   "status": "Replication met; maintenance (level 2) with a real dilemma met against one extreme over-grazer, not against milder ones; emergence from rare (level 1) met only where restraint pays the rare restrainer",
+   "shows": "Foragers that take half a plant against foragers that take 99%, on plants that regrow. With food in small, well-separated patches, restraint spread to fixation in the paper's cells (compared with Pepper's four-page workshop paper on the same model, not with the book chapter), with offspring born next to the parent and also with offspring placed at random (10 runs per cell; the paper ran one). In a world with food everywhere, restraint was lost in every run that did not go extinct. Pre-registered goal test (2026-12-12, patches 4 cells wide, gaps of 5): with over-grazers arising by mutation (1 in 100 births), they stayed at about 1% in 20 of 20 runs, whether restrainers started common or rare; single over-grazers introduced into restrained populations died out in all 2,000 trials with offspring next to the parent and all 2,000 with random placement (a neutral label fixed 18 and 11 times), while with wide patches (the control) they took over 98% of the time. A single restrainer among over-grazers took over 42% of the time (neutral 5%); 26% with offspring placed at random (neutral 3%). Because restraint turned out to pay the restrainer in that setting (next column), 80 settings were then mapped and two confirmed on fresh seeds (2026-12-12). With patches 5 cells wide, gaps of 6 and offspring next to the parent, a forager that switched to over-grazing gained 0.64 offspring over its remaining life and its patch-mates lost 0.78 each, a dilemma; yet none of 6,000 single over-grazers took over (neutral label 39; wide-patch control 98%), and they stayed at about 6% in 20 of 20 runs.",
+   "limit": "In most cells where restraint fixed, over-grazers placed on their own also died out, so restraint's win there may owe something to over-grazers persisting poorly. In 5 cells (offspring next to the parent) and 9 (placed at random), restraint fixed although over-grazers persisted on their own. Two fixed types and no learning, so this is not a general stability result. A pre-registered dilemma test in the first setting (2026-12-12) found that selection within mixed patches favours over-grazers over short spans, as Pepper and Smuts reported, but a forager switched to over-grazing ended its life with 0.6 to 0.8 fewer offspring than the same forager left restrained, and in wide patches over-grazing paid. On those small patches restraint therefore pays the restrainer over its life, closer to the easy case. In the mapped settings over-grazing posed a dilemma in 57 of 80; restraint was kept in 4 of these, and in only 2 could over-grazers also live on their own, so the band is narrow. The second confirmed setting failed: over-grazers persisted as a minority. In both, a lone forager among over-grazers gains by switching to restraint, so costly restraint spreading from rare is not shown. A follow-up in the successful setting (2026-12-12) found that keeping the 99% over-grazer out needs offspring to stay in their parent's patch: with newborns exchanged between patches it took over in 20 of 20 runs, with the same exchange within patches in none. Over-grazers taking 60, 70, 80 or 90% took over in 20 of 20 runs each, and a freely evolving harvest rate settled at about 86%, so restraint at half a plant is not stable there. A first PredPreyGrass screen (2026-12-12) did not pass (see Display 1).",
+   "links": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/restrained_grazing/RESULTS.md",
+     "results"
+    ]
+   ]
+  },
+  "04bfaf": {
+   "src": "From Display 1 above",
+   "status": "Not passed (screen)",
+   "shows": "Sharing among stag hunters, targeted and with diminishing returns, helped only at stag-to-hare ratios of 1.25 and 1.5, not at 0.8, 1 or 2; untargeted sharing never helped.",
+   "limit": "One of four insurance screens; none established sharing as a cooperation mechanism.",
+   "links": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/stag_hunt_sharing",
+     "stag_hunt_sharing"
+    ]
+   ]
+  },
+  "3b201a": {
+   "src": "From Display 3 above and the line's records in the PredPreyGrass repository",
+   "status": "Not passed (three runs: first, repaired, longer lives); line closed 2026-12-17",
+   "shows": "Gifts of meat that rots, between lasting partners who keep count. Benefit 3 to 14 times the cost in a calculation with one fixed type. Giving held by the registered bar in none of 24 settings; it wore down to 2 to 53% of the generous start; never-givers made up 14 to 95%, and givers had become stingy. Giving was higher than with shuffled memory in 22 settings, but memory did not select cheaters out. Longer lives (25 to 43 gifts per life): giving lasted by the registered bar in 0 of 8 settings (4 needed); with partnerships of about 60 days it averaged 94 to 105% of the generous start (1 to 6% with shuffled memory), but came and went and about a third were cheaters (25% allowed).",
+   "limit": "In the first run a fault made the never-givers pay back gifts they had received, so true never-givers were not tested; the repaired run is the one reported. Benefit not measured at the levels that evolved.",
+   "links": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/rotting_meat_exchange",
+     "rotting_meat_exchange"
+    ]
+   ]
+  },
+  "9ec158": {
+   "src": "",
+   "status": "Demonstrations",
+   "shows": "Spatial and ecological constraints can change cooperation, altruism, hunting, and benefit-retention dynamics.",
+   "limit": "Useful model behavior, but not yet a replicated human-evidence layer.",
+   "links": [
+    [
+     "/evolved-cooperation",
+     "Evolved Cooperation"
+    ]
+   ]
+  },
+  "ff5a39": {
+   "src": "From \"Costly Cooperation in PredPreyGrass: Conclusion\" above",
+   "status": "Cheaters selected out; no dilemma found",
+   "shows": "In an older hunt, shown in the repository's front-page animation, predators may refuse to help and still share 10% of the catch. Cheaters by birth were selected out.",
+   "limit": "Refusing would have paid a joiner more in only 0.09% of encounters, so the result is consistent with mutual benefit: it does not test cooperation against a real temptation to cheat.",
+   "links": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/stag_hunt_inherited_defectors/RESULTS.md",
+     "results"
+    ]
+   ]
+  },
+  "61e105": {
+   "src": "From \"Three follow-up screens\" above",
+   "status": "Temptation found; no protection tested (pre-registered screen)",
+   "shows": "At the original 10% share, refusing would have paid a joiner in 0.07% of encounters; at 30% in 25%, and from 50% in about 41%. Cheaters that step back only when they are not needed: at 10% one was selected out and the other did as well as labelled predators; at 30% neither was selected out nor shown to spread; from 50% both spread, with 1.4 to 1.75 times the offspring. Predators that never help did not spread.",
+   "limit": "No protection against these cheaters was tested, and the joiners of this one trained model do not adapt.",
+   "links": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/stag_hunt_bystander_share/RESULTS.md",
+     "results"
+    ]
+   ]
+  },
+  "3df389": {
+   "src": "From the line's records in the PredPreyGrass repository and Display 3 above",
+   "status": "Not passed (first PredPreyGrass screen, 2026-12-12)",
+   "shows": "Rule-based restraint in grazing on PredPreyGrass grass. Switching to over-grazing cost the over-grazer 0.34 offspring, so there was no dilemma.",
+   "limit": "The level 1 and level 2 tests were invalid: neutral trials resolved too slowly.",
+   "links": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/continuous_space/restrained_grazing_screen",
+     "restrained_grazing_screen"
+    ]
+   ]
+  },
+  "40446e": {
+   "src": "From Display 3 above and \"Costly Cooperation in PredPreyGrass: Conclusion\" above",
+   "status": "Not passed; line closed 2026-12-13",
+   "shows": "A map of 32 grass layouts with an evolving stop level. In the one layout with restraint and a dilemma, restraint was kept in 18 of 20 runs, against 0 of 20 in the control, as a mixture. Single over-grazers disappeared in all 30,000 trials.",
+   "limit": "The registered level 2 test was invalid (neutral trials too slow) and could not have passed: with mutation, four of five over-grazing types held 0.26 to 0.32 on average and were not kept below a quarter in enough runs (1 to 6 of 20, 15 needed).",
+   "links": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/continuous_space/restrained_grazing_map/RESULTS.md",
+     "results"
+    ]
+   ]
+  },
+  "9cdf79": {
+   "src": "From the line's records in the PredPreyGrass repository",
+   "status": "Not passed (screen, 2026-12-12)",
+   "shows": "Births limited by time, not by stored energy, to make a gift worth more to the receiver than to the giver. The benefit-to-cost ratio rose from about 0.9 to 1.7 (3 needed).",
+   "limit": "Surplus to give arose in about 1% of predator-steps (5% needed).",
+   "links": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/continuous_space/time_limited_births_screen",
+     "time_limited_births_screen"
+    ]
+   ]
+  },
+  "1c89cf": {
+   "src": "From the line's records in the PredPreyGrass repository",
+   "status": "Not passed (screen, 2026-12-13)",
+   "shows": "Gifts to predators close to starving. With births as today a gift was worth about its cost; 4 times its cost but too rare with one birth per 1,120 steps. With one birth per 2,240 steps many rules met the bars.",
+   "limit": "The registered candidate rule was not stable (63 of 100 resamples, 95 needed); 492 other rules were, in an unregistered check.",
+   "links": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/continuous_space/rescue_gift_screen",
+     "rescue_gift_screen"
+    ]
+   ]
+  },
+  "a3257a": {
+   "src": "From the line's records in the PredPreyGrass repository and Display 3 above",
+   "status": "Not passed (2026-12-13); closed",
+   "shows": "With shared, fixed food, gifts let the same food support only about 1% more predators: births and deaths waste almost no energy under PPG's rules. A gift was worth 2.3 to 3.1 times its cost when giving is rare, 4.4 to 5.1 when common. Giving only to predators in good, inherited standing: single non-givers were kept out (0.6% took over, neutral 1.9%, shuffled control 9.8%).",
+   "limit": "Once non-givers kept arising, giving lasted in 0 of 40 runs; after a repair of a design flaw (standing could not recover once nobody was in good standing) in 1 of 28 runs (14 needed). With personal standing non-givers took over.",
+   "links": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/continuous_space/rescue_gift_simulation/RESULTS.md",
+     "results"
+    ]
+   ]
+  },
+  "dd140a": {
+   "src": "From \"Three follow-up screens\" above",
+   "status": "Not passed (pre-registered screen)",
+   "shows": "Gifts in a world with two necessary foods, meat and fruit. A gift of 2 units was followed by 0.3 to 0.9 more births of the receiver, but no kind of gift cleared the registered bars.",
+   "limit": "For meat no cost to the giver was shown (consistent with mutual benefit or a cost too small to measure); most of these gifts went from males to females, whose births can include the male's. For fruit a cost was measured, but such gifts were possible too seldom or the result was not stable.",
+   "links": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/discrete_space/complementary_gift_screen/RESULTS.md",
+     "results"
+    ]
+   ]
+  },
+  "037ccb": {
+   "src": "From the line's records in the PredPreyGrass repository",
+   "status": "Not passed (three runs, each with a hard stop)",
+   "shows": "Two necessary foods, one screen of three stages. Run 1 (2026-12-14): not passed at stage 1; without giving, numbers swung below 50 with newborns on a random cell; giving never tested. Run 2, grid four times as large: not passed at stage 2; a gift was worth 1.3 to 1.6 times its cost where all give, 2.1 to 2.6 where nobody does (3 needed), and was not shown to be returned often enough. Run 3, a call for help heard from afar: more calls were followed by one the other way (53 to 55%).",
+   "limit": "Calls were not shown to repay the cost of giving.",
+   "links": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/direct_reciprocity_two_foods",
+     "direct_reciprocity_two_foods"
+    ]
+   ]
+  },
+  "9093b0": {
+   "src": "From the line's records in the PredPreyGrass repository",
+   "status": "Not passed (two runs, hard stop); line at its hard stop",
+   "shows": "Is a gift worth more between a hunter and a gatherer? A gift was worth 2.2 to 2.4 times its cost where all give, better than between equal predators (1.3 to 1.5). With a wait of 200 steps between births, gifts were repaid by the rough guide, and specialists did better than equal predators, among whom giving cost and was not repaid by that guide.",
+   "limit": "Run 1: not shown to be repaid often enough (undecided, just above zero). Run 2: giving was not shown to cost anything, so no dilemma was shown.",
+   "links": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/specialist_exchange",
+     "specialist_exchange"
+    ]
+   ]
+  },
+  "1e3af3": {
+   "src": "From the line's records in the PredPreyGrass repository",
+   "status": "Not passed (one screen, hard stop; 2026-12-15)",
+   "shows": "Seasons, stored fruit and a wait of 100 steps between births. As with the 200-step wait, gifts were repaid by the rough guide.",
+   "limit": "Giving was not shown to cost anything (no dilemma shown); seasons were not shown to improve repayment.",
+   "links": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/seasonal_exchange",
+     "seasonal_exchange"
+    ]
+   ]
+  },
+  "32bfbb": {
+   "src": "From the line's records in the PredPreyGrass repository",
+   "status": "Closed 2026-12-16 at the hard stop; goal not reached",
+   "shows": "Costly help by fertile adults, given by place only, in a smaller PredPreyGrass world. M0 passed (relatedness 0.30 by place). A cost to fertile helpers was shown, so a dilemma is possible.",
+   "limit": "M1 (r × b > c measured) was not reached, so no help gene was built or tested. Gift screens fell short of the bar of 8.8: b/c 2.9 for gifts to newborns, 1.7 to helpless infants, 1.0 to hungry infants. A rescue was worth about 2.3 descendants per extra infant weaned; about 15 was needed. This closes energy gifts by place, not every form of help.",
+   "links": [
+    [
+     "/evolved-cooperation/kin-selection-progress",
+     "Kin Selection"
+    ]
+   ]
+  },
+  "383c39": {
+   "src": "",
+   "status": "Null / limiting",
+   "shows": "The shown PPO sweep did not produce Holm-significant cooperation results.",
+   "limit": "Narrow reported setup; not a general impossibility result.",
+   "links": [
+    [
+     "/learned-cooperation/repeated-prisoners-dilemma/ppo-study",
+     "PPO Study"
+    ]
+   ]
+  },
+  "abe367": {
+   "src": "",
+   "status": "Built; the paper's claim not yet tested at its scale",
+   "shows": "The two games, the independent DQN learners and the analysis scripts run end to end. In one small payoff measurement in Wolfpack (20,000 training steps per policy) the payoffs did not form a dilemma: mutual cooperation paid best, and neither fear nor greed pulled agents away from it.",
+   "limit": "Far below the paper's 40 million steps per condition; one measurement, with the variation between seeds not checked.",
+   "links": [
+    [
+     "/learned-cooperation/leibo2017",
+     "Leibo et al. (2017)"
+    ]
+   ]
+  },
+  "306a46": {
+   "src": "",
+   "status": "Not yet tested at the paper's scale",
+   "shows": "In Cleanup, guilt gave no gain over the baseline (each ahead in 3 of 6 seed comparisons). In Harvest, guilt made no difference and envy raised the return by about 3% on average.",
+   "limit": "Cleanup: about 4.3 million training steps against about 170 million in the paper. Harvest: episodes of 200 steps instead of 1,000. Both: guilt and envy weighted about 5 and 30 times less than in the paper; three seeds per condition.",
+   "links": [
+    [
+     "/learned-cooperation/hughes2018",
+     "Hughes et al. (2018)"
+    ]
+   ]
+  },
+  "928ebd": {
+   "src": "",
+   "status": "Blocked — training collapse",
+   "shows": "Training collapses to near-zero cleaning in both conditions before reputation dynamics can matter; the claim can't yet be tested.",
+   "limit": "Punishment-beam hypothesis for the collapse is plausible but unconfirmed — no ablation run.",
+   "links": [
+    [
+     "/learned-cooperation/mckee2023",
+     "McKee et al. (2023)"
+    ]
+   ]
+  },
+  "947c83": {
+   "src": "",
+   "status": "Replicated twice (2 × 3 runs, pre-registered)",
+   "shows": "Where an adult deer needs two hunters touching it together, hunters approach adults with a partner near 15-23% more often than chance in all three runs; calls are not needed; two of three runs met every test. With only touching counting, all three new runs met every test (12-21% above chance), and hunters also paired up on large young deer, where a partner pays but is not required (2 of 3 runs).",
+   "limit": "For adults a partner is required by rule (coordination, not the strict stag hunt); the strict-stag-hunt sign is small, its tests were informed by interim checkpoints, and place or generalisation from adults is not ruled out; small effect; adult catches fell late in training; approach with a partner near is not proof of seeking one.",
+   "links": [
+    [
+     "/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt",
+     "A Replicated Stag Hunt"
+    ]
+   ]
+  },
+  "8a54f9": {
+   "src": "",
+   "status": "Mostly null (one run per world)",
+   "shows": "Hunters learn group hunting readily where it pays, but never restraint; only one world gave both coexistence and cooperation above chance, one where a fat rabbit needs two hunters together, and calls there gained no detectable use.",
+   "limit": "One seed per world; in the one passing world a partner was required by rule, and calls and the rule were changed together; the commons-dilemma reading is untested.",
+   "links": [
+    [
+     "/learning-selection-interaction/predpreygrass-continuous/stag-hunt",
+     "The Stag Hunt and Restraint"
+    ]
+   ]
+  },
+  "6e70d6": {
+   "src": "From the page A Replicated Stag Hunt, \"Two follow-ups: instincts and sharing\"",
+   "status": "Not met (pre-registered, three runs); the sharing line ends",
+   "shows": "The catchers of an adult keep half, and the other half goes to every hunter within 128 units, as human foragers share large game widely. Three runs coexisted in 50 of 50 episodes, but approached adults with a partner near 1.04 to 1.12 times chance, not above the three touch runs (1.12 to 1.21), and caught no more adults.",
+   "limit": "A theory model predicted this before training: sharing with everyone nearby is a transfer to free-riders, and sharing only among hunters of big game helps only when big game pays clearly more than the alternative, 1.2 to 1.75 times at the deer world's success rates.",
+   "links": [
+    [
+     "/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt",
+     "A Replicated Stag Hunt"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/non_evolutionary/continuous_space/deer_food_sharing",
+     "deer_food_sharing"
+    ]
+   ]
+  },
+  "69dc76": {
+   "src": "",
+   "status": "Not passed (pre-registered; two screens, no training)",
+   "shows": "With frozen hunting policies and fixed rules of giving food to family members: when every hunter gave, births per episode were 10 to 27% lower than without giving (bar: 10% higher; 200 episodes per rule); when one family of three gave, its share of the hunters at the end was 1 to 2% lower (bar: 10% higher; 400 episodes per rule).",
+   "limit": "Screens only: the policies never adapted to gifts, and only fixed rules and one setting of the gift were tried; the second screen's intervals are about 10% either way; a reward imposed by hand, so not kin selection by the site's definition even if passed; the planned training was not run.",
+   "links": [
+    [
+     "/evolved-cooperation/kin-selection-progress#predpreygrass-food-given-within-families-2026-12-08",
+     "Definition and Progress"
+    ]
+   ]
+  },
+  "50b52e": {
+   "src": "",
+   "status": "Not met (pre-registered; stopped at the halfway check); line closed 2026-12-11",
+   "shows": "Hunters trained with every family member paid for each birth in the family, against hunters paid for their own births only; each run played with true and with fake family inputs. The difference in kin effect (how much more often the nearest hunter is a relative with true inputs than with fake ones) was −0.004 (95% interval −0.015 to +0.007) at iteration 1,500; the halfway check asked for at least 0.015. A second pair, trained to the end outside the registration, gave +0.004 (−0.003 to +0.012) against a bar of 0.03.",
+   "limit": "One registered pair, stopped halfway, and one further pair outside the registration; one measure (which hunter stands nearest); a reward imposed by hand, so not kin selection by the site's definition even if met.",
+   "links": [
+    [
+     "/evolved-cooperation/kin-selection-progress#predpreygrass-a-family-reward-without-giving-2026-12-10",
+     "Definition and Progress"
+    ]
+   ]
+  },
+  "f24f9a": {
+   "src": "",
+   "status": "Reproduced in part",
+   "shows": "On a task that only one combination of 20 genes solves, learning gives evolution a slope to climb. As in the paper, wrong genes disappear, correct genes spread, and some genes stay open to learning.",
+   "limit": "The levels differ from the paper. After 50 generations, 70 to 81% of the genes are correct in 20 runs, against about 55% in the paper's figure. The reason is not known; leaving out mutation did not close the gap. The script has no version without learning. An abstract search task, not cooperation.",
+   "links": [
+    [
+     "/learning-selection-interaction/hinton-nowlan-1987",
+     "Hinton & Nowlan (1987)"
+    ]
+   ]
+  },
+  "e7a04c": {
+   "src": "",
+   "status": "Main pattern reproduced at reduced scale",
+   "shows": "Learning acts here on groups of linked traits. With learning, evolution reached the best possible score (130) in 30 of 30 runs; without learning in 0 of 30 (median 21). In a second model, where learning only selects the environment, 30 of 30 runs with learning ended within 5% of the best score, against 2 of 30 without.",
+   "limit": "Smaller problems and far fewer generations than in the thesis, so it shows that learning is faster, not what evolution alone reaches in the long run. Abstract models, not cooperation.",
+   "links": [
+    [
+     "/learning-selection-interaction/prosser-2022",
+     "Prosser (2022)"
+    ]
+   ]
+  },
+  "6d3ebf": {
+   "src": "",
+   "status": "Main result confirmed; details differ from the paper",
+   "shows": "Evolution plus learning beats either alone in the reported survival task.",
+   "limit": "About survival, not cooperation. Surviving is much easier than in the paper (83 of 100 populations with both lasted the full run, against 7 of 100), agents cannot see what kind of object is near, and evolution alone beat random behavior, which it did not in the paper.",
+   "links": [
+    [
+     "/learning-selection-interaction/theory",
+     "Theory"
+    ],
+    [
+     "/learning-selection-interaction/darwin-baldwin-trial-log",
+     "Trial Log"
+    ]
+   ]
+  },
+  "a45446": {
+   "src": "",
+   "status": "Confirmed against evolution alone; conditional against learning alone",
+   "shows": "Prey with evolution and learning died out in 1 of 20 runs, against 10 of 20 with evolution alone (p = 0.003). Once no new carnivores were added, carnivores never died out alongside such prey (0 of 230 runs), but sometimes did alongside prey that only learn (16 of 229; three settings pooled).",
+   "limit": "Against learning alone, the prey themselves clearly survived better only in a smaller, harsher world (died out in 3 of 20 runs against 13 of 20). Why the carnivores died out is not known, and it was not shown that learning steers evolution here. About survival, not cooperation.",
+   "links": [
+    [
+     "/learning-selection-interaction/darwin-baldwin-trial-log#trial-by-trial-ledger",
+     "Trial Log"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/eco_evolutionary_erl_coevolution/RESULTS.md",
+     "results"
+    ]
+   ]
+  },
+  "5543bf": {
+   "src": "",
+   "status": "Confirmed (two branch points of one training run)",
+   "shows": "Whether predator behavior keeps learning changes how predator speed evolves: at the first branch point it reversed the direction, at the second it made a rise larger; at each, all six runs with learning predators exceeded all six with frozen ones.",
+   "limit": "One training run; speed pays more under learned policies, but not shown to be adaptation to speed specifically; learning shared across a species, not individual; no arms race in bodies.",
+   "links": [
+    [
+     "/learning-selection-interaction/predpreygrass-continuous/evolving-bodies",
+     "Learning Steers Body Evolution"
+    ],
+    [
+     "/learning-selection-interaction/darwin-baldwin-trial-log",
+     "Trial Log"
+    ]
+   ]
+  },
+  "fb54da": {
+   "src": "",
+   "status": "Mixed: a reward designed by hand won; evolution seldom found one like it",
+   "shows": "Prey inherit what they find rewarding and learn from it. A cautious reward, designed by hand, took over in 9 of 10 runs against a reckless one, and beat a reward given only at reproduction in 27 of 30.",
+   "limit": "The winning reward came from the designer. Rewards left to evolve showed no consistent direction across 30 runs. With a stronger learner, 3 of 30 populations reached something like the cautious reward, and larger populations did not improve that (0 of 10). Not about cooperation.",
+   "links": [
+    [
+     "/learning-selection-interaction/darwin-baldwin-trial-log#trial-by-trial-ledger",
+     "Trial Log"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass-archive/blob/main/eco_evolutionary_erl_flagship/README.md",
+     "results"
+    ]
+   ]
+  },
+  "71a6e7": {
+   "src": "",
+   "status": "Null / inconclusive",
+   "shows": "Trials 1-10 did not show reliable selection-driven drift under the shared-policy design.",
+   "limit": "Genome influenced behavior only indirectly, through population-level economics.",
+   "links": [
+    [
+     "/learning-selection-interaction/evolution-boundary-predpreygrass",
+     "Evolution Boundary"
+    ],
+    [
+     "/learning-selection-interaction/darwin-baldwin-trial-log",
+     "Trial Log"
+    ]
+   ]
+  },
+  "172f19": {
+   "src": "From the page A Replicated Stag Hunt, \"Two follow-ups: instincts and sharing\"",
+   "status": "Not met (pre-registered, 6 + 6 runs)",
+   "shows": "Every hunter carries inherited pulls towards or away from other hunters, young deer and adult deer. In six runs these pulls steer behaviour on top of the shared learned policy; in six others they do nothing; the deer learn alongside. Adults caught per episode 14.2 with instincts against 18.6 without (main test p 0.92 and 0.10). Evolution moved the pulls towards young deer, which a hunter catches alone, and away from adults, in all six runs.",
+   "limit": "That this is the stag hunt's safe-option outcome is a reading, not a tested claim: the two arms differ in their whole history, including their deer. Switching the instincts off raised partnering above chance, but those hunters caught fewer adults, fed and bred less, so no better cooperative strategy had been learned beneath them.",
+   "links": [
+    [
+     "/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt",
+     "A Replicated Stag Hunt"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/evolutionary/continuous_space/eco_evolutionary_deer_stag_hunt",
+     "eco_evolutionary_deer_stag_hunt"
+    ]
+   ]
+  },
+  "9ad613": {
+   "src": "",
+   "status": "Confirmed / model-specific",
+   "shows": "Cooperation changes with repeated interaction, learning rules, selection, reputation, partner choice, and forgiveness.",
+   "limit": "Abstract donation-game setting on simplified interaction networks.",
+   "links": [
+    [
+     "/learning-selection-interaction/simulations",
+     "Simulations"
+    ]
+   ]
+  },
+  "d5c95a": {
+   "src": "From the front page, \"Where each question stands\"",
+   "status": "Not better than fixed care",
+   "shows": "A model of households in which care for kin is learned.",
+   "limit": "Populations lasted no better than with a small fixed amount of care.",
+   "links": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/kin_selection/learning/README.md",
+     "README"
+    ]
+   ]
+  },
+  "9134f1": {
+   "src": "From the front page, \"Where each question stands\"",
+   "status": "Not tested against a control",
+   "shows": "Predators learn when to join a hunt and also inherit a tendency to cooperate.",
+   "limit": "Whether selection favors that tendency was not tested against a control.",
+   "links": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/stag_hunt_forward_view_nature_nurture/README.md",
+     "README"
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "process": "evo",
+   "world": "s",
+   "outcome": "ok",
+   "name": "Nowak mechanisms",
+   "result": "Classical mechanisms maintain or spread cooperation under separate conditions; origin from rare is harder.",
+   "badges": [],
+   "rows": [
+    "8b2bc5"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "s",
+   "outcome": "ok",
+   "name": "Kin selection, Moran and islands (steps 2 to 5)",
+   "result": "Costly help spread with local settlement; island step 5 met 20/20 in three variants.",
+   "badges": [
+    "pre-registered",
+    "benefit assumed 14–28×"
+   ],
+   "rows": [
+    "bdeccb",
+    "b62314",
+    "62b446",
+    "dec619"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "s",
+   "outcome": "ok",
+   "name": "Kanwal & Gardner (2022)",
+   "result": "Replicated; help rose from zero in 10/10 runs, 0/10 with juveniles shuffled.",
+   "badges": [
+    "pre-registered"
+   ],
+   "rows": [
+    "290ee3"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "s",
+   "outcome": "ok",
+   "name": "Indirect reciprocity, rungs 2 to 8",
+   "result": "Reputation kept helping 17-20/20 against 0/20 shuffled; help assumed worth 3x its cost.",
+   "badges": [
+    "assumed 3× benefit"
+   ],
+   "rows": [
+    "f0a865"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "s",
+   "outcome": "ok",
+   "name": "Direct reciprocity, rungs 1 to 9a",
+   "result": "100/100 against 0/100 with shuffled memory at every rung; assumed 3x benefit.",
+   "badges": [
+    "pre-registered",
+    "assumed 3× benefit"
+   ],
+   "rows": [
+    "27933c"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "s",
+   "outcome": "ok",
+   "name": "Boyd & Richerson (2009)",
+   "result": "Main patterns reproduced, with differences in thresholds.",
+   "badges": [],
+   "rows": [
+    "f03d21"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "s",
+   "outcome": "ok",
+   "name": "Altruistic punishment, Boyd et al. (2003)",
+   "result": "Pattern replicated (levels match at twice the stated conflict rate).",
+   "badges": [],
+   "rows": [
+    "0c9a6b"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "s",
+   "outcome": "no",
+   "name": "Gavrilets (2012) pair bonding",
+   "result": "Replication not met in full: 3 of 4 runs; groups of 16 far behind the paper.",
+   "badges": [
+    "pre-registered"
+   ],
+   "rows": [
+    "07f8ec"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "s",
+   "outcome": "ok",
+   "name": "Pair bonding, choice test",
+   "result": "Met: with random pairing faithfulness 0.06 against 0.85.",
+   "badges": [
+    "pre-registered",
+    "one setting"
+   ],
+   "rows": [
+    "07f8ec"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "s",
+   "outcome": "no",
+   "name": "Joint harvest, three screens",
+   "result": "Payoff, partner choice and reciprocity screens: 0 robust ecologies each.",
+   "badges": [],
+   "rows": [
+    "43a2c2"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "s",
+   "outcome": "no",
+   "name": "Food calls (Torney et al. 2011)",
+   "result": "Calling lasted only as a 6% minority; never-callers spread.",
+   "badges": [],
+   "rows": [
+    "9535b6"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "s",
+   "outcome": "no",
+   "name": "Selection between groups, stag hunt screen",
+   "result": "Neither group rule let stag hunting take over, at any payoff ratio up to 1.75.",
+   "badges": [
+    "pre-registered"
+   ],
+   "rows": [
+    "6d4d3c"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "e",
+   "outcome": "ok",
+   "name": "Ethnocentrism kin cues",
+   "result": "Ethnocentrism fell from 75.5% to 12.9% when colour stopped tracking descent.",
+   "badges": [
+    "pre-registered"
+   ],
+   "rows": [
+    "80be1d"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "e",
+   "outcome": "ok",
+   "name": "Kin selection, care for own young (R1 to R4)",
+   "result": "Care spread at every ecological step up to energy, starvation and limited food.",
+   "badges": [
+    "pre-registered",
+    "parental care"
+   ],
+   "rows": [
+    "bdeccb"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "e",
+   "outcome": "ok",
+   "name": "Retained benefit sweep",
+   "result": "All four registered predictions met.",
+   "badges": [
+    "pre-registered"
+   ],
+   "rows": [
+    "082082"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "e",
+   "outcome": "no",
+   "name": "Mitteldorf & Wilson (2000) as a kin test",
+   "result": "Costly help reached the endpoint in 0/50 runs.",
+   "badges": [
+    "pre-registered"
+   ],
+   "rows": [
+    "1e9736"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "e",
+   "outcome": "ok",
+   "name": "Ackley & Littman (1994) signals",
+   "result": "Two of three cases match in outline; main positive case not run.",
+   "badges": [],
+   "rows": [
+    "279743"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "e",
+   "outcome": "ok",
+   "name": "Indirect reciprocity, rungs 9 to 17a2",
+   "result": "Energy, food, starvation and a grid added; 100/100 against 0/100 shuffled.",
+   "badges": [
+    "assumed 3× benefit"
+   ],
+   "rows": [
+    "f0a865"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "e",
+   "outcome": "ok",
+   "name": "Direct reciprocity, rungs 10 to 13d",
+   "result": "Grid, grass, breeding prey: 100/100 against 0/100 each; assumed 3x benefit.",
+   "badges": [
+    "pre-registered",
+    "assumed 3× benefit"
+   ],
+   "rows": [
+    "27933c"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "e",
+   "outcome": "no",
+   "name": "Punishment in a grass commons",
+   "result": "Maintenance test 9/20 and 12/20 (15 needed); starvation step stopped for futility.",
+   "badges": [],
+   "rows": [
+    "0c9a6b"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "e",
+   "outcome": "ok",
+   "name": "Restrained grazing, Pepper & Smuts (2000)",
+   "result": "Replicated; in one setting with a dilemma 0/6000 over-grazers fixed.",
+   "badges": [],
+   "rows": [
+    "2e3519"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "e",
+   "outcome": "no",
+   "name": "Restrained grazing, range of invaders",
+   "result": "Over-grazers taking 60-90% took over 20/20; restraint not stable.",
+   "badges": [],
+   "rows": [
+    "2e3519"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "e",
+   "outcome": "no",
+   "name": "Stag hunt sharing",
+   "result": "Targeted sharing needed stags 1.2-1.75x richer.",
+   "badges": [],
+   "rows": [
+    "04bfaf"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "e",
+   "outcome": "no",
+   "name": "Rotting meat exchange, three runs",
+   "result": "Giving held in 0/24, 0/24 and 0/8 settings.",
+   "badges": [],
+   "rows": [
+    "3b201a"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "e",
+   "outcome": "na",
+   "name": "Ecological model demonstrations",
+   "result": "Cooperative hunting, spatial Prisoner's Dilemma and others: demonstrations, not tests.",
+   "badges": [],
+   "rows": [
+    "9ec158"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "p",
+   "outcome": "no",
+   "name": "Indirect reciprocity, PPG port",
+   "result": "Helping lasted with shuffled reputations too, so reputation not shown to be needed.",
+   "badges": [
+    "assumed 3× benefit"
+   ],
+   "rows": [
+    "f0a865"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "p",
+   "outcome": "no",
+   "name": "Direct reciprocity, PPG port",
+   "result": "Stopped at its first screen.",
+   "badges": [
+    "pre-registered",
+    "assumed 3× benefit"
+   ],
+   "rows": [
+    "27933c"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "p",
+   "outcome": "ok",
+   "name": "Stag hunt, inherited defectors",
+   "result": "Cheaters selected out, but refusing paid in only 0.09% of encounters: no dilemma.",
+   "badges": [
+    "no dilemma"
+   ],
+   "rows": [
+    "ff5a39"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "p",
+   "outcome": "no",
+   "name": "Stag hunt, bystander share",
+   "result": "From a 50% share, cheaters that step back spread; no protection tested.",
+   "badges": [
+    "pre-registered"
+   ],
+   "rows": [
+    "61e105"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "p",
+   "outcome": "no",
+   "name": "Restrained grazing screen",
+   "result": "Not passed; tests invalid and no dilemma.",
+   "badges": [
+    "no dilemma"
+   ],
+   "rows": [
+    "3df389"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "p",
+   "outcome": "no",
+   "name": "Restrained grazing map",
+   "result": "Kept 18/20 in one layout, but 4 of 5 over-grazers not kept down.",
+   "badges": [],
+   "rows": [
+    "40446e"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "p",
+   "outcome": "no",
+   "name": "Time-limited births screen",
+   "result": "b/c 1.7 (3 needed); surplus in 1% of steps (5% needed).",
+   "badges": [],
+   "rows": [
+    "9cdf79"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "p",
+   "outcome": "no",
+   "name": "Rescue gift screen",
+   "result": "Registered rule stable in 63/100 resamples (95 needed).",
+   "badges": [],
+   "rows": [
+    "1c89cf"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "p",
+   "outcome": "no",
+   "name": "Rescue gift simulation",
+   "result": "Gifts fed about 1% more predators; giving lasted in 1/28 runs at best.",
+   "badges": [],
+   "rows": [
+    "a3257a"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "p",
+   "outcome": "no",
+   "name": "Complementary gift screen",
+   "result": "Meat gifts showed no cost; fruit gifts too seldom or not stable.",
+   "badges": [
+    "pre-registered"
+   ],
+   "rows": [
+    "dd140a"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "p",
+   "outcome": "no",
+   "name": "Direct reciprocity with two foods, three runs",
+   "result": "Stopped at stage 1, then stage 2; gifts not shown to be repaid.",
+   "badges": [],
+   "rows": [
+    "037ccb"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "p",
+   "outcome": "no",
+   "name": "Specialist exchange, two runs",
+   "result": "Gifts 2.2-2.4x their cost, but repayment or cost not shown.",
+   "badges": [],
+   "rows": [
+    "9093b0"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "p",
+   "outcome": "no",
+   "name": "Seasonal exchange",
+   "result": "Giving not shown to cost anything; no dilemma.",
+   "badges": [
+    "no dilemma shown"
+   ],
+   "rows": [
+    "1e3af3"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "p",
+   "outcome": "ok",
+   "name": "Pair bonding, provisioning screen",
+   "result": "Providers fathered 2.16x as many surviving children (rule imposed).",
+   "badges": [
+    "pre-registered",
+    "rule imposed"
+   ],
+   "rows": [
+    "07f8ec"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "p",
+   "outcome": "no",
+   "name": "Pair bonding and family provisioning",
+   "result": "Three later screens not passed; staying fathers had fewer children.",
+   "badges": [
+    "pre-registered"
+   ],
+   "rows": [
+    "07f8ec"
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "p",
+   "outcome": "no",
+   "name": "Kin selection in PPG (KS line)",
+   "result": "M0 passed, M1 not reached: b/c 1.0-2.9 against a bar of 8.8. Closed.",
+   "badges": [],
+   "rows": [
+    "32bfbb"
+   ]
+  },
+  {
+   "process": "learn",
+   "world": "s",
+   "outcome": "no",
+   "name": "Repeated Prisoner’s Dilemma PPO",
+   "result": "No Holm-significant cooperation effect in 40 comparisons.",
+   "badges": [],
+   "rows": [
+    "383c39"
+   ]
+  },
+  {
+   "process": "learn",
+   "world": "e",
+   "outcome": "na",
+   "name": "Leibo et al. (2017)",
+   "result": "Built; the paper’s claim not yet tested at its scale.",
+   "badges": [],
+   "rows": [
+    "abe367"
+   ]
+  },
+  {
+   "process": "learn",
+   "world": "e",
+   "outcome": "na",
+   "name": "Hughes et al. (2018)",
+   "result": "Not tested at the paper’s scale; guilt gave no gain so far.",
+   "badges": [],
+   "rows": [
+    "306a46"
+   ]
+  },
+  {
+   "process": "learn",
+   "world": "e",
+   "outcome": "na",
+   "name": "McKee et al. (2023)",
+   "result": "Blocked: training collapses before reputation can matter.",
+   "badges": [],
+   "rows": [
+    "928ebd"
+   ]
+  },
+  {
+   "process": "learn",
+   "world": "p",
+   "outcome": "ok",
+   "name": "Deer stag hunt",
+   "result": "Pairs hunting adult deer emerged and replicated (2 × 3 runs); mutual benefit.",
+   "badges": [
+    "pre-registered",
+    "mutual benefit"
+   ],
+   "rows": [
+    "947c83"
+   ]
+  },
+  {
+   "process": "learn",
+   "world": "p",
+   "outcome": "no",
+   "name": "Stag hunt and restraint",
+   "result": "Group hunting learned, restraint never; one run per world.",
+   "badges": [
+    "one run per world"
+   ],
+   "rows": [
+    "8a54f9"
+   ]
+  },
+  {
+   "process": "learn",
+   "world": "p",
+   "outcome": "no",
+   "name": "Sharing big game",
+   "result": "Sharing with every hunter nearby raised neither partnering nor adult catches.",
+   "badges": [
+    "pre-registered"
+   ],
+   "rows": [
+    "6e70d6"
+   ]
+  },
+  {
+   "process": "learn",
+   "world": "p",
+   "outcome": "no",
+   "name": "Food given within families",
+   "result": "Two screens: births 10-27% lower with giving.",
+   "badges": [
+    "pre-registered"
+   ],
+   "rows": [
+    "69dc76"
+   ]
+  },
+  {
+   "process": "learn",
+   "world": "p",
+   "outcome": "no",
+   "name": "Family reward without giving",
+   "result": "Stopped at the halfway check; line closed.",
+   "badges": [
+    "pre-registered"
+   ],
+   "rows": [
+    "50b52e"
+   ]
+  },
+  {
+   "process": "both",
+   "world": "s",
+   "outcome": "ok",
+   "name": "Hinton & Nowlan (1987)",
+   "result": "Reproduced in part: learning gives evolution a slope to climb.",
+   "badges": [],
+   "rows": [
+    "f24f9a"
+   ]
+  },
+  {
+   "process": "both",
+   "world": "s",
+   "outcome": "ok",
+   "name": "Prosser (2022)",
+   "result": "With learning the best score in 30/30 runs, without in 0/30.",
+   "badges": [],
+   "rows": [
+    "e7a04c"
+   ]
+  },
+  {
+   "process": "both",
+   "world": "e",
+   "outcome": "ok",
+   "name": "Ackley & Littman (1991), Trial 12",
+   "result": "Evolution plus learning beat either alone, p < 0.00001.",
+   "badges": [],
+   "rows": [
+    "6d3ebf"
+   ]
+  },
+  {
+   "process": "both",
+   "world": "e",
+   "outcome": "ok",
+   "name": "Trial 14, predators that need prey",
+   "result": "Prey died out 1/20 against 10/20 with evolution alone.",
+   "badges": [],
+   "rows": [
+    "a45446"
+   ]
+  },
+  {
+   "process": "both",
+   "world": "p",
+   "outcome": "ok",
+   "name": "Trial 15, learning steers body evolution",
+   "result": "Learning changed how predator speed evolved; 6/6 above 6/6 at both branch points.",
+   "badges": [
+    "one training run"
+   ],
+   "rows": [
+    "5543bf"
+   ]
+  },
+  {
+   "process": "both",
+   "world": "p",
+   "outcome": "no",
+   "name": "Trial 13, inherited rewards",
+   "result": "A hand-made reward won, but evolution found one like it in only 3/30.",
+   "badges": [],
+   "rows": [
+    "fb54da"
+   ]
+  },
+  {
+   "process": "both",
+   "world": "p",
+   "outcome": "no",
+   "name": "Trials 1 to 10, shared policy",
+   "result": "No reliable selection-driven drift.",
+   "badges": [],
+   "rows": [
+    "71a6e7"
+   ]
+  },
+  {
+   "process": "both",
+   "world": "p",
+   "outcome": "no",
+   "name": "Deer hunt, inherited instincts plus learning",
+   "result": "Instincts plus learning caught fewer adults than learning alone (main test not met).",
+   "badges": [
+    "pre-registered"
+   ],
+   "rows": [
+    "172f19"
+   ]
+  },
+  {
+   "process": "goal",
+   "world": "s",
+   "outcome": "ok",
+   "name": "Two-timescale simulations",
+   "result": "Repeated interaction kept cooperation near 98%; not compared with either process alone.",
+   "badges": [],
+   "rows": [
+    "9ad613"
+   ]
+  },
+  {
+   "process": "goal",
+   "world": "e",
+   "outcome": "no",
+   "name": "Learned care for kin in households",
+   "result": "Populations lasted no better than with a small fixed amount of care.",
+   "badges": [],
+   "rows": [
+    "d5c95a"
+   ]
+  },
+  {
+   "process": "goal",
+   "world": "p",
+   "outcome": "na",
+   "name": "Stag hunt, nature + nurture",
+   "result": "Inherited tendency plus learned joining; selection not tested against a control.",
+   "badges": [],
+   "rows": [
+    "9134f1"
+   ]
+  }
+ ]
+}

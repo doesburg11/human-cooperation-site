@@ -1,0 +1,178 @@
+import React, {useState} from 'react';
+import Link from '@docusaurus/Link';
+import data from './experiments.json';
+import styles from './styles.module.css';
+
+// The research map of the front page (Display 1 there), with every experiment
+// in its cell, coloured by outcome. Each entry opens to the text that was the
+// Experiment Map tables' row for it. Data: experiments.json in this folder
+// ("rows" holds the texts, "entries" places them on the map; one row can
+// serve several entries, e.g. a ladder split by the world its rungs reached).
+
+const PROCESSES = [
+  ['evo', 'Through evolution', '1. When does cooperation arise and last?'],
+  ['learn', 'Through learning', '1. When does cooperation arise and last?'],
+  ['both', 'Both; not only cooperation', '2. How do nature and nurture combine?'],
+  ['goal', 'Cooperation from both', 'Goal: 1 and 2 together'],
+];
+const WORLDS = [
+  ['s', 'Simple worlds', 'Moran, matrix games'],
+  ['e', 'Ecological', 'Space, resources'],
+  ['p', 'PredPreyGrass', 'Main world'],
+];
+const OUTCOMES = [
+  ['ok', 'Success'],
+  ['no', 'Failure'],
+  ['na', 'No verdict yet'],
+];
+
+const useCount = {};
+for (const e of data.entries) for (const id of e.rows) useCount[id] = (useCount[id] || 0) + 1;
+
+function count(list, outcome) {
+  return list.filter((e) => e.outcome === outcome).length;
+}
+
+function Row({row}) {
+  return (
+    <div className={styles.part}>
+      {row.src && <p className={styles.src}>{row.src}</p>}
+      <h4>Status</h4>
+      <p>{row.status}</p>
+      <h4>What it shows</h4>
+      <p>{row.shows}</p>
+      {row.limit && (
+        <>
+          <h4>Main limitation</h4>
+          <p>{row.limit}</p>
+        </>
+      )}
+      <h4>Read next</h4>
+      <p>
+        {row.links.map(([href, text], i) => (
+          <React.Fragment key={href}>
+            {i > 0 && ', '}
+            <Link to={href}>{text}</Link>
+          </React.Fragment>
+        ))}
+      </p>
+    </div>
+  );
+}
+
+function Entry({entry, open}) {
+  const shared = entry.rows.some((id) => useCount[id] > 1);
+  return (
+    <details className={`${styles.entry} ${styles[entry.outcome]}`} open={open || undefined}>
+      <summary>
+        <b>{entry.name}</b>
+        <span className={styles.result}>{entry.result}</span>
+        {entry.badges.length > 0 && (
+          <span className={styles.badges}>
+            {entry.badges.map((b) => (
+              <em key={b}>{b}</em>
+            ))}
+          </span>
+        )}
+      </summary>
+      <div className={styles.more}>
+        {shared && (
+          <p className={styles.note}>
+            This text also covers other entries on the map: one track, split by world or by test.
+          </p>
+        )}
+        {entry.rows.length > 1 && (
+          <p className={styles.note}>Built from {entry.rows.length} tracks.</p>
+        )}
+        {entry.rows.map((id) => (
+          <Row key={id} row={data.rows[id]} />
+        ))}
+      </div>
+    </details>
+  );
+}
+
+export default function ResearchMapOutcomes() {
+  const [filter, setFilter] = useState('all');
+  const [openAll, setOpenAll] = useState(false);
+  const all = data.entries;
+  return (
+    <div className={styles.wrap}>
+      <div className={styles.totals}>
+        <div className={styles.okText}>
+          <b>{count(all, 'ok')}</b>successes
+        </div>
+        <div className={styles.noText}>
+          <b>{count(all, 'no')}</b>failures
+        </div>
+        <div className={styles.naText}>
+          <b>{count(all, 'na')}</b>without a verdict
+        </div>
+        <div>
+          <b>{all.length}</b>experiments
+        </div>
+      </div>
+      <div className={styles.tools} role="group" aria-label="Filter and open">
+        {[['all', 'All'], ...OUTCOMES].map(([k, label]) => (
+          <button key={k} type="button" aria-pressed={filter === k} onClick={() => setFilter(k)}>
+            {label}
+          </button>
+        ))}
+        <span className={styles.spacer} />
+        <button
+          key={openAll ? 'close' : 'open'}
+          type="button"
+          aria-pressed={openAll}
+          onClick={() => setOpenAll(!openAll)}>
+          {openAll ? 'Close all' : 'Open all'}
+        </button>
+      </div>
+      {PROCESSES.map(([p, label, question]) => (
+        <section key={p} className={styles.process}>
+          <div className={styles.processHead}>
+            <b>{label}</b>
+            <span>{question}</span>
+          </div>
+          <div className={styles.cells}>
+            {WORLDS.map(([w, world, sub]) => {
+              const list = all.filter((e) => e.process === p && e.world === w);
+              const shown = list.filter((e) => filter === 'all' || e.outcome === filter);
+              const pct = (k) => (list.length ? (100 * count(list, k)) / list.length : 0);
+              const counts = OUTCOMES.map(([k, l]) => [count(list, k), l.toLowerCase()])
+                .filter(([c]) => c > 0)
+                .map(([c, l]) => `${c} ${l === 'no verdict yet' ? 'no verdict' : l}`)
+                .join(' · ');
+              return (
+                <div
+                  key={w}
+                  className={`${styles.cell} ${p === 'goal' && w === 'p' ? styles.goal : ''}`}>
+                  <div className={styles.world}>
+                    <b>{world}</b> <span>{sub}</span>
+                  </div>
+                  <div className={styles.bar} aria-hidden="true">
+                    <i className={styles.okBar} style={{width: `${pct('ok')}%`}} />
+                    <i className={styles.noBar} style={{width: `${pct('no')}%`}} />
+                    <i className={styles.naBar} style={{width: `${pct('na')}%`}} />
+                  </div>
+                  <p className={styles.counts}>{counts}</p>
+                  {shown.map((e) => (
+                    <Entry key={`${e.name}-${openAll}`} entry={e} open={openAll} />
+                  ))}
+                </div>
+              );
+            })}
+          </div>
+        </section>
+      ))}
+      <div className={styles.key}>
+        {OUTCOMES.map(([k, l]) => (
+          <span key={k}>
+            <i className={styles[`${k}Bar`]} />
+            {l}
+          </span>
+        ))}
+        <span>Dashed outline: the goal cell</span>
+      </div>
+    </div>
+  );
+}
