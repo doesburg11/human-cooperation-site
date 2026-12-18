@@ -59,6 +59,8 @@ Display 1 shows where the experiments belong. Its rows are the two questions, wi
   <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> The research map: two questions and the goal that joins them, each studied in worlds of rising realism.</figcaption>
 </figure>
 
+The same map with every experiment placed in its cell, coloured by outcome (green success, red failure, grey no verdict yet), is in the [Experiment Map](/evidence-so-far#experiment-map) of Evidence So Far.
+
 ### Where Each Question Stands
 
 **1. When does cooperation arise and last?** Partly answered.
