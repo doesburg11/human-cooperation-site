@@ -26,6 +26,8 @@ const OUTCOMES = [
   ['na', 'No verdict yet'],
 ];
 
+const OUTCOME_LABEL = {ok: 'Success', no: 'Failure', na: 'No verdict'};
+
 const useCount = {};
 for (const e of data.entries) for (const id of e.rows) useCount[id] = (useCount[id] || 0) + 1;
 
@@ -36,6 +38,7 @@ function count(list, outcome) {
 function Row({row}) {
   return (
     <div className={styles.part}>
+      {row.track && <p className={styles.track}>{row.track}</p>}
       {row.src && <p className={styles.src}>{row.src}</p>}
       <h4>Status</h4>
       <p>{row.status}</p>
@@ -65,6 +68,7 @@ function Entry({entry, open}) {
   return (
     <details className={`${styles.entry} ${styles[entry.outcome]}`} open={open || undefined}>
       <summary>
+        <span className={styles.outcome}>{OUTCOME_LABEL[entry.outcome]}</span>
         <b>{entry.name}</b>
         <span className={styles.result}>{entry.result}</span>
         {entry.badges.length > 0 && (
@@ -112,7 +116,7 @@ export default function ResearchMapOutcomes() {
           <b>{count(all, 'na')}</b>without a verdict
         </div>
         <div>
-          <b>{all.length}</b>experiments
+          <b>{all.length}</b>map entries
         </div>
       </div>
       <div className={styles.tools} role="group" aria-label="Filter and open">
@@ -123,7 +127,6 @@ export default function ResearchMapOutcomes() {
         ))}
         <span className={styles.spacer} />
         <button
-          key={openAll ? 'close' : 'open'}
           type="button"
           aria-pressed={openAll}
           onClick={() => setOpenAll(!openAll)}>

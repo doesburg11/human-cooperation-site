@@ -60,7 +60,7 @@
   font: inherit;
   min-height: 44px;
   padding: 0 16px;
-  border-radius: 22px;
+  border-radius: 0;
   border: 1.5px solid var(--rm-line);
   background: var(--rm-card);
   color: var(--ifm-font-color-base);
@@ -74,7 +74,7 @@
 }
 
 .tools button:focus-visible {
-  outline: 3px solid var(--rm-ok);
+  outline: 3px solid var(--rm-navy);
   outline-offset: 2px;
 }
 
@@ -86,7 +86,7 @@
   background: var(--rm-navy);
   color: #ffffff;
   padding: 8px 12px;
-  border-radius: 6px 6px 0 0;
+  border-radius: 0;
   display: flex;
   flex-wrap: wrap;
   gap: 2px 12px;
@@ -104,7 +104,7 @@
 
 .cell {
   background: var(--rm-cell);
-  border-radius: 6px;
+  border-radius: 0;
   padding: 9px;
   display: flex;
   flex-direction: column;
@@ -123,7 +123,7 @@
 .bar {
   display: flex;
   height: 8px;
-  border-radius: 4px;
+  border-radius: 0;
   overflow: hidden;
   background: var(--rm-line);
 }
@@ -141,7 +141,7 @@
 
 .entry {
   border-left: 5px solid;
-  border-radius: 4px;
+  border-radius: 0;
   font-size: 14px;
   line-height: 1.4;
   margin: 0;
@@ -199,7 +199,7 @@
   background: var(--rm-card);
   margin: 0 6px 6px;
   padding: 10px 11px;
-  border-radius: 4px;
+  border-radius: 0;
 }
 
 .more h4 {
@@ -216,6 +216,18 @@
   border-top: 1px solid var(--rm-line);
   margin-top: 10px;
   padding-top: 10px;
+}
+
+.outcome {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--rm-muted);
+}
+
+.track {
+  font-weight: 600;
+  margin: 0 0 4px !important;
 }
 
 .src, .note {
@@ -237,7 +249,7 @@
   display: inline-block;
   width: 12px;
   height: 12px;
-  border-radius: 3px;
+  border-radius: 0;
   margin-right: 6px;
   vertical-align: -1px;
 }
