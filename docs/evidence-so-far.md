@@ -307,7 +307,7 @@ Since 2026-12-19 each cooperation entry also carries the two labels of the [rese
 
 <figure className="site-table-figure">
   <ResearchMapOutcomes />
-  <figcaption className="site-table-caption"><strong>Display 4:</strong> The experiments on the research map, by outcome: green success, red failure, grey no verdict yet.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 4:</strong> The experiments on the research map, by outcome: green success, red failure, grey no verdict yet or a demonstration (labelled as such).</figcaption>
 </figure>
 
 ## References

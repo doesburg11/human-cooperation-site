@@ -806,7 +806,8 @@
      "/evolved-cooperation/kin-selection",
      "Kin Selection: the Moran Model"
     ]
-   ]
+   ],
+   "label": "Demonstration"
   },
   {
    "process": "evo",
@@ -1871,7 +1872,8 @@
      "/evolved-cooperation/retained-benefit",
      "Retained Benefit"
     ]
-   ]
+   ],
+   "label": "Demonstration"
   },
   {
    "process": "evo",
@@ -3166,7 +3168,8 @@
      "/learning-selection-interaction/simulations/appendices",
      "Appendices"
     ]
-   ]
+   ],
+   "label": "Demonstration"
   },
   {
    "process": "goal",

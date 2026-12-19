@@ -23,9 +23,11 @@ const WORLDS = [
 const OUTCOMES = [
   ['ok', 'Success'],
   ['no', 'Failure'],
-  ['na', 'No verdict yet'],
+  ['na', 'No verdict yet or demonstration'],
 ];
 
+// An entry's own "label" (e.g. "Demonstration") overrides the outcome label;
+// the colour stays that of its outcome.
 const OUTCOME_LABEL = {ok: 'Success', no: 'Failure', na: 'No verdict'};
 
 const useCount = {};
@@ -91,7 +93,7 @@ function Entry({entry, open}) {
   return (
     <details className={`${styles.entry} ${styles[entry.outcome]}`} open={open || undefined}>
       <summary>
-        <span className={styles.outcome}>{OUTCOME_LABEL[entry.outcome]}</span>
+        <span className={styles.outcome}>{entry.label || OUTCOME_LABEL[entry.outcome]}</span>
         <b>{entry.name}</b>
         <span className={styles.result}>{entry.result}</span>
         {entry.badges.length > 0 && (
@@ -164,7 +166,7 @@ export default function ResearchMapOutcomes() {
           <b>{count(all, 'no')}</b>failures
         </div>
         <div className={styles.naText}>
-          <b>{count(all, 'na')}</b>without a verdict
+          <b>{count(all, 'na')}</b>demonstrations or without a verdict
         </div>
         <div>
           <b>{all.length}</b>map entries
@@ -197,7 +199,7 @@ export default function ResearchMapOutcomes() {
               const pct = (k) => (list.length ? (100 * count(list, k)) / list.length : 0);
               const counts = OUTCOMES.map(([k, l]) => [count(list, k), l.toLowerCase()])
                 .filter(([c]) => c > 0)
-                .map(([c, l]) => `${c} ${l === 'no verdict yet' ? 'no verdict' : l}`)
+                .map(([c, l]) => `${c} ${l === 'no verdict yet or demonstration' ? 'grey' : l}`)
                 .join(' · ');
               return (
                 <div
