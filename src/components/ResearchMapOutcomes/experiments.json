@@ -138,7 +138,7 @@
    "src": "",
    "status": "Replication not met in full; choice test met (pre-registered); PredPreyGrass part closed 2026-12-10",
    "shows": "Three of the four runs in the paper's main figure were reproduced in 10/10 seeds (shift to provisioning and faithfulness in groups of 8: 0.78 and 0.85 against the paper's 0.80 and 0.85); the shift in groups of 16 was under way but far behind the paper (2/10). With pairs formed at random, the registered choice test found faithfulness at 0.06 against 0.85 and lower mean provisioning (0.34 against 0.78); the same test was met again with the gene copies added instead of averaged. Looked at afterwards, only the two to four weakest of eight ranks provided.",
-   "limit": "An abstract model with groups and genes, without space or food; rebuilt from the text; four of the paper's 162 published settings tested; traits rise more slowly than in the paper, and a change tried afterwards (gene copies added, not averaged) reproduced all four runs but made groups of 8 about twice as fast as in the paper; the engine check passed only after an amendment written after its first data; the choice test is one setting. In PredPreyGrass a screen with fixed rules passed (providers fathered 2.16 times as many children that grew up per male as keepers when the male who last fed a mother fathered her next child, 1.68 times under the nearest-male rule); the tie is imposed there, not learned or evolved. Three later screens did not pass. One, which required the mother to be near the male who fed her, was stopped early. In the other two a fixed rule held the male near her, and he had fewer children that grew up than a provider that did not stay.",
+   "limit": "An abstract model with groups and genes, without space or food; rebuilt from the text; four of the paper's 162 published settings tested; traits rise more slowly than in the paper, and a change tried afterwards (gene copies added, not averaged) reproduced all four runs but made groups of 8 about twice as fast as in the paper; the engine check passed only after an amendment written after its first data; the choice test is one setting. In PredPreyGrass a screen with fixed rules passed (providers fathered 2.16 times as many children that grew up per male as keepers when the male who last fed a mother fathered her next child, 1.68 times under the nearest-male rule); the tie is imposed there, not learned or evolved. Three later screens did not pass. One, which required the mother to be near the male who fed her, was stopped early. In the other two a fixed rule held the male near her, and he had fewer children that grew up than a provider that did not stay. A reward for food handed to mothers raised the food handed over 1.66 times, but fewer children came of age than in the reference arm (12.14 against 13.65 per episode; aging_family_provisioning section 21).",
    "links": [
     [
      "/evolved-cooperation/pair-bonding-progress",
@@ -148,7 +148,7 @@
    "track": "Pair-bonding line (step 1: rebuild of Gavrilets 2012)"
   },
   "43a2c2": {
-   "src": "From Display 3 above and the RESULTS.md files of the three screens in EvolvedCooperation",
+   "src": "From Display 5 of Evidence So Far and the RESULTS.md files of the three screens in EvolvedCooperation",
    "status": "Not passed (three screens, each closed)",
    "shows": "Payoff screen without prey (joint_harvest_screen, 2026-12-12): at kinship 0.2 with half of competition local (assumed), 0 of 1,350 ecologies were robust (68 needed); where joint work held (513), 481 had no dilemma. With the option to leave a slacker (joint_harvest_partner_choice, choosiness evolving): 0 of 1,296 robust (65 needed). With work that depends on the partner's last act (joint_harvest_reciprocity, 2026-12-13, all traits evolving): 0 of 414 robust (83 needed); work kept in no run.",
    "limit": "Diagnostic: work lasted in 63% of runs when demand and forgiveness were both frozen, in at most 0.2% when either could evolve (241 selected settings). Benefit from the harvest curve 1.5 to 27 times at the best effort for a pair; lower efforts not calculated.",
@@ -168,7 +168,7 @@
    ]
   },
   "9535b6": {
-   "src": "From \"Three follow-up screens\" above",
+   "src": "From a former section of Evidence So Far (\"Three follow-up screens\", 2026-12-14)",
    "status": "Not passed (one screen, hard stop)",
    "shows": "Calling others to short-lived food, in a simple model outside PredPreyGrass, rebuilt after Torney et al. (2011). Calling lasted only as a small minority, about 6%, in the one setting tested further. When everybody called, foragers that never called spread.",
    "limit": "",
@@ -257,7 +257,7 @@
    "track": "Restrained grazing, Pepper and Smuts (2000) (2026-12-12)"
   },
   "04bfaf": {
-   "src": "From Display 1 above and the README of stag_hunt_sharing in EvolvedCooperation",
+   "src": "From a former table of Evidence So Far and the README of stag_hunt_sharing in EvolvedCooperation",
    "status": "Not passed; line closed after the threshold screen (2026-11-13)",
    "shows": "Sharing of stag catches as insurance, in a spatial stag hunt. In the first sweep, targeted sharing with diminishing returns helped only at stag-to-hare ratios of 1.25 and 1.5, not at 0.8, 1 or 2. In later sweeps, at a stag success rate of 0.5 targeted sharing helped only for richer stags (ratios 1.5 to 3); at 0.2 it did not help under diminishing returns. Untargeted sharing helped in 1 of 96 conditions and hurt in 18. The threshold screen put the needed stag value at 1.75, 1.4 and 1.2 times the alternative at success rates of 0.3, 0.45 and 0.6.",
    "limit": "With linear fitness no threshold was found: help appeared at some ratios but not at every larger one. One of four insurance screens; none established sharing as a cooperation mechanism.",
@@ -269,7 +269,7 @@
    ]
   },
   "3b201a": {
-   "src": "From Display 3 above and the RESULTS.md of rotting_meat_exchange in EvolvedCooperation",
+   "src": "From Display 5 of Evidence So Far and the RESULTS.md of rotting_meat_exchange in EvolvedCooperation",
    "status": "Not passed (three runs: first, repaired, longer lives); line closed 2026-12-17",
    "shows": "Gifts of meat that rots, between lasting partners who keep count. Benefit 3 to 14 times the cost in a calculation with one fixed type. Giving held by the registered bar in none of 24 settings; it wore down to 2 to 53% of the generous start; never-givers made up 14 to 95%, and givers had become stingy. Giving was higher than with shuffled memory in 22 settings, but memory did not select cheaters out. Longer lives (25 to 43 gifts per life): giving lasted by the registered bar in 0 of 8 settings (4 needed); with partnerships of about 60 days it averaged 94 to 105% of the generous start (1 to 6% with shuffled memory), but came and went and about a third were cheaters (25% allowed).",
    "limit": "In the first run a fault made the never-givers pay back gifts they had received, so true never-givers were not tested; the repaired run is the one reported. Benefit not measured at the levels that evolved.",
@@ -294,7 +294,7 @@
    "track": "Ecological evolved-cooperation models"
   },
   "ff5a39": {
-   "src": "From \"Costly Cooperation in PredPreyGrass: Conclusion\" above",
+   "src": "From \"Cooperation in PredPreyGrass: Conclusion\" on Evidence So Far",
    "status": "Cheaters selected out; no dilemma found",
    "shows": "In an older hunt, shown in the repository's front-page animation, predators may refuse to help and still share 10% of the catch. Cheaters by birth were selected out.",
    "limit": "Refusing would have paid a joiner more in only 0.09% of encounters, so the result is consistent with mutual benefit: it does not test cooperation against a real temptation to cheat.",
@@ -306,7 +306,7 @@
    ]
   },
   "61e105": {
-   "src": "From \"Three follow-up screens\" above",
+   "src": "From a former section of Evidence So Far (\"Three follow-up screens\", 2026-12-14)",
    "status": "Temptation found; no protection tested (pre-registered screen)",
    "shows": "At the original 10% share, refusing would have paid a joiner in 0.07% of encounters; at 30% in 25%, and from 50% in about 41%. Cheaters that step back only when they are not needed: at 10% one was selected out and the other did as well as labelled predators; at 30% neither was selected out nor shown to spread; from 50% both spread, with 1.4 to 1.75 times the offspring. Predators that never help did not spread.",
    "limit": "No protection against these cheaters was tested, and the joiners of this one trained model do not adapt.",
@@ -318,7 +318,7 @@
    ]
   },
   "3df389": {
-   "src": "From the line's records in the PredPreyGrass repository and Display 3 above",
+   "src": "From the line's records in the PredPreyGrass repository and Display 5 of Evidence So Far",
    "status": "Not passed (first PredPreyGrass screen, 2026-12-12)",
    "shows": "Rule-based restraint in grazing on PredPreyGrass grass. Switching to over-grazing cost the over-grazer 0.34 offspring, so there was no dilemma.",
    "limit": "The level 1 and level 2 tests were invalid: neutral trials resolved too slowly.",
@@ -330,7 +330,7 @@
    ]
   },
   "40446e": {
-   "src": "From Display 3 above and \"Costly Cooperation in PredPreyGrass: Conclusion\" above",
+   "src": "From Display 5 of Evidence So Far and \"Cooperation in PredPreyGrass: Conclusion\" on Evidence So Far",
    "status": "Not passed; line closed 2026-12-13",
    "shows": "A map of 32 grass layouts with an evolving stop level. In the one layout with restraint and a dilemma, restraint was kept in 18 of 20 runs, against 0 of 20 in the control, as a mixture. Single over-grazers disappeared in all 30,000 trials.",
    "limit": "The registered level 2 test was invalid (neutral trials too slow) and could not have passed: with mutation, four of five over-grazing types held 0.26 to 0.32 on average and were not kept below a quarter in enough runs (1 to 6 of 20, 15 needed).",
@@ -366,10 +366,10 @@
    ]
   },
   "a3257a": {
-   "src": "From the line's records in the PredPreyGrass repository and Display 3 above",
+   "src": "From the line's records in the PredPreyGrass repository and Display 5 of Evidence So Far",
    "status": "Not passed (2026-12-13); closed",
    "shows": "With shared, fixed food, gifts let the same food support only about 1% more predators: births and deaths waste almost no energy under PPG's rules. A gift was worth 2.3 to 3.1 times its cost when giving is rare, 4.4 to 5.1 when common. Giving only to predators in good, inherited standing: single non-givers were kept out (0.6% took over, neutral 1.9%, shuffled control 9.8%).",
-   "limit": "Once non-givers kept arising, giving lasted in 0 of 40 runs; after a repair of a design flaw (standing could not recover once nobody was in good standing) in 1 of 28 runs (14 needed). With personal standing non-givers took over.",
+   "limit": "Once non-givers kept arising, giving lasted in 0 of 40 runs; after a repair of a design flaw (standing could not recover once nobody was in good standing) in 1 of 28 runs (14 needed), although non-givers and half-givers held less than with shuffled standing (58% against 83%). With personal standing non-givers took over.",
    "links": [
     [
      "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/continuous_space/rescue_gift_simulation/RESULTS.md",
@@ -378,7 +378,7 @@
    ]
   },
   "dd140a": {
-   "src": "From \"Three follow-up screens\" above",
+   "src": "From a former section of Evidence So Far (\"Three follow-up screens\", 2026-12-14)",
    "status": "Not passed (pre-registered screen)",
    "shows": "Gifts in a world with two necessary foods, meat and fruit. A gift of 2 units was followed by 0.3 to 0.9 more births of the receiver, but no kind of gift cleared the registered bars.",
    "limit": "For meat no cost to the giver was shown (consistent with mutual benefit or a cost too small to measure); most of these gifts went from males to females, whose births can include the male's. For fruit a cost was measured, but such gifts were possible too seldom or the result was not stable.",
@@ -1049,8 +1049,8 @@
    ],
    "site": [
     [
-     "/evidence-so-far#null-results",
-     "Evidence So Far: Null Results"
+     "/evidence-so-far#question-1-cooperation-by-level",
+     "Evidence So Far: Question 1, by level"
     ],
     [
      "/evidence-so-far#what-wore-the-protection-away",
@@ -1189,8 +1189,8 @@
    ],
    "site": [
     [
-     "/evidence-so-far#a-pattern-across-the-lines",
-     "Evidence So Far: A Pattern Across the Lines"
+     "/evidence-so-far#why-the-lines-fell-short",
+     "Evidence So Far: Why the lines fell short"
     ],
     [
      "/evidence-so-far#what-wore-the-protection-away",
@@ -1235,8 +1235,8 @@
    ],
    "site": [
     [
-     "/evidence-so-far#three-follow-up-screens",
-     "Evidence So Far: Three follow-up screens"
+     "/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion",
+     "Evidence So Far: Cooperation in PredPreyGrass, conclusion"
     ]
    ]
   },
@@ -1454,8 +1454,8 @@
      "Kin Selection: Definition and Progress"
     ],
     [
-     "/evidence-so-far#null-results",
-     "Evidence So Far: Null Results"
+     "/evidence-so-far#question-1-cooperation-by-level",
+     "Evidence So Far: Question 1, by level"
     ]
    ]
   },
@@ -1643,8 +1643,8 @@
    ],
    "site": [
     [
-     "/evidence-so-far#null-results",
-     "Evidence So Far: Null Results"
+     "/evidence-so-far#question-1-cooperation-by-level",
+     "Evidence So Far: Question 1, by level"
     ],
     [
      "/evidence-so-far#what-wore-the-protection-away",
@@ -1692,8 +1692,8 @@
    ],
    "site": [
     [
-     "/evidence-so-far#a-pattern-across-the-lines",
-     "Evidence So Far: A Pattern Across the Lines"
+     "/evidence-so-far#why-the-lines-fell-short",
+     "Evidence So Far: Why the lines fell short"
     ],
     [
      "/evidence-so-far#what-wore-the-protection-away",
@@ -1732,8 +1732,8 @@
    ],
    "site": [
     [
-     "/evidence-so-far#a-pattern-across-the-lines",
-     "Evidence So Far: A Pattern Across the Lines"
+     "/evidence-so-far#why-the-lines-fell-short",
+     "Evidence So Far: Why the lines fell short"
     ],
     [
      "/evidence-so-far#what-wore-the-protection-away",
@@ -1781,8 +1781,8 @@
      "A Replicated Stag Hunt"
     ],
     [
-     "/evidence-so-far#a-pattern-across-the-lines",
-     "Evidence So Far: A Pattern Across the Lines"
+     "/evidence-so-far#why-the-lines-fell-short",
+     "Evidence So Far: Why the lines fell short"
     ]
    ]
   },
@@ -2006,11 +2006,11 @@
    "site": [
     [
      "/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion",
-     "Evidence So Far: Costly Cooperation in PredPreyGrass: Conclusion"
+     "Evidence So Far: Cooperation in PredPreyGrass, conclusion"
     ],
     [
-     "/evidence-so-far#a-pattern-across-the-lines",
-     "Evidence So Far: A Pattern Across the Lines"
+     "/evidence-so-far#why-the-lines-fell-short",
+     "Evidence So Far: Why the lines fell short"
     ]
    ]
   },
@@ -2052,8 +2052,8 @@
    ],
    "site": [
     [
-     "/evidence-so-far#three-follow-up-screens",
-     "Evidence So Far: Three follow-up screens"
+     "/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion",
+     "Evidence So Far: Cooperation in PredPreyGrass, conclusion"
     ]
    ]
   },
@@ -2096,8 +2096,8 @@
    ],
    "site": [
     [
-     "/evidence-so-far#a-pattern-across-the-lines",
-     "Evidence So Far: A Pattern Across the Lines"
+     "/evidence-so-far#why-the-lines-fell-short",
+     "Evidence So Far: Why the lines fell short"
     ]
    ]
   },
@@ -2139,11 +2139,11 @@
    "site": [
     [
      "/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion",
-     "Evidence So Far: Costly Cooperation in PredPreyGrass: Conclusion"
+     "Evidence So Far: Cooperation in PredPreyGrass, conclusion"
     ],
     [
-     "/evidence-so-far#a-pattern-across-the-lines",
-     "Evidence So Far: A Pattern Across the Lines"
+     "/evidence-so-far#why-the-lines-fell-short",
+     "Evidence So Far: Why the lines fell short"
     ],
     [
      "/evidence-so-far#what-wore-the-protection-away",
@@ -2186,8 +2186,8 @@
    ],
    "site": [
     [
-     "/evidence-so-far#a-pattern-across-the-lines",
-     "Evidence So Far: A Pattern Across the Lines"
+     "/evidence-so-far#why-the-lines-fell-short",
+     "Evidence So Far: Why the lines fell short"
     ]
    ]
   },
@@ -2224,10 +2224,6 @@
     ]
    ],
    "site": [
-    [
-     "/evidence-so-far#a-pattern-across-the-lines",
-     "Evidence So Far: A Pattern Across the Lines"
-    ],
     [
      "/evidence-so-far#why-the-lines-fell-short",
      "Evidence So Far: Why the lines fell short"
@@ -2275,7 +2271,7 @@
    "site": [
     [
      "/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion",
-     "Evidence So Far: Costly Cooperation in PredPreyGrass: Conclusion"
+     "Evidence So Far: Cooperation in PredPreyGrass, conclusion"
     ],
     [
      "/evidence-so-far#why-the-lines-fell-short",
@@ -2328,8 +2324,8 @@
    ],
    "site": [
     [
-     "/evidence-so-far#three-follow-up-screens",
-     "Evidence So Far: Three follow-up screens"
+     "/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion",
+     "Evidence So Far: Cooperation in PredPreyGrass, conclusion"
     ],
     [
      "/evidence-so-far#moved-energy",
@@ -2577,8 +2573,8 @@
    ],
    "site": [
     [
-     "/evidence-so-far#null-results",
-     "Evidence So Far: Null Results"
+     "/evidence-so-far#question-1-cooperation-by-level",
+     "Evidence So Far: Question 1, by level"
     ],
     [
      "/evidence-so-far#moved-energy",
@@ -2769,7 +2765,7 @@
    "site": [
     [
      "/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion",
-     "Evidence So Far: Costly Cooperation in PredPreyGrass: Conclusion"
+     "Evidence So Far: Cooperation in PredPreyGrass, conclusion"
     ]
    ]
   },

@@ -26,6 +26,30 @@ const OUTCOMES = [
   ['na', 'No verdict yet or demonstration'],
 ];
 
+// The by-level view: every entry in one group, checked in this order (the
+// first match wins). Levels reached by the framework's full test come first;
+// none has an entry yet (re-grade of 2026-12-19), so those groups say so.
+const PROCESS_NAME = {evo: 'Evolution', learn: 'Learning', both: 'Nature and nurture', goal: 'Goal row'};
+const WORLD_NAME = {s: 'simple world', e: 'ecological world', p: 'PredPreyGrass'};
+const LEVEL_GROUPS = [
+  ['full1', 'Level 1 reached', 'Cooperation arises and lasts while defectors keep arising, by the full test (the target).', (g) => g && g.level === 'level 1'],
+  ['full2', 'Level 2 reached', 'Once common, cooperation lasts against each named invader, by the full test.', (g) => g && g.level === 'level 2'],
+  ['full3', 'Level 3 reached', 'Cooperation arises from rare above a control and neutral markers, by the full test.', (g) => g && g.level === 'level 3'],
+  ['p1', 'Partial tests point to level 1', 'Both parts passed a weaker comparison; not the level itself.', (g) => g && g.partial === 'level 1'],
+  ['p2', 'Partial tests point to level 2', '"Lasts" passed a weaker comparison, e.g. invaders not introduced repeatedly or not compared with neutral markers.', (g) => g && g.partial === 'level 2'],
+  ['p3', 'Partial tests point to level 3', '"Arises" passed a weaker comparison, e.g. no neutral markers, no mechanism-off control, or in learning only chance.', (g) => g && g.partial === 'level 3'],
+  ['failed', 'A part failed', 'The test of arising or lasting that was run missed its registered criterion; the entry says what was measured.', (g) => g && (g.arises === 'failed' || g.lasts === 'failed')],
+  ['inconclusive', 'Inconclusive', 'The test ran but could not tell, e.g. neutral trials did not finish or training collapsed.', (g) => g && (g.arises === 'inconclusive' || g.lasts === 'inconclusive')],
+  ['foothold', 'Spread from a foothold only', 'Spread only from a seeded group, which is not a level.', (g) => g && g.arises === 'foothold only'],
+  ['untested', 'Neither part tested', 'Screens that stopped before a test of arising or lasting (most because help was worth too little), and demonstrations.', (g) => !!g],
+  ['ungraded', 'Not graded', 'The nature-and-nurture row: mostly survival and bodies, with its own measures.', () => true],
+];
+const DILEMMA_ORDER = {yes: 0, mixed: 1, no: 2, 'not measured': 3};
+
+function levelGroup(entry) {
+  return LEVEL_GROUPS.find(([, , , test]) => test(entry.grade))[0];
+}
+
 // An entry's own "label" (e.g. "Demonstration") overrides the outcome label;
 // the colour stays that of its outcome.
 const OUTCOME_LABEL = {ok: 'Success', no: 'Failure', na: 'No verdict'};
@@ -88,13 +112,18 @@ function Grade({g}) {
   );
 }
 
-function Entry({entry, open}) {
+function Entry({entry, open, place}) {
   const shared = entry.rows.some((id) => useCount[id] > 1);
   return (
     <details className={`${styles.entry} ${styles[entry.outcome]}`} open={open || undefined}>
       <summary>
         <span className={styles.outcome}>{entry.label || OUTCOME_LABEL[entry.outcome]}</span>
         <b>{entry.name}</b>
+        {place && (
+          <span className={styles.place}>
+            {PROCESS_NAME[entry.process]} · {WORLD_NAME[entry.world]}
+          </span>
+        )}
         <span className={styles.result}>{entry.result}</span>
         {entry.badges.length > 0 && (
           <span className={styles.badges}>
@@ -155,6 +184,7 @@ function Entry({entry, open}) {
 export default function ResearchMapOutcomes() {
   const [filter, setFilter] = useState('all');
   const [openAll, setOpenAll] = useState(false);
+  const [view, setView] = useState('map');
   const all = data.entries;
   return (
     <div className={styles.wrap}>
@@ -172,6 +202,14 @@ export default function ResearchMapOutcomes() {
           <b>{all.length}</b>map entries
         </div>
       </div>
+      <div className={styles.tools} role="group" aria-label="Arrange">
+        <span className={styles.toolLabel}>Arrange:</span>
+        {[['map', 'On the research map'], ['level', 'By level']].map(([k, label]) => (
+          <button key={k} type="button" aria-pressed={view === k} onClick={() => setView(k)}>
+            {label}
+          </button>
+        ))}
+      </div>
       <div className={styles.tools} role="group" aria-label="Filter and open">
         {[['all', 'All'], ...OUTCOMES].map(([k, label]) => (
           <button key={k} type="button" aria-pressed={filter === k} onClick={() => setFilter(k)}>
@@ -186,7 +224,33 @@ export default function ResearchMapOutcomes() {
           {openAll ? 'Close all' : 'Open all'}
         </button>
       </div>
-      {PROCESSES.map(([p, label, question]) => (
+      {view === 'level' && LEVEL_GROUPS.map(([k, label, text]) => {
+        const list = all
+          .filter((e) => levelGroup(e) === k)
+          .sort((a, b) =>
+            a.grade && b.grade ? DILEMMA_ORDER[a.grade.dilemma] - DILEMMA_ORDER[b.grade.dilemma] : 0);
+        const shown = list.filter((e) => filter === 'all' || e.outcome === filter);
+        return (
+          <section key={k} className={styles.process}>
+            <div className={styles.processHead}>
+              <b>{label}</b>
+              <span>
+                {list.length} {list.length === 1 ? 'entry' : 'entries'}. {text}
+              </span>
+            </div>
+            {list.length === 0 ? (
+              <p className={styles.empty}>No entry.</p>
+            ) : (
+              <div className={styles.levelList}>
+                {shown.map((e) => (
+                  <Entry key={`${e.name}-${openAll}`} entry={e} open={openAll} place />
+                ))}
+              </div>
+            )}
+          </section>
+        );
+      })}
+      {view === 'map' && PROCESSES.map(([p, label, question]) => (
         <section key={p} className={styles.process}>
           <div className={styles.processHead}>
             <b>{label}</b>
@@ -230,7 +294,8 @@ export default function ResearchMapOutcomes() {
             {l}
           </span>
         ))}
-        <span>Dashed outline: the goal cell</span>
+        {view === 'map' && <span>Dashed outline: the goal cell</span>}
+        {view === 'level' && <span>Within a group: dilemma first, then dilemma differing by setting, no dilemma, not measured</span>}
       </div>
     </div>
   );
