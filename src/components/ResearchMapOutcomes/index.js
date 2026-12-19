@@ -38,7 +38,7 @@ const LEVEL_GROUPS = [
   ['p1', 'Partial tests point to level 1', 'Both parts passed a weaker comparison; not the level itself.', (g) => g && g.partial === 'level 1'],
   ['p2', 'Partial tests point to level 2', '"Lasts" passed a weaker comparison, e.g. invaders not introduced repeatedly or not compared with neutral markers.', (g) => g && g.partial === 'level 2'],
   ['p3', 'Partial tests point to level 3', '"Arises" passed a weaker comparison, e.g. no neutral markers, no mechanism-off control, or in learning only chance.', (g) => g && g.partial === 'level 3'],
-  ['failed', 'A part failed', 'The test of arising or lasting that was run missed its registered criterion; the entry says what was measured.', (g) => g && (g.arises === 'failed' || g.lasts === 'failed')],
+  ['failed', 'A part failed', 'The test of arising or lasting that was run missed its registered criterion, or showed no detectable effect in an exploratory test; the entry says what was measured.', (g) => g && (g.arises === 'failed' || g.lasts === 'failed')],
   ['inconclusive', 'Inconclusive', 'The test ran but could not tell, e.g. neutral trials did not finish or training collapsed.', (g) => g && (g.arises === 'inconclusive' || g.lasts === 'inconclusive')],
   ['foothold', 'Spread from a foothold only', 'Spread only from a seeded group, which is not a level.', (g) => g && g.arises === 'foothold only'],
   ['untested', 'Neither part tested', 'Screens that stopped before a test of arising or lasting (most because help was worth too little), and demonstrations.', (g) => !!g],

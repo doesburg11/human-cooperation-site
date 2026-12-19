@@ -24,7 +24,7 @@ Each table has a **Process** column that says how behavior changes in the model:
 - **Learning**: within-lifetime adaptation only, with no evolutionary component.
 - **Evolution + Learning**: both act in the same model. That the two can work better together than either alone is the site's central two-timescale claim.
 
-For the cooperation models, "met" in a row means the model met its own registered test. By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md) (level 3: cooperation arises from rare; level 2: once common it lasts against the defectors tested; level 1: both, while defectors keep arising) no model graded so far reaches a level; for some, partial tests point to one. The grades are in the [Experiment Map](/evidence-so-far#experiment-map), which can also arrange them by level. A few models on this page have no entry there and are not graded, among them Foerster et al. (2018) and Searching for Emergent Cooperation.
+For the cooperation models, "met" in a row means the model met its own registered test. By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md) (level 3: cooperation arises from rare; level 2: once common it lasts against the defectors tested; level 1: both, while defectors keep arising) no model graded so far reaches a level; for some, partial tests point to one. The grades are in the [Experiment Map](/evidence-so-far#experiment-map), which can also arrange them by level.
 
 Some tables list **published models rebuilt here** from scratch. Not every one of them reproduces its paper's main claim, and some have not tested it yet; where that is so, the row says it.
 
