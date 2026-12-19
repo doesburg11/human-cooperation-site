@@ -48,7 +48,7 @@ A central question concerns motivation: **when does selection favor inherited re
 
 ## The Research Map
 
-Display 1 shows where the experiments belong. Its rows are the two questions, with the goal that joins them at the bottom. Its columns are worlds of rising realism: simple worlds that isolate one ingredient, ecological worlds with space and resources, and finally PredPreyGrass, the project's main world, in which predators stand for humans. Each row is a ladder from left to right, and the bottom-right cell is the goal.
+Display 1 shows where the experiments belong. Its rows are the two questions, with the goal that joins them at the bottom. Its columns are worlds of rising realism: simple worlds that isolate one ingredient, ecological worlds with space and resources, and finally PredPreyGrass, the project's main world, in which predators stand for humans. Each row is a ladder from left to right, and the bottom-right cell is the goal: cooperation from evolution and learning together in PredPreyGrass. The project's target is level 1 there, cooperation among predators that arises from rare and lasts while defectors keep arising. It counts by any process, so it can also be reached in the evolution or learning row of the PredPreyGrass column.
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
   <img
@@ -74,7 +74,7 @@ The same map with every experiment placed in its cell, coloured by outcome (gree
 - In a rebuild of the world of [Ackley and Littman (1991)](/learning-selection-interaction/ackley-littman-1991), 83 of 100 populations with both evolution and learning lasted the full run, against 37 with learning alone and 33 with evolution alone.
 - In PredPreyGrass, learning [changed how the speed of predators evolved](/learning-selection-interaction/predpreygrass-continuous/evolving-bodies). Most [earlier trials](/learning-selection-interaction/darwin-baldwin-trial-log) there found no reliable effect.
 
-**Goal: cooperation from both together.** Not reached.
+**Goal: cooperation from both together.** Not reached. No entry in any row has reached the target, level 1 among predators in PredPreyGrass.
 
 - In the [two-timescale simulations](/learning-selection-interaction/simulations), evolution and learning act together on cooperation, but they were not compared with either process alone, and cooperation did not start rare.
 - In a [model of households](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/kin_selection/learning/README.md) in which care for kin is learned, populations lasted no better than with a small fixed amount of care.
