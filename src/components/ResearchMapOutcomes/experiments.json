@@ -3350,7 +3350,7 @@
    ],
    "grade": {
     "level": "none",
-    "dilemma": "no",
+    "dilemma": "not measured",
     "arises": "not tested",
     "lasts": "not tested",
     "level1": "not tested",
@@ -3359,9 +3359,10 @@
      "benefit-removal or neutral-marker control",
      "named invader set and trained exploiters",
      "pre-registration",
-     "more than one training per setting"
+     "more than one training per setting",
+     "a dilemma measurement in this model"
     ],
-    "note": "Predators learn a join-hunt action and carry an inherited cooperation trait. The module's evaluation report (joining about 80-94%, falling to about 0.60 at scavenger fractions 0.3-0.4; joiners and solo hunters reproducing more than free-riders) was copied from the ancestor module without the inherited trait, so it does not describe this model; the dilemma label rests on those copied numbers. In those settings free-riding appears not to pay, consistent with mutual benefit (one training per setting, hunt styles classified after the fact). Whether selection favours the trait was not tested against a control, and no invasion test was run."
+    "note": "Predators learn a join-hunt action and carry an inherited cooperation trait. The module's evaluation report (joining about 80-94%, falling to about 0.60 at scavenger fractions 0.3-0.4; joiners and solo hunters reproducing more than free-riders) was copied from the ancestor module without the inherited trait, so it does not describe this model; no dilemma was measured in this model. In those settings free-riding appears not to pay, consistent with mutual benefit (one training per setting, hunt styles classified after the fact). Whether selection favours the trait was not tested against a control, and no invasion test was run."
    },
    "code": [
     [
