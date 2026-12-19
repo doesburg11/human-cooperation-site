@@ -1,6 +1,7 @@
 ---
 id: baldwin-effect
 title: The Baldwin Effect
+description: "The Baldwin effect: how learning within a lifetime can steer which genes selection favors, its history since 1896, and why it is more prominent in computer science than in biology."
 sidebar_position: 8
 slug: /learning-selection-interaction/baldwin-effect
 ---

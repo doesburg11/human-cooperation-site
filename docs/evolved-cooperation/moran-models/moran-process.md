@@ -1,5 +1,6 @@
 ---
 title: The Moran Process
+description: "An introduction to the Moran process: how inherited variants spread or disappear in a finite, fixed-size population through birth-death events, selection and drift."
 sidebar_position: 0
 slug: /evolved-cooperation/moran-process
 ---

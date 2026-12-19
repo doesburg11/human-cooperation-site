@@ -1,5 +1,6 @@
 ---
 title: What is Cooperation?
+description: A broad definition of cooperation, its subdivision into four forms such as mutual accommodation and active support, and the difference between necessary and voluntary cooperation.
 sidebar_position: 2
 slug: /what-is-cooperation
 ---

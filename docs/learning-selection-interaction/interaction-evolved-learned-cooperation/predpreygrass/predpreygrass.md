@@ -1,13 +1,14 @@
 ---
 id: predpreygrass
 title: PredPreyGrass
+description: "An introduction to PredPreyGrass: the grid world of predators, prey and grass trained with multi-agent PPO, and how it maps onto ancestral human behavior."
 sidebar_position: 2
 slug: /learning-selection-interaction/predpreygrass
 ---
 
 # PredPreyGrass
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>This page describes the conceptual mapping. For the actual trial-by-trial results — what has been tried, what worked, and what remains open — see the <a href="/learning-selection-interaction/darwin-baldwin-trial-log">Darwin/Baldwin Trial Log</a>.</div>
+<div className="site-box">This page describes the conceptual mapping. For the actual trial-by-trial results — what has been tried, what worked, and what remains open — see the <a href="/learning-selection-interaction/darwin-baldwin-trial-log">Darwin/Baldwin Trial Log</a>.</div>
 
 ## What Is PredPreyGrass?
 

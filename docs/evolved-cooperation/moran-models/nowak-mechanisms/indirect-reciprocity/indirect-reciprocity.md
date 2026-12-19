@@ -1,6 +1,7 @@
 ---
 id: indirect-reciprocity
 title: Indirect Reciprocity
+description: "Indirect reciprocity in the Moran engine: cooperation sustained by public reputation, with help routed towards high-reputation recipients, and the parameters used."
 sidebar_position: 3
 slug: /evolved-cooperation/indirect-reciprocity
 ---
@@ -9,7 +10,7 @@ import GithubLink from '@site/src/components/GithubLink';
 
 <GithubLink href="https://github.com/doesburg11/EvolvedCooperation/tree/main/moran_models/nowak_mechanisms/indirect_reciprocity" />
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>Indirect reciprocity is cooperation sustained by reputation. Rather than requiring repeated encounters with the same individual, an agent helps others whose public reputation signals that they are good cooperators — "I help you because others are watching."</div>
+<div className="site-box">Indirect reciprocity is cooperation sustained by reputation. Rather than requiring repeated encounters with the same individual, an agent helps others whose public reputation signals that they are good cooperators — "I help you because others are watching."</div>
 
 ## How It Is Implemented Here
 

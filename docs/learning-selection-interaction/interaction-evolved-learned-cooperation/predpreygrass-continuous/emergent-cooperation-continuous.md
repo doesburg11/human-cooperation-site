@@ -1,6 +1,7 @@
 ---
 id: emergent-cooperation-continuous
 title: Searching for Emergent Cooperation
+description: A search for cooperation learned from self-interest in continuous PredPreyGrass, testing five candidates from prey swarming to large prey, with a birth reward only.
 sidebar_position: 5
 slug: /learning-selection-interaction/predpreygrass-continuous/emergent-cooperation
 ---

@@ -1,6 +1,7 @@
 ---
 id: predpreygrass-energy-entropy
 title: Energy and Entropy in PredPreyGrass
+description: How energy enters PredPreyGrass through regrowing grass, moves between levels by feeding and leaves through metabolism, creating the scarcity that selection depends on.
 sidebar_position: 3
 slug: /learning-selection-interaction/predpreygrass-energy-entropy
 ---

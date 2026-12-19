@@ -1,6 +1,7 @@
 ---
 id: simulations-model-3-extended
 title: Model 3 - Extended (Reputation, Partner Choice, Forgiveness)
+description: "Model 3 of the two-timescale simulations: Q-learning extended with reputation, partner choice through refusal, and forgiveness after betrayal."
 sidebar_position: 4
 slug: /learning-selection-interaction/simulations/model-3
 ---

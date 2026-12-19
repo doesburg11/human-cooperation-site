@@ -1,6 +1,7 @@
 ---
 id: mckee2023
 title: The McKee et al. (2023) Reputation Replication
+description: "A replication of McKee et al. (2023): whether an intrinsic motivation for reputation lets reinforcement learners in Cleanup show the group strategies seen in identifiable human groups."
 sidebar_position: 3
 slug: /learned-cooperation/mckee2023
 ---
@@ -13,7 +14,7 @@ import GithubLink from '@site/src/components/GithubLink';
 
 ## 1. The Question the Paper Asks
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>McKee, Hughes, Zhu, Chadwick, Koster, Castañeda, Beattie, Graepel, Botvinick & Leibo (2023), *A Multi-Agent Reinforcement Learning Model of Reputation and Cooperation in Human Groups*, asks whether an intrinsic motivation for <strong>reputation</strong> — an aversion to having a worse standing than the group average — can, on its own, produce the same group coordination strategies that DeepMind's human participants showed when they could see each other's contributions (an <strong>identifiable</strong> condition) versus when they couldn't (<strong>anonymous</strong>).</div>
+<div className="site-box">McKee, Hughes, Zhu, Chadwick, Koster, Castañeda, Beattie, Graepel, Botvinick & Leibo (2023), *A Multi-Agent Reinforcement Learning Model of Reputation and Cooperation in Human Groups*, asks whether an intrinsic motivation for <strong>reputation</strong> — an aversion to having a worse standing than the group average — can, on its own, produce the same group coordination strategies that DeepMind's human participants showed when they could see each other's contributions (an <strong>identifiable</strong> condition) versus when they couldn't (<strong>anonymous</strong>).</div>
 
 This is the **learned, reinforcement-learning analog of indirect reciprocity** — see [Indirect Reciprocity](/evolved-cooperation/indirect-reciprocity) for the evolutionary/analytical version of the same underlying idea (cooperation sustained by reputation rather than repeated one-on-one encounters), built with a Moran-process engine instead of deep RL. The paper found this in its agents and in groups of human participants: in the identifiable condition there was *more* cooperation, *less* territorial division of the shared resource and *more* turn-taking than in the anonymous condition — group-coordination strategies that emerge from reputation-seeking alone, with no other change to the environment or training setup.
 
@@ -40,7 +41,7 @@ An implementation of the reputation mechanism and both metrics, layered on top o
 
 ## 4. Status: Training Collapsed Before Reputation Could Matter
 
-<div style={{ backgroundColor: '#FBEAEA', border: '1px solid #F5D6D6', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>In the runs of 2026-09-09 this experiment did not produce meaningful cleaning behavior in <strong>either</strong> condition, so it could not test the paper's identifiable-vs-anonymous claim at all. A 6-run comparison (identifiable/anonymous × 3 seeds, PPO, 5 agents, 10M steps each) ends with near-zero return and near-zero successful cleaning across the board — split into two distinct patterns: total avoidance of the river (4 of 6 runs) versus agents occupying the river almost the entire episode and hardly cleaning it (the other 2: no cleaning action in one, 3 in the other, in 1,000 steps). Investigation stopped there (2026-09-09).</div>
+<div className="site-box site-box--status">In the runs of 2026-09-09 this experiment did not produce meaningful cleaning behavior in <strong>either</strong> condition, so it could not test the paper's identifiable-vs-anonymous claim at all. A 6-run comparison (identifiable/anonymous × 3 seeds, PPO, 5 agents, 10M steps each) ends with near-zero return and near-zero successful cleaning across the board — split into two distinct patterns: total avoidance of the river (4 of 6 runs) versus agents occupying the river almost the entire episode and hardly cleaning it (the other 2: no cleaning action in one, 3 in the other, in 1,000 steps). Investigation stopped there (2026-09-09).</div>
 
 *Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), no level; dilemma not measured: arises inconclusive (cleaning never got started in any arm, so the claim could not be tested); lasts and level 1 not tested ([Experiment Map](/evidence-so-far#experiment-map), entry "McKee et al. (2023)").
 

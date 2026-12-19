@@ -1,6 +1,7 @@
 ---
 id: interaction-kernel
 title: Interaction Kernel
+description: "The interaction-kernel Moran engine, which routes positive and negative effects of actions through two explicit kernels before selection, so cooperation and competition share one framework."
 sidebar_position: 1
 slug: /evolved-cooperation/interaction-kernel
 ---
@@ -9,7 +10,7 @@ import GithubLink from '@site/src/components/GithubLink';
 
 <GithubLink href="https://github.com/doesburg11/EvolvedCooperation/tree/main/moran_models/interaction_kernel" />
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>[`interaction_kernel/`](https://github.com/doesburg11/EvolvedCooperation/tree/main/moran_models/interaction_kernel) replaces the earlier feedback-kernel design note with a concrete implementation that routes positive and negative effects through explicit kernels before selection.</div>
+<div className="site-box">[`interaction_kernel/`](https://github.com/doesburg11/EvolvedCooperation/tree/main/moran_models/interaction_kernel) replaces the earlier feedback-kernel design note with a concrete implementation that routes positive and negative effects through explicit kernels before selection.</div>
 
 ## Why This Kernel Exists
 
@@ -342,7 +343,7 @@ Interpretation:
 
 So the generalized law is no longer just about cooperation. It becomes:
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '1rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>
+<div className="site-box">
   <p style={{ margin: '0' }}><strong style={{ color: '#0F3368' }}>Generalized law.</strong> An action is favored when its feedback-weighted marginal positive effects, minus its feedback-weighted marginal negative effects, including routed effects that return after delay, improve expected selection success enough to outweigh its marginal private cost.</p>
 </div>
 

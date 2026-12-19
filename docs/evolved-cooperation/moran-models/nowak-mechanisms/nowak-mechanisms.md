@@ -1,6 +1,7 @@
 ---
 id: nowak-mechanisms
 title: Nowak Mechanisms
+description: "An overview of the five Nowak (2006) mechanisms as Moran-model packages, their status against the project's target, and the ladders that took three of them towards PredPreyGrass."
 sidebar_position: 1
 slug: /evolved-cooperation/nowak-mechanisms
 ---
@@ -9,9 +10,9 @@ import GithubLink from '@site/src/components/GithubLink';
 
 <GithubLink href="https://github.com/doesburg11/EvolvedCooperation/tree/main/moran_models/nowak_mechanisms" />
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>This section contains one package for each of the five mechanisms for the evolution of cooperation identified in Nowak (2006). Each package is a thin wrapper over the shared [`interaction_kernel`](/evolved-cooperation/interaction-kernel) Moran engine.</div>
+<div className="site-box">This section contains one package for each of the five mechanisms for the evolution of cooperation identified in Nowak (2006). Each package is a thin wrapper over the shared [`interaction_kernel`](/evolved-cooperation/interaction-kernel) Moran engine.</div>
 
-<div style={{ backgroundColor: '#F8D7DA', border: '1px solid #E8B4B8', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}><strong>Status against the project's target, level 1 among predators in PredPreyGrass (2026-12-19): not reached.</strong> Level 1 means that cooperation starting rare arises and lasts while defectors keep arising (<a href="/evolved-cooperation/nowak-mechanisms#levels-how-the-site-grades-cooperation-results">levels</a>). The models on these pages are Moran models: abstract, with a fixed population. By the site's research framework they reach no level; partial tests point to level 2, cooperation lasts once common (<a href="/evidence-so-far#experiment-map">Experiment Map</a>, entry "Nowak mechanisms"). Three of the mechanisms, <a href="/evolved-cooperation/kin-selection-progress">kin selection</a>, <a href="/evolved-cooperation/indirect-reciprocity-progress">indirect reciprocity</a> and <a href="/evolved-cooperation/direct-reciprocity-progress">direct reciprocity</a>, were then taken one ingredient at a time towards a predator-prey-grass ecology (PredPreyGrass). <strong>None of the three has been established there.</strong> Each held in simpler models, with help assumed to be worth about three times its cost for the two reciprocity mechanisms, and each stopped before or at the PredPreyGrass world. On the two reciprocity lines the obstacles were alike: the benefit of help is assumed and not produced by the ecology; and in the PredPreyGrass ports, where newborns start next to the parent, help went largely to nearby relatives, so reciprocity and reputation could not be told apart from help to kin. On the direct-reciprocity line cooperation was also lost when a gift was allowed only in the step after a catch. On the kin line none of the abstract and island models has agents that move in search of food; in PredPreyGrass, where predators do move, the help to parents and children cost the helper about no births, and a restart with costly help by fertile adults found gifts worth too little to meet Hamilton's rule, so the line was closed on 2026-12-16 without a costly-help result. Network reciprocity and group selection have not been taken through such a ladder. Summary: <a href="/evidence-so-far#question-1-cooperation-by-level">Evidence So Far, Question 1: Cooperation, by Level</a>.</div>
+<div className="site-box site-box--status"><strong>Status against the project's target, level 1 among predators in PredPreyGrass (2026-12-19): not reached.</strong> Level 1 means that cooperation starting rare arises and lasts while defectors keep arising (<a href="/evolved-cooperation/nowak-mechanisms#levels-how-the-site-grades-cooperation-results">levels</a>). The models on these pages are Moran models: abstract, with a fixed population. By the site's research framework they reach no level; partial tests point to level 2, cooperation lasts once common (<a href="/evidence-so-far#experiment-map">Experiment Map</a>, entry "Nowak mechanisms"). Three of the mechanisms, <a href="/evolved-cooperation/kin-selection-progress">kin selection</a>, <a href="/evolved-cooperation/indirect-reciprocity-progress">indirect reciprocity</a> and <a href="/evolved-cooperation/direct-reciprocity-progress">direct reciprocity</a>, were then taken one ingredient at a time towards a predator-prey-grass ecology (PredPreyGrass). <strong>None of the three has been established there.</strong> Each held in simpler models, with help assumed to be worth about three times its cost for the two reciprocity mechanisms, and each stopped before or at the PredPreyGrass world. On the two reciprocity lines the obstacles were alike: the benefit of help is assumed and not produced by the ecology; and in the PredPreyGrass ports, where newborns start next to the parent, help went largely to nearby relatives, so reciprocity and reputation could not be told apart from help to kin. On the direct-reciprocity line cooperation was also lost when a gift was allowed only in the step after a catch. On the kin line none of the abstract and island models has agents that move in search of food; in PredPreyGrass, where predators do move, the help to parents and children cost the helper about no births, and a restart with costly help by fertile adults found gifts worth too little to meet Hamilton's rule, so the line was closed on 2026-12-16 without a costly-help result. Network reciprocity and group selection have not been taken through such a ladder. Summary: <a href="/evidence-so-far#question-1-cooperation-by-level">Evidence So Far, Question 1: Cooperation, by Level</a>.</div>
 
 ## The Five Mechanisms {/* #shared-engine */}
 
@@ -122,9 +123,9 @@ The five mechanisms are often described as answers to the question "how does coo
 The two right-hand columns of Display 2 ask the two parts of the site's first question, *when does cooperation arise, and when does it last?*: spread from rare is the question behind level 3 (arises), resisting invasion once common the question behind level 2 (lasts), and level 1, the project's target, is both in the same setting while defectors keep arising; a second label says whether cooperating posed a dilemma. Initiation, the first sub-question above, is a precondition rather than a level (in these models mutation supplies the first cooperator), and levels 2 and 3 are separate halves: direct reciprocity is marked Yes for maintenance but No for spread from rare. The levels are stricter than the classical conditions (level 2 is tested against a named set of invaders, not as a general ESS), and the Yes and No in Display 2 are not level grades: they come from the classical conditions and the simple simulations below, not from tests that meet every requirement of the levels (controls with the mechanism switched off, a named set of invaders, repeated invasions over many seeds). Definitions: [How Results Are Graded](/evidence-so-far#how-to-read-the-evidence) on Evidence So Far, and the project's [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md).
 
 <figure id="kin-selection-isolation-evidence" style={{ margin: '0 0 1.5rem 0' }}>
-  <div style={{ border: '1px solid #D6E4F5', overflow: 'hidden' }}>
-    <div style={{ backgroundColor: '#0F3368', color: '#FFFFFF', padding: '0.5rem 1.25rem', fontWeight: 'bold' }}>Kin selection — simulation evidence</div>
-    <div style={{ backgroundColor: '#EAF2FB', color: '#1F2D3D', padding: '0.6rem 1.25rem' }}>
+  <div className="site-card">
+    <div className="site-card__title">Kin selection — simulation evidence</div>
+    <div className="site-card__body">
       <ul style={{ margin: '0' }}>
         <li><strong>Spread from rare:</strong> 5/5 seeds, mean trait 0.872 — offspring inherit lineage and stay local, automatically creating kin clusters; consistent with kin selection through viscosity, with the helper keeping part of its own benefit (weak altruism) — <a href="https://github.com/doesburg11/EvolvedCooperation/blob/main/moran_models/nowak_mechanisms/kin_selection/utils/proof_of_mechanism.py">utils/proof_of_mechanism.py</a></li>
         <li><strong>Maintenance:</strong> 5/5 seeds, mean trait 0.984 — in the original common-start run, cooperation stayed near maximum</li>
@@ -139,9 +140,9 @@ The two right-hand columns of Display 2 ask the two parts of the site's first qu
 </figure>
 
 <figure style={{ margin: '0 0 1.5rem 0' }}>
-  <div style={{ border: '1px solid #D6E4F5', overflow: 'hidden' }}>
-    <div style={{ backgroundColor: '#0F3368', color: '#FFFFFF', padding: '0.5rem 1.25rem', fontWeight: 'bold' }}>Direct reciprocity — simulation evidence</div>
-    <div style={{ backgroundColor: '#EAF2FB', color: '#1F2D3D', padding: '0.6rem 1.25rem' }}>
+  <div className="site-card">
+    <div className="site-card__title">Direct reciprocity — simulation evidence</div>
+    <div className="site-card__body">
       <ul style={{ margin: '0' }}>
         <li><strong>Maintenance:</strong> shown — <a href="https://github.com/doesburg11/EvolvedCooperation/blob/main/moran_models/nowak_mechanisms/direct_reciprocity/well_mixed/utils/proof_of_mechanism.py">well_mixed/proof_of_mechanism.py</a> · <a href="/evolved-cooperation/direct-reciprocity#threshold-test-of-w--cb">Threshold test on direct reciprocity page</a></li>
         <li><strong>Spread from rare = No:</strong> shown — <a href="https://github.com/doesburg11/EvolvedCooperation/blob/main/moran_models/nowak_mechanisms/direct_reciprocity/well_mixed/utils/proof_stability_vs_invasion.py">well_mixed/proof_stability_vs_invasion.py</a> · <a href="/evolved-cooperation/direct-reciprocity#step-2-partner-persistence-is-necessary-but-not-sufficient-from-a-random-start">Step 2 on direct reciprocity page</a></li>
@@ -154,9 +155,9 @@ The two right-hand columns of Display 2 ask the two parts of the site's first qu
 </figure>
 
 <figure style={{ margin: '0 0 1.5rem 0' }}>
-  <div style={{ border: '1px solid #D6E4F5', overflow: 'hidden' }}>
-    <div style={{ backgroundColor: '#0F3368', color: '#FFFFFF', padding: '0.5rem 1.25rem', fontWeight: 'bold' }}>Indirect reciprocity — simulation evidence</div>
-    <div style={{ backgroundColor: '#EAF2FB', color: '#1F2D3D', padding: '0.6rem 1.25rem' }}>
+  <div className="site-card">
+    <div className="site-card__title">Indirect reciprocity — simulation evidence</div>
+    <div className="site-card__body">
       <ul style={{ margin: '0' }}>
         <li><strong>Maintenance = Yes:</strong> shown — 5/5 seeds, mean trait 0.873 — binary Nowak model (donor helps only if recipient reputation ≥ threshold, q=0.80 &gt; c/b=0.20) — <a href="https://github.com/doesburg11/EvolvedCooperation/blob/main/moran_models/nowak_mechanisms/indirect_reciprocity/well_mixed_binary/utils/proof_of_mechanism.py">well_mixed_binary/proof_of_mechanism.py</a></li>
         <li><strong>Spread from rare = No:</strong> shown — 0/5 seeds, mean trait 0.276 (q=0.80) and 0/5, mean trait 0.201 (q=0.05) — rare cooperators help defectors who have neutral initial reputation, but defectors return little or no help; cooperators pay cost with no return and are eliminated before the reputation feedback loop can bootstrap — <a href="https://github.com/doesburg11/EvolvedCooperation/blob/main/moran_models/nowak_mechanisms/indirect_reciprocity/well_mixed_binary/utils/proof_of_mechanism.py">well_mixed_binary/proof_of_mechanism.py</a></li>
@@ -171,9 +172,9 @@ The two right-hand columns of Display 2 ask the two parts of the site's first qu
 **Boundary from the indirect-reciprocity ladder (2026-11-26 to 2026-12-02).** The public-reputation evidence above is a maintenance result under a shared record. In a separately registered fixed-population test from a cooperative start, over 2,000 generations and on the rebased q = 0.8 setting, the ladder met both endpoints through partial observation, execution and assessment error, unconditional cooperators and mutation (rung 4b: 96/100 versus 0/100 shuffled controls). Its next, private-views rung did not meet the registered bar (45/100 against 80 required; control 0/100). Thus the ladder did not meet its private-assessment endpoint under the tested conditions. Reopened one step at a time, it then met its registered rungs from 5a′ to 17a2 (private views kept, ecology added step by step); rung 17b, learning by imitation, was not met, the steps towards the predator-prey-grass ecology stopped at their screens, and the whole ladder was closed on 2026-12-02. [Full ladder and protocol](/evolved-cooperation/indirect-reciprocity-progress).
 
 <figure style={{ margin: '0 0 1.5rem 0' }}>
-  <div style={{ border: '1px solid #D6E4F5', overflow: 'hidden' }}>
-    <div style={{ backgroundColor: '#0F3368', color: '#FFFFFF', padding: '0.5rem 1.25rem', fontWeight: 'bold' }}>Network reciprocity — simulation evidence</div>
-    <div style={{ backgroundColor: '#EAF2FB', color: '#1F2D3D', padding: '0.6rem 1.25rem' }}>
+  <div className="site-card">
+    <div className="site-card__title">Network reciprocity — simulation evidence</div>
+    <div className="site-card__body">
       <ul style={{ margin: '0' }}>
         <li><strong>Maintenance = Yes:</strong> shown — 5/5 seeds, mean trait 0.928 — 24×24 von Neumann grid (k=4), b/c=5 &gt; k — <a href="https://github.com/doesburg11/EvolvedCooperation/blob/main/moran_models/nowak_mechanisms/network_reciprocity/utils/proof_of_mechanism.py">utils/proof_of_mechanism.py</a></li>
         <li><strong>Spread from rare = Partial:</strong> shown — 2/5 seeds, mean trait 0.536 — cooperation spreads in replicates where a viable cluster forms by chance; fails in the others; consistent with a stochastic cluster-formation threshold</li>
@@ -186,9 +187,9 @@ The two right-hand columns of Display 2 ask the two parts of the site's first qu
 </figure>
 
 <figure style={{ margin: '0 0 1.5rem 0' }}>
-  <div style={{ border: '1px solid #D6E4F5', overflow: 'hidden' }}>
-    <div style={{ backgroundColor: '#0F3368', color: '#FFFFFF', padding: '0.5rem 1.25rem', fontWeight: 'bold' }}>Group selection — simulation evidence</div>
-    <div style={{ backgroundColor: '#EAF2FB', color: '#1F2D3D', padding: '0.6rem 1.25rem' }}>
+  <div className="site-card">
+    <div className="site-card__title">Group selection — simulation evidence</div>
+    <div className="site-card__body">
       <ul style={{ margin: '0' }}>
         <li><strong>Maintenance = Yes:</strong> shown — 5/5 seeds, mean trait 0.950 — 24×24 von Neumann grid, group replacement every 25 steps, m/n &gt; c/b condition met — <a href="https://github.com/doesburg11/EvolvedCooperation/blob/main/moran_models/nowak_mechanisms/group_selection/utils/proof_of_mechanism.py">utils/proof_of_mechanism.py</a></li>
         <li><strong>Spread from rare = Possible:</strong> shown — 2/5 seeds, mean trait 0.548 — cooperation spreads in replicates where a cooperator-rich group is occasionally copied over a defector-rich group; stochastic, illustrating the "Possible" claim</li>

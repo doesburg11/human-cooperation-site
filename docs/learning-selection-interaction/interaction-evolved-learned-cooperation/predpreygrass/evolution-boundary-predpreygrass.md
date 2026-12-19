@@ -1,6 +1,7 @@
 ---
 id: evolution-boundary-predpreygrass
 title: What Counts as Evolution in PredPreyGrass?
+description: "What counts as evolution in PredPreyGrass: separating population dynamics, learning and Darwinian selection, and which kinds of selection each PredPreyGrass variant implements."
 sidebar_position: 4
 slug: /learning-selection-interaction/evolution-boundary-predpreygrass
 ---

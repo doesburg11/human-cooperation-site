@@ -1,6 +1,7 @@
 ---
 id: related-research-predpreygrass
 title: Related Research
+description: "Related research for this project: a mindmap of nature, nurture and hybrid algorithms, and how PredPreyGrass sits among RL predator-prey, ecological and artificial-life models."
 sidebar_position: 6
 slug: /learning-selection-interaction/related-research-predpreygrass
 ---

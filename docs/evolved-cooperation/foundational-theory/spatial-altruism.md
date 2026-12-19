@@ -1,6 +1,7 @@
 ---
 id: spatial-altruism
 title: Spatial Altruism
+description: "A replication of Mitteldorf and Wilson's (2000) population-viscosity model, asking how an altruistic inherited trait can survive when selfish neighbours share its benefit for free."
 sidebar_position: 2
 slug: /evolved-cooperation/spatial-altruism
 ---
@@ -10,7 +11,7 @@ import GithubLink from '@site/src/components/GithubLink';
 
 <GithubLink href="https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/spatial_altruism" />
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>Spatial Altruism is this site's foundational replication of Mitteldorf & Wilson's (2000) population-viscosity model. It asks a deceptively simple question: **how can an altruistic inherited trait survive when selfish competitors enjoy the same local benefit without paying the altruist cost?**</div>
+<div className="site-box">Spatial Altruism is this site's foundational replication of Mitteldorf & Wilson's (2000) population-viscosity model. It asks a deceptively simple question: **how can an altruistic inherited trait survive when selfish competitors enjoy the same local benefit without paying the altruist cost?**</div>
 
 The page is easiest to read as a sequence: first the baseline case in which selfishness wins, then the local update rule that produces that result, then the harsher setting in which altruist clusters can survive better.
 

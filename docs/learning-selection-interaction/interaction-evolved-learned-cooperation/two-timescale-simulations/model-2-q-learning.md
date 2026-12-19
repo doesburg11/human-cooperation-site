@@ -1,6 +1,7 @@
 ---
 id: simulations-model-2-q-learning
 title: Model 2 - Q-learning
+description: "Model 2 of the two-timescale simulations: the same framework as Model 1 with action-value (Q) learning instead of scalar trust, in one-shot and repeated play."
 sidebar_position: 3
 slug: /learning-selection-interaction/simulations/model-2
 ---

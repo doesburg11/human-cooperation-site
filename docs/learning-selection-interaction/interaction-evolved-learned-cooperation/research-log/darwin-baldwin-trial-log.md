@@ -1,6 +1,7 @@
 ---
 id: darwin-baldwin-trial-log
 title: Darwin/Baldwin Trial Log
+description: A ledger of fifteen trials testing whether learning and genome selection together produce a selection-driven Baldwin loop, mostly in PredPreyGrass, with each trial's outcome and status.
 sidebar_position: 7
 slug: /learning-selection-interaction/darwin-baldwin-trial-log
 ---
@@ -9,7 +10,7 @@ slug: /learning-selection-interaction/darwin-baldwin-trial-log
 
 Fifteen trials, most of them in [PredPreyGrass](/learning-selection-interaction/predpreygrass), test whether within-lifetime learning and between-generation genome selection can jointly produce a real, selection-driven Baldwin loop in a predator-prey ecology — not just sustainable coexistence, but a heritable trait that drifts because of selection rather than chance. The first eleven share one architecture (a single PPO policy per species, genome as a side-channel scalar the policy does not see); the twelfth switches architecture entirely, and runs in a rebuild of the world of Ackley & Littman (1991) instead of PredPreyGrass's own ecology — and that is where the track's first clean, statistically decisive positive result came from. The thirteenth ports that same architecture's reward-divergence question into the project's richer flagship ecology, with a null result: there the evolving reward weights were statistically indistinguishable from drift, and evolution found a reward like the hand-designed one that won in competition in only 3 of 30 populations. The fourteenth extends that architecture, in the same rebuilt world as the twelfth, toward predator–prey coevolution and replicates its advantage over evolution alone. The fifteenth returns to a shared PPO policy, in the continuous world, but lets bodies evolve: there, whether the policy keeps learning reverses the direction in which predator speed evolves, the project's first result in which learning changes the direction of genetic change, reproduced at two branch points of one training run rather than independently replicated (earlier positives showed that learning plus evolution outperforms either, not that learning steers the genes).
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '1rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>
+<div className="site-box">
   <p style={{ margin: '0' }}><strong style={{ color: '#0F3368' }}>Working definition.</strong> A trial counts as a working Darwin/Baldwin loop only if it clears all three criteria together: (1) <strong>sustainability</strong> — most episodes reach full length rather than ending early in collapse or extinction; (2) <strong>coexistence</strong> — both species persist together, neither chronically crashing nor eliminating the other; (3) <strong>selection-driven drift</strong> — the evolving trait shows genuine directional change that survives a head-to-head statistical comparison against a neutral-drift control (mutation active, reproduction decoupled from the trait), not just an eyeballed trend in a genome-mean plot.</p>
 </div>
 

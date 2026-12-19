@@ -1,6 +1,7 @@
 ---
 id: prisoners-dilemma
 title: Prisoner's Dilemma
+description: "A short introduction to the one-shot Prisoner's Dilemma: its payoff ordering, why defection is the dominant strategy, and why cooperation therefore needs a mechanism."
 slug: /learned-cooperation/prisoners-dilemma
 sidebar_position: 1
 ---

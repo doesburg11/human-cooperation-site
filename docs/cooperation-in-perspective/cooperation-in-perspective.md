@@ -1,5 +1,6 @@
 ---
 title: Cooperation in Perspective
+description: Where cooperation fits within the broader map of human behavior, placed alongside adversarial behavior and interaction that is neither clearly cooperative nor adversarial.
 sidebar_position: 2
 slug: /cooperation-in-perspective
 ---

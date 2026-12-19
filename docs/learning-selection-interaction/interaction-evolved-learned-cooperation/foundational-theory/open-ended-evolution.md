@@ -1,6 +1,7 @@
 ---
 id: open-ended-evolution
 title: Open-Ended Evolution and How to Measure It
+description: What open-ended evolution means, why it matters for the emergence of cooperation, and how real novelty can be told apart from drift and turnover, as applied in this project.
 sidebar_position: 12
 slug: /learning-selection-interaction/open-ended-evolution
 ---

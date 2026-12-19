@@ -1,6 +1,7 @@
 ---
 id: evolutionary-explanations-of-religion
 title: Evolutionary Explanations of Religion
+description: Evolutionary questions about religion in four layers (origins, proximate mechanisms, consequences and persistence), presented as research questions rather than one established account.
 sidebar_position: 2
 slug: /learning-selection-interaction/evolutionary-explanations-of-religion
 ---

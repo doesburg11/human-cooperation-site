@@ -1,6 +1,7 @@
 ---
 id: boyd-richerson-2009-culture
 title: The Boyd & Richerson (2009) Culture Replication
+description: "A replication of Boyd and Richerson (2009) on culture and cooperation: how cultural transmission can keep groups different despite migration, with the model and its grade."
 sidebar_position: 3
 slug: /evolved-cooperation/boyd-richerson-2009-culture
 ---
@@ -15,7 +16,7 @@ import GithubLink from '@site/src/components/GithubLink';
 
 ## 1. The Question the Paper Asks
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>Ordinary group-selection theory has a well-known problem: migration between groups usually erases the between-group variation that selection needs something to act on. Boyd & Richerson (2009), "Culture and the Evolution of Human Cooperation" (<em>Phil. Trans. R. Soc. B</em>), ask why human societies nonetheless differ from each other far more than other primate groups do, and answer with a single ratio: culture can sustain a much lower migration/selection ratio than genetics ever could, preserving exactly the standing variation between groups that <a href="/evolved-cooperation/group-selection">group selection</a> requires as its raw material.</div>
+<div className="site-box">Ordinary group-selection theory has a well-known problem: migration between groups usually erases the between-group variation that selection needs something to act on. Boyd & Richerson (2009), "Culture and the Evolution of Human Cooperation" (<em>Phil. Trans. R. Soc. B</em>), ask why human societies nonetheless differ from each other far more than other primate groups do, and answer with a single ratio: culture can sustain a much lower migration/selection ratio than genetics ever could, preserving exactly the standing variation between groups that <a href="/evolved-cooperation/group-selection">group selection</a> requires as its raw material.</div>
 
 ## 2. The Mechanism: A Tug-of-War Between Two Forces
 

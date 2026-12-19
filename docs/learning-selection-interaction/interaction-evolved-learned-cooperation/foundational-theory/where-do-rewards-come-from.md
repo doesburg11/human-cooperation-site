@@ -1,6 +1,7 @@
 ---
 id: where-do-rewards-come-from
 title: Where Do Rewards Come From?
+description: "Singh, Lewis & Barto's Where Do Rewards Come From? (2009/2010): evolving the internal reward that serves fitness, its two domains, and a single related run in this project."
 sidebar_position: 12
 slug: /learning-selection-interaction/where-do-rewards-come-from
 ---
@@ -9,7 +10,7 @@ import FounderEffectReplay from '@site/src/components/FounderEffectReplay';
 
 # Where Do Rewards Come From?
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>Standard reinforcement learning takes the reward function as given — an agent maximizes whatever scalar signal it's handed, and RL theory has nothing to say about where that signal comes from. Singh, Lewis &amp; Barto's *"Where Do Rewards Come From?"* (2009/2010) answers that question by placing reward itself inside an evolutionary loop: evolution searches for the internal reward function that best serves reproductive fitness, and the resulting reward — an agent's proximate, moment-to-moment motivation — need not resemble the ultimate fitness criterion it was selected for at all.</div>
+<div className="site-box">Standard reinforcement learning takes the reward function as given — an agent maximizes whatever scalar signal it's handed, and RL theory has nothing to say about where that signal comes from. Singh, Lewis &amp; Barto's *"Where Do Rewards Come From?"* (2009/2010) answers that question by placing reward itself inside an evolutionary loop: evolution searches for the internal reward function that best serves reproductive fitness, and the resulting reward — an agent's proximate, moment-to-moment motivation — need not resemble the ultimate fitness criterion it was selected for at all.</div>
 
 This is the direct theoretical foundation for a question this site returns to repeatedly: [evolution shapes *what* an agent wants; within-lifetime learning shapes *how it gets it*](/learning-selection-interaction/theory). This paper is where that distinction is made computationally precise for the first time.
 

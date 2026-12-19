@@ -1,6 +1,7 @@
 ---
 id: cooperative-hunting
 title: Cooperative Hunting
+description: "An ecological case study with predators, prey and grass, asking whether an inherited, privately costly tendency to invest in group hunting can spread through shared kills."
 sidebar_position: 1
 slug: /evolved-cooperation/cooperative-hunting
 ---
@@ -11,7 +12,7 @@ import GithubLink from '@site/src/components/GithubLink';
 
 <GithubLink href="https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/cooperative_hunting" />
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>Of the three ecological case studies in this section, Cooperative Hunting is the only one with a food web (predators, prey and regrowing grass). It asks **how an inherited tendency to invest in group hunting can spread when each predator pays the cost privately, but the payoff arrives only through successful shared hunts.** The kill is shared in proportion to contribution, so part of the payoff returns to the investor; whether there is a dilemma (a low investor doing better than a high investor in the same group) was not measured.</div>
+<div className="site-box">Of the three ecological case studies in this section, Cooperative Hunting is the only one with a food web (predators, prey and regrowing grass). It asks **how an inherited tendency to invest in group hunting can spread when each predator pays the cost privately, but the payoff arrives only through successful shared hunts.** The kill is shared in proportion to contribution, so part of the payoff returns to the investor; whether there is a dilemma (a low investor doing better than a high investor in the same group) was not measured.</div>
 
 ## The Puzzle
 

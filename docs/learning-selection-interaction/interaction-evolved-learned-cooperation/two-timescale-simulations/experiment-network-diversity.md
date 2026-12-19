@@ -1,6 +1,7 @@
 ---
 id: simulations-experiment-network-diversity
 title: Experiment - Network Diversity
+description: An experiment that runs the three two-timescale models under varied stranger fractions, to see when partner memory stops sufficing and reputation-like mechanisms matter.
 sidebar_position: 5
 slug: /learning-selection-interaction/simulations/network-diversity
 ---

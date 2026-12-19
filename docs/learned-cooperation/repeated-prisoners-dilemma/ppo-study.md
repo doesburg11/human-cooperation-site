@@ -1,6 +1,7 @@
 ---
 id: ppo-study
 title: PPO Study
+description: "A case study of two independently trained PPO agents playing a finite repeated Prisoner's Dilemma, testing whether they converge to defection or keep cooperative patterns."
 slug: /learned-cooperation/repeated-prisoners-dilemma/ppo-study
 sidebar_position: 2
 ---

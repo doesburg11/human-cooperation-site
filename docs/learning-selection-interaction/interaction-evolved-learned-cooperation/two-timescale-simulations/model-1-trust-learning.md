@@ -1,6 +1,7 @@
 ---
 id: simulations-model-1-trust-learning
 title: Model 1 - Trust Learning
+description: "Model 1 of the two-timescale simulations: agents learn a trust value per partner while evolution selects the inherited parameters of that learning, in one-shot and repeated play."
 sidebar_position: 2
 slug: /learning-selection-interaction/simulations/model-1
 ---

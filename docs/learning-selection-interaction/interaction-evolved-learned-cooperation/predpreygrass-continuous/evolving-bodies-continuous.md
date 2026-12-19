@@ -1,6 +1,7 @@
 ---
 id: evolving-bodies-continuous
 title: Learning Steers Body Evolution
+description: "Trial 15: heritable speed, view distance and field of view evolve in continuous PredPreyGrass while one shared policy per species learns, testing whether learning steers body evolution."
 sidebar_position: 6
 slug: /learning-selection-interaction/predpreygrass-continuous/evolving-bodies
 ---

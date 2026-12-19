@@ -1,6 +1,7 @@
 ---
 id: hughes2018
 title: The Hughes et al. (2018) Inequity Aversion Replication
+description: "A replication of Hughes et al. (2018): whether inequity aversion in reinforcement learners improves cooperation in the Cleanup and Harvest social dilemmas, and what the runs tested."
 sidebar_position: 2
 slug: /learned-cooperation/hughes2018
 ---
@@ -13,7 +14,7 @@ import GithubLink from '@site/src/components/GithubLink';
 
 ## 1. The Question the Paper Asks
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>[Leibo et al. (2017)](/learned-cooperation/leibo2017) showed that independent reinforcement learners dropped into a spatial social dilemma don't automatically cooperate — the environment's own structure decides whether cooperation or defection is the easy default. Hughes, Leibo, Phillips, Tuyls, Dueñez-Guzmán, Castañeda, Dunning, Zhu, McKee, Koster, Roff & Graepel (2018), *Inequity Aversion Improves Cooperation in Intertemporal Social Dilemmas* (NeurIPS 2018), ask whether giving agents an *intrinsic* motivation — an aversion to unequal outcomes, borrowed from behavioral-economics models of human fairness preferences — can push that default toward cooperation, without any change to the extrinsic reward structure itself.</div>
+<div className="site-box">[Leibo et al. (2017)](/learned-cooperation/leibo2017) showed that independent reinforcement learners dropped into a spatial social dilemma don't automatically cooperate — the environment's own structure decides whether cooperation or defection is the easy default. Hughes, Leibo, Phillips, Tuyls, Dueñez-Guzmán, Castañeda, Dunning, Zhu, McKee, Koster, Roff & Graepel (2018), *Inequity Aversion Improves Cooperation in Intertemporal Social Dilemmas* (NeurIPS 2018), ask whether giving agents an *intrinsic* motivation — an aversion to unequal outcomes, borrowed from behavioral-economics models of human fairness preferences — can push that default toward cooperation, without any change to the extrinsic reward structure itself.</div>
 
 Their answer, in the paper: yes, and the mechanism matters in a specific, asymmetric way. An agent with **disadvantageous inequity aversion** feels bad about earning *less* than its groupmates (envy); one with **advantageous inequity aversion** feels bad about earning *more* (guilt). The paper's headline claim is that guilt — the advantageous term — is what actually drives cooperation up in **Cleanup**, a public-goods dilemma where apples only regrow if someone cleans a shared river that yields no reward itself. In **Harvest**, a tragedy-of-the-commons dilemma with no such division-of-labor structure, it is the other way round: the paper reports a small improvement from guilt and a much larger one from envy.
 
@@ -40,7 +41,7 @@ A from-scratch reproduction of both environments and the inequity-aversion rewar
 
 ## 5. Status: The Paper's Claims Did Not Get a Fair Test
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>The runs, which ended on 2026-12-17, neither confirm nor refute the paper. In <strong>Cleanup</strong>, guilt gave no gain, but training was far shorter than in the paper. In <strong>Harvest</strong>, guilt made no difference and envy a small one, but with episodes of 200 steps instead of the paper's 1,000. In both games guilt and envy were also much weaker than in the paper. A longer Cleanup run, with these faults corrected, was stopped early and gave no verdict.</div>
+<div className="site-box site-box--status">The runs, which ended on 2026-12-17, neither confirm nor refute the paper. In <strong>Cleanup</strong>, guilt gave no gain, but training was far shorter than in the paper. In <strong>Harvest</strong>, guilt made no difference and envy a small one, but with episodes of 200 steps instead of the paper's 1,000. In both games guilt and envy were also much weaker than in the paper. A longer Cleanup run, with these faults corrected, was stopped early and gave no verdict.</div>
 
 *Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), no level; dilemma not measured: arises inconclusive (the registered Cleanup run was stopped at about 19 of 170 million steps, before any test); lasts and level 1 not tested ([Experiment Map](/evidence-so-far#experiment-map), entry "Hughes et al. (2018)").
 

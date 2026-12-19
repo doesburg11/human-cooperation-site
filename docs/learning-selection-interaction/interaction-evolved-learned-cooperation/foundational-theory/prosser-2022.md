@@ -1,6 +1,7 @@
 ---
 id: prosser-2022
 title: Prosser (2022)
+description: "Prosser's 2022 thesis on learning that acts on correlated traits: its two models, correlated behaviours and environment selection, and this site's from-scratch replication."
 sidebar_position: 13
 slug: /learning-selection-interaction/prosser-2022
 ---
@@ -13,7 +14,7 @@ import GithubLink from '@site/src/components/GithubLink';
 
 ## 1. The Question the Thesis Asks
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>Nearly every prior model of the Baldwin effect — [Hinton & Nowlan (1987)](/learning-selection-interaction/hinton-nowlan-1987) included, and [Ackley & Littman (1991)](/learning-selection-interaction/ackley-littman-1991) too — treats behavioural or genetic traits as independent: each locus, each weight, is mutated and potentially assimilated on its own. David Prosser's 2022 PhD thesis, *The Interaction Between Lifetime Learning and Evolution* (University of Southampton), asks what changes when learning instead acts on *correlated groups* of traits, with the correlation structure itself evolving alongside the traits it links.</div>
+<div className="site-box">Nearly every prior model of the Baldwin effect — [Hinton & Nowlan (1987)](/learning-selection-interaction/hinton-nowlan-1987) included, and [Ackley & Littman (1991)](/learning-selection-interaction/ackley-littman-1991) too — treats behavioural or genetic traits as independent: each locus, each weight, is mutated and potentially assimilated on its own. David Prosser's 2022 PhD thesis, *The Interaction Between Lifetime Learning and Evolution* (University of Southampton), asks what changes when learning instead acts on *correlated groups* of traits, with the correlation structure itself evolving alongside the traits it links.</div>
 
 The thesis tests this question through two different causal mechanisms rather than one, because "learning acts on correlated traits" can mean genuinely different things depending on *what* learning is allowed to touch:
 

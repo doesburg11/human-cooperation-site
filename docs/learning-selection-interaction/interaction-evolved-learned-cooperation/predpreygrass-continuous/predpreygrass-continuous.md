@@ -1,6 +1,7 @@
 ---
 id: predpreygrass-continuous
 title: PredPreyGrassContinuous
+description: Overview of PredPreyGrassContinuous, the continuous-space counterpart of PredPreyGrass, where predators, prey and grass interact with physics-based movement and a birth reward.
 sidebar_position: 4
 slug: /learning-selection-interaction/predpreygrass-continuous
 ---

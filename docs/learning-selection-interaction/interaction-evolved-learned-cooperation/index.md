@@ -1,6 +1,7 @@
 ---
 id: interaction-evolved-learned-cooperation
 title: Interaction Evolved-Learned Cooperation
+description: "The two-timescale theory behind this section: within-lifetime learning (nurture) and selection across generations (nature), and how simulations study the two together."
 sidebar_position: 1
 slug: /learning-selection-interaction/theory
 ---
@@ -20,14 +21,14 @@ These processes operate on entirely different timescales:
 
 In natural systems they interact. The two-timescale simulation family in this section provides a controlled framework where both processes can be analyzed together.
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '1rem 1.25rem', margin: '1rem 0 1.5rem 0', color: '#1F2D3D' }}>
+<div className="site-box">
   <p style={{ margin: '0 0 0.5rem 0' }}><strong style={{ color: '#0F3368' }}>Replicated: nature and nurture combined beat either alone in that world.</strong> A from-scratch replication of <a href="https://github.com/doesburg11/AckleyLittman1991">Ackley &amp; Littman (1991)</a> — the original computational demonstration that evolution and learning combined can outperform either alone — reproduced that result with real statistical power: combined nature-and-nurture significantly beat evolution alone, learning alone, no adaptation, and pure random behavior, <strong>p &lt; 0.00001 against all four (Mann-Whitney U, n = 100 seeds per condition)</strong>. Some details differ from the paper; see <a href="/learning-selection-interaction/ackley-littman-1991">the paper's page</a>.</p>
   <p style={{ margin: '0' }}>That result concerns general fitness-enhancing survival behavior in a predator-prey world, not cooperation specifically — it doesn't itself demonstrate cooperation emerging — but it is consistent with the core two-timescale mechanism this whole framework depends on. Full detail in the <a href="/learning-selection-interaction/darwin-baldwin-trial-log">Darwin/Baldwin Trial Log</a>.</p>
 </div>
 
 The survival time of every one of the 500 runs behind that result, by condition, is plotted in Display 2 of the [Darwin/Baldwin Trial Log](/learning-selection-interaction/darwin-baldwin-trial-log).
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '1rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>
+<div className="site-box">
   <p style={{ margin: '0 0 0.5rem 0' }}><strong style={{ color: '#0F3368' }}>A second, independent replication: correlated traits relax the rules.</strong> A from-scratch replication of two models from <a href="https://github.com/doesburg11/Prosser2022">Prosser (2022)</a>, a University of Southampton PhD thesis, tested what happens when learning acts on genetically <em>correlated</em> groups of traits instead of single traits in isolation. The classical conditions long thought necessary for genetic assimilation — a cost of learning, a stable learnt target — turn out not to be required once learning and evolution share correlated structure.</p>
   <p style={{ margin: '0' }}>In a multi-peaked fitness landscape, evolution with this kind of learning reached the exact global optimum and held it; evolution alone stayed well below optimum and never stabilized over the same run. A repeat with 30 runs per condition, the number the thesis uses (2026-12-17, not registered in advance), showed the same pattern at reduced scale: in the correlated-behaviours model every run with learning reached the optimum and none without; in the environment-selection model 30 of 30 runs with learning ended within 5% of it, against 2 of 30 without. The runs are much shorter than the thesis's, so they show that learning is faster, not what evolution alone reaches in the long run. Code, equations, and validation runs are open in the <a href="https://github.com/doesburg11/Prosser2022">Prosser2022</a> repository.</p>
 </div>

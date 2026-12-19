@@ -1,6 +1,7 @@
 ---
 id: evolved-cooperation
 title: Evolved Cooperation
+description: "An introduction to evolved cooperation: cooperative traits that arise and last through selection across generations, how this differs from learned cooperation, and the case studies."
 sidebar_position: 1
 slug: /evolved-cooperation
 ---
@@ -11,7 +12,7 @@ import EvolvedCooperationCaseStudiesTable from '@site/src/components/EvolvedCoop
 
 Evolved cooperation refers to cooperative behavior that becomes more common **through natural selection across generations**, rather than through adaptation during a single lifetime.
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '1rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>
+<div className="site-box">
   <p style={{ margin: '0' }}><strong style={{ color: '#0F3368' }}>Working definition.</strong> Evolved cooperation concerns how cooperative traits arise and last through differential survival and reproduction across generations, rather than through within-lifetime learning alone.</p>
 </div>
 

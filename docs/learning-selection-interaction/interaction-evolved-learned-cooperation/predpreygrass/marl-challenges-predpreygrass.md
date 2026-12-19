@@ -1,6 +1,7 @@
 ---
 id: marl-challenges-predpreygrass
 title: Challenges of Multi-Agent Reinforcement Learning in PredPreyGrass
+description: The main difficulties of multi-agent reinforcement learning, such as non-stationarity and scalability, as they appear concretely in PredPreyGrass.
 sidebar_position: 5
 slug: /learning-selection-interaction/marl-challenges-predpreygrass
 ---

@@ -1,5 +1,6 @@
 ---
 title: What is Adversarial Behavior?
+description: A definition of adversarial behavior and its two main forms, competition and conflict, with everyday examples of each.
 sidebar_position: 3
 slug: /what-is-adversarial-behavior
 ---

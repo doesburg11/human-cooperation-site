@@ -1,6 +1,7 @@
 ---
 id: repeated-prisoners-dilemma
 title: Repeated Prisoner's Dilemma
+description: "A short introduction to the repeated Prisoner's Dilemma: the shadow of the future, finite versus ongoing horizons, and why multi-agent reinforcement learning tests reciprocity."
 slug: /learned-cooperation/repeated-prisoners-dilemma
 sidebar_position: 1
 ---

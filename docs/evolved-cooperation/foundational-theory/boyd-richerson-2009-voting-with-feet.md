@@ -1,6 +1,7 @@
 ---
 id: boyd-richerson-2009-voting-with-feet
 title: The Boyd & Richerson (2009) Voting With Your Feet Replication
+description: "A replication of Boyd and Richerson (2009), Voting With Your Feet: whether payoff-biased migration spreads group-beneficial behavior, with the model, results and grade."
 sidebar_position: 4
 slug: /evolved-cooperation/boyd-richerson-2009-voting-with-feet
 ---
@@ -15,7 +16,7 @@ import GithubLink from '@site/src/components/GithubLink';
 
 ## 1. The Question the Paper Asks
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>The companion paper to <a href="/evolved-cooperation/boyd-richerson-2009-culture">Culture and the Evolution of Human Cooperation</a> — same authors, same year, distinct model. Boyd & Richerson (2009), "Voting With Your Feet: Payoff Biased Migration and the Evolution of Group Beneficial Behavior" (<em>J. Theor. Biol.</em>), ask what happens when migration is <strong>nonrandom</strong>: people tend to move from societies they perceive as worse to ones they perceive as better, and — if migrants assimilate to their new society's norms rather than converting it to their own — does that payoff-biased migration reliably spread whichever behavior is actually group-beneficial?</div>
+<div className="site-box">The companion paper to <a href="/evolved-cooperation/boyd-richerson-2009-culture">Culture and the Evolution of Human Cooperation</a> — same authors, same year, distinct model. Boyd & Richerson (2009), "Voting With Your Feet: Payoff Biased Migration and the Evolution of Group Beneficial Behavior" (<em>J. Theor. Biol.</em>), ask what happens when migration is <strong>nonrandom</strong>: people tend to move from societies they perceive as worse to ones they perceive as better, and — if migrants assimilate to their new society's norms rather than converting it to their own — does that payoff-biased migration reliably spread whichever behavior is actually group-beneficial?</div>
 
 ## 2. The Mechanism
 
@@ -80,7 +81,7 @@ Figure 6 matches closely. For Figure 7 the order is the same, but the range is 1
 
 ## 4. Result: The Paper's Main Claim Holds for Its Figure 6 Settings, with a Caveat About Welfare
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}><strong>Key message:</strong> if groups keep their own culture well and migrants prefer the better society, the attractive institution ends up the more common one and the alternative survives, from a broad range of starting sizes. If one society starts extremely small, one institution can take over even then. If migration dominates, one institution takes over everywhere. Which one depends both on how attractive it is and on the starting sizes: a large, less attractive society can swamp a small attractive one.</div>
+<div className="site-box"><strong>Key message:</strong> if groups keep their own culture well and migrants prefer the better society, the attractive institution ends up the more common one and the alternative survives, from a broad range of starting sizes. If one society starts extremely small, one institution can take over even then. If migration dominates, one institution takes over everywhere. Which one depends both on how attractive it is and on the starting sizes: a large, less attractive society can swamp a small attractive one.</div>
 
 **Below the threshold** the two societies stay different. If migrants prefer the better society, its behavior ends up the more common one. Its final share is the same over a wide range of starting sizes: at `m0/beta = 0.005` it is 50% with no preference, 70% with `mu = 1` and 91% with `mu = 2`. Only extreme starts end differently. If the better society starts with 1% of the people, the worse behavior takes over, and if it starts with nearly everyone, the better behavior does. So the better behavior does not always gain: it loses some ground if it starts above that share. With more migration it spreads a little further into the other society, up to a sharp threshold where the differences disappear at once.
 

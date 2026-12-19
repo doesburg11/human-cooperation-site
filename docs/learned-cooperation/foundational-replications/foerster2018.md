@@ -1,6 +1,7 @@
 ---
 id: foerster2018
 title: The Foerster et al. (2018) LOLA Replication
+description: "A replication of Foerster et al. (2018), LOLA: whether learners that account for their opponent's learning step reach reciprocity in the Iterated Prisoner's Dilemma."
 sidebar_position: 1
 slug: /learned-cooperation/foerster2018
 ---
@@ -13,7 +14,7 @@ import GithubLink from '@site/src/components/GithubLink';
 
 ## 1. The Question the Paper Asks
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>The [PPO case study](/learned-cooperation/repeated-prisoners-dilemma/ppo-study) above found that independent reinforcement learners on the repeated Prisoner's Dilemma mostly rediscover all-defect, with cooperation surviving only in fragile, horizon-dependent pockets. Foerster, Chen, Al-Shedivat, Whiteson, Abbeel & Mordatch (2018), *Learning with Opponent-Learning Awareness* (AAMAS 2018), ask why: is defection simply what repeated matrix games produce under learning, or is it an artifact of each agent treating the other as a fixed, non-learning part of its environment? What changes if an agent's own update explicitly accounts for the fact that its opponent is about to take a learning step too?</div>
+<div className="site-box">The [PPO case study](/learned-cooperation/repeated-prisoners-dilemma/ppo-study) above found that independent reinforcement learners on the repeated Prisoner's Dilemma mostly rediscover all-defect, with cooperation surviving only in fragile, horizon-dependent pockets. Foerster, Chen, Al-Shedivat, Whiteson, Abbeel & Mordatch (2018), *Learning with Opponent-Learning Awareness* (AAMAS 2018), ask why: is defection simply what repeated matrix games produce under learning, or is it an artifact of each agent treating the other as a fixed, non-learning part of its environment? What changes if an agent's own update explicitly accounts for the fact that its opponent is about to take a learning step too?</div>
 
 Their answer: a single additional term is enough. A **naive learner (NL)** does plain gradient ascent on its own expected return and, paired against another NL on the Iterated Prisoner's Dilemma (IPD), reliably converges to mutual defection — the same failure mode the PPO study above finds under an unrelated learning algorithm on the same game. **LOLA (Learning with Opponent-Learning Awareness)** instead differentiates its own expected return *through* a one-step lookahead of the opponent's anticipated gradient update — a genuinely second-order term, since it requires the gradient of a gradient. Two LOLA agents playing each other discover tit-for-tat-like reciprocity purely out of self-interest, with no communication, no built-in fairness notion, and no change to the payoff matrix.
 

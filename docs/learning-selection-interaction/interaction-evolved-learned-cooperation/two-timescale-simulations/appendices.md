@@ -1,6 +1,7 @@
 ---
 id: simulations-appendices
 title: Appendices
+description: "Appendices to the two-timescale simulations: the benefit and cost values, the ring network, one-shot versus repeated play, model scope and the learning rule used."
 sidebar_position: 6
 slug: /learning-selection-interaction/simulations/appendices
 ---

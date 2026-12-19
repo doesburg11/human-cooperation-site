@@ -1,6 +1,7 @@
 ---
 id: ackley-littman-1994
 title: The Ackley & Littman (1994) Algorithm
+description: "A rebuild of Ackley and Littman (1994), which asks whether arbitrary signals can evolve into useful communication when the speaker gets no direct benefit from them."
 sidebar_position: 1
 slug: /evolved-cooperation/ackley-littman-1994
 ---
@@ -11,7 +12,7 @@ import GithubLink from '@site/src/components/GithubLink';
 
 <GithubLink href="https://github.com/doesburg11/AckleyLittman1994" />
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>David Ackley and Michael Littman's follow-up to their own 1991 paper, *"Altruism in the Evolution of Communication"* (1994), asks a different question than [Ackley & Littman (1991)](/learning-selection-interaction/ackley-littman-1991) did. That paper was about the interaction of learning and evolution. This one drops learning entirely and asks something else: **can arbitrary signals evolve into useful communication, and last, even when the speaker gets no direct benefit from them?**</div>
+<div className="site-box">David Ackley and Michael Littman's follow-up to their own 1991 paper, *"Altruism in the Evolution of Communication"* (1994), asks a different question than [Ackley & Littman (1991)](/learning-selection-interaction/ackley-littman-1991) did. That paper was about the interaction of learning and evolution. This one drops learning entirely and asks something else: **can arbitrary signals evolve into useful communication, and last, even when the speaker gets no direct benefit from them?**</div>
 
 ## 1. The Question the Paper Asks
 

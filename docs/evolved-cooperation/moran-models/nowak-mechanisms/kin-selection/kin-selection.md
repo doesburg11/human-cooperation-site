@@ -1,6 +1,7 @@
 ---
 id: kin-selection
 title: "Kin Selection: the Moran Model"
+description: "Kin selection in the Moran engine: Hamilton's rule, how relatedness is routed in the model, and how this model fits the site's kin-selection definition and ladder."
 sidebar_label: "Kin Selection: the Moran Model"
 sidebar_position: 1
 slug: /evolved-cooperation/kin-selection
@@ -12,14 +13,14 @@ import GithubLink from '@site/src/components/GithubLink';
 
 <GithubLink href="https://github.com/doesburg11/EvolvedCooperation/tree/main/moran_models/nowak_mechanisms/kin_selection" />
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>Kin selection is the first of Nowak's five mechanisms for the evolution of cooperation. Cooperation spreads when the benefit delivered to a recipient, weighted by genetic relatedness, exceeds the private cost paid by the actor — Hamilton's rule: $rB > C$.</div>
+<div className="site-box">Kin selection is the first of Nowak's five mechanisms for the evolution of cooperation. Cooperation spreads when the benefit delivered to a recipient, weighted by genetic relatedness, exceeds the private cost paid by the actor — Hamilton's rule: $rB > C$.</div>
 
 ## What Counts as Kin Selection Here
 
 The site's definition of kin selection, its goal (kin selection in a full ecological setting) and the stepwise table of which steps met their registered tests (the goal was not reached when the lines closed) are on their own page: **[Kin Selection: Definition and Progress](/evolved-cooperation/kin-selection-progress)**. In short: a result counts only if helping has a real net cost to the helper, the benefit goes to relatives by descent (own offspring included), and helping spreads from rare against a registered control. The Moran model on this page has a fixed population size and its spread from rare is weak altruism, so it is step 1 there, a warm-up; the kin selection ladder below supplies steps 2 to 5. That table also lists two published models: Kanwal and Gardner (2022) as a reference row (tested from no helping and met, consistent with kin selection among non-offspring relatives, with a fixed population size), and Mitteldorf and Wilson (2000), tested and not met.
 
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.6rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>
+<div className="site-box">
 <strong>Robust spread from a low start.</strong> Of the five Nowak mechanisms, kin selection spread cooperation from a low start most reliably in these runs, as weak altruism (see the qualification below). It works because offspring inherit the parent's cooperative trait and stay nearby — automatically clustering cooperators together. This spatial proximity is a trivial consequence of reproduction itself, requiring no additional biological conditions. Other mechanisms that also spread cooperation from rare (direct reciprocity with a spatial scaffold) depend on partner stability and memory that are not automatically given. The <a href="/evolved-cooperation/nowak-mechanisms#spread-vs-maintenance">Nowak Mechanisms overview</a> maps this distinction across all five mechanisms. In these runs, though, a helper keeps part of its own benefit (weak altruism) and help with a real net cost did not spread (<a href="#later-tests-self-benefit-and-speed">Later tests</a>), so by the site's <a href="/evolved-cooperation/kin-selection-progress">definition</a> this spread is step 1 of the stepwise table, a warm-up, not kin selection itself. Where costly help did spread, and how much narrower the result is with energy, limited food and births into free space, is in <a href="/evolved-cooperation/kin-selection-progress#the-ladder-in-detail">The Ladder in Detail</a>.
 </div>
 

@@ -224,3 +224,23 @@
   overflow-x: auto;
   overflow-y: hidden;
 }
+
+/* Boxes. Blue: what the page is about (introduction, the paper's question, a definition).
+   Red: the status of work that stopped or did not reach its target. */
+.site-box {
+  background-color: #EAF2FB;
+  border: 1px solid #D6E4F5;
+  color: #1F2D3D;
+  padding: 0.6rem 1.25rem;
+  margin: 0 0 1.5rem 0;
+}
+.site-box--status {
+  background-color: #F8D7DA;
+  border-color: #E8B4B8;
+}
+.site-box > :last-child { margin-bottom: 0; }
+
+/* Cards with a navy title bar (evidence boxes on the Nowak overview). */
+.site-card { border: 1px solid #D6E4F5; overflow: hidden; }
+.site-card__title { background-color: #0F3368; color: #FFFFFF; padding: 0.5rem 1.25rem; font-weight: bold; }
+.site-card__body { background-color: #EAF2FB; color: #1F2D3D; padding: 0.6rem 1.25rem; }

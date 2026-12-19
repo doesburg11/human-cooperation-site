@@ -1,6 +1,7 @@
 ---
 id: retained-benefit
 title: Retained Benefit
+description: "An abstract spatial model of an inherited cooperation trait, asking how much of the value cooperation creates must return to cooperators or their copies for it to spread."
 sidebar_position: 3
 slug: /evolved-cooperation/retained-benefit
 ---
@@ -11,7 +12,7 @@ import GithubLink from '@site/src/components/GithubLink';
 
 <GithubLink href="https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/retained_benefit" />
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>Retained Benefit is the most abstract evolved-cooperation case study on this site. Rather than centering one specific mechanism such as patch altruism, local Prisoner's Dilemma response rules, or cooperative hunting, it evaluates a more general question: **when does cooperation spread when the decisive variable is how much of the value created by cooperation is routed back toward cooperators or their copies rather than being lost through evolutionary leakage to unrelated or weakly coupled recipients?**</div>
+<div className="site-box">Retained Benefit is the most abstract evolved-cooperation case study on this site. Rather than centering one specific mechanism such as patch altruism, local Prisoner's Dilemma response rules, or cooperative hunting, it evaluates a more general question: **when does cooperation spread when the decisive variable is how much of the value created by cooperation is routed back toward cooperators or their copies rather than being lost through evolutionary leakage to unrelated or weakly coupled recipients?**</div>
 
 ## Conceptual Focus
 
@@ -337,7 +338,7 @@ This model is built to test that claim in its most abstract form; the [pre-regis
 
 On this page, **feedback** does not mean only a verbal response, praise, or a conscious social reaction. It means any **causal return channel** by which the consequences of cooperation flow back toward the cooperator, its partners, or copies of the cooperative rule rather than being lost through evolutionary leakage to unrelated or weakly coupled recipients.
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '1rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>
+<div className="site-box">
   <p style={{ margin: '0' }}><strong style={{ color: '#0F3368' }}>Working definition.</strong> Here, feedback means any process that makes the benefits or downstream consequences of cooperation return non-randomly to cooperators, their partners, or their lineage, so that cooperation improves its own future persistence rather than being lost through evolutionary leakage to unrelated or weakly coupled recipients.</p>
 </div>
 

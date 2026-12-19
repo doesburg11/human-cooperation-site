@@ -1,6 +1,7 @@
 ---
 id: learned-cooperation
 title: Learned Cooperation
+description: "An introduction to learned cooperation: cooperative behavior that arises within a lifetime through learning and plasticity, how it differs from evolved cooperation, and the case studies."
 sidebar_position: 4
 slug: /learned-cooperation
 ---
@@ -9,7 +10,7 @@ slug: /learned-cooperation
 
 Learned cooperation concerns how cooperative behavior can arise **within a lifetime** as agents adapt to repeated interaction, feedback, and changing local conditions.
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '1rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>
+<div className="site-box">
   <p style={{ margin: '0' }}><strong style={{ color: '#0F3368' }}>Working definition.</strong> Learned cooperation concerns the emergence and maintenance of cooperative behavior through within-lifetime learning and behavioral plasticity, rather than through differential survival and reproduction across generations alone.</p>
 </div>
 

@@ -1,6 +1,7 @@
 ---
 id: deer-stag-hunt-continuous
 title: A Replicated Stag Hunt
+description: "A pre-registered replication of the stag hunt result in continuous PredPreyGrass: deer that need two hunters, trained three times without calls, then with a touch-only rule."
 sidebar_position: 8
 slug: /learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt
 ---

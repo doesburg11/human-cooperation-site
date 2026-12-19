@@ -1,5 +1,6 @@
 ---
 title: The History of Human Cooperation and Competition
+description: "Historical background for the behaviorally anchored model: recurring features of human cooperation and competition, from the primate baseline to human social life."
 sidebar_position: 4
 slug: /history-of-human-cooperation-and-competition
 ---

@@ -1,6 +1,7 @@
 ---
 id: direct-reciprocity
 title: Direct Reciprocity
+description: "Direct reciprocity in the Moran engine: cooperation sustained by repeated encounters, the re-encounter condition from Nowak (2006), and how the package implements it."
 sidebar_position: 2
 slug: /evolved-cooperation/direct-reciprocity
 ---
@@ -9,7 +10,7 @@ import GithubLink from '@site/src/components/GithubLink';
 
 <GithubLink href="https://github.com/doesburg11/EvolvedCooperation/tree/main/moran_models/nowak_mechanisms/direct_reciprocity" />
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>Direct reciprocity is cooperation sustained by repeated encounters between the same individuals. A cooperator can punish a defector in the next round and reward a cooperator — but only if they meet again.</div>
+<div className="site-box">Direct reciprocity is cooperation sustained by repeated encounters between the same individuals. A cooperator can punish a defector in the next round and reward a cooperator — but only if they meet again.</div>
 
 ## The Condition
 

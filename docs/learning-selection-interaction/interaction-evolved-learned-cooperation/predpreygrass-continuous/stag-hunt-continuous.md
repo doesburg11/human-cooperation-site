@@ -1,6 +1,7 @@
 ---
 id: stag-hunt-continuous
 title: The Stag Hunt and Restraint
+description: "The stag hunt line in continuous PredPreyGrass: whether hunters can learn to hunt together and keep their prey alive, over about 30 runs in two modules, now archived."
 sidebar_position: 7
 slug: /learning-selection-interaction/predpreygrass-continuous/stag-hunt
 ---
