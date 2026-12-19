@@ -1569,15 +1569,16 @@
     "arises": "not established",
     "lasts": "not established",
     "level1": "not tested",
-    "partial": "level 2",
+    "partial": "level 1",
     "missing": [
      "no repeated rare introductions of named invaders against neutral markers (defectors start at 10% and arise by small-step mutation)",
+     "arises: rung 17b's no-imitation arm was not the registered test of that rung (imitation against none), its shuffled arm ran with imitation on (two changes against that arm), and no neutral markers were introduced; the rung-13 side check from 1-20% failed",
+     "the two parts used different starts: lasts from 80% discriminators with 10% unconditional cooperators, arises from 2% discriminators among defectors only",
      "a 3x benefit is assumed, not produced by the ecology (as a plain transfer cooperation collapsed, rung 16b)",
-     "the arises evidence comes from rung 17b's no-imitation arm (a different registered comparison); the rung-13 side check from 1-20% failed",
      "no registered level-1 run",
      "not shown in PredPreyGrass"
     ],
-    "note": "Rung 17a2: from 80% discriminators, 10% ALLC and 10% ALLD, with evolving help genes and mutation, helping was kept in 100/100 runs; with shuffled reputations defectors took over in 100/100 (mean g 0.999 against 0.09). Rungs 9-16a met the same contrast. In rung 17b's arm without imitation (the 17a2 model), 2% discriminators placed at random took over in 73/100 runs against 0/100 shuffled, but that was not the registered test. An earlier side check (rung 13, 4 seeds) found no spread from 1-20%. In the PPG port, helping lasted with shuffled reputations too."
+    "note": "Rung 17a2: from 80% discriminators, 10% ALLC and 10% ALLD, with evolving help genes and mutation, helping was kept in 100/100 runs; with shuffled reputations defectors took over in 100/100 (mean g 0.999 against 0.09). Rungs 9-16a met the same contrast. In rung 17b, in the same model with mutation continuing, 2% discriminators placed at random took over in 73/100 runs without imitation and 71/100 with it, against 0/100 with shuffled reputations (that arm ran with imitation). Relabelled later on 2026-12-19 (owner's decision): this spread is a partial test pointing to level 3. With lasts pointing to level 2 in the same model while defectors keep arising by mutation, both parts passed a weaker comparison, so partial tests point to level 1; level 1 itself is not reached. An earlier side check (rung 13, 4 seeds, three fixed strategies) found no spread from 1-20%. In the PPG port, helping lasted with shuffled reputations too."
    },
    "code": [
     [

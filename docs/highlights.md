@@ -63,9 +63,9 @@ The hard case is cooperation when cheating pays. In [every line tried in PredPre
 
 Helpers who [remember their partners](/evolved-cooperation/direct-reciprocity-progress) held out against defectors in 100 of 100 runs, up to a grid world where predators catch living prey. With the memory shuffled they never did. Helpers who go by [reputation](/evolved-cooperation/indirect-reciprocity-progress) did the same on a grid with energy, food and starvation (100 of 100 runs, control 0 of 100).
 
-**Grade.** Partial tests point to level 2, with a dilemma: defectors were not introduced rare and repeatedly and compared with neutral markers.
+**Grade.** With a dilemma. Memory: partial tests point to level 2, because defectors were not introduced rare and repeatedly and compared with neutral markers. Reputation: partial tests point to level 1, because in the same model reputation-based helpers that started at 2% also took over in 73 of 100 runs (0 of 100 with shuffled reputations), but that was not the registered test of its rung and no neutral markers were used.
 
-**Limits.** Help was assumed to be worth three times its cost. On the memory line, gifts that only move food from one animal to another failed. These tests start with helpers common. In one later test, reputation-based helpers that started at 2% took over in 73 of 100 runs. The first version with private opinions missed its pass mark (45 of 100 runs, 80 needed).
+**Limits.** Help was assumed to be worth three times its cost. On the memory line, gifts that only move food from one animal to another failed. The tests of lasting start with helpers common. The first version with private opinions missed its pass mark (45 of 100 runs, 80 needed).
 
 ## 6. Costly Help to Relatives Spread Under Narrow Conditions
 
