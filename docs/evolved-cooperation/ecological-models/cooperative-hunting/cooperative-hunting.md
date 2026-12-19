@@ -259,6 +259,8 @@ The replay is one seed. The repository's [fixed 2×2 comparison](https://github.
 
 ## Conclusions
 
+*Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md) this is a demonstration without a test set in advance; it reaches no level ([Experiment Map](/evidence-so-far#experiment-map), entry "Ecological model demonstrations").
+
 This case study gives an ecological picture of how an inherited cooperative trait can be amplified once coordinated hunting is feasible.
 
 - cooperation does not rise here because predators become nicer or more intelligent; it rises because an inherited hunting-investment trait changes survival and reproduction inside a spatial food web

@@ -136,26 +136,26 @@ The [theory page](/learning-selection-interaction/theory) sets out a broader con
 				</tr>
 				<tr>
 					<td>Testable prediction: repeated interaction → higher cooperation than one-shot</td>
-					<td>✅ Confirmed</td>
+					<td>✅ Shown in the runs</td>
 					<td>All three models show markedly higher cooperation under repeated interaction.</td>
 				</tr>
 				<tr>
 					<td>Testable prediction: selection favors partner-discrimination parameters</td>
-					<td>✅ Confirmed</td>
+					<td>✅ Shown in the runs</td>
 					<td><code>responsiveness</code> and <code>rejection_threshold</code> evolve upward under repeated interaction.</td>
 				</tr>
 				<tr>
 					<td>Testable prediction: reputation mechanisms outperform partner-memory in stranger-rich environments</td>
-					<td>✅ Confirmed</td>
+					<td>✅ Shown in the runs</td>
 					<td>Network diversity experiment shows the extended model dominates above ~50% stranger fraction.</td>
 				</tr>
 				<tr>
 					<td>Testable prediction: trust learning vs Q-learning produce different cooperation–payoff trade-offs</td>
-					<td>✅ Confirmed</td>
+					<td>✅ Shown in the runs</td>
 					<td>Trust learning maximises cooperation rate; Q-learning maximises payoff by retaining exploration.</td>
 				</tr>
 			</tbody>
 		</table>
 	</div>
-	<figcaption className="site-table-caption"><strong>Display 2:</strong> Theory–simulation correspondence.</figcaption>
+	<figcaption className="site-table-caption"><strong>Display 2:</strong> Theory–simulation correspondence. "Shown in the runs" and "Demonstrated" mean seen in the simulations, which were not tests set in advance (one seed). By the levels of the <a href="https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md">research framework</a> these models are demonstrations and reach no level: cooperation did not start rare, and no named defectors were introduced (<a href="/evidence-so-far#experiment-map">Experiment Map</a>).</figcaption>
 </figure>

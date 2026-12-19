@@ -256,6 +256,8 @@ Within the site's evolved-cooperation set, Spatial Prisoner's Dilemma is the cle
 
 ## Conclusions
 
+*Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md) this is a demonstration without a test set in advance; it reaches no level ([Experiment Map](/evidence-so-far#experiment-map), entry "Ecological model demonstrations").
+
 This case study shows which inherited response rules spread fastest when a sparse spatial Prisoner's Dilemma ecology fills up. It is one seed of 200 steps, so the conclusions below describe this run.
 
 - cooperation does not emerge here as one universal rule; the frozen run ends in a mixed ecology rather than in pure cooperation or pure defection

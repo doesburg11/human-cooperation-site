@@ -91,6 +91,8 @@ That's why this page is filed under **Evolved Cooperation** rather than alongsid
 
 ## 8. This site's from-scratch replication
 
+*Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), the replication's result that signal users repeatedly emerged from random founders is a partial test pointing to level 3 (cooperation arises); whether they last against invaders was not tested, and a dilemma was not measured (speaking costs nothing in this rebuild) ([Experiment Map](/evidence-so-far#experiment-map), entry "Ackley & Littman (1994) signals").
+
 A ground-up rebuild of the paper's individual, local, and global levels — matching every exact numeric constant it publishes (the 448-bit genome layout, the 36-trials-per-day structure, the scores of -696 for never moving and -12 for the best behavior without signals, the 128×128/131,072-individual grid scale, the 4,096-quad festival partition) — is available in the [AckleyLittman1994](https://github.com/doesburg11/AckleyLittman1994) repository.
 
 **Local level**: unit-tested, including a direct, independent validation against the paper's own stated number — a never-moving individual scores exactly -696 over a full day, computed purely from the score-vector table and the Latin-square location-coverage scheme, with nothing fitted to reach it.

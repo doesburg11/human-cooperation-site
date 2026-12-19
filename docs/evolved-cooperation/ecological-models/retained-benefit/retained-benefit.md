@@ -285,6 +285,8 @@ The pre-registered sweep below supplies the control: in neutral runs with no ben
 
 ## A Pre-Registered Sweep Of The Retained Fraction
 
+*Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md) the sweep is a partial test pointing to level 3 (cooperation arises): no test of whether cooperation lasts against invaders, and whether there is a dilemma depends on how much benefit is kept ([Experiment Map](/evidence-so-far#experiment-map), entry "Retained benefit sweep").
+
 To test the model's question directly, a sweep was pre-registered and then run (November 2026; details in the module's [RESULTS.md](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/retained_benefit/RESULTS.md)). It varied the retained fraction $r$ from 0 to 1 in steps of 0.1 at three benefit-to-cost ratios (3, the replay's ratio, 5 and 8), with 10 seeds each and 1000 steps, against a neutral control with no benefit and no cost, which ended at 0.190. Each cell was compared with its seed-matched neutral runs by a one-sided paired test; rises and declines below are reported at p < 0.01. All four registered predictions were met:
 
 - at $b/c = 8$, where helping pays the helper directly in every lineage mix, cooperation rose above neutral at every $r$ (0.64 at $r = 0$, 0.96 at $r = 1$);

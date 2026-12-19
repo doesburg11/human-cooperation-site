@@ -134,6 +134,8 @@ This satisfies $T > R > P > S$ — the standard definition of the Prisoner's Dil
 
 ## Three Implementations
 
+*Note, 2026-12-19.* "Maintenance", "spread from rare", "emerges" and "success" on this page mean that runs met this page's own thresholds; none reaches a level of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md). A run that starts with cooperation common and ends high is not an invasion test. The Nowak mechanisms as a whole are graded on the [Experiment Map](/evidence-so-far#experiment-map) (entry "Nowak mechanisms"): partial tests point to level 2 (cooperation lasts), from the threshold tests of direct and indirect reciprocity in which a rare defector lost ground, followed for one generation instead of being introduced rare and repeatedly and compared with neutral markers. Where a helper's own share of its benefit covers its cost, the help is not costly and there is no dilemma. A start from a small reciprocal cluster or foothold is spread from a foothold, which is not a level.
+
 Three models test direct reciprocity progressively, adding one feature at a time.
 
 ### Step 1 — Pure direct reciprocity fails
@@ -242,7 +244,7 @@ Simulation runs of 500 steps confirm this is highly robust. Cooperation reaches 
   <figcaption className="site-table-caption"><strong>Display 3:</strong> Proof-of-mechanism results for the spatial clustering model (500 steps, 5 seeds each). Success criteria: cooperation ≥ 0.60, reciprocal frequency ≥ 0.50, ALLD ≤ 0.25.</figcaption>
 </figure>
 
-**Result: Cooperation emerges reliably (≈97–98%) from any starting condition. Spatial structure, partner memory, and multiple rounds are all necessary — removing any one of them causes full collapse.**
+**Result: Cooperation emerges reliably (≈97–98%) from every starting condition tested. Spatial structure, partner memory, and multiple rounds are all necessary — removing any one of them causes full collapse.**
 
 ### Step 4 — Partner permanence, not spatial clustering, is the origin mechanism
 
@@ -323,7 +325,7 @@ Measured against the site's [definition of kin selection](/evolved-cooperation/k
   <figcaption className="site-table-caption"><strong>Display 5:</strong> Proof-of-mechanism results for the kin-clustering model (500 steps, 5 seeds each). Success criteria: cooperation ≥ 0.60, reciprocal frequency ≥ 0.50, ALLD ≤ 0.25.</figcaption>
 </figure>
 
-**Result: Cooperation emerges reliably (≈97–99%) under any starting condition, with or without kin bias. The origin mechanism is partner permanence — a completely static interaction graph. Removing memory or multiple rounds causes full collapse regardless of graph structure.**
+**Result: Cooperation emerges reliably (≈97–99%) under every starting condition tested, with or without kin bias. The origin mechanism is partner permanence — a completely static interaction graph. Removing memory or multiple rounds causes full collapse regardless of graph structure.**
 
 ## Ecological Counterpart
 

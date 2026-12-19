@@ -316,7 +316,9 @@ Hamilton's rule maps onto these parameters as $r \approx w_{\text{same}} / (w_{\
 
 ## Simulation Results
 
-The [Nowak Mechanisms overview](/evolved-cooperation/nowak-mechanisms#spread-vs-maintenance) reports kin selection as **Yes** for both spread from rare and maintenance. This page demonstrates both and shows exactly how the mechanism operates.
+*Note, 2026-12-19.* "Maintenance", "spread from rare", "emerges" and "success" on this page mean that runs met this page's own thresholds; none reaches a level of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md). A run that starts with cooperation common and ends high is not an invasion test. The Nowak mechanisms as a whole are graded on the [Experiment Map](/evidence-so-far#experiment-map) (entry "Nowak mechanisms"): partial tests point to level 2 (cooperation lasts), from the threshold tests of direct and indirect reciprocity in which a rare defector lost ground, followed for one generation instead of being introduced rare and repeatedly and compared with neutral markers. Where a helper's own share of its benefit covers its cost, the help is not costly and there is no dilemma.
+
+The [Nowak Mechanisms overview](/evolved-cooperation/nowak-mechanisms#spread-vs-maintenance) reports kin selection as **Yes** for both spread from rare and maintenance. The runs below meet this page's thresholds for both and show how the mechanism operates; the spread from a low start is weak altruism (the helper keeps part of its own benefit), which the site's [definition of kin selection](/evolved-cooperation/kin-selection-progress) counts as a warm-up.
 
 Scripts: [`utils/proof_of_mechanism.py`](https://github.com/doesburg11/EvolvedCooperation/blob/main/moran_models/nowak_mechanisms/kin_selection/utils/proof_of_mechanism.py) and [`well_mixed/utils/proof_of_mechanism.py`](https://github.com/doesburg11/EvolvedCooperation/blob/main/moran_models/nowak_mechanisms/kin_selection/well_mixed/utils/proof_of_mechanism.py). 5 seeds per scenario, 1000 steps each. Success threshold: mean final cooperation trait ≥ 0.60.
 
@@ -360,13 +362,13 @@ From a starting frequency of 5%, cooperation spreads to 87% on average across se
           <td>maintenance_common_start</td>
           <td style={{ backgroundColor: '#D6E4F5' }}>5 / 5</td>
           <td style={{ backgroundColor: '#D6E4F5' }}>0.984</td>
-          <td>Maintenance confirmed. Kin-biased routing locks cooperation near maximum.</td>
+          <td>Maintenance threshold met. Kin-biased routing locks cooperation near maximum.</td>
         </tr>
         <tr>
           <td>spread_from_rare_kin_bias</td>
           <td style={{ backgroundColor: '#D6E4F5' }}>5 / 5</td>
           <td style={{ backgroundColor: '#D6E4F5' }}>0.872</td>
-          <td>Spread from rare confirmed. Cooperation invades reliably from 5% with kin bias.</td>
+          <td>Spread threshold met from a low start. Cooperation invades reliably from 5% with kin bias.</td>
         </tr>
         <tr>
           <td>no_kin_bias_ablation (spatial)</td>

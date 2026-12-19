@@ -207,6 +207,8 @@ Where the instincts acted, evolution moved them the same way in all six runs: st
 
 ## What this does and does not show
 
+*Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), pairing up at adult deer is a partial test pointing to level 3 (cooperation arises), with no dilemma: it was compared with chance, which ignores that hunters gather where the food is, and for adult deer there was no registered control in which a partner gives no extra benefit ([Experiment Map](/evidence-so-far#experiment-map), entry "Deer stag hunt").
+
 Within this world, hunters learned to approach the prey that needs two with another hunter nearby more often than chance, in three runs out of three, and calls were not needed for it. The result held again, in three runs out of three, when only touching counts. That makes this the one replicated cooperation result in the stag hunt line.
 
 It has clear limits:

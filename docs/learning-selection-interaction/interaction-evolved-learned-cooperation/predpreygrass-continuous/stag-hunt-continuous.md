@@ -66,6 +66,8 @@ In every run so far hunters adapted and the prey did not. In the last run each r
 
 ## What this does and does not show
 
+*Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), group hunting is a partial test pointing to level 3 (cooperation arises): it rose above chance, but there was no control in which hunting together gives no extra benefit; group hunting was mutual benefit, and restraint was never learned ([Experiment Map](/evidence-so-far#experiment-map), entry "Stag hunt and restraint").
+
 Every comparison rests on one training run per world, so these are patterns across runs, not confirmed results. They are consistent with a simple account: hunting together is learned readily when a party is needed for a large reward, but not overharvesting a shared, renewing food source is not, because an individual hunter rewarded for its own births gains nothing by holding back. If that is right, the obstacle is the second dilemma, restraint, which no change to the prey would remove.
 
 Human societies face that second dilemma too, and Ostrom's work on common-pool resources describes how they solve it. One mechanism remains on record as untested here: selection between groups, using the training setup's separate worlds, in which worlds whose hunters ate out their prey are replaced by copies of worlds that kept it.

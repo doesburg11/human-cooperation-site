@@ -83,6 +83,8 @@ where $\omega$ is the observation weight. Agents that help more accumulate highe
 
 ## Simulation Results
 
+*Note, 2026-12-19.* "Maintenance", "spread from rare", "emerges" and "success" on this page mean that runs met this page's own thresholds; none reaches a level of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md). A run that starts with cooperation common and ends high is not an invasion test. The Nowak mechanisms as a whole are graded on the [Experiment Map](/evidence-so-far#experiment-map) (entry "Nowak mechanisms"): partial tests point to level 2 (cooperation lasts), from the threshold tests of direct and indirect reciprocity in which a rare defector lost ground, followed for one generation instead of being introduced rare and repeatedly and compared with neutral markers. Where a helper's own share of its benefit covers its cost, the help is not costly and there is no dilemma.
+
 The results depend strongly on how the mechanism is implemented. All of the following hold only at the settings tested; the cross-mechanism summary is on [Nowak Mechanisms](/evolved-cooperation/nowak-mechanisms#spread-vs-maintenance).
 
 - **Continuous reputation routing on the grid (the model above).** From a low start it met the emergence criterion (final mean trait at least 0.50 and a gain of at least 0.05) in all 9 tested benefit-cost cells (8 seeds each, 250 steps). But the grid itself supplies network-reciprocity clustering: with reputation routing switched off, cooperation still succeeded in 5/5 seeds, so this model does not isolate indirect reciprocity.
