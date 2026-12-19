@@ -148,7 +148,7 @@ Cooperation can therefore be learned only if it **increases survival and reprodu
 
 - [Searching for Emergent Cooperation](/learning-selection-interaction/predpreygrass-continuous/emergent-cooperation) looked for prey swarming, predators holding back when prey are scarce, group hunting, a shared carcass and large prey that one predator cannot catch alone. No evidence of learned cooperation was found: cooperation did not arise (failed, in an exploratory test without a registered criterion).
 - In [the stag hunt and restraint](/learning-selection-interaction/predpreygrass-continuous/stag-hunt), hunters learned to hunt together where it paid, above chance (a partial test pointing to level 3), but never learned to leave prey for later.
-- In [a replicated stag hunt](/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt), an adult deer can be caught only by two hunters together. In six pre-registered training runs (two sets of three), hunters approached adult deer with a partner near 12 to 23% more often than chance in all six; five of the six met the three main registered tests (one fell short on coexistence; one of the five narrowly missed a secondary test by the deer's energy). Both hunters gain, so there is no dilemma: partial tests point to level 3 (arises), no dilemma.
+- In [a replicated stag hunt](/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt), an adult deer can be caught only by two hunters together, and in six pre-registered training runs hunters approached adult deer with a partner near more often than chance. Both hunters gain, so there is no dilemma: partial tests point to level 3 (arises).
 
 The grades are in the [Experiment Map](/evidence-so-far#experiment-map).
 

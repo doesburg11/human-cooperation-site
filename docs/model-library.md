@@ -289,7 +289,7 @@ The [Prisoner's Dilemma](/learned-cooperation/prisoners-dilemma) and [Repeated P
         <tr>
           <td>Deer Stag Hunt</td>
           <td>Learning</td>
-          <td>A repeat, set in advance, of the one world above where cooperation and coexistence went together: an adult deer can be caught only by two hunters. In six pre-registered training runs (two sets of three), hunters approached adult deer with a partner near 12 to 23% more often than chance in all six; five of the six met the three main registered tests (one fell short on coexistence; one of the five narrowly missed a secondary test by the deer's energy). Both hunters gain, so this is mutual benefit, not a test against cheaters: a partial test pointing to level 3, no dilemma.</td>
+          <td>A repeat, set in advance, of the one world above where cooperation and coexistence went together: an adult deer can be caught only by two hunters. In six pre-registered training runs, hunters approached adult deer with a partner near more often than chance. Both hunters gain, so this is mutual benefit, not a test against cheaters: a partial test pointing to level 3, no dilemma.</td>
           <td><a href="/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt">A Replicated Stag Hunt</a></td>
         </tr>
       </tbody>
