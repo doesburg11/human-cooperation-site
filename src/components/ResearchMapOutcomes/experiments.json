@@ -784,6 +784,28 @@
      "https://github.com/doesburg11/EvolvedCooperation/blob/main/threshold_models/indirect_reciprocity_discriminators/RESULTS.md",
      "RESULTS.md"
     ]
+   ],
+   "site": [
+    [
+     "/evolved-cooperation/indirect-reciprocity",
+     "Indirect Reciprocity"
+    ],
+    [
+     "/evolved-cooperation/network-reciprocity",
+     "Network Reciprocity"
+    ],
+    [
+     "/evolved-cooperation/group-selection",
+     "Group Selection"
+    ],
+    [
+     "/evolved-cooperation/direct-reciprocity",
+     "Direct Reciprocity"
+    ],
+    [
+     "/evolved-cooperation/kin-selection",
+     "Kin Selection: the Moran Model"
+    ]
    ]
   },
   {
@@ -828,6 +850,12 @@
     [
      "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/kin_selection/ladder/STEP5_EMPTY_SITES.md",
      "STEP5_EMPTY_SITES.md"
+    ]
+   ],
+   "site": [
+    [
+     "/evolved-cooperation/kin-selection",
+     "Kin Selection: the Moran Model"
     ]
    ]
   },
@@ -1017,6 +1045,16 @@
      "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/altruistic_punishment/RESULTS.md",
      "RESULTS.md"
     ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#null-results",
+     "Evidence So Far: Null Results"
+    ],
+    [
+     "/evidence-so-far#what-wore-the-protection-away",
+     "Evidence So Far: What wore the protection away"
+    ]
    ]
   },
   {
@@ -1147,6 +1185,16 @@
      "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/joint_harvest_reciprocity/RESULTS.md",
      "RESULTS.md"
     ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#a-pattern-across-the-lines",
+     "Evidence So Far: A Pattern Across the Lines"
+    ],
+    [
+     "/evidence-so-far#what-wore-the-protection-away",
+     "Evidence So Far: What wore the protection away"
+    ]
    ]
   },
   {
@@ -1182,6 +1230,12 @@
     [
      "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/food_calls/RESULTS.md",
      "RESULTS.md"
+    ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#three-follow-up-screens",
+     "Evidence So Far: Three follow-up screens"
     ]
    ]
   },
@@ -1304,6 +1358,12 @@
      "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/kin_selection/ladder/README.md",
      "README.md"
     ]
+   ],
+   "site": [
+    [
+     "/evolved-cooperation/kin-selection",
+     "Kin Selection: the Moran Model"
+    ]
    ]
   },
   {
@@ -1385,6 +1445,16 @@
     [
      "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/spatial_altruism/PREREG_KIN_TEST.md",
      "PREREG_KIN_TEST.md"
+    ]
+   ],
+   "site": [
+    [
+     "/evolved-cooperation/kin-selection-progress",
+     "Kin Selection: Definition and Progress"
+    ],
+    [
+     "/evidence-so-far#null-results",
+     "Evidence So Far: Null Results"
     ]
    ]
   },
@@ -1483,6 +1553,12 @@
      "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/indirect_reciprocity/ladder/rung17b_imitation/RESULTS.md",
      "RESULTS.md"
     ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#what-wore-the-protection-away",
+     "Evidence So Far: What wore the protection away"
+    ]
    ]
   },
   {
@@ -1563,6 +1639,16 @@
      "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/altruistic_punishment/RESULTS.md",
      "RESULTS.md"
     ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#null-results",
+     "Evidence So Far: Null Results"
+    ],
+    [
+     "/evidence-so-far#what-wore-the-protection-away",
+     "Evidence So Far: What wore the protection away"
+    ]
    ]
   },
   {
@@ -1602,6 +1688,16 @@
      "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/restrained_grazing/RESULTS.md",
      "RESULTS.md"
     ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#a-pattern-across-the-lines",
+     "Evidence So Far: A Pattern Across the Lines"
+    ],
+    [
+     "/evidence-so-far#what-wore-the-protection-away",
+     "Evidence So Far: What wore the protection away"
+    ]
    ]
   },
   {
@@ -1631,6 +1727,16 @@
     [
      "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/restrained_grazing/RESULTS.md",
      "RESULTS.md"
+    ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#a-pattern-across-the-lines",
+     "Evidence So Far: A Pattern Across the Lines"
+    ],
+    [
+     "/evidence-so-far#what-wore-the-protection-away",
+     "Evidence So Far: What wore the protection away"
     ]
    ]
   },
@@ -1667,6 +1773,16 @@
      "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/stag_hunt_sharing/README.md",
      "README.md"
     ]
+   ],
+   "site": [
+    [
+     "/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt",
+     "A Replicated Stag Hunt"
+    ],
+    [
+     "/evidence-so-far#a-pattern-across-the-lines",
+     "Evidence So Far: A Pattern Across the Lines"
+    ]
    ]
   },
   {
@@ -1698,6 +1814,12 @@
     [
      "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/rotting_meat_exchange/RESULTS.md",
      "RESULTS.md"
+    ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#what-wore-the-protection-away",
+     "Evidence So Far: What wore the protection away"
     ]
    ]
   },
@@ -1734,6 +1856,20 @@
     [
      "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/retained_benefit",
      "retained_benefit"
+    ]
+   ],
+   "site": [
+    [
+     "/evolved-cooperation/spatial-prisoners-dilemma",
+     "Spatial Prisoner's Dilemma"
+    ],
+    [
+     "/evolved-cooperation/cooperative-hunting",
+     "Cooperative Hunting"
+    ],
+    [
+     "/evolved-cooperation/retained-benefit",
+     "Retained Benefit"
     ]
    ]
   },
@@ -1773,6 +1909,12 @@
     [
      "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/eco_evolutionary_ir_sharing/RESULTS.md",
      "RESULTS.md"
+    ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#why-the-lines-fell-short",
+     "Evidence So Far: Why the lines fell short"
     ]
    ]
   },
@@ -1858,6 +2000,16 @@
      "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/stag_hunt_inherited_defectors/PREREG.md",
      "PREREG.md"
     ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion",
+     "Evidence So Far: Costly Cooperation in PredPreyGrass: Conclusion"
+    ],
+    [
+     "/evidence-so-far#a-pattern-across-the-lines",
+     "Evidence So Far: A Pattern Across the Lines"
+    ]
    ]
   },
   {
@@ -1894,6 +2046,12 @@
     [
      "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/stag_hunt_bystander_share/RESULTS.md",
      "RESULTS.md"
+    ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#three-follow-up-screens",
+     "Evidence So Far: Three follow-up screens"
     ]
    ]
   },
@@ -1933,6 +2091,12 @@
      "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/continuous_space/restrained_grazing_screen/RESULTS.md",
      "RESULTS.md"
     ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#a-pattern-across-the-lines",
+     "Evidence So Far: A Pattern Across the Lines"
+    ]
    ]
   },
   {
@@ -1969,6 +2133,20 @@
      "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/continuous_space/restrained_grazing_map/RESULTS.md",
      "RESULTS.md"
     ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion",
+     "Evidence So Far: Costly Cooperation in PredPreyGrass: Conclusion"
+    ],
+    [
+     "/evidence-so-far#a-pattern-across-the-lines",
+     "Evidence So Far: A Pattern Across the Lines"
+    ],
+    [
+     "/evidence-so-far#what-wore-the-protection-away",
+     "Evidence So Far: What wore the protection away"
+    ]
    ]
   },
   {
@@ -2003,6 +2181,12 @@
      "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/continuous_space/time_limited_births_screen/RESULTS.md",
      "RESULTS.md"
     ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#a-pattern-across-the-lines",
+     "Evidence So Far: A Pattern Across the Lines"
+    ]
    ]
   },
   {
@@ -2035,6 +2219,20 @@
     [
      "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/continuous_space/rescue_gift_screen/RESULTS.md",
      "RESULTS.md"
+    ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#a-pattern-across-the-lines",
+     "Evidence So Far: A Pattern Across the Lines"
+    ],
+    [
+     "/evidence-so-far#why-the-lines-fell-short",
+     "Evidence So Far: Why the lines fell short"
+    ],
+    [
+     "/evidence-so-far#moved-energy",
+     "Evidence So Far: Moved energy"
     ]
    ]
   },
@@ -2070,6 +2268,24 @@
     [
      "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/continuous_space/rescue_gift_simulation/RESULTS.md",
      "RESULTS.md"
+    ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion",
+     "Evidence So Far: Costly Cooperation in PredPreyGrass: Conclusion"
+    ],
+    [
+     "/evidence-so-far#why-the-lines-fell-short",
+     "Evidence So Far: Why the lines fell short"
+    ],
+    [
+     "/evidence-so-far#moved-energy",
+     "Evidence So Far: Moved energy"
+    ],
+    [
+     "/evidence-so-far#what-wore-the-protection-away",
+     "Evidence So Far: What wore the protection away"
     ]
    ]
   },
@@ -2107,6 +2323,16 @@
      "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/discrete_space/complementary_gift_screen/RESULTS.md",
      "RESULTS.md"
     ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#three-follow-up-screens",
+     "Evidence So Far: Three follow-up screens"
+    ],
+    [
+     "/evidence-so-far#moved-energy",
+     "Evidence So Far: Moved energy"
+    ]
    ]
   },
   {
@@ -2140,6 +2366,16 @@
     [
      "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/direct_reciprocity_two_foods/RESULTS.md",
      "RESULTS.md"
+    ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#moved-energy",
+     "Evidence So Far: Moved energy"
+    ],
+    [
+     "/evidence-so-far#open-questions",
+     "Evidence So Far: Open Questions"
     ]
    ]
   },
@@ -2175,6 +2411,16 @@
      "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/specialist_exchange/RESULTS.md",
      "RESULTS.md"
     ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#moved-energy",
+     "Evidence So Far: Moved energy"
+    ],
+    [
+     "/evidence-so-far#open-questions",
+     "Evidence So Far: Open Questions"
+    ]
    ]
   },
   {
@@ -2209,6 +2455,16 @@
     [
      "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/seasonal_exchange/RESULTS.md",
      "RESULTS.md"
+    ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#moved-energy",
+     "Evidence So Far: Moved energy"
+    ],
+    [
+     "/evidence-so-far#open-questions",
+     "Evidence So Far: Open Questions"
     ]
    ]
   },
@@ -2315,6 +2571,16 @@
     [
      "https://github.com/doesburg11/PredPreyGrass/blob/research/kin-selection-ks00-02/predpreygrass/evolutionary/discrete_space/eco_evolutionary_kin_selection/GOALS_KIN.md",
      "GOALS_KIN.md"
+    ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#null-results",
+     "Evidence So Far: Null Results"
+    ],
+    [
+     "/evidence-so-far#moved-energy",
+     "Evidence So Far: Moved energy"
     ]
    ]
   },
@@ -2496,6 +2762,12 @@
     [
      "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/continuous_space/deer_stag_hunt/RESULTS.md",
      "RESULTS.md"
+    ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion",
+     "Evidence So Far: Costly Cooperation in PredPreyGrass: Conclusion"
     ]
    ]
   },
@@ -2709,6 +2981,16 @@
      "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/eco_evolutionary_erl_baldwin/RESULTS.md",
      "RESULTS.md"
     ]
+   ],
+   "site": [
+    [
+     "/learning-selection-interaction/where-do-rewards-come-from",
+     "Where Do Rewards Come From?"
+    ],
+    [
+     "/evidence-so-far#open-questions",
+     "Evidence So Far: Open Questions"
+    ]
    ]
   },
   {
@@ -2729,6 +3011,12 @@
     [
      "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/eco_evolutionary_erl_coevolution/RESULTS.md",
      "RESULTS.md"
+    ]
+   ],
+   "site": [
+    [
+     "/learning-selection-interaction/open-ended-evolution",
+     "Open-Ended Evolution and How to Measure It"
     ]
    ]
   },
@@ -2855,6 +3143,28 @@
     [
      "https://github.com/doesburg11/EvolvedAndLearnedCooperation/blob/main/two_timescale_reciprocity.py",
      "two_timescale_reciprocity.py"
+    ]
+   ],
+   "site": [
+    [
+     "/learning-selection-interaction/simulations/model-2",
+     "Model 2 - Q-learning"
+    ],
+    [
+     "/learning-selection-interaction/simulations/model-1",
+     "Model 1 - Trust Learning"
+    ],
+    [
+     "/learning-selection-interaction/simulations/network-diversity",
+     "Experiment - Network Diversity"
+    ],
+    [
+     "/learning-selection-interaction/simulations/model-3",
+     "Model 3 - Extended"
+    ],
+    [
+     "/learning-selection-interaction/simulations/appendices",
+     "Appendices"
     ]
    ]
   },

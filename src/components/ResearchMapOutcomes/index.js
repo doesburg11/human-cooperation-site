@@ -116,6 +116,19 @@ function Entry({entry, open}) {
           <p className={styles.note}>Built from {entry.rows.length} tracks.</p>
         )}
         {entry.grade && <Grade g={entry.grade} />}
+        {entry.site && entry.site.length > 0 && (
+          <div className={styles.part}>
+            <h4>More on this site</h4>
+            <p>
+              {entry.site.map(([href, text], i) => (
+                <React.Fragment key={href}>
+                  {i > 0 && ' · '}
+                  <Link to={href}>{text}</Link>
+                </React.Fragment>
+              ))}
+            </p>
+          </div>
+        )}
         {entry.code && entry.code.length > 0 && (
           <div className={styles.part}>
             <h4>Code and results</h4>
