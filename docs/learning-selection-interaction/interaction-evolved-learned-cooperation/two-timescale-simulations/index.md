@@ -138,7 +138,7 @@ The [theory page](/learning-selection-interaction/theory) sets out a broader con
 				<tr>
 					<td>Testable prediction: repeated interaction → higher cooperation than one-shot</td>
 					<td>⚠️ Model 1 only</td>
-					<td>Only Model 1 shows higher cooperation under repeated interaction (0.98 vs 0.00). Model 3's logged rate is lower repeated (0.38 vs 0.45). Model 2's logged value is the share of defect actions (a code fault), so by that sample its cooperation is also lower repeated (0.44 vs 0.56).</td>
+					<td>Clearly only in Model 1 (0.98 vs 0.00 of acts). Model 2, after its code was fixed (2026-12-19), cooperated in 0.63 of acts repeated against 0.62 one-shot (seed 42; over seeds 1 to 10, 0.62 against 0.58). Model 3's logged rate is lower repeated (0.38 vs 0.45).</td>
 				</tr>
 				<tr>
 					<td>Testable prediction: selection favors partner-discrimination parameters</td>
@@ -153,7 +153,7 @@ The [theory page](/learning-selection-interaction/theory) sets out a broader con
 				<tr>
 					<td>Testable prediction: trust learning vs Q-learning produce different cooperation–payoff trade-offs</td>
 					<td>❌ Not shown</td>
-					<td>Not testable with the runs as they stand: Model 2's logged "cooperation" is the share of defect actions and its payoffs are double counted (code faults, see <a href="/learning-selection-interaction/simulations/model-2">Model 2</a>). In the network experiment, with the same accounting for all models, trust learning out-earned Q-learning at 0% strangers (315.7 vs 199.2, one seed).</td>
+					<td>No trade-off in which Q-learning cooperates less but earns more: with Model 2's code fixed (2026-12-19), trust learning cooperated more in repeated play (0.98 vs 0.63 of acts) and earned more per act (1.96 vs 1.26), one seed each (see <a href="/learning-selection-interaction/simulations/model-2">Model 2</a>). In the network experiment, with the same accounting for all models, trust learning out-earned Q-learning at 0% strangers (315.7 vs 199.2, one seed).</td>
 				</tr>
 			</tbody>
 		</table>

@@ -12,14 +12,14 @@ Model 2 ([`two_timescale_q_learning.py`](https://github.com/doesburg11/EvolvedAn
 
 *Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), a demonstration with no level: neither part, cooperation arising or lasting, was tested by the framework's protocol. The run used one seed, did not start from low or rare cooperation, and introduced no named invaders ([Experiment Map](/evidence-so-far#experiment-map), entry "Two-timescale simulations").
 
-*Status (2026-12-19): code faults found.* A fact-check found three faults in [`two_timescale_q_learning.py`](https://github.com/doesburg11/EvolvedAndLearnedCooperation/blob/main/two_timescale_q_learning.py). (1) The code sets `COOPERATE = 0` and `DEFECT = 1` and logs the mean action as "cooperation", so the logged value is the share of **defect** actions (sampled once per neighbour after the lifetime); the share of cooperative actions in that sample is 0.555 one-shot and 0.440 repeated. (2) In each game the partner's payoff gets the benefit and the cost twice. (3) Each agent plays about 4 games per round, against about 2 in Model 1. So Model 2's payoffs are on a different scale, and its comparisons with Models 1 and 3 are not valid until the code is fixed and rerun. The numbers and figures below are left as the code produced them.
+*Correction (2026-12-19).* A fact check found two bugs in [`two_timescale_q_learning.py`](https://github.com/doesburg11/EvolvedAndLearnedCooperation/blob/main/two_timescale_q_learning.py): the logged "cooperation" averaged the action codes and, since `COOPERATE = 0`, was really the share of defections, and the partner's benefit and cost were added to its payoff twice per game. Both are fixed and covered by tests, and the model was rerun. Because selection acts on payoff, the whole run changed. The earlier numbers (0.445 and 0.560, payoff 611) and the comparisons built on them are withdrawn. The script now also logs the share of cooperative acts during play.
 
 ## Key Findings
 
-- The logged value the code calls "cooperation" (the share of defect actions, see the status note) ends at 0.445 one-shot and 0.560 repeated, in one seed.
-- The repeated-play mean payoff is 611, but it is double counted and comes from about twice as many games as in Model 1, so it cannot be compared with Model 1's 313.
-- Exploration stays fairly high in repeated play (ε about 0.11 at the end).
-- In one-shot play, `initial_q_bias` evolved negative (−0.509). It sets the starting value of both actions, so it cannot favour cooperating by itself; untried partners default to cooperating only through the tie-break (`q_coop >= q_defect`).
+- In repeated play agents cooperated in 63% of their acts during the last lifetime, about as often as in one-shot play (62%), in one seed. Across seeds 1 to 10 (descriptive) the means were 0.62 repeated and 0.58 one-shot, higher with repetition in 7 of 10 seeds: the observed mean difference was small in these ten seeds.
+- Model 1's trust learners cooperated more in repeated play (98% of acts against 63%) and earned more per act (1.96 against 1.26), one seed each. Total payoffs (313 and 403) are not comparable, because Model 2 agents play about twice as many games (about 4 acts per round against about 2).
+- Exploration fell to about 0.09 in repeated play and stayed high (about 0.61) in one-shot play.
+- The one-shot case is not strictly one-shot: each pair meets twice per round, once in each direction, with a Q-update in between.
 
 ## Learning During a Lifetime
 
@@ -66,46 +66,51 @@ Agents inherit and mutate four RL parameters:
     </thead>
     <tbody>
       <tr>
-        <td>Final share of defect actions (the code labels it "cooperation rate")</td>
-        <td>0.445</td>
-        <td><strong>0.560</strong></td>
+        <td>Cooperation during play (share of acts in the last lifetime)</td>
+        <td>0.623</td>
+        <td><strong>0.630</strong></td>
       </tr>
       <tr>
-        <td>Final mean payoff (double counted, about 4 games per round)</td>
-        <td>8.150</td>
-        <td><strong>611.350</strong></td>
+        <td>Cooperation, post-lifetime sample (one action per agent and neighbour)</td>
+        <td>0.505</td>
+        <td>0.480</td>
+      </tr>
+      <tr>
+        <td>Final mean payoff (about 4 acts per round)</td>
+        <td>4.980</td>
+        <td><strong>403.120</strong></td>
       </tr>
       <tr>
         <td>Final exploration rate</td>
-        <td>0.581</td>
-        <td>0.109</td>
+        <td>0.611</td>
+        <td>0.091</td>
       </tr>
       <tr>
         <td>Final learning rate</td>
-        <td>0.353</td>
-        <td>0.180</td>
+        <td>0.359</td>
+        <td>0.209</td>
       </tr>
       <tr>
         <td>Final discount factor</td>
-        <td>0.621</td>
-        <td>0.360</td>
+        <td>0.531</td>
+        <td>0.469</td>
       </tr>
       <tr>
         <td>Final initial Q-bias</td>
-        <td>−0.509</td>
-        <td>0.889</td>
+        <td>−0.439</td>
+        <td>0.729</td>
       </tr>
     </tbody>
   </table>
 </div>
-  <figcaption className="site-table-caption"><strong>Display 1:</strong> Evolved parameter values and cooperation outcomes for Model 2 (Q-Learning) under one-shot and repeated interaction. The first row is the share of defect actions and the payoffs are double counted (see the status note); one seed.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 1:</strong> Evolved parameter values and cooperation outcomes for Model 2 (Q-Learning) under one-shot and repeated interaction, corrected code (2026-12-19), seed 42. Each cooperative act adds b − c = 2 to total payoff, so 403 over 80 rounds of about 4 acts is 1.26 per act.</figcaption>
 </figure>
 
 ### One-Shot Interaction
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
 	<img src="/img/learning-selection-interaction/simulations/q_one_shot_cooperation.png" width="70%" alt="Q-learning one-shot cooperation"/>
-	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 2:</strong> Model 2 trajectory of the logged value in one-shot interaction. The figure's axis says cooperation, but because of the code fault it shows the share of defect actions; the figure is left as produced.</figcaption>
+	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 2:</strong> Model 2 cooperation in one-shot interaction, corrected code: share of cooperative acts during play and the post-lifetime sample.</figcaption>
 </figure>
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
@@ -117,7 +122,7 @@ Agents inherit and mutate four RL parameters:
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
 	<img src="/img/learning-selection-interaction/simulations/q_repeated_cooperation.png" width="70%" alt="Q-learning repeated cooperation"/>
-	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 4:</strong> Model 2 trajectory of the logged value in repeated interaction. The figure's axis says cooperation, but because of the code fault it shows the share of defect actions; the figure is left as produced.</figcaption>
+	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 4:</strong> Model 2 cooperation in repeated interaction, corrected code: share of cooperative acts during play and the post-lifetime sample.</figcaption>
 </figure>
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
@@ -127,11 +132,11 @@ Agents inherit and mutate four RL parameters:
 
 ## Summary
 
-**What the run shows, as the code stands.** The logged value (the share of defect actions) ends at 0.445 one-shot and 0.560 repeated, and the mean payoff at 8.15 and 611, in one seed. Because the metric is inverted and the payoffs are double counted and come from about twice as many games, these numbers cannot be compared with Model 1 (0.98 cooperation, payoff 313) or Model 3. Earlier versions of this page drew such comparisons (Q-learning "nearly doubles" Model 1's payoff, cooperates less but earns more); they are withdrawn until the code is fixed and rerun.
+**Q-learning cooperated in about 60% of its acts, with or without repetition.** On seed 42 the share was 0.63 in repeated and 0.62 in one-shot play; over seeds 1 to 10 repetition raised it a little on average (0.62 against 0.58). Exploration in this code is a uniformly random action; one plausible reason cooperation stays well below Model 1's is that exploratory acts are coin flips, but this was not tested.
 
-**Exploration stays fairly high (ε about 0.11 at the end of repeated play).** Exploration in this code picks a uniformly random action. Nothing in the repository measures whether agents probe partners on purpose, detect or punish defectors faster, or value relationships more accurately.
+**No trade-off with Model 1 is shown.** Earlier versions of this page said Q-learning cooperates less but earns more than trust learning. That rested on the two bugs. With them fixed, trust learning cooperated more and earned more per act, one seed each.
 
-**One reading, not tested here: humans may be closer to a learner that keeps some vigilance than to the trust model.** We don't cooperate unconditionally even with close partners, and we discount the future more heavily in unstable environments. This run cannot support or weaken that reading until Model 2 is fixed and rerun.
+**One reading, not tested here: humans may be closer to a learner that keeps some vigilance than to the trust model.** We don't cooperate unconditionally even with close partners, and we discount the future more heavily in unstable environments. These runs do not show that such vigilance pays.
 
 For the broader interpretation, see [Appendix: Strategic and psychological interpretation](./appendices#strategic-and-psychological-interpretation).
 

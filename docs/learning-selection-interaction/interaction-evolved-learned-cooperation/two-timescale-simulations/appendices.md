@@ -103,9 +103,9 @@ Groups do not reproduce or die as units. All selection acts on individual payoff
 
 Trust-learning tends toward high cooperation rates in repeated settings, but can be exploitable.
 
-An earlier version said Q-learning cooperates less often while earning more. That comparison is withdrawn: Model 2's logged "cooperation" is the share of defect actions and its payoffs are double counted (a code fault, see [Model 2](/learning-selection-interaction/simulations/model-2)). In the network experiment, which uses the same accounting for all models, trust learning out-earned Q-learning at 0% strangers (315.7 vs 199.2, one seed).
+An earlier version said Q-learning cooperates less often while earning more. That rested on two bugs in Model 2's code (an inverted cooperation metric and double-counted payoffs), fixed on 2026-12-19. In the corrected run trust learning cooperated more in repeated play (0.98 vs 0.63 of acts) and earned more per act (1.96 vs 1.26), one seed each (see [Model 2](/learning-selection-interaction/simulations/model-2)). In the network experiment, which uses the same accounting for all models, trust learning out-earned Q-learning at 0% strangers (315.7 vs 199.2, one seed).
 
-The broader interpretation is that adaptive human cooperation resembles selective, future-oriented reciprocity rather than unconditional cooperation.
+One broader reading, not supported by these runs, is that adaptive human cooperation resembles selective, future-oriented reciprocity rather than unconditional cooperation.
 
 ## Rescorla–Wagner Style Learning
 

@@ -8,7 +8,7 @@ slug: /learning-selection-interaction/simulations/network-diversity
 
 # Experiment - Network Diversity
 
-This is not a new model architecture. The script re-implements simplified versions of the three models (80 generations, 40 rounds, two neighbour slots each, its own starting trait values, and Q-learning payoffs without Model 2's double counting) and runs them under systematically varied network conditions via [`experiment_network_diversity.py`](https://github.com/doesburg11/EvolvedAndLearnedCooperation/blob/main/experiment_network_diversity.py), testing when simple partner-memory mechanisms stop being sufficient and social infrastructure mechanisms start to dominate.
+This is not a new model architecture. The script re-implements simplified versions of the three models (80 generations, 40 rounds, two neighbour slots each, its own starting trait values, and its own copy of the Q-learning code, which never had Model 2's two bugs) and runs them under systematically varied network conditions via [`experiment_network_diversity.py`](https://github.com/doesburg11/EvolvedAndLearnedCooperation/blob/main/experiment_network_diversity.py), testing when simple partner-memory mechanisms stop being sufficient and social infrastructure mechanisms start to dominate.
 
 *Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), a demonstration with no level: neither part, cooperation arising or lasting, was tested by the framework's protocol. Each model ran with one seed per stranger fraction, did not start from low or rare cooperation, and met no named invaders ([Experiment Map](/evidence-so-far#experiment-map), entry "Two-timescale simulations").
 
