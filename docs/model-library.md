@@ -24,6 +24,8 @@ Each table has a **Process** column that says how behavior changes in the model:
 - **Learning**: within-lifetime adaptation only, with no evolutionary component.
 - **Evolution + Learning**: both act in the same model. That the two can work better together than either alone is the site's central two-timescale claim.
 
+For the cooperation models, "met" in a row means the model met its own registered test. By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md) (level 3: cooperation arises from rare; level 2: once common it lasts against the defectors tested; level 1: both, while defectors keep arising) no model graded so far reaches a level; for some, partial tests point to one. The grades are in the [Experiment Map](/evidence-so-far#experiment-map), which can also arrange them by level. A few models on this page have no entry there and are not graded, among them Foerster et al. (2018) and Searching for Emergent Cooperation.
+
 Some tables list **published models rebuilt here** from scratch. Not every one of them reproduces its paper's main claim, and some have not tested it yet; where that is so, the row says it.
 
 ## 1. Cooperation Through Evolution
@@ -45,7 +47,7 @@ Five models built on shared Moran-process code, one per classical mechanism for 
         <tr>
           <th>Model</th>
           <th>Process</th>
-          <th>What it demonstrates</th>
+          <th>What it shows</th>
           <th>Explore</th>
         </tr>
       </thead>
@@ -59,13 +61,13 @@ Five models built on shared Moran-process code, one per classical mechanism for 
         <tr>
           <td>Direct Reciprocity</td>
           <td>Evolution</td>
-          <td>Cooperation sustained by repeated encounters: a cooperator can reward or punish the same partner next round, but only if they meet again. A stepwise ladder towards a predator-prey-grass ecology, each rung against a shuffled-memory control, is on <a href="/evolved-cooperation/direct-reciprocity-progress">Direct Reciprocity: Definition and Progress</a> (all main rungs through 13d met, assuming a gift worth three times its cost; closed 2026-12-08 after gifts that only move energy failed in three pilots; a port into the PredPreyGrass world stopped at its first screen, so direct reciprocity is not established there).</td>
+          <td>Cooperation sustained by repeated encounters: a cooperator can reward or punish the same partner next round, but only if they meet again. A stepwise ladder towards a predator-prey-grass ecology, each rung against a shuffled-memory control, is on <a href="/evolved-cooperation/direct-reciprocity-progress">Direct Reciprocity: Definition and Progress</a> (all main rungs through 13d met their own tests, assuming a gift worth three times its cost, partial tests pointing to level 2; closed 2026-12-08 after gifts that only move energy failed in three pilots; a port into the PredPreyGrass world stopped at its first screen, so direct reciprocity is not established there).</td>
           <td><a href="/evolved-cooperation/direct-reciprocity">Direct Reciprocity</a></td>
         </tr>
         <tr>
           <td>Indirect Reciprocity</td>
           <td>Evolution</td>
-          <td>Cooperation sustained by reputation: agents help others whose public reputation signals they are good cooperators, without needing repeated encounters. A stepwise ladder, with shuffled reputations as the control, is on <a href="/evolved-cooperation/indirect-reciprocity-progress">Indirect Reciprocity: Definition and Progress</a> (met through rung 17a2, a grid with energy, food and starvation, assuming a gift worth three times its cost; some rungs were missed on the way, among them the first with private opinions; closed 2026-12-02, after helping also lasted with shuffled reputations in a screen in the PredPreyGrass world and in one of two prey settings of a screen with living prey, so indirect reciprocity is not established there).</td>
+          <td>Cooperation sustained by reputation: agents help others whose public reputation signals they are good cooperators, without needing repeated encounters. A stepwise ladder, with shuffled reputations as the control, is on <a href="/evolved-cooperation/indirect-reciprocity-progress">Indirect Reciprocity: Definition and Progress</a> (met its own tests through rung 17a2, a grid with energy, food and starvation, assuming a gift worth three times its cost, partial tests pointing to level 2; some rungs were missed on the way, among them the first with private opinions; closed 2026-12-02, after helping also lasted with shuffled reputations in a screen in the PredPreyGrass world and in one of two prey settings of a screen with living prey, so indirect reciprocity is not established there).</td>
           <td><a href="/evolved-cooperation/indirect-reciprocity">Indirect Reciprocity</a></td>
         </tr>
         <tr>
@@ -103,7 +105,7 @@ Three case studies that embed a cooperation problem inside a spatial, ecological
         <tr>
           <th>Model</th>
           <th>Process</th>
-          <th>What it demonstrates</th>
+          <th>What it shows</th>
           <th>Explore</th>
         </tr>
       </thead>
@@ -129,7 +131,7 @@ Three case studies that embed a cooperation problem inside a spatial, ecological
         <tr>
           <td>Kin Selection Ladder</td>
           <td>Evolution</td>
-          <td>A stepwise programme that rebuilds the kin-selection Moran model towards an ecological one, adding one pre-registered ingredient at a time (overlapping generations, costly help, parental care, survival, ages, energy, limited food, empty space; the empty-space step, step 5, was not achieved on the lattice, and was later met three times in a ported empty-site island model: help to patch-mates, help among non-offspring relatives, and help to own offspring after they settle; the ladder ended there, 2026-11-26) and testing at each step whether helping spreads from rare under the tested settings. Movement in search of food, part of the stated goal, was never added; a later attempt in PredPreyGrass was closed on 2026-12-16 before a help gene was built. Its steps appear in the <a href="/evolved-cooperation/kin-selection-progress">stepwise table</a> on Kin Selection: Definition and Progress.</td>
+          <td>A stepwise programme that rebuilds the kin-selection Moran model towards an ecological one, adding one pre-registered ingredient at a time (overlapping generations, costly help, parental care, survival, ages, energy, limited food, empty space; the empty-space step, step 5, did not meet its test on the lattice, and was later met three times in a ported empty-site island model: help to patch-mates, help among non-offspring relatives, and help to own offspring after they settle; the steps with costly help are partial tests pointing to level 3; the ladder ended there, 2026-11-26) and testing at each step whether helping spreads from rare under the tested settings. Movement in search of food, part of the stated goal, was never added; a later attempt in PredPreyGrass was closed on 2026-12-16 before a help gene was built. Its steps appear in the <a href="/evolved-cooperation/kin-selection-progress">stepwise table</a> on Kin Selection: Definition and Progress.</td>
           <td><a href="/evolved-cooperation/kin-selection-progress#the-ladder-in-detail">Kin Selection Ladder</a></td>
         </tr>
       </tbody>
@@ -155,7 +157,7 @@ From-scratch rebuilds of named papers in which cooperation, or behavior close to
         <tr>
           <th>Model</th>
           <th>Process</th>
-          <th>What it demonstrates</th>
+          <th>What it shows</th>
           <th>Explore</th>
         </tr>
       </thead>
@@ -163,7 +165,7 @@ From-scratch rebuilds of named papers in which cooperation, or behavior close to
         <tr>
           <td>Ackley &amp; Littman (1994)</td>
           <td>Evolution</td>
-          <td>The same authors' follow-up, without any learning: whether useful signals can evolve and last with no reward for the speaker, when signals mostly reach relatives. Two of the paper's three cases have been run, once each. As in the paper, types that depend on signals evolved and lasted, but did not take over. The third case, in which they do take over in the paper, has not been run.</td>
+          <td>The same authors' follow-up, without any learning: whether useful signals can evolve and last with no reward for the speaker, when signals mostly reach relatives. Two of the paper's three cases have been run, once each. As in the paper, types that depend on signals evolved and persisted in the runs, but did not take over; whether they last against invaders was not tested. The third case, in which they do take over in the paper, has not been run.</td>
           <td><a href="/evolved-cooperation/ackley-littman-1994">Ackley &amp; Littman (1994)</a></td>
         </tr>
         <tr>
@@ -221,7 +223,7 @@ The [Prisoner's Dilemma](/learned-cooperation/prisoners-dilemma) and [Repeated P
         <tr>
           <th>Model</th>
           <th>Process</th>
-          <th>What it demonstrates</th>
+          <th>What it shows</th>
           <th>Explore</th>
         </tr>
       </thead>
@@ -241,13 +243,13 @@ The [Prisoner's Dilemma](/learned-cooperation/prisoners-dilemma) and [Repeated P
         <tr>
           <td>Stag Hunt and Restraint</td>
           <td>Learning</td>
-          <td>Whether hunters learn to hunt together and to leave enough prey for later. Group hunting was learned where it paid; restraint never was.</td>
+          <td>Whether hunters learn to hunt together and to leave enough prey for later. Group hunting was learned where it paid, above chance (a partial test pointing to level 3); restraint never was.</td>
           <td><a href="/learning-selection-interaction/predpreygrass-continuous/stag-hunt">The Stag Hunt and Restraint</a></td>
         </tr>
         <tr>
           <td>Deer Stag Hunt</td>
           <td>Learning</td>
-          <td>A repeat, set in advance, of the one world above where cooperation and coexistence went together: an adult deer can be caught only by two hunters. Hunters approached adult deer with a partner near 12 to 23% more often than chance in all six runs. Both hunters gain, so this is mutual benefit, not a test against cheaters.</td>
+          <td>A repeat, set in advance, of the one world above where cooperation and coexistence went together: an adult deer can be caught only by two hunters. Hunters approached adult deer with a partner near 12 to 23% more often than chance in all six runs. Both hunters gain, so this is mutual benefit, not a test against cheaters: a partial test pointing to level 3, no dilemma.</td>
           <td><a href="/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt">A Replicated Stag Hunt</a></td>
         </tr>
       </tbody>
@@ -273,7 +275,7 @@ From-scratch rebuilds of named papers in which agents learn to cooperate or fail
         <tr>
           <th>Model</th>
           <th>Process</th>
-          <th>What it demonstrates</th>
+          <th>What it shows</th>
           <th>Explore</th>
         </tr>
       </thead>
@@ -325,7 +327,7 @@ Models in which an inherited genome evolves while individuals learn. They are **
         <tr>
           <th>Model</th>
           <th>Process</th>
-          <th>What it demonstrates</th>
+          <th>What it shows</th>
           <th>Explore</th>
         </tr>
       </thead>
@@ -377,7 +379,7 @@ Models in which cooperation is both learned within a lifetime and shaped by sele
         <tr>
           <th>Model</th>
           <th>Process</th>
-          <th>What it demonstrates</th>
+          <th>What it shows</th>
           <th>Explore</th>
         </tr>
       </thead>
@@ -431,7 +433,7 @@ The two versions of the project's main world. Experiments on both questions run 
         <tr>
           <th>Model</th>
           <th>Process</th>
-          <th>What it demonstrates</th>
+          <th>What it shows</th>
           <th>Explore</th>
         </tr>
       </thead>

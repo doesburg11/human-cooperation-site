@@ -102,7 +102,7 @@ A pre-registered sweep of the [Retained Benefit](/evolved-cooperation/retained-b
 
 **Reproduced in part**
 
-- [Ackley and Littman (1994)](/evolved-cooperation/ackley-littman-1994), on the evolution of signals: in the two cases run here, types that depend on signals evolved and lasted, as in the paper. The paper's third case, in which they take over, has not been run.
+- [Ackley and Littman (1994)](/evolved-cooperation/ackley-littman-1994), on the evolution of signals: in the two cases run here, types that depend on signals evolved and persisted in the runs, as in the paper; whether they last against invaders was not tested. The paper's third case, in which they take over, has not been run.
 - [Foerster et al. (2018)](/learned-cooperation/foerster2018): two learners that anticipate each other come close to the paper's result. Against a simple learner their advantage is as large as in the paper, but both earn more than they do there.
 - [Prosser (2022)](/learning-selection-interaction/prosser-2022), on learning that acts on linked traits: the main pattern appeared in 30 runs per condition, at a much smaller scale.
 - [Gavrilets (2012)](/evolved-cooperation/pair-bonding-progress), on pair bonding: three of the four runs in the paper's main figure were reproduced; in the fourth the change came much later than in the paper. In PredPreyGrass one screen on males feeding mothers passed and three later ones did not.
