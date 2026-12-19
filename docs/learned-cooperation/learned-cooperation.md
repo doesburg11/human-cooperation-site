@@ -143,16 +143,13 @@ This distinction was formalized directly by Leibo, Zambaldi, Lanctot, Marecki & 
 
 There are no explicit cooperation rewards.
 
-Cooperation must therefore emerge because it **increases survival and reproductive success during the agent’s lifetime**.
+Cooperation can therefore be learned only if it **increases survival and reproductive success during the agent’s lifetime**. What has been tested so far:
 
-Examples include:
+- [Searching for Emergent Cooperation](/learning-selection-interaction/predpreygrass-continuous/emergent-cooperation) looked for prey swarming, predators holding back when prey are scarce, group hunting, a shared carcass and large prey that one predator cannot catch alone. No evidence of learned cooperation was found: cooperation did not arise (failed, in an exploratory test without a registered criterion).
+- In [the stag hunt and restraint](/learning-selection-interaction/predpreygrass-continuous/stag-hunt), hunters learned to hunt together where it paid, above chance (a partial test pointing to level 3), but never learned to leave prey for later.
+- In [a replicated stag hunt](/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt), an adult deer can be caught only by two hunters together. In six pre-registered training runs (two sets of three), hunters approached adult deer with a partner near 12 to 23% more often than chance in all six; five of the six met the three main registered tests (one fell short on coexistence; one of the five narrowly missed a secondary test by the deer's energy). Both hunters gain, so there is no dilemma: partial tests point to level 3 (arises), no dilemma.
 
-- group hunting increasing capture probability,
-- energy pooling through spatial coordination,
-- division of roles among predators,
-- avoidance of interference competition.
-
-These behaviors arise from **policy adaptation**, not from inherited strategies.
+The grades are in the [Experiment Map](/evidence-so-far#experiment-map).
 
 ---
 
@@ -217,14 +214,11 @@ Understanding its dynamics is essential for explaining how cooperation can arise
 
 In PredPreyGrass, learned cooperation forms the **nurture component** of a two-timescale theory of cooperation.
 
-# Learned Cooperation: from Defection to Cooperation
+## Learned Cooperation: from Defection to Cooperation
 
-This section is organized around your central motto:
+This section takes the **nurture** side of the nature and nurture of cooperation and competition: how cooperation can arise from learning.
 
-**The Nature and Nurture of Cooperation and Competition**  
-Here we focus on the **nurture** side: how cooperation can emerge from learning.
-
-## Why start with defection?
+### Why start with defection?
 
 Cooperation is non-trivial. In many strategic settings, selfish behavior is the local default.
 So the right starting point is:
@@ -233,16 +227,15 @@ So the right starting point is:
 - then show when repeated interaction can change that logic,
 - then test whether agents can discover that transition through learning.
 
-## Logical Path for This Section
+### Logical Path for This Section
 
 1. [Prisoner's Dilemma: defection as baseline](/learned-cooperation/prisoners-dilemma)
 2. [Repeated Prisoner's Dilemma Theory: when reciprocity can become rational](/learned-cooperation/repeated-prisoners-dilemma)
 3. [Repeated Prisoner's Dilemma PPO Study: independent PPO on the repeated game](/learned-cooperation/repeated-prisoners-dilemma/ppo-study)
 4. [The Foerster et al. (2018) LOLA Replication: opponent-aware gradients turn the same repeated game into reciprocity](/learned-cooperation/foerster2018)
 5. [The Leibo et al. (2017) Sequential Social Dilemmas: from atomic actions to policies over trajectories](/learned-cooperation/leibo2017)
-6. [General learned-cooperation theory in ecological systems](/learned-cooperation)
 
-## What This Gives You
+### What This Gives You
 
 By following this order, the reader sees:
 
@@ -251,7 +244,7 @@ By following this order, the reader sees:
 - how MARL can operationalize that theory,
 - and where learned cooperation is stable vs fragile.
 
-## Go Further Toward Cooperation
+### Go Further Toward Cooperation
 
 After this section, there are three natural directions:
 

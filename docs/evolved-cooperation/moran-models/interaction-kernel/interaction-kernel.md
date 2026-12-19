@@ -658,7 +658,7 @@ The five [Nowak mechanism](/evolved-cooperation/nowak-mechanisms) wrappers are b
 
 ## Related Research
 
-I have not found an exact prior paper using the same full formulation developed on this page: separate nonnegative positive and negative kernels, explicit routed effects $R_i^{+}$ and $R_i^{-}$, optional delay $	au$, state dependence through $X_t$, and a separate selection or update layer. But several research lines come close to important parts of it.
+I have not found an exact prior paper using the same full formulation developed on this page: separate nonnegative positive and negative kernels, explicit routed effects $R_i^{+}$ and $R_i^{-}$, optional delay $\tau$, state dependence through $X_t$, and a separate selection or update layer. But several research lines come close to important parts of it.
 
 ### Closest Direct Analogue
 

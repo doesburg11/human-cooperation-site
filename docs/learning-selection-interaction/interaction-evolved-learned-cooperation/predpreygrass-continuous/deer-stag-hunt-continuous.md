@@ -178,9 +178,9 @@ To tell payoff apart from place and looks, three more runs (`control_1` to `cont
 
 It has limits. Partnering still rose with the deer's size in the control world, even more steeply, so place or likeness may explain part of that rise; what the control lacks is the step from just below chance to above it. Hunters teamed up on adults more often in the control world, which lowers the ratio in test C from the adult side too, so test B is the cleaner comparison. The two worlds also differ in food: easy catches feed the hunters more, and they stood closer together. The verdict rests on the pattern being absent in one world, not on a direct test of the difference, and the margins are a few percentage points.
 
-## Two follow-ups: instincts and sharing
+## Three follow-ups: instincts, sharing and selection between groups {/* #two-follow-ups-instincts-and-sharing */}
 
-Two experiments built on the touch world, each pre-registered with a hard stop. Neither met its main test.
+Two experiments built on the touch world and a theory screen for a third, each pre-registered with a hard stop. None met its main test.
 
 **Inherited instincts plus learning.** In the [`eco_evolutionary_deer_stag_hunt`](https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/evolutionary/continuous_space/eco_evolutionary_deer_stag_hunt) module every hunter carries inherited pulls towards or away from other hunters, young deer and adult deer, passed to its offspring with small mutations. In six runs (arm B) these pulls steer behaviour on top of the shared learned policy; in six others (arm L) hunters carry them but they do nothing. The deer learn alongside the hunters in every run. Each run's hunters were tested against the deer of the eleven other runs, so that no run wins by having easy deer.
 

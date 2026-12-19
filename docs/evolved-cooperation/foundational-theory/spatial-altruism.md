@@ -339,14 +339,16 @@ Under the same disturbance settings, `uniform_culling` preserves substantially m
 
 ## Conclusions
 
-This case study gives a conditional answer to the question of how cooperation can emerge.
+This case study gives a conditional answer to the question of how cooperation can persist, and a negative one for spread from rare. In the runs above, altruists start common (39% in Display 2). A pre-registered test from a rare start (5% scattered altruists, costly help at benefit-to-cost 3, harshness 0.9, where all-selfish populations persist on their own) found that costly help reached the endpoint in 0 of 50 runs, the same as the shuffled-occupant control (0/50), while help that pays for itself spread in 50 of 50 ([details](#kin-selection--the-mechanism-underneath-the-baseline-case), under "Tested against the site's definition").
+
+**Grade.** No level, with a dilemma (read from the model's payoff rule): arises failed (0/50 from a rare start); lasts and level 1 not tested ([Experiment Map](/evidence-so-far#experiment-map), entry "Mitteldorf & Wilson (2000) as a kin test").
 
 - cooperation does not emerge automatically just because helping produces a shared benefit; when cooperators and free-riders are mixed together in ordinary dense conditions, the free-riders win because they get the benefit without paying the cost
-- cooperation becomes more likely when the environment changes who can survive and recover; in the harsher setting on this page, empty space expands and local clusters matter more, which helps groups of cooperators persist better than isolated free-riders
+- cooperation becomes more likely when the environment changes who can survive and recover; in the harsher setting on this page, empty space expands and local clusters matter more, which, in these runs from a common start, helped groups of cooperators persist better than isolated free-riders
 - the main lesson is that cooperation here is not favored because altruism is always stronger in itself; it is favored when ecological structure makes it harder for selfish individuals to keep exploiting cooperators
-- more broadly, this means the emergence of cooperation depends on context: population structure, local interaction, and environmental pressure can change whether selfishness or cooperation is selected
+- more broadly, this means that whether cooperation persists depends on context: population structure, local interaction, and environmental pressure can change whether selfishness or cooperation is selected
 - the culling results point in the same direction; disturbance can help altruists. Clearing one large block helped them win more often than scattered clearing did, as the paper also found, while scattered clearing more often left both types side by side
-- this is therefore not a claim that cooperation always evolves; it is a claim that cooperation can emerge when the environment and the spatial structure protect cooperative clusters long enough for selection to favor them
+- this is therefore not a claim that cooperation always evolves; it is a claim that cooperation, once present in clusters, can persist when the environment and the spatial structure protect those clusters long enough for selection to favor them. Spread of costly help from rare was not shown: in the rare-start test it failed in every run where selfish populations can persist
 
 ## See Also: Where This Model Sits Among Nowak's Five Mechanisms
 

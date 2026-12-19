@@ -291,7 +291,8 @@ To test the model's question directly, a sweep was pre-registered and then run (
 
 - at $b/c = 8$, where helping pays the helper directly in every lineage mix, cooperation rose above neutral at every $r$ (0.64 at $r = 0$, 0.96 at $r = 1$);
 - at $b/c = 3$ and $r = 0$, where helping costs the helper in every lineage mix, it did not rise; it fell below neutral (0.090);
-- at $b/c = 3$, full retention ended far above no retention (0.792, a difference of 0.70) and above neutral.
+- at $b/c = 3$, full retention ended far above no retention (0.792, a difference of 0.70);
+- at $b/c = 3$, full retention also rose above neutral (0.792 against 0.190).
 
 So at the replay's ratio, cooperation fell without retention and rose to about 0.8 with full retention. That is consistent with cooperation needing enough retained benefit here, though the design does not show that retention is necessary.
 

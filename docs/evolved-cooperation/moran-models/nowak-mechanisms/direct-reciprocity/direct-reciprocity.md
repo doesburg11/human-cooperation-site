@@ -37,11 +37,11 @@ It does not answer a second, harder question: *can TFT invade a population alrea
 
 When TFT is rare, it encounters mostly ALLD opponents. In that first interaction TFT cooperates and ALLD defects — TFT receives $S = -0.5$ while ALLD receives $T = 1.7$. TFT retaliates from the second encounter onward, but in a well-mixed population the pair is unlikely to persist long enough and is surrounded by enough ALLD to recover that initial deficit. Rare TFT cannot outcompete common ALLD even when $w > 0.41$.
 
-This is the core distinction: **direct reciprocity can maintain cooperation once it is common, but it cannot originate cooperation from a population dominated by defectors.** The three steps below test both questions in sequence — and the results track this distinction exactly.
+This is the core distinction: **direct reciprocity can maintain cooperation once it is common, but it cannot originate cooperation from a population dominated by defectors.** The four steps below test both questions in sequence — and the results track this distinction exactly.
 
 ### Three phases of cooperation
 
-This origin–stability distinction is an instance of a general principle that holds across all five Nowak mechanisms: each mechanism's condition describes maintenance (ESS), not spread from rare. See [Nowak Mechanisms — Spread vs. maintenance](/evolved-cooperation/nowak-mechanisms#spread-vs-maintenance) for the full cross-mechanism comparison.
+This origin–stability distinction is an instance of a principle that runs through the Nowak mechanisms: the reciprocity conditions describe maintenance (ESS), not spread from rare, while the network and group conditions, as tested on these pages, concern a single cooperator's chance to take over. See [Nowak Mechanisms — Spread vs. maintenance](/evolved-cooperation/nowak-mechanisms#spread-vs-maintenance) for the full cross-mechanism comparison.
 
 For direct reciprocity specifically, the three phases play out as follows. Initiation is easy — any finite population with at least one TFT agent can produce a cooperative TFT–TFT pair by chance. Spread is hard: the fitness advantage of that pair (4.0 vs. ALLD–ALLD 1.0) must survive long enough to propagate, which requires async replacement, weak selection, and an absence of unconditional cooperators (ALLC). Maintenance is clean: the Nowak condition $w > 0.41$ is precisely the ESS condition, and 100 of 100 seeds hold cooperation when cooperators are already common.
 
@@ -132,11 +132,11 @@ This satisfies $T > R > P > S$ — the standard definition of the Prisoner's Dil
   <figcaption className="site-table-caption"><strong>Display 2:</strong> The five strategies implemented in the direct reciprocity models and their decision rules.</figcaption>
 </figure>
 
-## Three Implementations
+## Four Implementations
 
 *Note, 2026-12-19.* "Maintenance", "spread from rare", "emerges" and "success" on this page mean that runs met this page's own thresholds; none reaches a level of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md). A run that starts with cooperation common and ends high is not an invasion test. The Nowak mechanisms as a whole are graded on the [Experiment Map](/evidence-so-far#experiment-map) (entry "Nowak mechanisms"): partial tests point to level 2 (cooperation lasts), from the threshold tests of direct and indirect reciprocity in which a rare defector lost ground, followed for one generation instead of being introduced rare and repeatedly and compared with neutral markers. Where a helper's own share of its benefit covers its cost, the help is not costly and there is no dilemma. A start from a small reciprocal cluster or foothold is spread from a foothold, which is not a level.
 
-Three models test direct reciprocity progressively, adding one feature at a time.
+Four steps, on three models (the well-mixed model at two settings, then two scaffolds), test direct reciprocity progressively, adding one feature at a time.
 
 ### Step 1 — Pure direct reciprocity fails
 
@@ -173,20 +173,20 @@ There is, however, a narrow exception under specific finite-population condition
 
 **Result: Cooperation does not emerge from a random start despite the condition being met.** The $w > 0.41$ condition is necessary but not sufficient — it is a maintenance condition, not an emergence condition. A cooperative founding population or spatial structure is also required.
 
-### Step 3 — Spatial structure adds network reciprocity
+### Step 3 — A spatial grid fixes the partners {/* #step-3-spatial-structure-adds-network-reciprocity */}
 
 **Model:** [`scaffolds/spatial_clustering/`](https://github.com/doesburg11/EvolvedCooperation/tree/main/moran_models/nowak_mechanisms/direct_reciprocity/scaffolds/spatial_clustering)
 
-Placing agents on a 2D grid and restricting both interactions and Moran replacement to local neighbors adds a second mechanism on top of direct reciprocity: **network reciprocity**. Cooperators can form spatial clusters and preferentially interact with each other, even before any trust has been established.
+Placing agents on a 2D grid and restricting both interactions and Moran replacement to local neighbors adds a second ingredient on top of direct reciprocity: a fixed set of partners, with cooperators that can sit together in spatial clusters. At first sight this looks like **network reciprocity**; Step 4 shows that what does the work here is the permanence of the partners, not the clustering, and that the grid is not network reciprocity in Nowak's sense (see the end of the [Summary](#summary)).
 
-Network reciprocity solves specifically the *origin* problem — the one that direct reciprocity alone cannot solve. In a well-mixed population, rare TFT agents mostly encounter ALLD and are exploited before repeated interaction can help. On a grid, cooperators that happen to sit adjacent to one another interact mostly with each other. Within such a cluster, direct reciprocity operates effectively from the start: partners meet repeatedly, TFT–TFT pairs accumulate $R = 1.0$ each round, and the cluster grows. ALLD can only attack the cluster at its boundary, where it does gain a short-term advantage, but interior cooperators generate enough fitness to outpace boundary losses.
+The grid addresses the *origin* problem — the one that direct reciprocity alone cannot solve. In a well-mixed population, rare TFT agents mostly encounter ALLD and are exploited before repeated interaction can help. On a grid, cooperators that happen to sit adjacent to one another interact mostly with each other. Within such a cluster, direct reciprocity operates effectively from the start: partners meet repeatedly, TFT–TFT pairs accumulate $R = 1.0$ each round, and the cluster grows. ALLD can only attack the cluster at its boundary, where it does gain a short-term advantage, but interior cooperators generate enough fitness to outpace boundary losses.
 
-The two mechanisms therefore work in sequence on two distinct problems:
+The two ingredients therefore work in sequence on two distinct problems:
 
-- **Network reciprocity** (spatial clustering) handles *emergence*: it creates the protected founding environment that TFT needs to become common.
+- **The fixed grid** handles *emergence*: it creates the protected founding environment that TFT needs to become common (by Step 4, through partner permanence rather than clustering).
 - **Direct reciprocity** (partner memory, repeated rounds) handles *maintenance*: once cooperation is established, it sustains cooperation within partnerships and punishes any defector that enters.
 
-Removing either one causes complete collapse — as the ablation tests confirm. The grid alone without partner memory fails (no direct reciprocity means no sustained cooperation within pairs). Partner memory without the grid also fails (Step 2). Both are necessary; neither is sufficient alone.
+Removing either one causes complete collapse — as the ablation tests confirm. The grid alone without partner memory fails (no direct reciprocity means no sustained cooperation within pairs). Partner memory without the grid also fails (Step 2). In these runs both were necessary; neither was sufficient alone.
 
 Simulation runs of 500 steps confirm this is highly robust. Cooperation reaches ≈98% from a random mixed start and ≈96% even from a rare 5% reciprocal cluster, with 100% success across all seeds in both cases. Two ablation tests reveal what is essential: removing partner memory or reducing to a single round per pair both cause complete collapse (cooperation ≈0.7%, ALLD ≈99%) — identical to the well-mixed model without spatial structure. The grid alone is not enough; memory and repeated rounds are required.
 
@@ -400,7 +400,7 @@ Its ablations point the same way as the Moran results above, on average: with pa
 
 The shared feature of the two successful models is a completely static interaction graph ($w = 1.0$), not spatial or genetic clustering specifically. The kin_clustering no-kin-bias ablation (random fixed graph) produces the same outcome as the full kin-biased model, confirming that partner permanence is the load-bearing mechanism.
 
-The three steps together tell a single, coherent story — but it is not the story that a naive reading of the condition $w > 0.41$ would suggest.
+The four steps together tell a single, coherent story — but it is not the story that a naive reading of the condition $w > 0.41$ would suggest.
 
 **Direct reciprocity is a maintenance mechanism, not an origin mechanism.** The theoretical condition describes when a cooperating population resists invasion — when TFT is already common, when cooperative pairs already exist, when the norm is already in place. It says nothing about how that norm arrived. Step 1 and Step 2 make this concrete: even when $w$ is well above the threshold, ALLD dominates a random starting population. The mechanism that would protect cooperation cannot activate because it has nothing yet to protect.
 

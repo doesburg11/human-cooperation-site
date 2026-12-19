@@ -43,7 +43,7 @@ In [Trial 15](/learning-selection-interaction/predpreygrass-continuous/evolving-
 
 ## 3. Hunters Approached Prey in Pairs Where a Catch Needs Two
 
-In a [deer hunt](/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt) in PredPreyGrass, an adult deer can be caught only by two hunters together. In all six training runs, hunters approached adults with a partner near 12 to 23% more often than chance. Five of the six runs met every pre-registered test.
+In a [deer hunt](/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt) in PredPreyGrass, an adult deer can be caught only by two hunters together. In six pre-registered training runs (two sets of three), hunters approached adult deer with a partner near 12 to 23% more often than chance in all six; five of the six met the three main registered tests (one fell short on coexistence; one of the five narrowly missed a secondary test by the deer's energy).
 
 **Grade.** Partial tests point to level 3, no dilemma: chance ignores that hunters gather where the food is, and for adult deer there was no registered control in which hunting in pairs gives no extra benefit (a later control removed that benefit for deer of middle size only).
 

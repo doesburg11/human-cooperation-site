@@ -42,7 +42,7 @@ In natural systems they interact. The two-timescale simulation family in this se
 
 <div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '1rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>
   <p style={{ margin: '0 0 0.5rem 0' }}><strong style={{ color: '#0F3368' }}>A second, independent replication: correlated traits relax the rules.</strong> A from-scratch replication of two models from <a href="https://github.com/doesburg11/Prosser2022">Prosser (2022)</a>, a University of Southampton PhD thesis, tested what happens when learning acts on genetically <em>correlated</em> groups of traits instead of single traits in isolation. The classical conditions long thought necessary for genetic assimilation — a cost of learning, a stable learnt target — turn out not to be required once learning and evolution share correlated structure.</p>
-  <p style={{ margin: '0' }}>In a multi-peaked fitness landscape, evolution with this kind of learning reached the exact global optimum and held it; evolution alone stayed well below optimum and never stabilized over the same run. The thesis itself establishes this reliably across 30 seeds — the replication here confirms the effect reproduces, not that reliability claim specifically. Code, equations, and validation runs are open in the <a href="https://github.com/doesburg11/Prosser2022">Prosser2022</a> repository.</p>
+  <p style={{ margin: '0' }}>In a multi-peaked fitness landscape, evolution with this kind of learning reached the exact global optimum and held it; evolution alone stayed well below optimum and never stabilized over the same run. A repeat with 30 runs per condition, the number the thesis uses (2026-12-17, not registered in advance), showed the same pattern at reduced scale: in the correlated-behaviours model every run with learning reached the optimum and none without; in the environment-selection model 30 of 30 runs with learning ended within 5% of it, against 2 of 30 without. The runs are much shorter than the thesis's, so they show that learning is faster, not what evolution alone reaches in the long run. Code, equations, and validation runs are open in the <a href="https://github.com/doesburg11/Prosser2022">Prosser2022</a> repository.</p>
 </div>
 
 ---
@@ -357,8 +357,8 @@ These works are best understood here as adjacent environment or benchmark contex
 
 The concrete two-timescale experiments documented for this site are available in two companion tracks, one abstract and one ecological:
 
-- [Two-Timescale Simulations](/learning-selection-interaction/simulations) — abstract ring-network models (trust learning, Q-learning, extended social mechanisms), the network-diversity experiment, and focused appendices. This track confirms the theory above cleanly: see its own theory-simulation correspondence table.
-- [Darwin/Baldwin Trial Log](/learning-selection-interaction/darwin-baldwin-trial-log) — the same two-timescale question asked inside a full predator-prey ecology rather than an abstract donation game. The first ten trials ran on this project's own [PredPreyGrass](/learning-selection-interaction/predpreygrass) ecology and came back null; the trial that finally produced a confirmed positive result traded that ecology for a from-scratch rebuild of Ackley & Littman's own World AL, alongside switching from a shared-policy to a per-agent architecture — read there for why both changes were needed.
+- [Two-Timescale Simulations](/learning-selection-interaction/simulations) — abstract ring-network models (trust learning, Q-learning, extended social mechanisms), the network-diversity experiment, and focused appendices. This track illustrates the theory above: see its own theory-simulation correspondence table. Its runs are demonstrations (the main run is one seed, without evolution-only or learning-only arms); by the research framework they reach no cooperation level (see the [Experiment Map](/evidence-so-far#experiment-map)).
+- [Darwin/Baldwin Trial Log](/learning-selection-interaction/darwin-baldwin-trial-log) — the same two-timescale question asked inside a full predator-prey ecology rather than an abstract donation game. The first eleven trials ran on this project's own [PredPreyGrass](/learning-selection-interaction/predpreygrass) ecology with a policy shared across each species, and none showed selection-driven drift; the trial that produced the first clear positive result (Trial 12) traded that ecology for a from-scratch rebuild of Ackley & Littman's own World AL, alongside switching from a shared-policy to a per-agent architecture, so it does not show which change mattered. Trial 13 ported that architecture back into PredPreyGrass (null: evolved rewards indistinguishable from drift), Trial 14 extended it in the rebuilt world (positive against evolution alone), and Trial 15 returned to a shared PPO policy that sees each animal's genes, in the continuous world, where learning changed how predator speed evolved (two branch points of one training run).
 
 ---
 
@@ -369,7 +369,7 @@ The interaction between learning and selection:
 - couples fast behavioral adaptation with slow population change
 - enables the Baldwin effect
 - allows plasticity to guide evolution
-- explains how cooperation emerges, stabilizes, or collapses
+- offers one candidate explanation of how cooperation emerges, stabilizes, or collapses; in this project's runs that is not yet shown at any level of the research framework
 
 This interaction forms the core mechanism linking nurture and nature in the integrated two-timescale cooperation simulations.
 

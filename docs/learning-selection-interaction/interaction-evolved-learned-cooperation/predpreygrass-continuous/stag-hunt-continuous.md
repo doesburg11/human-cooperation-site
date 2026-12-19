@@ -70,7 +70,7 @@ In every run so far hunters adapted and the prey did not. In the last run each r
 
 Every comparison rests on one training run per world, so these are patterns across runs, not confirmed results. They are consistent with a simple account: hunting together is learned readily when a party is needed for a large reward, but not overharvesting a shared, renewing food source is not, because an individual hunter rewarded for its own births gains nothing by holding back. If that is right, the obstacle is the second dilemma, restraint, which no change to the prey would remove.
 
-Human societies face that second dilemma too, and Ostrom's work on common-pool resources describes how they solve it. One mechanism remains on record as untested here: selection between groups, using the training setup's separate worlds, in which worlds whose hunters ate out their prey are replaced by copies of worlds that kept it.
+Human societies face that second dilemma too, and Ostrom's work on common-pool resources describes how they solve it. One mechanism was not tested in this world: selection between groups, using the training setup's separate worlds, in which worlds whose hunters ate out their prey are replaced by copies of worlds that kept it. A theory screen of selection between groups for the joint hunt itself (not for restraint) was run later for the deer world and did not pass: see [A Replicated Stag Hunt](/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt#two-follow-ups-instincts-and-sharing).
 
 ## References
 

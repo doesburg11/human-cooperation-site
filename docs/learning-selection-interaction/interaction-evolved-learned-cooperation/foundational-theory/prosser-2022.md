@@ -157,7 +157,7 @@ These are the results of 30 runs per condition (2026-12-17), the number the thes
 
 The runs are much shorter than the thesis's. They show that learning is faster, not what evolution alone reaches in the long run.
 
-**Where this points next.** The repository's own results notes flag the open question directly: if the correlation-structure idea is tested against the [PredPreyGrass ERL Baldwin genome](/learning-selection-interaction/darwin-baldwin-trial-log), the thesis's reading suggests that it matters which of the two routes, direct or indirect, it resembles. That test hasn't been run; this repository is a faithful, standalone replication baseline, not yet a component of the PredPreyGrass work.
+**An open question, not run (checked 2026-12-19).** The repository's own results notes flag it directly: if the correlation-structure idea is tested against the [PredPreyGrass ERL Baldwin genome](/learning-selection-interaction/darwin-baldwin-trial-log), the thesis's reading suggests that it matters which of the two routes, direct or indirect, it resembles. That test hasn't been run; this repository is a faithful, standalone replication baseline, not yet a component of the PredPreyGrass work.
 
 ## References
 

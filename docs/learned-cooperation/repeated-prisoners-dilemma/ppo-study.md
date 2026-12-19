@@ -70,20 +70,22 @@ The repository also reports a broader sweep across `n_rounds = 5..100` (step 5),
 
 Key observations summarized from the README:
 
-- Cooperation is not uniformly zero across horizons.
-- Higher-cooperation pockets appear around `n=35`, `50`, `65`, and `75`.
-- Low-cooperation settings remain (`n=5`, `10`, `15`, `25`).
-- Under two-sided testing with Holm correction over 40 tests, no `(horizon, player)` result was significant at `alpha = 0.05` in the shown run.
+- Under two-sided testing against zero with Holm correction over 40 tests, no `(horizon, player)` result was significant at `alpha = 0.05` in the shown run.
+- Mean cooperation stayed low at every horizon, at or below about 0.14.
+- Somewhat higher means around `n=35`, `50`, `65`, and `75` are not significant after correction, and may be seed noise.
+- The lowest settings were `n=5`, `10`, `15`, `25`.
+
+**Grade.** Cooperation was not shown to arise (failed); lasting was not tested; dilemma by construction. See the [Experiment Map](/evidence-so-far#experiment-map).
 
 ## Interpretation
 
-The reported pattern is non-monotonic: cooperation can reappear at specific horizons even when all-defect dominates at others. This suggests independent PPO self-play can produce horizon-dependent learned conventions rather than a single robust equilibrium profile.
+The sweep gives a null result: independent PPO self-play was not shown to learn cooperation at any horizon tested. The uneven pattern across horizons is not significant after correction, so it is not evidence of horizon-dependent conventions.
 
 ## Practical Takeaways
 
 - Finite-horizon all-defect remains an important baseline and does emerge in some settings.
 - Multi-seed analysis is necessary because single-seed outcomes can be misleading.
-- Horizon length materially changes behavior, so it should be treated as a first-class experimental variable.
+- Horizon length is worth treating as an experimental variable, although this sweep did not show a significant effect of it.
 - Defection-gain checks are useful to test whether a policy pair is resistant to unilateral deviation.
 
 ## Limitations Noted by the Project
@@ -92,7 +94,7 @@ The reported pattern is non-monotonic: cooperation can reappear at specific hori
 - Cooperation estimates are seed-sensitive at many horizons.
 - Statistical correction across many tests can remove apparent single-condition significance.
 
-Overall, the project supports a careful conclusion: in repeated social dilemmas, learned cooperation under independent PPO is possible but conditional, unstable across parts of parameter space, and strongly affected by episode horizon.
+Overall, the project supports a careful conclusion: in this finite repeated Prisoner's Dilemma, independent PPO was not shown to learn cooperation; the main 50-round run ended in all-defect, and no horizon in the sweep gave significant cooperation. This is a narrow setup, not a general impossibility result.
 
 ## Where to Go Next
 
