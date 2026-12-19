@@ -63,10 +63,10 @@ The same map with every experiment placed in its cell, coloured by outcome (gree
 
 ### Where Each Question Stands
 
-**1. When does cooperation arise, and when does it last?** Partly answered.
+**1. When does cooperation arise, and when does it last?** Partly answered, but no experiment reaches a level yet. On the [Experiment Map](/evidence-so-far#experiment-map), graded strictly on 2026-12-19, none of the 53 cooperation entries passes the full test of arising (level 3) or of lasting (level 2). For 20 of them, older tests point to a level, but those tests lack some of the comparisons the levels require.
 
-- In simpler models, costly help lasted or spread when it was assumed to be worth several times its cost and went mostly to other helpers or to relatives.
-- In PredPreyGrass, learning hunters cooperated where [both of them gain](/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt).
+- In simpler models, by those older tests, costly help lasted or spread when it was assumed to be worth several times its cost and went mostly to other helpers or to relatives.
+- In PredPreyGrass, learning hunters approached adult deer with a partner nearby more often than chance, in a [hunt that needs two](/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt) and so gives a mutual benefit; this was compared with chance only, so no level.
 - Costly cooperation that lasts there when cheating pays [has not been shown](/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion).
 
 **2. How do nature and nurture combine?** This group has the project's strongest results on evolution and learning working together. They are about survival and bodies, not cooperation.
@@ -76,7 +76,7 @@ The same map with every experiment placed in its cell, coloured by outcome (gree
 
 **Goal: cooperation from both together.** Not reached.
 
-- In the [two-timescale simulations](/learning-selection-interaction/simulations), evolution and learning act together on cooperation, but they were not compared with either process alone.
+- In the [two-timescale simulations](/learning-selection-interaction/simulations), evolution and learning act together on cooperation, but they were not compared with either process alone, and cooperation did not start rare.
 - In a [model of households](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/kin_selection/learning/README.md) in which care for kin is learned, populations lasted no better than with a small fixed amount of care.
 - In PredPreyGrass, most attempts stopped early or did not meet their tests. In one [hunt](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/stag_hunt_forward_view_nature_nurture/README.md), predators learn when to join and also inherit a tendency to cooperate, but whether selection favors that tendency was not tested against a control.
 
