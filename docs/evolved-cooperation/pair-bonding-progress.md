@@ -34,6 +34,8 @@ Each step is pre-registered and reviewed before it is run, and its open choices 
 
 ## Where It Stands
 
+*Note, 2026-12-19.* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), the rebuild's choice test (provisioning and faithfulness rose from near zero; with pairs formed at random faithfulness stayed near zero and provisioning reached only about a third) is a partial test that points to level 3 (cooperation arises): it had no neutral comparison and one setting, and whether providing was a dilemma was not measured. The PredPreyGrass screens used fixed rules and test no level. The grade of each entry is on the [Experiment Map](/evidence-so-far#experiment-map).
+
 <figure className="site-table-figure">
   <div className="site-table-scroll">
     <table className="site-table site-table--bordered site-table--striped">

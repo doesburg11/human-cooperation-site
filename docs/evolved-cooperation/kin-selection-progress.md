@@ -25,6 +25,8 @@ These are the ingredients of a test of Hamilton's rule, $rB > C$: the relatednes
 
 **Where it stands.** Each row is one step. The rows are grouped by how the population is regulated: in the first block, a Moran-style replacement rule keeps the population size fixed (every death is refilled at once by a neighbour's offspring, so the grid stays full); in the second, population size is not fixed and follows births, deaths and resources, as the goal requires. The Yes/No columns show which elements its model contains, and the last two columns say whether helping spread from rare and where the experiment is. Yes/No = the element is in the model or not; ✓ = achieved, ✗ = not achieved yet.
 
+*Note, 2026-12-19.* ✓ means a step met its own registered test. In most steps helping rose from a low start in the whole population, not from a few rare helpers. By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), the achieved steps are therefore partial tests that point to level 3 (cooperation arises): the framework asks that rare helpers' lineages outgrow neutral markers introduced the same way. No step tested whether helping lasts against invading non-helpers (level 2). The grade of each entry is on the [Experiment Map](/evidence-so-far#experiment-map).
+
 <figure className="site-table-figure">
   <div className="site-table-scroll">
     <table className="site-table site-table--bordered site-table--striped">
