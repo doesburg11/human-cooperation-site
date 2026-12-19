@@ -51,15 +51,15 @@ A central question concerns motivation: **when does selection favor inherited re
 Display 1 shows where the experiments belong. Its rows are the two questions, with the goal that joins them at the bottom. Its columns are worlds of rising realism: simple worlds that isolate one ingredient, ecological worlds with space and resources, and finally PredPreyGrass, the project's main world, in which predators stand for humans. Each row is a ladder from left to right, and the bottom-right cell is the goal: cooperation from evolution and learning together in PredPreyGrass. The project's target is level 1 there, cooperation among predators that arises from rare and lasts while defectors keep arising. It counts by any process, so it can also be reached in the evolution or learning row of the PredPreyGrass column.
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
-  <img
+  <a href="/evidence-so-far#experiment-map" aria-label="Open the colour map of all experiments"><img
     src="/img/the-nature-and-nurture-of-cooperation-and-competition/research-map.svg"
     alt="Display 1: Research map with two questions and one goal as rows, and simple worlds, ecological worlds and PredPreyGrass as columns"
     style={{ width: '100%' }}
-  />
+  /></a>
   <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> The research map: two questions and the goal that joins them, each studied in worlds of rising realism.</figcaption>
 </figure>
 
-The same map with every experiment placed in its cell, coloured by outcome (green success, red failure, grey no verdict yet), is in the [Experiment Map](/evidence-so-far#experiment-map) of Evidence So Far.
+**[Open the colour map of all experiments →](/evidence-so-far#experiment-map)** It shows the same map with every experiment placed in its cell, coloured by outcome (green success, red failure, grey no verdict yet), with each experiment's level and links to its code and results. Clicking Display 1 opens it too.
 
 ### Where Each Question Stands
 
@@ -96,7 +96,7 @@ If you are new to the project, use this path:
 
 ## If You Want the Evidence First
 
-Start with [Evidence So Far](/evidence-so-far) for the current status of the argument. Then use the source pages for each question.
+Start with [Evidence So Far](/evidence-so-far) for the current status of the argument, or go straight to its [colour map of all experiments](/evidence-so-far#experiment-map): every experiment in its cell of the research map, green for success, red for failure, grey for no verdict, each with its level and links to its code and results. Then use the source pages for each question.
 
 **1. When does cooperation arise, and when does it last?**
 

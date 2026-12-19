@@ -116,6 +116,19 @@ function Entry({entry, open}) {
           <p className={styles.note}>Built from {entry.rows.length} tracks.</p>
         )}
         {entry.grade && <Grade g={entry.grade} />}
+        {entry.code && entry.code.length > 0 && (
+          <div className={styles.part}>
+            <h4>Code and results</h4>
+            <p className={styles.codeLinks}>
+              {entry.code.map(([href, text], i) => (
+                <React.Fragment key={href}>
+                  {i > 0 && ' · '}
+                  <Link to={href}>{text}</Link>
+                </React.Fragment>
+              ))}
+            </p>
+          </div>
+        )}
         {entry.rows.map((id) => (
           <Row key={id} row={data.rows[id]} />
         ))}

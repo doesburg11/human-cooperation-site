@@ -193,7 +193,7 @@
   opacity: 0.8;
 }
 
-.badge { white-space: nowrap; }
+.badge { display: inline-block; max-width: 100%; }
 
 .more {
   background: var(--rm-card);
@@ -265,3 +265,5 @@
   font-style: italic;
   color: var(--ifm-font-color-base);
 }
+
+.codeLinks { overflow-wrap: anywhere; }

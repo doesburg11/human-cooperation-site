@@ -750,7 +750,41 @@
      "no level-1 run with defectors arising"
     ],
     "note": "Best-supported results are the threshold models. A single costly cooperator on a 10x10 lattice with no self-benefit fixed above neutral (rho*N up to 3.09) above the finite-N b/c threshold and below neutral under it; the second registered test located the thresholds at 4.23 and 9.35. Above w* (and q*), a rare ALLD lost ground in every far cell, while a rare TFT lost ground in all 12 cells, so direct reciprocity did not arise from rare. The 5/5 kin spread from rare was weak altruism with no net cost, so there was no dilemma there; the threshold models have a dilemma by construction. Hence dilemma is 'mixed'."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/threshold_models",
+     "threshold_models"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/moran_models/nowak_mechanisms",
+     "nowak_mechanisms"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/threshold_models/network_reciprocity_lattice",
+     "network_reciprocity_lattice"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/threshold_models/network_reciprocity_lattice/RESULTS.md",
+     "RESULTS.md"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/threshold_models/direct_reciprocity_tft",
+     "direct_reciprocity_tft"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/threshold_models/direct_reciprocity_tft/RESULTS.md",
+     "RESULTS.md"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/threshold_models/indirect_reciprocity_discriminators",
+     "indirect_reciprocity_discriminators"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/threshold_models/indirect_reciprocity_discriminators/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -781,7 +815,21 @@
      "the control changes several things at once (also removes the patch's own boost), so relatedness is not isolated"
     ],
     "note": "Island step 5 (Alizon & Taylor port, pre-registered): costly help to patch-mates rose from a low start (mean h 0.05) to the endpoint in 20/20 runs (T14), above the same-batch neutral-trait arm in 19/20 seed pairs, against 0/20 with the gift pooled to everyone (X14). The two follow-ups also met: among non-offspring relatives at b/c 28 (20/20, 20/20 pairs, control 0/20) and to own offspring at b/c 14 (20/20, control 0/20). Helping stayed high under continuing small mutations, but no named defectors were tested, so lasts and level 1 are not tested. Earlier Moran step 1 (revised ladder): costly help spread 20/20 with local settlement, 0/20 with global replacement. The dilemma comes from the design: help is costly and goes to others, and it is selected against when the gift is pooled (X14 mean h 0.13)."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/nowak_mechanisms/kin_selection/ladder",
+     "kin_selection/ladder"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/kin_selection/ladder/RESULTS.md",
+     "RESULTS.md"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/kin_selection/ladder/STEP5_EMPTY_SITES.md",
+     "STEP5_EMPTY_SITES.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -810,7 +858,21 @@
      "no registered level-1 run"
     ],
     "note": "Pre-registered test (amendment A1 rerun). From an all-zero start, with helping entering only by mutation, costly help to patch-mates rose above 1/n in 10/10 runs at n = 2 and n = 5 (A 0.62 and 0.44). With juveniles shuffled across patches (X) it was 0/10, with A about 0.11, the mutation floor. The net-cost check passed (1.00 of help at a net direct cost to the helper), so with relatedness removed helpers lose: a dilemma. Stage V showed helping held above 1/n from a random start (20/20 cells), but no defectors were introduced, so lasts is not tested."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/density_dependent_dispersal",
+     "density_dependent_dispersal"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/density_dependent_dispersal/RESULTS_KIN_TEST.md",
+     "RESULTS_KIN_TEST.md"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/density_dependent_dispersal/PREREG_KIN_TEST.md",
+     "PREREG_KIN_TEST.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -839,7 +901,17 @@
      "no level-1 run"
     ],
     "note": "Lasts: on the rebased setting with mutation (rung 4b; ALLD and unconditional ALLC arising), 96/100 runs kept cooperators at 0.8 or more, against 0/100 with shuffled reputations. Private assessment (rung 5a) missed its bar (45/100). Arises: from 5% discriminators (rung 2), cooperation took over in 0/20 runs. The later spread from 2% in the ecological rungs is graded under \"Indirect reciprocity, rungs 9 to 17a2\"."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/nowak_mechanisms/indirect_reciprocity/ladder",
+     "indirect_reciprocity/ladder"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/indirect_reciprocity/ladder/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -869,7 +941,17 @@
      "no level-1 run"
     ],
     "note": "Pre-registered at each rung: reciprocators kept cooperation in 100/100 runs against 0/100 with shuffled memory. From rung 5 on, mutation (0.01) fed ALLD and ALLC (a cheater by drift) into the population; in one run ALLD rose to 0.53 and was pushed back. The same held through energy, food, starvation, a grid and prey (rungs 6a-13d); side rung 11c was not met. A shuffled control in which ALLD takes over is consistent with a dilemma in the donation game (b 1.5, c 0.5). Spread from rare was not tested in the ladder; in the Moran threshold model a rare TFT lost ground in every cell."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/nowak_mechanisms/direct_reciprocity/ladder",
+     "direct_reciprocity/ladder"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/direct_reciprocity/ladder/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -893,7 +975,13 @@
      "spread only from a whole society of a given starting size"
     ],
     "note": "Replications of two models. The culture model shows that less migration relative to selection keeps more variation between groups; it tests no cooperation. In voting with feet, the group-beneficial behaviour spread from a society holding 14% of the population (about 40% at high migration), not from 1%. That is spread from a seeded group in a coordination game where each behaviour does best when common, so there is no temptation to defect. More of the beneficial behaviour did not raise average payoff below the threshold."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/BoydRicherson2009",
+     "BoydRicherson2009"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -919,7 +1007,17 @@
      "level-1 run not registered from a rare start"
     ],
     "note": "The replication reproduced the pattern (levels match at twice the stated conflict rate). In the grass commons, the registered lasts test (defectors at least 0.1 below neutral with punishers kept) was missed twice: 9/20 with imitation and 12/20 with births, 15 needed. It was a narrow miss: every seed held defectors below neutral (about 0.19-0.23 against 0.33), and with punishment off defectors reached 0.70-0.76 (0/20). One punisher group among 127 defector groups spread in 16/20 (foothold). From all-defector groups with mutation only, the same state was reached (19/20 met the bar in step 3, descriptive). With punishment off, defectors take over, while groups with better grass win conflicts: consistent with a dilemma. Step 4 was stopped at design."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/altruistic_punishment",
+     "altruistic_punishment"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/altruistic_punishment/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -949,7 +1047,17 @@
      "abstract model without space or food"
     ],
     "note": "Provisioning and faithfulness rose from about 0 to 0.78 and 0.85 in groups of 8 (arm B, 10/10 seeds), matching the paper. In groups of 16 the shift was under way but far behind (2/10), so the registered replication was not met. Against the choice-removed control (random pairs), faithfulness stayed at 0.06 and provisioning at 0.34. Weak males provided even without choice because fighting gained them little, so cooperating may pay directly; this was not measured as a dilemma."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/pair_bonding/gavrilets2012",
+     "gavrilets2012"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/pair_bonding/gavrilets2012/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -979,7 +1087,21 @@
      "dilemma not measured"
     ],
     "note": "Pre-registered H_choice, met twice (averaged and added gene copies). With the pairing preference, provisioning and faithfulness rose from about 0 to 0.78 and 0.85. With pairs formed at random (the mechanism removed), faithfulness stayed at 0.06-0.07 in 10/10 seeds and provisioning reached only 0.34-0.39. Without choice, only the weakest ranks provided, consistent with provisioning paying those males directly, so a dilemma is not shown."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/pair_bonding/gavrilets2012",
+     "gavrilets2012"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/pair_bonding/gavrilets2012/RESULTS.md",
+     "RESULTS.md"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/pair_bonding/gavrilets2012/PREREG3.md",
+     "PREREG3.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -999,7 +1121,33 @@
     "level1": "failed",
     "missing": [],
     "note": "The payoff screen computed payoffs only: 0/1,350 robust ecologies; where joint work held, 481/513 had no dilemma. The partner-choice screen simulated evolving choosiness: 0/1,296 robust, though up to 152 ecologies were GOOD in single variants. In the reciprocity screen, with all traits evolving, work was kept in 0/16,560 memory runs from a common start and in none from rare under continuing mutation, so its registered on-paper level 2 and level 1 were both not met. Where memory kept some work, the dilemma held at only 0.5% of the moments checked. So the dilemma is mixed: present by design, gone where work held."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/joint_harvest_screen",
+     "joint_harvest_screen"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/joint_harvest_screen/RESULTS.md",
+     "RESULTS.md"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/joint_harvest_partner_choice",
+     "joint_harvest_partner_choice"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/joint_harvest_partner_choice/RESULTS.md",
+     "RESULTS.md"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/joint_harvest_reciprocity",
+     "joint_harvest_reciprocity"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/joint_harvest_reciprocity/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1025,7 +1173,17 @@
      "the level-1 test was not run"
     ],
     "note": "Calling started from zero and rose to a minority (median 0.059 against 0.005 with calls at a random place; 15/20 seeds, exactly at the bar). A single caller's line survived more often than a neutral one (163 against 17 of 2,000), but none took over. Lasts failed: where all called, single never-callers outlasted neutral markers (326 against 30 lines alive) and calling stayed common in 0/20 seeds. The dilemma depends on frequency: never-calling cost about 15% when callers were rare, but paid (g = 0.119) when all called, and calling helped everybody's intake."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/food_calls",
+     "food_calls"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/food_calls/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1050,7 +1208,17 @@
      "only one model family (pure strategies, diminishing fitness)"
     ],
     "note": "This was a simulated screen (2,160 runs). Starting from 5% (and 50%) stag hunters, stag hunting took over in 0/20 seeds in every cell at ratios 1-1.75, under both group rules and without them. Even an all-stag group is less fit than an all-hare group here (risk with diminishing returns), so there was no group benefit to select. A check outside the rule, with linear fitness, showed that the code can let group selection work (0.997 against 0.57-0.73 without it, 3 seeds). There was no dilemma: this is a coordination problem."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/evolutionary/continuous_space/eco_evolutionary_deer_stag_hunt",
+     "eco_evolutionary_deer_stag_hunt"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/continuous_space/eco_evolutionary_deer_stag_hunt/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1078,7 +1246,21 @@
      "one lattice model"
     ],
     "note": "Egoists kept arising through immigration and mutation, yet stayed at about 8% while help was given in about 76% of meetings. When neighbours were shuffled (the relatedness of neighbours removed), help fell to 11% and egoists rose to 76% (H1 and H2 met). The random-colour test cut ethnocentrism itself (75.5% to 12.9%) but not how often help was given, so the kin-cue result concerns which strategy is used, not cooperation as such. The record is consistent with assortment by local birth protecting help; it does not isolate relatedness. A Hamilton's-rule prediction made from relatedness got the direction right in 8/8 cells far from the threshold."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/ethnocentrism",
+     "ethnocentrism"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/ethnocentrism/RESULTS.md",
+     "RESULTS.md"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/ethnocentrism/README.md",
+     "README.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1108,7 +1290,21 @@
      "full grid with fixed population size; no movement"
     ],
     "note": "From a low start (h about 0.05), with mutation, care for own young reached the 0.60 endpoint in 18-20/20 runs at b/c 6 in K1, R1 (attempt 2), R4 and the steps between them. The same help spread over young neighbours did so in 0/20. At the survival-only step (R1 attempt 1) care spread in 0/20. Help to neighbours spread only at b/c 12 and 24. The below-threshold arms (b/c 0.25, common start) lost care, which checks the threshold, not invaders. No test introduced non-carers into a caring population, so 'lasts' is not tested."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/nowak_mechanisms/kin_selection/ladder",
+     "kin_selection/ladder"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/kin_selection/ladder/RESULTS.md",
+     "RESULTS.md"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/kin_selection/ladder/README.md",
+     "README.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1136,7 +1332,21 @@
      "one abstract lattice model"
     ],
     "note": "Cooperation (a continuous trait starting at mean 0.12, with mutation) rose above a seed-matched neutral arm (b = c = 0, which ended at 0.190). At b/c 3 it rose to 0.792 with full retention and fell to 0.090 with none, the mechanism-off arm; at b/c 8 it rose at every retained fraction. Where helping costs the lone helper (b/c 3, r 0-0.1), it declined. Where it rose, the lone helper's direct payoff was positive (weak altruism), so the passing cells are closer to mutual benefit than to a dilemma."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/retained_benefit",
+     "retained_benefit"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/retained_benefit/RESULTS.md",
+     "RESULTS.md"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/retained_benefit/README.md",
+     "README.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1162,7 +1372,21 @@
      "no neutral markers"
     ],
     "note": "At harshness 0.9, costly help (b/c 3) starting rare and scattered reached the endpoint in 0/50 runs, the same as the shuffled-occupant control (0/50); altruists were gone in 49/50. Help that pays the helper (b = 1.0) spread in 50/50. The dilemma is read from the model's payoff rule, not a separate measurement: the altruist's own share (0.094) is below the cost (0.156). At the site's demo setting, all-selfish populations died out on their own."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/spatial_altruism",
+     "spatial_altruism"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/spatial_altruism/RESULTS_KIN_TEST.md",
+     "RESULTS_KIN_TEST.md"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/spatial_altruism/PREREG_KIN_TEST.md",
+     "PREREG_KIN_TEST.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1194,7 +1418,17 @@
      "case 3 (festival only) not run"
     ],
     "note": "From random founders, signal users repeatedly emerged. In Case 2 cells scoring above -12 (which proves a benefit from signals) reached 12-38% of the grid, and with hearing switched off every checked genome fell to -12 or lower. Communicators never became common: non-signalling -12 types held most cells, and in Case 1 they kept re-invading, so no lasts test was possible. Speaking costs nothing in this rebuild, so a dilemma is unlikely but was not measured."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/AckleyLittman1994",
+     "AckleyLittman1994"
+    ],
+    [
+     "https://github.com/doesburg11/AckleyLittman1994/blob/master/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1223,7 +1457,33 @@
      "not shown in PredPreyGrass"
     ],
     "note": "Rung 17a2: from 80% discriminators, 10% ALLC and 10% ALLD, with evolving help genes and mutation, helping was kept in 100/100 runs; with shuffled reputations defectors took over in 100/100 (mean g 0.999 against 0.09). Rungs 9-16a met the same contrast. In rung 17b's arm without imitation (the 17a2 model), 2% discriminators placed at random took over in 73/100 runs against 0/100 shuffled, but that was not the registered test. An earlier side check (rung 13, 4 seeds) found no spread from 1-20%. In the PPG port, helping lasted with shuffled reputations too."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/nowak_mechanisms/indirect_reciprocity/ladder",
+     "indirect_reciprocity/ladder"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/indirect_reciprocity/ladder/RESULTS.md",
+     "RESULTS.md"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/nowak_mechanisms/indirect_reciprocity/ladder/rung17a2_random_placement",
+     "rung17a2_random_placement"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/indirect_reciprocity/ladder/rung17a2_random_placement/RESULTS.md",
+     "RESULTS.md"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/nowak_mechanisms/indirect_reciprocity/ladder/rung17b_imitation",
+     "rung17b_imitation"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/indirect_reciprocity/ladder/rung17b_imitation/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1253,7 +1513,21 @@
      "no PredPreyGrass implementation"
     ],
     "note": "From a 95% reciprocal start (ALLD 0.05) with mutation 0.01, reciprocators kept cooperation in 100/100 runs at every rung from 10 to 13d. That held with a population that follows food, a grid, local births, grass and prey that breed, move and starve, while shuffled memory let ALLD take over in 100/100 (e.g. 13d: cooperation 0.84-0.85 against 0.015-0.03). The prey rung was a replication of its pilot, not a blind test. All-ALLC populations lost sharing to ALLD (rung 7b), which is consistent with a dilemma."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/nowak_mechanisms/direct_reciprocity/ladder",
+     "direct_reciprocity/ladder"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/direct_reciprocity/ladder/RESULTS.md",
+     "RESULTS.md"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/direct_reciprocity/ladder/README.md",
+     "README.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1279,7 +1553,17 @@
      "not tested in PredPreyGrass"
     ],
     "note": "Lasts failed at the registered bar: defectors were kept 0.1 below neutral, with punishment kept, in 9/20 runs (imitation) and 12/20 (births), with 15 needed. All seeds were still below neutral (D about 0.19-0.23 against 0.33), and with punishment off defectors reached 0.70-0.76. Spread from one punisher group among 127 defector groups met its bar with births (16/20, control 0/20), a foothold. From all-defector groups with mutation only, defectors fell from 0.99 to about 0.19 (19/20 by the same bar), reported descriptively. Punishment off lets defectors win inside groups while better-grassed groups win conflicts, which is consistent with a dilemma."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/altruistic_punishment",
+     "altruistic_punishment"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/altruistic_punishment/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1308,7 +1592,17 @@
      "two fixed types, one narrow band of settings"
     ],
     "note": "In step 4, candidate 1 (patch 5, gap 6, offspring next to the parent): 0 of 6,000 single 99% over-grazers fixed, against 39 for a neutral label, and 98% fixed with wide patches (the mechanism off). Over-grazing paid the over-grazer (+0.64 lifetime offspring) and cost its patch-mates (-0.78): a dilemma for this part. This is the closest any entry comes to lasts by the framework's test, but growth of the over-grazers' lineages was not compared with neutral markers, and only this one invader was registered; milder over-grazers (60-90%) take over (next entry). Under mutation over-grazers stayed at about 6%, from both common and rare starts (20/20). A single restrainer fixed in 28%, against 4.2% neutral, but with no arm with the mechanism off for a rare restrainer, and a rare restrainer also gained itself (+0.46), so arises is not established and level 1 is not reached."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/restrained_grazing",
+     "restrained_grazing"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/restrained_grazing/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1328,7 +1622,17 @@
     "level1": "failed",
     "missing": [],
     "note": "In step 4's successful setting, single over-grazers taking 60, 70, 80 or 90% of a plant fixed in 92-95% of introductions (neutral 0.5%) and took over in 20/20 runs each. They gained 2.8-4.1 lifetime births while their patch-mates lost 0.6-0.9 each, a dilemma. When the harvest rate itself could evolve, it settled at about 86%, from both 50% and 90% starts, so restraint was not kept. Keeping out even the 99% invader needed offspring to stay in their parent's patch (with newborns swapped between patches it took over in 20/20)."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/restrained_grazing",
+     "restrained_grazing"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/restrained_grazing/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1353,7 +1657,17 @@
      "3 seeds per condition"
     ],
     "note": "In the first sweep, from 5% stag hunters, untargeted sharing never raised stag hunting and with s >= 0.5 ended it. Sharing only among stag hunters, under diminishing returns, rescued stag hunting from a 50% start (all-or-nothing outcomes), but only when stags were worth 1.2-1.75 times the alternative, so the line closed at the threshold screen. Stag hunting itself is coordination (no dilemma). Untargeted sharing feeds hare hunters, which is consistent with a free-rider advantage but was not measured as a dilemma."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/stag_hunt_sharing",
+     "stag_hunt_sharing"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/stag_hunt_sharing/README.md",
+     "README.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1375,7 +1689,17 @@
      "single cheaters and a rare start were not tried in the longer-lives trial"
     ],
     "note": "In the corrected screen, giving lasted by the registered bar in 0/24 ecologies from givers and 0/24 from never-givers. It wore down to 2-53% of the generous start, and never-givers came back (14-95%). A single never-giver took over more often than a neutral newcomer in 19 ecologies. With longer lives, giving averaged 0.94-1.05 of the start (shuffled 0.01-0.06), but about a third were cheaters, so 0/8 met the bar. The registered dilemma (both kinds of cheater gain without memory) was found in 6 of 24 ecologies."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/rotting_meat_exchange",
+     "rotting_meat_exchange"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/rotting_meat_exchange/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1397,7 +1721,21 @@
      "no pre-registered test, control or invader set"
     ],
     "note": "These are demonstration models (cooperative hunting, the spatial Prisoner's Dilemma and others). They have READMEs but no RESULTS or pre-registration, and the site calls them demonstrations, not tests."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/cooperative_hunting",
+     "cooperative_hunting"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/spatial_prisoners_dilemma",
+     "spatial_prisoners_dilemma"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/retained_benefit",
+     "retained_benefit"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1426,7 +1764,17 @@
      "dilemma measurement"
     ],
     "note": "In the PPG port, defectors converted at about 30% were lost in every surviving test (6/6) and shuffled-reputation (7/7) run, and earlier than in the neutral arm (genes not expressed), which lost them in 3 of 4 runs. Because shuffled reputations did just as well, reputation was not shown to matter. With recipients drawn from the whole grid, defectors took over, and local donor-recipient r was 0.88. That is consistent with kin or spatial assortment rather than indirect reciprocity. The neutral comparison is too close and the screen too small to call 'lasts'. The EvolvedCooperation ladder rungs in this row (for example 17a2, 100/100 against 0/100 shuffled, from a cooperative start with b/c assumed) are outside PPG and are not graded here."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/evolutionary/discrete_space/eco_evolutionary_ir_sharing",
+     "eco_evolutionary_ir_sharing"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/eco_evolutionary_ir_sharing/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1454,7 +1802,21 @@
      "benefit from the ecology (b/c = 3 assumed)"
     ],
     "note": "The PPG port stopped at an encounter screen with no strategies or selection, and all four bars failed. Global births gave no viable run in 12. With local births about half of donor turns were between relatives, and the return probability was 0.487 against a bar of 0.50. So neither part was tested in PPG. The ladder rungs in EvolvedCooperation (13d: 100/100 against 0/100 shuffled memory, from a 95% reciprocal start, b/c = 3 assumed) are outside PPG and are not graded here."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/evolutionary/discrete_space/eco_evolutionary_dr_sharing",
+     "eco_evolutionary_dr_sharing"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/eco_evolutionary_dr_sharing/RESULTS.md",
+     "RESULTS.md"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/eco_evolutionary_dr_sharing/README.md",
+     "README.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1482,7 +1844,21 @@
      "cheaters that can adapt (one trained model; cheaters move as the joiners learned to)"
     ],
     "note": "Rare inherited cheaters were compared with labelled neutral predators over 600 seeds (419 usable). Always-refusers had 0.009 times and opportunists 0.71 times (0.63-0.81) the offspring of the same predators when only labelled, and both were selected out by the registered rule. Refusing would have paid in only 0.09% of joiner encounters (mean gain -2.26 energy). Fixation below neutral was not measured and there was no control in which cheaters spread, so lasts is not established by the framework's test; partial tests point to level 2 with no dilemma (mutual benefit)."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/evolutionary/discrete_space/stag_hunt_inherited_defectors",
+     "stag_hunt_inherited_defectors"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/stag_hunt_inherited_defectors/RESULTS.md",
+     "RESULTS.md"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/stag_hunt_inherited_defectors/PREREG.md",
+     "PREREG.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1509,7 +1885,17 @@
      "measured group benefit of joint hunting"
     ],
     "note": "Where refusing paid at once (refusers' share of 0.30 or more), the half-hearted cheaters were not kept out. At 0.30 they neither spread nor were selected out. From 0.50 the opportunist and the calculator spread, with 1.4-1.75x the offspring of labelled predators and +26 to +42 points of population share. Only at the reference share of 0.10, where there is no temptation, were cheaters selected out again, reproducing entry 27 (cheaters selected out, no dilemma). Dilemma by setting: none at 0.10 (refusing paid in 0.07% of encounters). From 0.30 cheating paid in energy and, from 0.50, in offspring inside mixed groups, but whether cooperator groups do better was not measured."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/evolutionary/discrete_space/stag_hunt_bystander_share",
+     "stag_hunt_bystander_share"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/stag_hunt_bystander_share/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1537,7 +1923,17 @@
      "range of over-grazers (only one extreme type)"
     ],
     "note": "A single restrainer among over-grazers fixed in 940 of 1,000 trials, against 49 of 1,000 for a neutral label. Both arms were valid, but there was no arm with the mechanism off for a rare restrainer, and the registered verdicts for levels 1 and 2 were INVALID. Lasts could not be judged: over-grazers fixed in 1/1,000, but the neutral trials did not resolve, and with mutation over-grazers were kept down in only 8/20 runs, about as for a neutral label. In the mutation run from rare restraint, over-grazers were kept down in 2/20 (15 needed), but that registered verdict was invalid too, so level 1 is inconclusive. There was no dilemma: switching to over-grazing cost the over-grazer 0.34 births (NO_LASTING_COST), so restraint paid the restrainer."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/evolutionary/continuous_space/restrained_grazing_screen",
+     "restrained_grazing_screen"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/continuous_space/restrained_grazing_screen/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1563,7 +1959,17 @@
      "robustness (best of 32 layouts; neighbouring spacings lost restraint)"
     ],
     "note": "In the one candidate layout, a single restrainer among over-grazers at 0.2 fixed in 98% of trials, against 3.6% for a neutral label. With the stop level evolving from 0.2 the population became restrained in 18/20 runs, against 0/20 in the big-cluster control. The record calls this descriptive because the registered test was invalid, so 'arises' is a partial pass. Lasts failed: the level-2 test was invalid and, by the record, could not have passed. Under mutation, four of five over-grazer types were kept at or below a 0.25 share in only 1-6 of 20 runs (15 needed). Dilemma by setting: there was one against the 0.45 over-grazer when restraint was common (+0.33 own births), but rare restraint paid the restrainer itself (3.4 more births)."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/evolutionary/continuous_space/restrained_grazing_map",
+     "restrained_grazing_map"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/continuous_space/restrained_grazing_map/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1587,7 +1993,17 @@
      "enough surplus to give (5% of predator-steps)"
     ],
     "note": "This was a pre-registered payoff screen of one predator's energy, with no givers, defectors or selection. A limit on how often a predator can give birth raised b/c from 0.88 to 1.67 (3 needed). Surplus to give arose in about 1.3% of predator-steps (5% needed). Not passed, so neither part was tested."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/non_evolutionary/continuous_space/time_limited_births_screen",
+     "time_limited_births_screen"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/continuous_space/time_limited_births_screen/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1610,7 +2026,17 @@
      "stable registered candidate rule (63/100 resamples, 95 needed)"
     ],
     "note": "A registered payoff screen of gifts to predators close to starving. In world A (births as today) the best gift was worth at most 1.02x its cost. In world B (one birth per 1,120 steps) gifts worth 4x were too rare (0.44% effect). In world B2 (one birth per 2,240 steps) 587 rules met the bars, but the registered candidate held in only 63/100 resamples. Not passed, so neither part was tested. Each gift's cost to the giver was measured, but whether a non-giver does better in a mixed group was not."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/non_evolutionary/continuous_space/rescue_gift_screen",
+     "rescue_gift_screen"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/continuous_space/rescue_gift_screen/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1635,7 +2061,17 @@
      "realistic standing (family standing assumed, seen by all without error)"
     ],
     "note": "With family (inherited) standing, single non-givers took over in 0.6% of 10,000 invasions and half-givers in 1.4%, against 1.9% for neutral mutants, and with shuffled standing non-givers took over in 9.8%. But always-givers, which let non-givers back in, fixed at the neutral rate (2.0% against 1.9%), and the registered level-2 verdict was not met, so lasts against the named set failed. Once non-givers kept arising, giving lasted in 0/40 runs (1/28 after repairing the standing rule; 14 needed). A rare giver did not beat a neutral mutant (2.1% against 2.5%). Dilemma: refusing paid with standing shuffled, while populations of givers held 1.2% more predators."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/evolutionary/continuous_space/rescue_gift_simulation",
+     "rescue_gift_simulation"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/continuous_space/rescue_gift_simulation/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1661,7 +2097,17 @@
      "frequent and stable enough fruit gifts"
     ],
     "note": "A registered screen of gift value in the two-food world. A gift of 2 units was followed by 0.29-0.95 more births of the receiver, but no cell cleared the bars. Meat gifts showed no cost to the giver: givers had more births after giving, consistent with mutual benefit or a cost too small to measure. Fruit gifts had a measured cost and a benefit 6-7x as large, but were possible too seldom (1.8% of predator-steps, 5% needed) or not stable (92/100 resamples). No cheaters or selection were tested."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/non_evolutionary/discrete_space/complementary_gift_screen",
+     "complementary_gift_screen"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/discrete_space/complementary_gift_screen/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1685,7 +2131,17 @@
      "b/c of at least 3"
     ],
     "note": "Run 1 stopped at stage 1: the world did not last without giving. Run 2, on a larger grid, stopped at stage 2: a gift cost the giver births (C 0.13-0.31, interval above 0) and was worth 1.3-2.6x its cost, but was not shown to be repaid (w x B - C missed). Run 3, with a call heard from afar, stopped at halfway: w rose to 53-55%, but repayment was still not shown. Giving, cheaters and selection were never tested. The dilemma label rests on the measured cost to the giver and on populations of givers holding 2.3-3.5% more predators (that figure was reported, not judged)."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/evolutionary/discrete_space/direct_reciprocity_two_foods",
+     "direct_reciprocity_two_foods"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/direct_reciprocity_two_foods/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1709,7 +2165,17 @@
      "in run 2: a cost of giving shown"
     ],
     "note": "Run 1 (no wait): between a hunter and a gatherer a gift cost the giver births (C about 0.07, above 0) and was worth 2.2-2.4x its cost, better than between equal predators (1.3-1.5x). Repayment was undecided (w x B - C +0.006 to +0.014, intervals include 0). Run 2 (a 200-step wait between births): gifts were repaid by the rough guide, but giving was not shown to cost anything (C about 0.01, interval includes 0), so no dilemma was shown. Among equal predators with the same wait, giving cost the giver and was not repaid. Dilemma by setting: a cost without a wait (group benefit not measured); no cost shown with the wait."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/evolutionary/discrete_space/specialist_exchange",
+     "specialist_exchange"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/specialist_exchange/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1734,7 +2200,17 @@
      "a cost of giving shown"
     ],
     "note": "With seasons, stored fruit and a 100-step wait between births, gifts were repaid by the rough guide (w x B - C lower limits 0.060 and 0.044), but giving was not shown to cost anything (C about 0). As registered, the record reads this as the easy case, with no dilemma; a small cost is not excluded. Specialization helped repayment; seasons were not shown to. Not passed at the halfway stop, so neither part was tested."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/evolutionary/discrete_space/seasonal_exchange",
+     "seasonal_exchange"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/seasonal_exchange/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1761,7 +2237,17 @@
      "learned or evolved paternity tie (the father rule is imposed)"
     ],
     "note": "A registered screen with fixed male kinds (providers and keepers), frozen policies and an imposed paternity rule. Providers fathered 2.16x (1.91-2.45) as many children that grew up per male as keepers when the male who last fed a mother fathered her next child, and 1.68x under the nearest-male rule. Providing paid the provider directly under these rules, so there was no dilemma. No inheritance, cheaters or selection were tested. The Gavrilets rebuild in this row is in EvolvedCooperation and is not graded here."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/non_evolutionary/continuous_space/aging_family_provisioning",
+     "aging_family_provisioning"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/continuous_space/aging_family_provisioning/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1787,7 +2273,17 @@
      "a cooperative act that costs the actor while benefiting the group"
     ],
     "note": "Step 3a stopped by its futility rule: the rule that the mother must be near the male who fed her changed the father in only 0.9% of conceptions (2% needed). In steps 4 and 5 a hard-coded staying rule gave a staying provider about half the children that grew up of a leaving one (S 0.56; 0.54-0.67 across arms), and the fathers line closed. Giving went with more children (G 1.45), so provisioning paid the provider (no dilemma). Staying cost the male, but no group gain from it was shown, so no dilemma was found for staying either. Nothing was inherited or invaded."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/non_evolutionary/continuous_space/aging_family_provisioning",
+     "aging_family_provisioning"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/continuous_space/aging_family_provisioning/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "evo",
@@ -1810,7 +2306,17 @@
      "r x b > c shown (M1 not reached; b/c 1.0-2.9 against 8.8 needed)"
     ],
     "note": "M0 passed: in a small world, predators persisted, the growth test fit in one night, and r was 0.30 by place (0.005 with random birth places). M1 was not reached. Three gift screens stopped at halfway with b/c 2.9, 1.7 and 1.0 against a bar of 8.8, and a weaned infant was worth about 2.3 descendants against about 15 needed. So no help gene, invasion or control was run. A cost to fertile helpers was shown, so the record says a dilemma 'appears possible', but the full dilemma was not measured."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/research/kin-selection-ks00-02/predpreygrass/evolutionary/discrete_space/eco_evolutionary_kin_selection",
+     "eco_evolutionary_kin_selection"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/research/kin-selection-ks00-02/predpreygrass/evolutionary/discrete_space/eco_evolutionary_kin_selection/GOALS_KIN.md",
+     "GOALS_KIN.md"
+    ]
+   ]
   },
   {
    "process": "learn",
@@ -1835,7 +2341,17 @@
      "evaluation on held-out seeds of saved policies against a control"
     ],
     "note": "Two independent PPO learners played a finite repeated PD (payoffs 3/0/5/1). At 50 rounds the main run ended in all-defect (cooperation 0.0). In a 20-seed sweep over horizons 5-100, cooperation stayed at or below about 0.14, and none of 40 Holm-corrected tests against zero was significant. Cooperation was not shown to rise. Defection-gain checks exist in the code, but no lasts result is reported. The payoff matrix is a PD by construction, so defecting pays inside a pair."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/LearnedCooperation",
+     "LearnedCooperation"
+    ],
+    [
+     "https://github.com/doesburg11/LearnedCooperation/blob/main/README.md",
+     "README.md"
+    ]
+   ]
   },
   {
    "process": "learn",
@@ -1860,7 +2376,17 @@
      "multiple seeds"
     ],
     "note": "The games, the DQN learners and the EGTA scripts were built and run end to end, at smoke-test scale only (a few thousand to 20,000 steps per policy). The repo's own RESULTS says no claim beyond 'the pipeline runs' should be drawn. The small payoff estimates (e.g. Gathering R=212 > T=145; the site's Wolfpack measurement at 20,000 steps, which did not form a dilemma) come from undertrained policies with between-seed variation unchecked. So a dilemma is treated as not measured, not as 'no'."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/Leibo2017",
+     "Leibo2017"
+    ],
+    [
+     "https://github.com/doesburg11/Leibo2017/blob/main/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "learn",
@@ -1886,7 +2412,21 @@
      "more than 2-3 seeds per condition"
     ],
     "note": "The pre-registered Cleanup run at paper length was stopped by the user at about 19M steps, before the halfway check or any registered test. At 17M steps the guilt agents cleared less waste than baseline (about 83 vs 140-147) and none of the runs solved the game. Earlier, unregistered rounds (Cleanup about 4.3M steps; Harvest with 200-step episodes and weights 5-30x too weak) showed guilt with no gain (ahead in 3 of 6) and envy about 3% above baseline in Harvest. The record calls the claim untested, not failed. Defector-vs-cooperator payoffs were not measured."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/Hughes2018",
+     "Hughes2018"
+    ],
+    [
+     "https://github.com/doesburg11/Hughes2018/blob/main/RESULTS.md",
+     "RESULTS.md"
+    ],
+    [
+     "https://github.com/doesburg11/Hughes2018/blob/main/README.md",
+     "README.md"
+    ]
+   ]
   },
   {
    "process": "learn",
@@ -1911,7 +2451,13 @@
      "named invader set"
     ],
     "note": "Six runs (identifiable or anonymous, 3 seeds each, PPO, 10M steps) ended with near-zero cleaning in both conditions. A plain Cleanup control collapsed the same way. Cooperation never got started (initiation failed), so the record calls the paper's claim blocked and not testable. That is graded here as inconclusive rather than failed. The punishment-beam explanation is unconfirmed."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/SequentialSocialDilemmas",
+     "SequentialSocialDilemmas"
+    ]
+   ]
   },
   {
    "process": "learn",
@@ -1941,7 +2487,17 @@
      "only 3 runs per set"
     ],
     "note": "From untrained policies, hunters approached adult deer with a partner near 1.15-1.23x chance (§1.1, met in 2 of 3 runs at iteration 1000; all 3 met at 250 and 500) and 1.12-1.21x chance with the touch rule (§2). §5's control world removed the partner's benefit for middle deer, and there the step above chance for large middle deer was absent in 3 of 3 runs. That is consistent with partnering following payoff, but it rests on absence, not on a direct test between worlds. An adult needs two hunters by rule and a lone hunter can live on fawns, so this is coordination with mutual benefit, not a dilemma. The effect is small and adult catches fell late in training. No defectors or exploiters were introduced. The control world removed the partner's benefit for middle deer, not for adult deer, so adult partnering was compared with place-free chance and with fawns only (a partner near a fawn halves the meal, so that comparison flatters adults). A rise above chance counts as a partial test: it points to level 3 but gives no level."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/non_evolutionary/continuous_space/deer_stag_hunt",
+     "deer_stag_hunt"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/continuous_space/deer_stag_hunt/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "learn",
@@ -1969,7 +2525,25 @@
      "for restraint: any arm in which it was learned"
     ],
     "note": "Group hunting rose well above chance where it paid: mammoths 2.7-3.6x chance with rule prey, but the hunters overran the prey. In one later run (fat rabbits that need two hunters touching together), fat-rabbit approaches with a partner near were 1.18x chance with coexistence in 49 of 50 episodes. That was one seed, and it was later replicated in deer_stag_hunt. Restraint (leaving prey) failed in every world, including the individual and shared time-alive reward arms (0 of 50 coexisting). Dilemma: group hunting is mutual benefit (partner required by rule), while the commons dilemma of restraint was not measured. A rise above place-free chance counts as a partial test: it points to level 3 but gives no level."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass-archive/tree/main/stag_hunt_continuous",
+     "stag_hunt_continuous"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass-archive/blob/main/stag_hunt_continuous/RESULTS.md",
+     "RESULTS.md"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass-archive/tree/main/stag_hunt_rule_prey",
+     "stag_hunt_rule_prey"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass-archive/blob/main/stag_hunt_rule_prey/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "learn",
@@ -1996,7 +2570,17 @@
      "only 3 runs a side"
     ],
     "note": "Untargeted sharing of half of each adult with hunters within 128 units was pre-registered to raise adult partnering above the touch runs. All three sharing runs coexisted 50/50, but partner-near ratios were 1.04-1.12x chance, not above all touch runs (bar 1.206), and adult catches were not higher. Partnering above chance was present in both worlds, so the mechanism did not raise it. A theory model predicted that sharing is a transfer to free-riders, but defector-vs-cooperator payoffs were not measured in this world."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/non_evolutionary/continuous_space/deer_food_sharing",
+     "deer_food_sharing"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/continuous_space/deer_food_sharing/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "learn",
@@ -2023,7 +2607,17 @@
      "named invader set"
     ],
     "note": "Two screens with frozen BE-01 policies and fixed giving rules. When all hunters gave, births were 10-27% lower than with no giving (200 episodes per arm). When one of three families gave, its final share was 1-2% lower, with intervals about 10% either way (400 episodes per arm). These are payoff screens that stopped before any training, so both parts are not tested. Giving groups did not out-reproduce non-giving ones, so the group-benefit half of a dilemma was absent in these settings."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/non_evolutionary/continuous_space/family_reward_continuous",
+     "family_reward_continuous"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/continuous_space/family_reward_continuous/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "learn",
@@ -2050,7 +2644,17 @@
      "registered second pair (pair 1 stopped at halfway; pair 2 run outside the registration)"
     ],
     "note": "Hunters trained with a birth reward shared across the family (share 1) were compared with share-0 controls trained side by side. The kin-proximity effect differed by -0.004 (95% interval -0.015 to +0.007) at the halfway check (bar 0.015), so the run was stopped. Pair 2, run outside the registration, gave +0.004 (-0.003 to +0.012) at the end (bar 0.03), and births were not detectably higher (+2.1%). The registered verdict is not met. The record itself notes that no costly cooperative act was tested, so 'failed' applies to a proxy behaviour."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/non_evolutionary/continuous_space/family_reward_continuous",
+     "family_reward_continuous"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/continuous_space/family_reward_continuous/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ]
   },
   {
    "process": "both",
@@ -2061,6 +2665,12 @@
    "badges": [],
    "rows": [
     "f24f9a"
+   ],
+   "code": [
+    [
+     "https://github.com/doesburg11/HintonNowlan1987",
+     "HintonNowlan1987"
+    ]
    ]
   },
   {
@@ -2072,6 +2682,12 @@
    "badges": [],
    "rows": [
     "e7a04c"
+   ],
+   "code": [
+    [
+     "https://github.com/doesburg11/Prosser2022",
+     "Prosser2022"
+    ]
    ]
   },
   {
@@ -2083,6 +2699,16 @@
    "badges": [],
    "rows": [
     "6d3ebf"
+   ],
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/evolutionary/discrete_space/eco_evolutionary_erl_baldwin",
+     "eco_evolutionary_erl_baldwin"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/eco_evolutionary_erl_baldwin/RESULTS.md",
+     "RESULTS.md"
+    ]
    ]
   },
   {
@@ -2094,6 +2720,16 @@
    "badges": [],
    "rows": [
     "a45446"
+   ],
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/evolutionary/discrete_space/eco_evolutionary_erl_coevolution",
+     "eco_evolutionary_erl_coevolution"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/eco_evolutionary_erl_coevolution/RESULTS.md",
+     "RESULTS.md"
+    ]
    ]
   },
   {
@@ -2107,6 +2743,16 @@
    ],
    "rows": [
     "5543bf"
+   ],
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/evolutionary/continuous_space/eco_evolutionary_continuous_traits",
+     "eco_evolutionary_continuous_traits"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/continuous_space/eco_evolutionary_continuous_traits/RESULTS.md",
+     "RESULTS.md"
+    ]
    ]
   },
   {
@@ -2118,6 +2764,16 @@
    "badges": [],
    "rows": [
     "fb54da"
+   ],
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass-archive/tree/main/eco_evolutionary_erl_flagship",
+     "eco_evolutionary_erl_flagship"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass-archive/blob/main/eco_evolutionary_erl_flagship/README.md",
+     "README.md"
+    ]
    ]
   },
   {
@@ -2129,6 +2785,16 @@
    "badges": [],
    "rows": [
     "71a6e7"
+   ],
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/evolutionary",
+     "evolutionary"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/RESULTS.md",
+     "RESULTS.md"
+    ]
    ]
   },
   {
@@ -2142,6 +2808,16 @@
    ],
    "rows": [
     "172f19"
+   ],
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/evolutionary/continuous_space/eco_evolutionary_deer_stag_hunt",
+     "eco_evolutionary_deer_stag_hunt"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/continuous_space/eco_evolutionary_deer_stag_hunt/RESULTS.md",
+     "RESULTS.md"
+    ]
    ]
   },
   {
@@ -2170,7 +2846,17 @@
      "evolution-only and learning-only arms"
     ],
     "note": "Donation game (b=3, c=1) with inherited learning parameters and within-life trust learning. With 80 rounds, cooperation settled near 98% within about 40 generations. In one-shot play (repetition removed), cooperation fell to 0 and trust_prior evolved negative. Mutation continued, and a dip near generations 45-55 is described as a defector invasion that recovered. However, the start was not low, no named invaders or exploiters were introduced, and only one seed was run, so neither part was tested by the framework's protocol. The one-shot contrast (defectors win, mean payoff 0 vs 313 in repeated play) is consistent with a dilemma."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedAndLearnedCooperation",
+     "EvolvedAndLearnedCooperation"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedAndLearnedCooperation/blob/main/two_timescale_reciprocity.py",
+     "two_timescale_reciprocity.py"
+    ]
+   ]
   },
   {
    "process": "goal",
@@ -2195,7 +2881,17 @@
      "measured payoff of non-helpers inside mixed households"
     ],
     "note": "Pre-registered step 1 (40 seeds per cell) tested whether learned helping driven by inherited kin regard (C) rises from a rare or weak start. C succeeded in 0 of 40 in both starts, against 0.30 for inherited helping in the rare start, so T2 and T3 were not met. In the confirmation test, C's populations persisted 40/40, but so did C with learning switched off and a constant effort of 0.07. Learning added no detectable benefit (H2 and H3 not met). Population persistence is not a lasts test: no defectors were introduced into a helping population."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/nowak_mechanisms/kin_selection/learning",
+     "kin_selection/learning"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/kin_selection/learning/README.md",
+     "README.md"
+    ]
+   ]
   },
   {
    "process": "goal",
@@ -2221,7 +2917,21 @@
      "more than one training per setting"
     ],
     "note": "Predators learn a join-hunt action and carry an inherited cooperation trait. In evaluations, joining was about 80-94% and fell to about 0.60 at scavenger fractions 0.3-0.4. Joiners and solo hunters reproduced more than free-riders at every scavenger fraction (net joiner advantage positive). In these settings free-riding appears not to pay, consistent with mutual benefit (one training per setting, hunt styles classified after the fact). Whether selection favours the trait was not tested against a control, and no invasion test was run."
-   }
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/evolutionary/discrete_space/stag_hunt_forward_view_nature_nurture",
+     "stag_hunt_forward_view_nature_nurture"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/stag_hunt_forward_view_nature_nurture/README.md",
+     "README.md"
+    ],
+    [
+     "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/stag_hunt_forward_view_nature_nurture/eval_comparison_report.md",
+     "eval_comparison_report.md"
+    ]
+   ]
   }
  ]
 }
