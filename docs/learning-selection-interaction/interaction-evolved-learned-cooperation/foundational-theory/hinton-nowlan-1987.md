@@ -69,7 +69,7 @@ With *k* plastic genes remaining, each trial succeeds with probability 0.5^k, in
 
 ## 4. Why This Manufactures a Gradient
 
-This is the mechanism's entire payoff, worth stating precisely: **genomes with fewer plastic genes remaining are more likely to solve the puzzle quickly, so genomes closer to the answer score higher on average — smoothly, not in an all-or-nothing spike.** A genome three genes away from the answer (k=3 remaining) has a 1-in-8 chance per trial and will typically succeed within a handful of tries; a genome ten genes away has roughly a 1-in-1,024 chance per trial and will usually exhaust its budget without success. Expected fitness climbs continuously as k falls, even though the underlying phenotype-level fitness function never stopped being all-or-nothing. Learning is what turns that spike into a slope selection can climb one step at a time.
+This is the mechanism's entire payoff, worth stating precisely: **genomes with fewer plastic genes remaining are more likely to solve the puzzle quickly, so genomes closer to the answer score higher on average — smoothly, not in an all-or-nothing spike.** A genome three genes away from the answer (k=3 remaining) has a 1-in-8 chance per trial and will typically succeed within a handful of tries; a genome ten genes away has roughly a 1-in-1,024 chance per trial, so within the 1,000-trial budget it succeeds only about 60% of the time, and late, so it gains little fitness. Expected fitness climbs continuously as k falls, even though the underlying phenotype-level fitness function never stopped being all-or-nothing. Learning is what turns that spike into a slope selection can climb one step at a time.
 
 <BaldwinNeedleHaystack />
 

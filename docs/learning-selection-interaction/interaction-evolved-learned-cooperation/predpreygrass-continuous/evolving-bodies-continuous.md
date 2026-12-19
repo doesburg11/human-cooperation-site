@@ -80,7 +80,7 @@ Other genes, not tested in advance: prey speed changed by 0.15 less when prey le
 
 ## A Second Starting Point
 
-The test was repeated from a later point of the same training run (iteration 2,500), where predators had become much slower (speed gene +0.06 against +0.19) and both species had wider fields of view. The design was the same, four arms with three seeds each and no gene-off arm.
+The test was repeated from a later point of the same training run (iteration 2,500), where predators had become much slower (speed gene +0.06 against +0.19) and had a wider field of view (+0.62 against +0.40), and prey speed had fallen (−0.03 against +0.23). The design was the same, four arms with three seeds each and no gene-off arm.
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">

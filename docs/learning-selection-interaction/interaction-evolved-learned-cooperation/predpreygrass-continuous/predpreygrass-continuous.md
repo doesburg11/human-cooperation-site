@@ -12,7 +12,7 @@ A continuous-space counterpart of [PredPreyGrass](/learning-selection-interactio
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
   <img src="/img/learning-selection-interaction/interaction-evolved-learned-cooperation/predpreygrass-continuous/arena-no-walls.gif" alt="Display 1: Animation of an 800 by 800 arena in which predators drawn as hunters chase prey drawn as antelopes, which graze clusters of grass; a blue view cone of one predator and a grey view cone of one prey move with them and wrap across the arena's edges" width="480" />
-  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> About 240 decisions of trained predators (hunters) and prey (antelopes) in the healthiest ecosystem of this line (as of 2026-12-19), with speed actions and a fixed energy cost; the shaded cones show what one predator (blue) and one prey (grey) can see.</figcaption>
+  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> About 240 decisions of trained predators (hunters) and prey (antelopes) in run T, the healthiest ecosystem of this line at the time of that run, with speed actions and a fixed energy cost; the shaded cones show what one predator (blue) and one prey (grey) can see.</figcaption>
 </figure>
 
 ## Key Findings
@@ -280,7 +280,7 @@ Teaming up pays only against well-fed prey, so purposeful cooperation would show
     </tbody>
   </table>
 </div>
-<figcaption className="site-table-caption"><strong>Display 6:</strong> Company at attacks by trained group hunters and by predators never trained with group hunting, in the same world, corrected for the number of living predators.</figcaption>
+<figcaption className="site-table-caption"><strong>Display 6:</strong> Company at attacks by trained group hunters and by predators never trained with group hunting, in the same world. The shares are raw; only the last row comes from a regression that also includes the number of living predators.</figcaption>
 </figure>
 
 Both groups attack well-fed prey with company more often, and by the same amount, so that link comes from where predators and well-fed prey meet. The trained predators have learned to hunt in company more often overall, by about 15 percentage points, but not selectively against the prey for which it pays.
@@ -367,7 +367,7 @@ The same directional pattern appeared in all three runs. Newer prey were harder 
 
 ### Without the Simulation's Quirks
 
-The environment reproduces the original Aquarium-based simulation exactly, including eight implementation quirks that are not meant as rules of the world. The most consequential: animals move one after another, so later ones react to positions already updated in the same step; a prey bumping into another prey cannot steer during that step, while predators can; only the first animal touched counts in a crowd; and a stopping animal's view cone swings to an arbitrary direction. Each quirk can now be switched off. Two further runs (BE-04 and BE-05) trained the same world from scratch with all of them fixed, in the same way as BE-01 and BE-02.
+The environment reproduces the original Aquarium-based simulation exactly, including eight implementation quirks that are not meant as rules of the world. The most consequential: animals move one after another, so later ones react to positions already updated in the same step; a prey bumping into another prey cannot steer during that step, while predators can; only the first animal touched counts in a crowd; and a stopping animal's view cone swings to an arbitrary direction. Each quirk can now be switched off. Two further runs (BE-04 and BE-05) trained the same world from scratch with all of them fixed, with the same settings as BE-01 and BE-02 (14 workers, 3,000 iterations).
 
 The arms race remained: over all checkpoints, newer prey evaded fixed predators better in 84% and 97% of comparisons and newer predators caught fixed prey better in 83% in both runs. Late in training, BE-05 still improved strongly in both species, while BE-04 was the only one of the five runs in which neither species clearly did. The balance of the ecosystem shifted towards the prey: in the final checks, predators caught about half as often (catch risk 1.7–1.9 against 3.2–3.7), prey were almost twice as numerous (27–29 against 15–17), and both species survived the full episode in 93 of 100 episodes against 115 of 150 in the three earlier runs. Predators occasionally died out (5 of 100 episodes, never before), while their behaviour hardly changed: they still stopped about half the time and waited near grass as often.
 

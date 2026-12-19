@@ -24,7 +24,7 @@ For cooperation these are partial tests: they point to a level of the research f
 
 - **Costly cooperation that lasts in PredPreyGrass when cheating pays.** PredPreyGrass is the project's main world, in which predators stand for humans.
 - Costly cooperation that starts rare in that world and spreads while cheaters keep arising: level 1 among predators in PredPreyGrass, the project's target.
-- Any level by the framework's full test, in any model. Partial tests point to a level in 23 of 55 cooperation experiments; the [Experiment Map](/evidence-so-far#experiment-map) can arrange them by level.
+- Any level by the framework's full test, in any model. Partial tests point to a level in 23 of the 55 cooperation entries of the Experiment Map; the [Experiment Map](/evidence-so-far#experiment-map) can arrange them by level.
 - A finished model of human cooperation. Language, norms and institutions, among other things, are still missing.
 
 Terms used below: *pre-registered* means that the test and its pass mark were written down before the run. A *control* is the same model with the mechanism under test switched off or scrambled. Cooperation results are graded with the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md): *level 3*, cooperation arises from rare; *level 2*, once common it lasts against the defectors tested; *level 1*, both, while defectors keep arising. A *partial test* passed only a weaker comparison than the framework asks for: it points to a level but is not the level. *No dilemma* means cheating did not pay, the easy case. The full list of terms is in [How Results Are Graded](/evidence-so-far#how-to-read-the-evidence).
@@ -115,7 +115,7 @@ A pre-registered sweep of the [Retained Benefit](/evolved-cooperation/retained-b
 
 ## 10. Lessons for Building These Models
 
-- **A hand-written reward can beat a reward for reproduction.** In [Trial 13](/learning-selection-interaction/darwin-baldwin-trial-log#trial-by-trial-ledger), a cautious strategy took over in 9 of 10 runs against a reckless one, and beat a reward given only at reproduction in 27 of 30. It was designed by hand. With a stronger learner, evolution reached something like it in 3 of 30 runs.
+- **A hand-written reward can beat a reward for reproduction.** In [Trial 13](/learning-selection-interaction/darwin-baldwin-trial-log#trial-by-trial-ledger), a cautious strategy took over in 9 of 10 runs against a reckless one, and beat a reward given only at reproduction in 27 of 30. It was designed by hand. With a stronger, pooled learner, rewards left to evolve kept a large divergence in 3 of 30 runs, none close to it.
 - **Sparse rewards did best in this setting.** In a [comparison of five reward designs](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/discrete_space/project_reward_shaping/README.md), a reward given only at reproduction led to the most births. Each design had one training run, so this supports a working baseline, not a general rule.
 - **A changing trait is not yet selection.** A model-fitting test after Hunt (2006) and Lande (1976) is used in [several modules](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/README.md) to tell directional change from drift.
 

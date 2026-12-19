@@ -15,9 +15,9 @@ Model 1 ([`two_timescale_reciprocity.py`](https://github.com/doesburg11/EvolvedA
 ## Key Findings
 
 - In one-shot interaction, cooperation collapses to zero. Selection drives `trust_prior` strongly negative (−0.86) — innate suspicion is favored because unconditional cooperators are exploited with no chance to learn.
-- In repeated interaction (80 rounds), cooperation stabilises near 98% within ~40 generations.
-- `responsiveness` is the decisive evolved trait (~2.46 in repeated play): agents who amplify learned trust sharply reward cooperators and punish defectors, locking in the reciprocal equilibrium.
-- `learning_rate` stays low (~0.19) in both conditions — fast forgetting is not favored because stable trust relationships are valuable.
+- In repeated interaction (80 rounds), cooperation reached about 98% within about 10 generations, crashed between about generations 29 and 52 (minimum 0.02 at generation 48), and stayed near 98-99% from generation 53 on (one seed).
+- `responsiveness` rose most (to ~2.46 in repeated play). One reading is that agents who amplify learned trust reward cooperators and punish defectors more sharply, which helps lock in reciprocity; this was not tested (no ablation or lineage analysis).
+- `learning_rate` stays low (0.10 one-shot, 0.19 repeated). One reading is that stable trust relationships are valuable, so fast forgetting is not favoured (not tested).
 - The two timescales reinforce each other: evolution shapes the parameters that make learning effective, and learning produces the cooperation signal that selection acts on.
 
 ## Learning During a Lifetime
@@ -123,7 +123,7 @@ Without repeated contact, agents cannot learn who cooperates. Reciprocity never 
 
 ### Repeated Interaction
 
-With 80 rounds per generation, cooperation stabilises near full (~98%).
+With 80 rounds per generation, cooperation reached about 98% within about 10 generations, crashed between about generations 29 and 52, and stayed near 98-99% from generation 53 on (one seed).
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
 	<img src="/img/learning-selection-interaction/simulations/repeated_cooperation.png" width="70%" alt="Repeated cooperation"/>
@@ -139,9 +139,9 @@ With 80 rounds per generation, cooperation stabilises near full (~98%).
 
 **In one-shot interaction, cooperation collapses to zero.** Evolution responds by driving `trust_prior` negative (−0.86): selection favors innate suspicion because unconditional cooperators are exploited. `responsiveness` stays moderate but is effectively irrelevant when there is nothing useful to learn in a single round.
 
-**In repeated interaction, cooperation stabilises near 98%.** `trust_prior` rises to ~1.45 — selection favors agents who start out cooperative, because unconditional cooperators seed mutual cooperation with neighbors. `responsiveness` rises strongly to ~2.46 — agents who amplify what they have learned become sharply conditional, strongly rewarding cooperators and punishing defectors, reinforcing the reciprocal equilibrium.
+**In repeated interaction, cooperation ends near 98%, after a crash between about generations 29 and 52 (one seed).** `trust_prior` rises to ~1.45 — selection favors agents who start out cooperative, because unconditional cooperators seed mutual cooperation with neighbors. `responsiveness` rises strongly to ~2.46 — agents who amplify what they have learned become sharply conditional, strongly rewarding cooperators and punishing defectors, reinforcing the reciprocal equilibrium.
 
-**The dip around generation 45–55 looks like an invasion, in this one seed.** One plausible reading: a defector lineage briefly spreads, trust collapses, and cooperation crashes; the population recovers, consistent with reciprocators with high `responsiveness` re-establishing cooperation faster than defectors can spread. Lineages were not tracked, so this reading was not tested.
+**The dip between about generations 29 and 52 (minimum 0.02 at generation 48) looks like an invasion, in this one seed.** One plausible reading: a defector lineage briefly spreads, trust collapses, and cooperation crashes; the population recovers, consistent with reciprocators with high `responsiveness` re-establishing cooperation faster than defectors can spread. Lineages were not tracked, so this reading was not tested.
 
 **The two timescales reinforce each other in the repeated case.** Learning makes cooperation individually rational *within* a lifetime. Evolution then favors the inherited traits (`trust_prior`, `responsiveness`) that make that learning work most effectively. In the one-shot case, the fast timescale provides no useful signal, so evolution strips away cooperative predispositions entirely.
 

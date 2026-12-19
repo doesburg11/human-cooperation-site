@@ -60,7 +60,7 @@ Both models are built on the same underlying object and evaluated against the sa
     </tbody>
   </table>
 </div>
-<figcaption className="site-table-caption"><strong>Display 1:</strong> The two fitness landscapes used in the replication.</figcaption>
+<figcaption className="site-table-caption"><strong>Display 1:</strong> The two fitness landscapes of the thesis (the replication's runs use Modular Constraints only).</figcaption>
 </figure>
 
 **Fitness function:** `w(p) = p·C·pᵀ` — quadratic in the phenotype `p`, so it rewards correctly-signed *combinations* of traits acting together, not any single trait in isolation. `C` is the landscape's constraints matrix (MC's block structure or CS's local grid). This is what makes both landscapes genuinely multi-peaked rather than Hinton & Nowlan's single spike: a block (or ring) can lock onto either sign of its own local optimum independently of its neighbours, creating real local optima a single-trait search can get stuck in.

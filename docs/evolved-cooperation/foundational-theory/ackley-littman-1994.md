@@ -102,7 +102,7 @@ A ground-up rebuild of the paper's individual, local, and global levels — matc
 
 Since even a modest-scale run is dominated by 131,072 individuals' worth of per-day scoring, the per-cell scoring step (independent by construction, since each cell owns its own random-number stream) is parallelized across worker processes — measured at a 7.7× wall-clock speedup on a 32-core machine, with byte-identical output to a single-threaded run confirming the parallelization changes nothing about the result.
 
-Cases 1 and 2 have been run at the paper's full scale (one seed each); Case 3 (festival-only, 99,980 days) has not been launched. Both are single runs, so the results below describe one trajectory each, not a replicated pattern. Details are in the repository's [`RESULTS.md`](https://github.com/doesburg11/AckleyLittman1994/blob/main/RESULTS.md).
+Cases 1 and 2 have been run at the paper's full scale (one seed each); Case 3 (festival-only, 99,980 days) has not been launched. Both are single runs, so the results below describe one trajectory each, not a replicated pattern. Details are in the repository's [`RESULTS.md`](https://github.com/doesburg11/AckleyLittman1994/blob/master/RESULTS.md).
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
@@ -151,7 +151,7 @@ Cases 1 and 2 have been run at the paper's full scale (one seed each); Case 3 (f
 <figcaption className="site-table-caption"><strong>Display 2:</strong> The paper's three cases and the rebuild, one run each (the paper ran the festival-only case twice). The paper's values are read from its text and Figures 2 and 3. The best score without signals is -12.</figcaption>
 </figure>
 
-- **Case 1 (wind-only) follows the paper closely.** One type with a high score leads for thousands of days, then a type with a lower score takes over and lasts. The average stays just below -12.
+- **Case 1 (wind-only) follows the paper closely.** One type with a high score leads for thousands of days, then a type with a lower score takes over and lasts. The average stays about 6 to 8 points below -12 (-17.7 to -20.3 after the climb), as in the paper (about -19 to -20).
 - **Case 2 (wind and festival): communicators did better late in the run than in the paper.** The largest group of subpopulations still scored exactly -12, a score that shows no benefit from signals. The main communicators scored 26 and held 10–28% of the subpopulations from day 3,000 on. The type with the best score (42) never held more than 261 of the 16,384. With one run each, chance alone can explain the difference from the paper.
 - **The communicators depend on signals.** A check on 2026-12-17 switched hearing off for genomes from the saved snapshots. The 42's fell to -286. The 26's fell to exactly -12, and their gain came only from trials with a predator at both ends. These are the paper's "cautious communicators". No checked genome scored above -12 without hearing. An earlier version of this page said that the long-lived champion was not shown to use signals. That was wrong: the older check looked at whether hearing starts a move, not at whether it sets the direction.
 - **Speech was selective.** Individuals spoke almost only when a predator was present. Borders between territories were genetically more mixed than their interiors, as the paper describes.

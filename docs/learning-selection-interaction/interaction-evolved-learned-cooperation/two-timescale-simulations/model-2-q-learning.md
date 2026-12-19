@@ -12,12 +12,14 @@ Model 2 ([`two_timescale_q_learning.py`](https://github.com/doesburg11/EvolvedAn
 
 *Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), a demonstration with no level: neither part, cooperation arising or lasting, was tested by the framework's protocol. The run used one seed, did not start from low or rare cooperation, and introduced no named invaders ([Experiment Map](/evidence-so-far#experiment-map), entry "Two-timescale simulations").
 
+*Status (2026-12-19): code faults found.* A fact-check found three faults in [`two_timescale_q_learning.py`](https://github.com/doesburg11/EvolvedAndLearnedCooperation/blob/main/two_timescale_q_learning.py). (1) The code sets `COOPERATE = 0` and `DEFECT = 1` and logs the mean action as "cooperation", so the logged value is the share of **defect** actions (sampled once per neighbour after the lifetime); the share of cooperative actions in that sample is 0.555 one-shot and 0.440 repeated. (2) In each game the partner's payoff gets the benefit and the cost twice. (3) Each agent plays about 4 games per round, against about 2 in Model 1. So Model 2's payoffs are on a different scale, and its comparisons with Models 1 and 3 are not valid until the code is fixed and rerun. The numbers and figures below are left as the code produced them.
+
 ## Key Findings
 
-- Repeated-interaction payoff rises to **611** — nearly double Model 1's 313 — because Q-learning agents explicitly price in the future value of a cooperative relationship via the discount factor.
-- Repeated cooperation rate is lower than Model 1 (0.56 vs 0.98). Q-learning agents keep exploring (ε ~0.11 at convergence), occasionally defecting to probe partners.
-- In one-shot interaction, Q-learning achieves 0.445 cooperation — far above Model 1's zero — because `initial_q_bias` can encode a standing cooperative prior without needing learned history.
-- **Trust learning maximises cooperation rate; Q-learning maximises payoff** by retaining strategic exploration and leveraging future relationship value.
+- The logged value the code calls "cooperation" (the share of defect actions, see the status note) ends at 0.445 one-shot and 0.560 repeated, in one seed.
+- The repeated-play mean payoff is 611, but it is double counted and comes from about twice as many games as in Model 1, so it cannot be compared with Model 1's 313.
+- Exploration stays fairly high in repeated play (ε about 0.11 at the end).
+- In one-shot play, `initial_q_bias` evolved negative (−0.509). It sets the starting value of both actions, so it cannot favour cooperating by itself; untried partners default to cooperating only through the tie-break (`q_coop >= q_defect`).
 
 ## Learning During a Lifetime
 
@@ -64,12 +66,12 @@ Agents inherit and mutate four RL parameters:
     </thead>
     <tbody>
       <tr>
-        <td>Final cooperation rate</td>
+        <td>Final share of defect actions (the code labels it "cooperation rate")</td>
         <td>0.445</td>
         <td><strong>0.560</strong></td>
       </tr>
       <tr>
-        <td>Final mean payoff</td>
+        <td>Final mean payoff (double counted, about 4 games per round)</td>
         <td>8.150</td>
         <td><strong>611.350</strong></td>
       </tr>
@@ -96,14 +98,14 @@ Agents inherit and mutate four RL parameters:
     </tbody>
   </table>
 </div>
-  <figcaption className="site-table-caption"><strong>Display 1:</strong> Evolved parameter values and cooperation outcomes for Model 2 (Q-Learning) under one-shot and repeated interaction.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 1:</strong> Evolved parameter values and cooperation outcomes for Model 2 (Q-Learning) under one-shot and repeated interaction. The first row is the share of defect actions and the payoffs are double counted (see the status note); one seed.</figcaption>
 </figure>
 
 ### One-Shot Interaction
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
 	<img src="/img/learning-selection-interaction/simulations/q_one_shot_cooperation.png" width="70%" alt="Q-learning one-shot cooperation"/>
-	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 2:</strong> Model 2 cooperation trajectory in one-shot interaction.</figcaption>
+	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 2:</strong> Model 2 trajectory of the logged value in one-shot interaction. The figure's axis says cooperation, but because of the code fault it shows the share of defect actions; the figure is left as produced.</figcaption>
 </figure>
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
@@ -115,7 +117,7 @@ Agents inherit and mutate four RL parameters:
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
 	<img src="/img/learning-selection-interaction/simulations/q_repeated_cooperation.png" width="70%" alt="Q-learning repeated cooperation"/>
-	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 4:</strong> Model 2 cooperation trajectory in repeated interaction.</figcaption>
+	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 4:</strong> Model 2 trajectory of the logged value in repeated interaction. The figure's axis says cooperation, but because of the code fault it shows the share of defect actions; the figure is left as produced.</figcaption>
 </figure>
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
@@ -125,13 +127,11 @@ Agents inherit and mutate four RL parameters:
 
 ## Summary
 
-**With proper Q-learning, repeated-interaction payoff rises to 611 — nearly double Model 1's 313.** Q-learning agents discount the *long-term value of the cooperative relationship*, not just a single round, making cooperation even more individually rational over time.
+**What the run shows, as the code stands.** The logged value (the share of defect actions) ends at 0.445 one-shot and 0.560 repeated, and the mean payoff at 8.15 and 611, in one seed. Because the metric is inverted and the payoffs are double counted and come from about twice as many games, these numbers cannot be compared with Model 1 (0.98 cooperation, payoff 313) or Model 3. Earlier versions of this page drew such comparisons (Q-learning "nearly doubles" Model 1's payoff, cooperates less but earns more); they are withdrawn until the code is fixed and rerun.
 
-**Repeated cooperation rate is lower (0.56 vs 0.98).** Q-learning agents maintain higher exploration (ε = 0.11) even late in evolution, occasionally defecting to probe partners. The trust-learning model converges to near-universal cooperation because its deterministic threshold eventually locks in high `responsiveness`. The trade-off is real: trust learning maximises cooperation rate; Q-learning maximises payoff.
+**Exploration stays fairly high (ε about 0.11 at the end of repeated play).** Exploration in this code picks a uniformly random action. Nothing in the repository measures whether agents probe partners on purpose, detect or punish defectors faster, or value relationships more accurately.
 
-**Q-learning agents stay strategically selective.** They never fully stop exploring — they defect not randomly, but informationally, probing whether a partner is still worth cooperating with. Because γ > 0, they also know a good cooperative relationship has compounding future value, so they actively protect it. Q-learning agents detect and punish defectors faster, value long-term relationships more accurately, and don't blindly cooperate with everyone.
+**One reading, not tested here: humans may be closer to a learner that keeps some vigilance than to the trust model.** We don't cooperate unconditionally even with close partners, and we discount the future more heavily in unstable environments. This run cannot support or weaken that reading until Model 2 is fixed and rerun.
 
-**One reading, not tested here: humans may be closer to the Q-learning model than to the trust model.** We don't cooperate unconditionally even with close partners; we maintain low-level vigilance in trusted relationships; we discount the future more heavily in unstable environments and cooperate more when the future feels secure. The high payoff of Q-learning, in one seed, is consistent with an evolutionary logic in which strategic, selective cooperation with future-orientation outperforms both pure defection and unconditional cooperation.
-
-For a deeper analysis of what this trade-off means for human psychology, see [Appendix: Strategic and psychological interpretation](./appendices#strategic-and-psychological-interpretation).
+For the broader interpretation, see [Appendix: Strategic and psychological interpretation](./appendices#strategic-and-psychological-interpretation).
 

@@ -63,9 +63,9 @@ The ring is used because it provides repeated local interaction while minimizing
 
 ## Why Compare One-Shot and Repeated Interaction?
 
-*Applies to: Model 1 only. Models 2 and 3 run repeated interaction only.*
+*Applies to: all three models.*
 
-Model 1 runs both:
+Each model runs both:
 
 - `lifetime_rounds = 1` (one-shot dominant)
 - `lifetime_rounds = 80` (repeated interaction)
@@ -91,7 +91,7 @@ Agents do not know who their relatives are. Kin selection is not implemented in 
 
 **Included in Model 3 (local form):** Agents can observe a partner's reputation score and adjust behavior accordingly.
 
-**Not included (population-wide form):** Reputation does not spread across the entire population; only local observation.
+**Not included (population-wide form):** Reputation is a single public score that any agent can read; on the ring only neighbours act on it (strangers too, in the network experiment). There is no gossip or second-order assessment.
 
 #### Group Selection
 
@@ -103,7 +103,7 @@ Groups do not reproduce or die as units. All selection acts on individual payoff
 
 Trust-learning tends toward high cooperation rates in repeated settings, but can be exploitable.
 
-Q-learning tends to cooperate less often while earning more by preserving strategic selectivity and accounting for future relationship value.
+An earlier version said Q-learning cooperates less often while earning more. That comparison is withdrawn: Model 2's logged "cooperation" is the share of defect actions and its payoffs are double counted (a code fault, see [Model 2](/learning-selection-interaction/simulations/model-2)). In the network experiment, which uses the same accounting for all models, trust learning out-earned Q-learning at 0% strangers (315.7 vs 199.2, one seed).
 
 The broader interpretation is that adaptive human cooperation resembles selective, future-oriented reciprocity rather than unconditional cooperation.
 

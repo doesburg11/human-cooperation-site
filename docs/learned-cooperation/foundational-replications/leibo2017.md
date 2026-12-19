@@ -1,7 +1,7 @@
 ---
 id: leibo2017
 title: The Leibo et al. (2017) Sequential Social Dilemmas
-description: "A replication of Leibo et al. (2017): independent reinforcement learners in the Gathering and Wolfpack sequential social dilemmas, and how their policies map onto matrix games."
+description: "A rebuild of Leibo et al. (2017), smoke-tested only: independent reinforcement learners in the Gathering and Wolfpack sequential social dilemmas, and how their policies map onto matrix games."
 sidebar_position: 1
 slug: /learned-cooperation/leibo2017
 ---
@@ -39,9 +39,9 @@ To check that Gathering and Wolfpack really are SSDs and not just "games where s
 
 The rebuilt papers in the group **2. Nature and Nurture Combined** of the [Model Library](/model-library#2-nature-and-nurture-combined) ([Hinton & Nowlan](/learning-selection-interaction/hinton-nowlan-1987), [Ackley & Littman](/learning-selection-interaction/ackley-littman-1991), [Prosser](/learning-selection-interaction/prosser-2022)) all study how within-lifetime learning interacts with genetic evolution across generations. Leibo et al. (2017) has no evolutionary component at all: both learners exist for the whole run, nothing is selected or reproduced, and the entire phenomenon of interest — cooperation emerging or failing to emerge — plays out purely through learning within a single population of two. That's precisely why it's filed under **1. Cooperation Through Learning** instead: it's a foundational result about learning-driven cooperation on its own terms (rebuilt here, but not yet tested at the paper's scale), the same relationship Hinton & Nowlan / Ackley & Littman / Prosser have to the evolution × learning question.
 
-## 6. This Site's From-Scratch Replication
+## 6. This Site's From-Scratch Rebuild
 
-A from-scratch replication of both environments, the paper's own independent-DQN method, and all three of its named experiments (the Fig. 4 abundance/conflict-cost and radius/group-bonus sweeps, the Fig. 5–6 EGTA classification, and the Fig. 7 hyperparameter ablations) is available in the [Leibo2017](https://github.com/doesburg11/Leibo2017) repository, alongside an optional Ray RLlib backend for training the same environments with a standard library's algorithms as a cross-check.
+A from-scratch rebuild (smoke-tested only; the paper's results not reproduced or tested) of both environments, the paper's own independent-DQN method, and all three of its named experiments (the Fig. 4 abundance/conflict-cost and radius/group-bonus sweeps, the Fig. 5–6 EGTA classification, and the Fig. 7 hyperparameter ablations) is available in the [Leibo2017](https://github.com/doesburg11/Leibo2017) repository, alongside an optional Ray RLlib backend for training the same environments with a standard library's algorithms as a cross-check.
 
 **What's matched vs. necessarily adapted.** The action space (8 agent-centered actions), the `(3, 16, 21)` agent-centered observation shape, the default network size, the epsilon-greedy schedule, the growing/refreshed replay buffer, and the Q-learning update rule are all implemented exactly as the paper states them. What the paper simply doesn't publish — the exact map layout (only Fig. 3's small illustrative screenshot exists), the learning rate, whether a target network is used, and Wolfpack's prey behavior (never specified at all, and had to be tuned so a scripted stand-in prey is neither trivially caught nor impossible for epsilon-greedy exploration to ever catch by chance) — is reconstructed and explicitly flagged as such in the repository's own README, rather than presented as verified.
 

@@ -137,23 +137,23 @@ The [theory page](/learning-selection-interaction/theory) sets out a broader con
 				</tr>
 				<tr>
 					<td>Testable prediction: repeated interaction → higher cooperation than one-shot</td>
-					<td>✅ Shown in the runs</td>
-					<td>All three models show markedly higher cooperation under repeated interaction.</td>
+					<td>⚠️ Model 1 only</td>
+					<td>Only Model 1 shows higher cooperation under repeated interaction (0.98 vs 0.00). Model 3's logged rate is lower repeated (0.38 vs 0.45). Model 2's logged value is the share of defect actions (a code fault), so by that sample its cooperation is also lower repeated (0.44 vs 0.56).</td>
 				</tr>
 				<tr>
 					<td>Testable prediction: selection favors partner-discrimination parameters</td>
-					<td>✅ Shown in the runs</td>
-					<td><code>responsiveness</code> and <code>rejection_threshold</code> evolve upward under repeated interaction.</td>
+					<td>⚠️ Mixed</td>
+					<td><code>responsiveness</code> evolves upward under repeated interaction (Model 1); <code>rejection_threshold</code> evolves downward, towards more lenient (Model 3, from a mean of 0 to −0.69).</td>
 				</tr>
 				<tr>
 					<td>Testable prediction: reputation mechanisms outperform partner-memory in stranger-rich environments</td>
-					<td>✅ Shown in the runs</td>
-					<td>Network diversity experiment shows the extended model dominates above ~50% stranger fraction.</td>
+					<td>⚠️ Only at 100% strangers</td>
+					<td>In the network diversity experiment the extended model is the best only at 100% strangers; Q-learning paid more at 50% and 75% (one seed per setting).</td>
 				</tr>
 				<tr>
 					<td>Testable prediction: trust learning vs Q-learning produce different cooperation–payoff trade-offs</td>
-					<td>✅ Shown in the runs</td>
-					<td>Trust learning maximises cooperation rate; Q-learning maximises payoff by retaining exploration.</td>
+					<td>❌ Not shown</td>
+					<td>Not testable with the runs as they stand: Model 2's logged "cooperation" is the share of defect actions and its payoffs are double counted (code faults, see <a href="/learning-selection-interaction/simulations/model-2">Model 2</a>). In the network experiment, with the same accounting for all models, trust learning out-earned Q-learning at 0% strangers (315.7 vs 199.2, one seed).</td>
 				</tr>
 			</tbody>
 		</table>

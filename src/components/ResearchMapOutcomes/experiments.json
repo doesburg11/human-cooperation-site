@@ -245,7 +245,7 @@
   },
   "2e3519": {
    "src": "",
-   "status": "Replication met; maintenance (level 2) with a real dilemma met against one extreme over-grazer, not against milder ones; emergence from rare (level 1) met only where restraint pays the rare restrainer",
+   "status": "Replication met; in the record's own pre-2026-12-19 terms, maintenance (its level 2) with a real dilemma met against one extreme over-grazer, not against milder ones, and emergence from rare (its level 1) met only where restraint pays the rare restrainer; by the 2026-12-19 framework no level is reached (partial tests point to level 1)",
    "shows": "Foragers that take half a plant against foragers that take 99%, on plants that regrow. With food in small, well-separated patches, restraint spread to fixation in the paper's cells (compared with Pepper's four-page workshop paper on the same model, not with the book chapter), with offspring born next to the parent and also with offspring placed at random (10 runs per cell; the paper ran one). In a world with food everywhere, restraint was lost in every run that did not go extinct. Pre-registered goal test (2026-12-12, patches 4 cells wide, gaps of 5): with over-grazers arising by mutation (1 in 100 births), they stayed at about 1% in 20 of 20 runs, whether restrainers started common or rare; single over-grazers introduced into restrained populations died out in all 2,000 trials with offspring next to the parent and all 2,000 with random placement (a neutral label fixed 18 and 11 times), while with wide patches (the control) they took over 98% of the time. A single restrainer among over-grazers took over 42% of the time (neutral 5%); 26% with offspring placed at random (neutral 3%). Because restraint turned out to pay the restrainer in that setting (next column), 80 settings were then mapped and two confirmed on fresh seeds (2026-12-12). With patches 5 cells wide, gaps of 6 and offspring next to the parent, a forager that switched to over-grazing gained 0.64 offspring over its remaining life and its patch-mates lost 0.78 each, a dilemma; yet none of 6,000 single over-grazers took over (neutral label 39; wide-patch control 98%), and they stayed at about 6% in 20 of 20 runs.",
    "limit": "In most cells where restraint fixed, over-grazers placed on their own also died out, so restraint's win there may owe something to over-grazers persisting poorly. In 5 cells (offspring next to the parent) and 9 (placed at random), restraint fixed although over-grazers persisted on their own. Two fixed types and no learning, so this is not a general stability result. A pre-registered dilemma test in the first setting (2026-12-12) found that selection within mixed patches favours over-grazers over short spans, as Pepper and Smuts reported, but a forager switched to over-grazing ended its life with 0.6 to 0.8 fewer offspring than the same forager left restrained, and in wide patches over-grazing paid. On those small patches restraint therefore pays the restrainer over its life, closer to the easy case. In the mapped settings over-grazing posed a dilemma in 57 of 80; restraint was kept in 4 of these, and in only 2 could over-grazers also live on their own, so the band is narrow. The second confirmed setting failed: over-grazers persisted as a minority. In both, a lone forager among over-grazers gains by switching to restraint, so costly restraint spreading from rare is not shown. A follow-up in the successful setting (2026-12-12) found that keeping the 99% over-grazer out needs offspring to stay in their parent's patch: with newborns exchanged between patches it took over in 20 of 20 runs, with the same exchange within patches in none. Over-grazers taking 60, 70, 80 or 90% took over in 20 of 20 runs each, and a freely evolving harvest rate settled at about 86%, so restraint at half a plant is not stable there. A first PredPreyGrass screen (2026-12-12) did not pass (see Display 1).",
    "links": [
@@ -259,7 +259,7 @@
   "04bfaf": {
    "src": "From a former table of Evidence So Far and the README of stag_hunt_sharing in EvolvedCooperation",
    "status": "Not passed; line closed after the threshold screen (2026-11-13)",
-   "shows": "Sharing of stag catches as insurance, in a spatial stag hunt. In the first sweep, targeted sharing with diminishing returns helped only at stag-to-hare ratios of 1.25 and 1.5, not at 0.8, 1 or 2. In later sweeps, at a stag success rate of 0.5 targeted sharing helped only for richer stags (ratios 1.5 to 3); at 0.2 it did not help under diminishing returns. Untargeted sharing helped in 1 of 96 conditions and hurt in 18. The threshold screen put the needed stag value at 1.75, 1.4 and 1.2 times the alternative at success rates of 0.3, 0.45 and 0.6.",
+   "shows": "Sharing of stag catches as insurance, in a spatial stag hunt. In the first sweep untargeted sharing never helped; in the second, targeted sharing with diminishing returns helped only at stag-to-hare ratios of 1.25 and 1.5, not at 0.8, 1 or 2. In later sweeps, at a stag success rate of 0.5 targeted sharing helped only for richer stags (ratios 1.5 to 3); at 0.2 it did not help under diminishing returns. Untargeted sharing helped in 1 of 96 conditions and hurt in 18. The threshold screen put the needed stag value at 1.75, 1.4 and 1.2 times the alternative at success rates of 0.3, 0.45 and 0.6.",
    "limit": "With linear fitness no threshold was found: help appeared at some ratios but not at every larger one. One of four insurance screens; none established sharing as a cooperation mechanism.",
    "links": [
     [
@@ -518,7 +518,7 @@
   "6e70d6": {
    "src": "From the page A Replicated Stag Hunt, \"Two follow-ups: instincts and sharing\"",
    "status": "Not met (pre-registered, three runs); the sharing line ends",
-   "shows": "The catchers of an adult keep half, and the other half goes to every hunter within 128 units, as human foragers share large game widely. Three runs coexisted in 50 of 50 episodes, but approached adults with a partner near 1.04 to 1.12 times chance, not above the three touch runs (1.12 to 1.21), and caught no more adults.",
+   "shows": "The catchers of an adult keep half, and the other half goes to every hunter within 128 units, as human foragers share large game widely. Three runs coexisted in 50 of 50 episodes, but approached adults with a partner near 1.04 to 1.12 times chance, not above the three touch runs (1.12 to 1.21), and caught no more adults than the best touch run.",
    "limit": "A theory model predicted this before training: sharing with everyone nearby is a transfer to free-riders, and sharing only among hunters of big game helps only when big game pays clearly more than the alternative, 1.2 to 1.75 times at the deer world's success rates.",
    "links": [
     [
@@ -638,7 +638,7 @@
    "src": "",
    "status": "Mixed: a reward designed by hand won; evolution seldom found one like it",
    "shows": "Prey inherit what they find rewarding and learn from it. A cautious reward, designed by hand, took over in 9 of 10 runs against a reckless one, and beat a reward given only at reproduction in 27 of 30.",
-   "limit": "The winning reward came from the designer. Rewards left to evolve showed no consistent direction across 30 runs. With a stronger learner, 3 of 30 populations reached something like the cautious reward, and larger populations did not improve that (0 of 10). Not about cooperation.",
+   "limit": "The winning reward came from the designer. Rewards left to evolve showed no consistent direction across 30 runs. With a stronger, pooled learner, 3 of 30 populations kept a large divergence in reward weights, none close to the cautious reward, and larger populations did not improve that (0 of 10). Not about cooperation.",
    "links": [
     [
      "/learning-selection-interaction/darwin-baldwin-trial-log#trial-by-trial-ledger",
@@ -672,7 +672,7 @@
    "src": "From the page A Replicated Stag Hunt, \"Two follow-ups: instincts and sharing\"",
    "status": "Not met (pre-registered, 6 + 6 runs)",
    "shows": "Every hunter carries inherited pulls towards or away from other hunters, young deer and adult deer. In six runs these pulls steer behaviour on top of the shared learned policy; in six others they do nothing; the deer learn alongside. Adults caught per episode 14.2 with instincts against 18.6 without (main test p 0.92 and 0.10). Evolution moved the pulls towards young deer, which a hunter catches alone, and away from adults, in all six runs.",
-   "limit": "That this is the stag hunt's safe-option outcome is a reading, not a tested claim: the two arms differ in their whole history, including their deer. Switching the instincts off raised partnering above chance, but those hunters caught fewer adults, fed and bred less, so no better cooperative strategy had been learned beneath them.",
+   "limit": "That this is the stag hunt's safe-option outcome is a reading, not a tested claim: the two arms differ in their whole history, including their deer. Switching the instincts off raised partnering above chance, but those hunters caught fewer adults, fed and bred less, which is consistent with no better cooperative strategy having been learned beneath them (a reading, not tested).",
    "links": [
     [
      "/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt",
@@ -686,7 +686,7 @@
   },
   "9ad613": {
    "src": "",
-   "status": "Confirmed / model-specific",
+   "status": "Demonstration, one seed per model",
    "shows": "Cooperation changes with repeated interaction, learning rules, selection, reputation, partner choice, and forgiveness.",
    "limit": "Abstract donation-game setting on simplified interaction networks.",
    "links": [
@@ -1635,7 +1635,7 @@
     "partial": "level 2",
     "missing": [
      "no repeated rare introductions of named invaders against neutral markers (ALLD starts at 5%, others enter by mutation)",
-     "a 3x benefit is assumed; gifts that only move energy failed in three pilots",
+     "a 3x benefit is assumed; gifts that only move energy failed in both pilots that tested them",
      "the shuffled control also shortens how long a record persists",
      "spread from rare (side rung S1) not run",
      "no PredPreyGrass implementation"
@@ -1680,7 +1680,7 @@
      "only unconditional defectors as invaders",
      "not tested in PredPreyGrass"
     ],
-    "note": "Lasts failed at the registered bar: defectors were kept 0.1 below neutral, with punishment kept, in 9/20 runs (imitation) and 12/20 (births), with 15 needed. All seeds were still below neutral (D about 0.19-0.23 against 0.33), and with punishment off defectors reached 0.70-0.76. Spread from one punisher group among 127 defector groups met its bar with births (16/20, control 0/20), a foothold. From all-defector groups with mutation only, defectors fell from 0.99 to about 0.19 (19/20 by the same bar), reported descriptively. Punishment off lets defectors win inside groups while better-grassed groups win conflicts, which is consistent with a dilemma."
+    "note": "Lasts failed at the registered bar: defectors were kept 0.1 below neutral, with punishment kept, in 9/20 runs (imitation) and 12/20 (births), with 15 needed. All seeds were still below neutral (arm means D 0.19 and 0.23, seeds 0.15-0.26, against 0.33), and with punishment off defectors reached 0.70-0.76. Spread from one punisher group among 127 defector groups met its bar with births (16/20, control 0/20), a foothold. From all-defector groups with mutation only, defectors fell from 0.99 to about 0.19 (19/20 by the same bar), reported descriptively. Punishment off lets defectors win inside groups while better-grassed groups win conflicts, which is consistent with a dilemma."
    },
    "code": [
     [
@@ -1894,7 +1894,7 @@
     "missing": [
      "no pre-registered test, control or invader set"
     ],
-    "note": "These are demonstration models (cooperative hunting, the spatial Prisoner's Dilemma and others). They have READMEs but no RESULTS or pre-registration, and the site calls them demonstrations, not tests."
+    "note": "These are demonstration models: cooperative hunting and the spatial Prisoner's Dilemma have READMEs but no RESULTS or pre-registration, and the retained-benefit replay shown here is a demonstration too (its pre-registered sweep has its own entry, Retained benefit sweep). The site calls them demonstrations, not tests."
    },
    "code": [
     [
@@ -2089,7 +2089,7 @@
      "adaptive joiners (one trained model)",
      "measured group benefit of joint hunting"
     ],
-    "note": "Where refusing paid at once (refusers' share of 0.30 or more), the half-hearted cheaters were not kept out. At 0.30 they neither spread nor were selected out. From 0.50 the opportunist and the calculator spread, with 1.4-1.75x the offspring of labelled predators and +26 to +42 points of population share. Only at the reference share of 0.10, where there is no temptation, were cheaters selected out again, reproducing entry 27 (cheaters selected out, no dilemma). Dilemma by setting: none at 0.10 (refusing paid in 0.07% of encounters). From 0.30 cheating paid in energy and, from 0.50, in offspring inside mixed groups, but whether cooperator groups do better was not measured."
+    "note": "Where refusing paid at once (refusers' share of 0.30 or more), the half-hearted cheaters were not kept out. At 0.30 they neither spread nor were selected out. From 0.50 the opportunist and the calculator spread, with 1.4-1.75x the offspring of labelled predators and +26 to +42 points of population share. Only at the reference share of 0.10, where there is no temptation, were cheaters kept out again: the opportunist was selected out and the calculator did as well as labelled predators, close to entry 27 (cheaters selected out, no dilemma). Dilemma by setting: none at 0.10 (refusing paid in 0.07% of encounters). From 0.30 cheating paid in energy and, from 0.50, in offspring inside mixed groups, but whether cooperator groups do better was not measured."
    },
    "code": [
     [
@@ -2361,7 +2361,7 @@
      "a measured cost for meat gifts",
      "frequent and stable enough fruit gifts"
     ],
-    "note": "A registered screen of gift value in the two-food world. A gift of 2 units was followed by 0.29-0.95 more births of the receiver, but no cell cleared the bars. Meat gifts showed no cost to the giver: givers had more births after giving, consistent with mutual benefit or a cost too small to measure. Fruit gifts had a measured cost and a benefit 6-7x as large, but were possible too seldom (1.8% of predator-steps, 5% needed) or not stable (92/100 resamples). No cheaters or selection were tested."
+    "note": "A registered screen of gift value in the two-food world. A gift of 2 units was followed by 0.29-0.95 more births of the receiver, but no cell cleared the bars. Meat gifts showed no cost to the giver (where the receiver was short of meat, givers even had more births after giving), consistent with mutual benefit or a cost too small to measure. Fruit gifts had a measured cost and a benefit 6-7x as large, but were possible too seldom (1.8% of predator-steps, 5% needed) or not stable (92/100 resamples). No cheaters or selection were tested."
    },
    "code": [
     [
@@ -2405,7 +2405,7 @@
      "gift repaid by the rough guide (w x B - C > 0)",
      "b/c of at least 3"
     ],
-    "note": "Run 1 stopped at stage 1: the world did not last without giving. Run 2, on a larger grid, stopped at stage 2: a gift cost the giver births (C 0.13-0.31, interval above 0) and was worth 1.3-2.6x its cost, but was not shown to be repaid (w x B - C missed). Run 3, with a call heard from afar, stopped at halfway: w rose to 53-55%, but repayment was still not shown. Giving, cheaters and selection were never tested. The dilemma label rests on the measured cost to the giver and on populations of givers holding 2.3-3.5% more predators (that figure was reported, not judged)."
+    "note": "Run 1 stopped at stage 1: without giving, predator numbers fell below the bar of 50 in runs with newborns on a random cell (no population died out). Run 2, on a larger grid, stopped at stage 2: a gift cost the giver births (C 0.13-0.31, interval above 0) and was worth 1.3-2.6x its cost, but was not shown to be repaid (w x B - C missed). Run 3, with a call heard from afar, stopped at halfway: w rose to 53-55%, but repayment was still not shown. Giving, cheaters and selection were never tested. The dilemma label rests on the measured cost to the giver and on populations of givers holding 2.3-3.5% more predators (that figure was reported, not judged)."
    },
    "code": [
     [
@@ -2730,12 +2730,12 @@
     "lasts": "not tested",
     "level1": "not tested",
     "missing": [
-     "any cooperation test at a usable scale (only smoke tests, far below 40M steps per condition)",
+     "any cooperation test at a usable scale (the paper-faithful set-up only at smoke-test scale, far below 40M steps per condition)",
      "benefit-removal control",
      "named invader set",
      "multiple seeds"
     ],
-    "note": "The games, the DQN learners and the EGTA scripts were built and run end to end, at smoke-test scale only (a few thousand to 20,000 steps per policy). The repo's own RESULTS says no claim beyond 'the pipeline runs' should be drawn. The small payoff estimates (e.g. Gathering R=212 > T=145; the site's Wolfpack measurement at 20,000 steps, which did not form a dilemma) come from undertrained policies with between-seed variation unchecked. So a dilemma is treated as not measured, not as 'no'."
+    "note": "The games, the DQN learners and the EGTA scripts were built and run end to end; the paper-faithful set-up ran only at smoke-test scale (a few thousand to 20,000 steps per policy). One longer Wolfpack run used a differently configured RLlib learner (120M env steps), with no control. The repo's own RESULTS says no claim beyond 'the pipeline runs' should be drawn. The small payoff estimates (e.g. Gathering R=212 > T=145; the site's Wolfpack measurement at 20,000 steps, which did not form a dilemma) come from undertrained policies with between-seed variation unchecked. So a dilemma is treated as not measured, not as 'no'."
    },
    "code": [
     [
@@ -2975,7 +2975,7 @@
      "named invader set",
      "only 3 runs a side"
     ],
-    "note": "Untargeted sharing of half of each adult with hunters within 128 units was pre-registered to raise adult partnering above the touch runs. All three sharing runs coexisted 50/50, but partner-near ratios were 1.04-1.12x chance, not above all touch runs (bar 1.206), and adult catches were not higher. Partnering above chance was present in both worlds, so the mechanism did not raise it. A theory model predicted that sharing is a transfer to free-riders, but defector-vs-cooperator payoffs were not measured in this world."
+    "note": "Untargeted sharing of half of each adult with hunters within 128 units was pre-registered to raise adult partnering above the touch runs. All three sharing runs coexisted 50/50, but partner-near ratios were 1.04-1.12x chance, not above all touch runs (bar 1.206), and no sharing run caught more adults than the best touch run (21.2 per episode). Partnering above chance was present in both worlds, so the mechanism did not raise it. A theory model predicted that sharing is a transfer to free-riders, but defector-vs-cooperator payoffs were not measured in this world."
    },
    "code": [
     [
@@ -3247,7 +3247,7 @@
    "world": "s",
    "outcome": "na",
    "name": "Two-timescale simulations",
-   "result": "Repeated interaction kept cooperation near 98%; not compared with either process alone.",
+   "result": "With repeated interaction cooperation reached about 98%, crashed between about generations 29 and 52, then stayed near 98-99% (one seed); not compared with either process alone.",
    "badges": [
     "demonstration"
    ],
@@ -3267,7 +3267,7 @@
      "multiple seeds (single seed 4)",
      "evolution-only and learning-only arms"
     ],
-    "note": "Donation game (b=3, c=1) with inherited learning parameters and within-life trust learning. With 80 rounds, cooperation settled near 98% within about 40 generations. In one-shot play (repetition removed), cooperation fell to 0 and trust_prior evolved negative. Mutation continued, and a dip near generations 45-55 is described as a defector invasion that recovered. However, the start was not low, no named invaders or exploiters were introduced, and only one seed was run, so neither part was tested by the framework's protocol. The one-shot contrast (defectors win, mean payoff 0 vs 313 in repeated play) is consistent with a dilemma."
+    "note": "Donation game (b=3, c=1) with inherited learning parameters and within-life trust learning. With 80 rounds, cooperation reached about 98% within 10 generations, crashed (to 0.02 at generation 48) between about generations 29 and 52, then stayed near 98-99% (one seed). In one-shot play (repetition removed), cooperation fell to 0 and trust_prior evolved negative. Mutation continued, and the crash is described as a defector invasion that recovered (not tested). However, the start was not low, no named invaders or exploiters were introduced, and only one seed was run, so neither part was tested by the framework's protocol. The one-shot contrast (defectors win, mean payoff 0 vs 313 in repeated play) is consistent with a dilemma."
    },
    "code": [
     [
@@ -3361,7 +3361,7 @@
      "pre-registration",
      "more than one training per setting"
     ],
-    "note": "Predators learn a join-hunt action and carry an inherited cooperation trait. In evaluations, joining was about 80-94% and fell to about 0.60 at scavenger fractions 0.3-0.4. Joiners and solo hunters reproduced more than free-riders at every scavenger fraction (net joiner advantage positive). In these settings free-riding appears not to pay, consistent with mutual benefit (one training per setting, hunt styles classified after the fact). Whether selection favours the trait was not tested against a control, and no invasion test was run."
+    "note": "Predators learn a join-hunt action and carry an inherited cooperation trait. The module's evaluation report (joining about 80-94%, falling to about 0.60 at scavenger fractions 0.3-0.4; joiners and solo hunters reproducing more than free-riders) was copied from the ancestor module without the inherited trait, so it does not describe this model; the dilemma label rests on those copied numbers. In those settings free-riding appears not to pay, consistent with mutual benefit (one training per setting, hunt styles classified after the fact). Whether selection favours the trait was not tested against a control, and no invasion test was run."
    },
    "code": [
     [

@@ -132,7 +132,7 @@ This introduces:
 
 Such settings are closer to natural systems than matrix games.
 
-This distinction was formalized directly by Leibo, Zambaldi, Lanctot, Marecki & Graepel (2017): a **Sequential Social Dilemma** is a Markov game whose cooperative-vs-defecting *policies* — not atomic actions — reproduce the payoff inequalities of a classical matrix dilemma once you empirically extract them. See [The Leibo et al. (2017) Sequential Social Dilemmas](/learned-cooperation/leibo2017) for a from-scratch replication of their two environments (Gathering, Wolfpack) and their independent-DQN method.
+This distinction was formalized directly by Leibo, Zambaldi, Lanctot, Marecki & Graepel (2017): a **Sequential Social Dilemma** is a Markov game whose cooperative-vs-defecting *policies* — not atomic actions — reproduce the payoff inequalities of a classical matrix dilemma once you empirically extract them. See [The Leibo et al. (2017) Sequential Social Dilemmas](/learned-cooperation/leibo2017) for a from-scratch rebuild of their two environments (smoke-tested only; the paper's results not reproduced or tested) (Gathering, Wolfpack) and their independent-DQN method.
 
 ---
 
@@ -233,7 +233,7 @@ So the right starting point is:
 1. [Prisoner's Dilemma: defection as baseline](/learned-cooperation/prisoners-dilemma)
 2. [Repeated Prisoner's Dilemma Theory: when reciprocity can become rational](/learned-cooperation/repeated-prisoners-dilemma)
 3. [Repeated Prisoner's Dilemma PPO Study: independent PPO on the repeated game](/learned-cooperation/repeated-prisoners-dilemma/ppo-study)
-4. [The Foerster et al. (2018) LOLA Replication: opponent-aware gradients turn the same repeated game into reciprocity](/learned-cooperation/foerster2018)
+4. [The Foerster et al. (2018) LOLA Replication: opponent-aware gradients turn another version of the iterated Prisoner's Dilemma into reciprocity](/learned-cooperation/foerster2018)
 5. [The Leibo et al. (2017) Sequential Social Dilemmas: from atomic actions to policies over trajectories](/learned-cooperation/leibo2017)
 
 ### What This Gives You

@@ -27,7 +27,7 @@ w_{\text{other}} & \text{otherwise}
 \end{cases}
 $$
 
-with row normalization applied afterward. Because offspring inherit the parent's lineage label, cooperator clusters accumulate same-lineage neighbors over time, which progressively recirculates more of the cooperative benefit back toward cooperators — the positive feedback that makes cooperation viable.
+with row normalization applied afterward. Because offspring inherit the parent's lineage label, cooperator clusters accumulate same-lineage neighbors over time, which progressively recirculates more of the cooperative benefit back toward cooperators, a positive feedback that can speed up the spread of cooperation (later tests found that a helper keeps part of its own benefit, so this spread is weak altruism; see [Later tests](#later-tests-self-benefit-and-speed)).
 
 ### One Step
 
@@ -228,7 +228,7 @@ If $i$ were surrounded by four other-lineage neighbors with the same traits, all
 
 $$R_i^+ = (0.7 + 0.6 + 0.9 + 0.5) \times 0.10 = 0.27, \qquad W_i = 1.0 + 0.27 - 0.16 = 1.11$$
 
-The lineage cluster raises fitness from 1.11 to 1.50 — a difference that compounds over many steps as same-lineage cooperators expand together.
+The lineage cluster raises fitness from 1.11 to 1.50 in this one-step example; part of that gain is the helper's own extra self-return, which the later tests did not separate from the kin bias.
 
 ## Key Parameters
 
@@ -294,15 +294,15 @@ Starting cooperation trait ≈ 0.90 (high), default kin bias (same-lineage weigh
 
 **Result: 5/5 seeds successful. Mean final trait = 0.984.**
 
-Cooperation not only persists but rises slightly as the Moran process filters out low-trait agents. The kin-weighted routing recirculates benefit preferentially back toward same-lineage cooperators, creating a fitness premium that fully offsets the private cost. Hamilton's rule ($rB > C$) is met and the population locks into near-maximum cooperation.
+Cooperation not only persists but rises slightly as the Moran process filters out low-trait agents. The kin-weighted routing recirculates benefit preferentially back toward same-lineage cooperators, and the population stays near maximum cooperation. At these settings a helper keeps at least as much of its own benefit as it pays (weak altruism, see [Later tests](#later-tests-self-benefit-and-speed)), so helping has no net direct cost; this is not a test of Hamilton's rule for costly help.
 
-### Step 2 — Spread from Rare: Kin Selection Enables Invasion
+### Step 2 — Spread from Rare: Cooperation Spreads from a Low Start (Weak Altruism)
 
 Starting cooperation trait ≈ 0.05 (rare), same kin bias and $B/C$ as above.
 
 **Result: 5/5 seeds successful. Mean final trait = 0.872.**
 
-From a starting frequency of 5%, cooperation spreads to 87% on average across seeds. Offspring inherit the parent's lineage and stay local, automatically clustering same-lineage cooperators together. The kin-biased routing then preferentially recirculates benefit within those clusters, accelerating their growth. The ablation below isolates how much each component contributes.
+From a starting frequency of 5%, cooperation spreads to 87% on average across seeds. Offspring inherit the parent's lineage and stay local, automatically clustering same-lineage cooperators together. The kin-biased routing then preferentially recirculates benefit within those clusters, which went with faster growth. This spread is weak altruism (no net direct cost to the helper); the label bias sped it up, but the later tests did not separate the bias from its extra self-return, and uniform routing also spread by 3000 steps ([Later tests](#later-tests-self-benefit-and-speed)). The ablation below isolates how much each component contributes.
 
 ### Step 3 — Ablations: What Breaks the Mechanism
 
@@ -571,7 +571,7 @@ So, on this evidence, living among relatives went with cooperation spreading mai
 
 ## See Also
 
-- [Spatial Altruism](/evolved-cooperation/spatial-altruism) — Mitteldorf & Wilson's (2000) baseline, no-`harshness`/no-`disease` case is a concrete historical instance of exactly the "stochastic 1/5" scenario named above in [Why kin bias speeds up spread](#why-kin-bias-speeds-up-spread-the-self-routing-advantage): a lone cooperator recaptures `1/5` of its own benefit purely because it is one of five participants in its own neighbourhood lottery, with no lineage bias at all. That paper derives its own viability threshold, `b > 5c`, from precisely this relatedness coefficient — Hamilton's rule `rB > C` with `r = 1/5` gives `b/5 > c`, i.e. `b > 5c`. Where this page's kin bias, by explicitly routing benefit toward same-lineage neighbours (and back to the helper), coincided with `5/5` success at the proof run's duration (later tests showed uniform routing could catch up), Spatial Altruism's harsher, higher-density variants were described as favouring altruists through a different route entirely — differential group/patch density rather than lineage-biased routing; in its pre-registered rare-start test at harshness 0.9, though, costly help reached the endpoint in 0/50 runs, the same as the shuffled control, so no comparable boost was shown for help with a real net cost — which is also why that page's own "See Also" section treats it as closer to Group Selection than to Kin Selection once `harshness` and `disease` are turned on.
+- [Spatial Altruism](/evolved-cooperation/spatial-altruism) — Mitteldorf & Wilson's (2000) baseline, no-`harshness`/no-`disease` case is a concrete historical instance of exactly the "stochastic 1/5" scenario named above in [Why kin bias speeds up spread](#why-kin-bias-speeds-up-spread-the-self-routing-advantage): a lone cooperator recaptures `1/5` of its own benefit purely because it is one of five participants in its own neighbourhood lottery, with no lineage bias at all. That paper places its threshold `b > 5c` at the boundary between weak and strong altruism, because the altruist itself enjoys `1/5` of its benefit; it can be read as Hamilton's rule `rB > C` with `r = 1/5`, which gives `b/5 > c`, i.e. `b > 5c`. Where this page's kin bias, by explicitly routing benefit toward same-lineage neighbours (and back to the helper), coincided with `5/5` success at the proof run's duration (later tests showed uniform routing could catch up), Spatial Altruism's harsher, lower-density variants (where altruist patches sustain higher local density) were described as favouring altruists through a different route entirely — differential group/patch density rather than lineage-biased routing; in its pre-registered rare-start test at harshness 0.9, though, costly help reached the endpoint in 0/50 runs, the same as the shuffled control, so no comparable boost was shown for help with a real net cost — which is also why that page's own "See Also" section treats it as closer to Group Selection than to Kin Selection once `harshness` and `disease` are turned on.
 
 ## References
 

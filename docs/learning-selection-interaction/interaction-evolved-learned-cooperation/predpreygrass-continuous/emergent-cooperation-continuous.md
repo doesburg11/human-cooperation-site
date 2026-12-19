@@ -103,7 +103,7 @@ Predators trained with sharing did not group more and pursued jointly slightly l
 
 ## Large Prey That a Lone Predator Cannot Catch
 
-Finally, prey with energy 6 or more could only be caught if a second predator was within 128 units, the energy shared between them. Trained from scratch, predators never reproduce under such a rule (with the only reward a birth, there is then nothing to learn from), and stricter versions wiped out even trained predators, so this mild version was trained for 1,000 iterations starting from the trained predators and prey (K), against the same start in the unchanged world (W).
+Finally, prey with energy 6 or more could only be caught if a second predator was within 128 units, the energy shared between them. Untrained (random) predators never reproduced under such a rule (0 births per episode; with the only reward a birth, there would then be nothing to learn from), and stricter versions wiped out even trained predators, so this mild version was trained for 1,000 iterations starting from the trained predators and prey (K), against the same start in the unchanged world (W).
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">

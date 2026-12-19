@@ -139,7 +139,7 @@ So in this rebuild weak males provide even without the preference, because fight
 
 Two earlier lines in PredPreyGrass looked at provisioning by males, without the tie between giving and fathering:
 
-- **Sexual reproduction on the grid** (`predator_sexual_reproduction`). A male and a female mated whenever both had enough energy and stood close. Learned policies differed by sex under some reward settings, and with a learned gift action males asked to give more often when a needy mate was near and visible. A male that gave nothing mated as often as one that gave, and giving that follows the mate's need was not shown.
+- **Sexual reproduction on the grid** (`predator_sexual_reproduction`). A male and a female mated whenever both had enough energy and stood close. Learned policies differed by sex under some reward settings, and with a learned gift action males asked to give more often when a needy mate was near and visible. Mating needed only energy and nearness, so a gift could not buy access to a mate; whether giving follows the mate's need was not shown (`predator_compound_provisioning`, Iterations 22-23).
 - **The fathers world** (`aging_family_provisioning`, continuous space). With dependent children and mothers slowed while they carry a child, a fixed rule in which fathers bring surplus food to the mother made the world viable in 171 of 200 episodes against 109 without it, with 10.6 against 3.2 children growing up per episode. In one pair of training runs, food from fathers reached mothers under learned policies and all three registered tests were met; a second pair met them at an earlier checkpoint under an amended rule. In that world the father is the nearest fertile male at conception, and every male follows the same rule.
 
 ## Step 2: The Screen in PredPreyGrass
@@ -210,7 +210,7 @@ After step 3a the question became whether a male who stays near the mother of hi
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 5:</strong> The step 4 screen, summed over 4,000 episodes (about 6,100 males of each kind). The registered tests asked that after a male who stays and gives the same father recur at least 0.10 more often than after one who leaves and gives (0.056, interval 0.039 to 0.072: not met), and that he have at least 1.10 times the children that grew up of that male (0.56: not met) and 1.20 times those of each kind of keeper (1.04 and 1.45: not met). The last three columns were reported and not tested.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 5:</strong> The step 4 screen, summed over 4,000 episodes (about 6,100 males of each kind). The registered tests asked that after a male who stays and gives the same father recur at least 0.10 more often than after one who leaves and gives (0.056, interval 0.039 to 0.072: not met), and that he have at least 1.10 times the children that grew up of that male (0.56: not met) and 1.20 times those of each kind of keeper (1.04: not met; 1.45 would have met its bar; so this test was not met). The last three columns were reported and not tested.</figcaption>
 </figure>
 
 What the rows show beyond the tests, without having been tested:
