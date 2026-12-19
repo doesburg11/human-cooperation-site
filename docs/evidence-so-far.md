@@ -295,7 +295,7 @@ Use these labels when moving through the site:
 - **Demonstration** means the model shows a mechanism clearly, but the page should not be read as a broad replicated claim.
 - **Null result** means the tested design did not produce a reliable directional result under the reported conditions.
 - **Open question** means the issue is identified but not yet resolved by the current simulations.
-- **Level** (cooperation only) means the experiment passed the full test of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md): level 3 when cooperation rising from rare beats both a neutral comparison and a control with the mechanism removed; level 2 when each named invader, introduced rare and repeatedly, does no better than neutral and does take over with the mechanism removed; level 1 when both hold in the same setting while defectors keep arising. A **partial test** passed a weaker comparison, such as a rise above chance; it points to a level but is not the level.
+- **Level** (cooperation only) means the experiment passed the full test of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md): level 3 when cooperation rising from rare beats both a neutral comparison and a control with the mechanism removed (in learning: a control in which cooperating brings no extra benefit); level 2 when each named invader, introduced rare and repeatedly, does no better than neutral and does take over with the mechanism removed; level 1 when both hold in the same setting while defectors keep arising. A **partial test** passed a weaker comparison, such as a rise above chance; it points to a level but is not the level.
 
 ## Experiment Map
 
