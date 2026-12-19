@@ -64,12 +64,12 @@ function Row({row}) {
 }
 
 // Re-grade of 2026-12-19 with the research framework's two labels (level and
-// dilemma), applied strictly; "older" is the level the older tests point to.
+// dilemma), applied strictly; "partial" is the level partial tests point to.
 // Records keep their own verdicts, which the colour shows.
 function gradeLabel(g) {
   const level = g.level === 'none' ? 'No level' : g.level.charAt(0).toUpperCase() + g.level.slice(1);
   const dilemma = {yes: 'dilemma', no: 'no dilemma', mixed: 'dilemma differs by setting'}[g.dilemma] || 'dilemma not measured';
-  return `${level}, ${dilemma}` + (g.older ? ` · older tests point to ${g.older}` : '');
+  return `${level}, ${dilemma}` + (g.partial ? ` · partial tests point to ${g.partial}` : '');
 }
 
 function Grade({g}) {

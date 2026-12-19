@@ -63,10 +63,10 @@ The same map with every experiment placed in its cell, coloured by outcome (gree
 
 ### Where Each Question Stands
 
-**1. When does cooperation arise, and when does it last?** Partly answered, but no experiment reaches a level yet. On the [Experiment Map](/evidence-so-far#experiment-map), graded strictly on 2026-12-19, none of the 53 cooperation entries passes the full test of arising (level 3) or of lasting (level 2). For 20 of them, older tests point to a level, but those tests lack some of the comparisons the levels require.
+**1. When does cooperation arise, and when does it last?** Partly answered, but no experiment reaches a level yet. On the [Experiment Map](/evidence-so-far#experiment-map), graded strictly on 2026-12-19, none of the 53 cooperation entries passes the full test of arising (level 3) or of lasting (level 2). For 22 of them, partial tests point to a level: tests that lack some of the comparisons the levels require, such as a rise above chance only.
 
-- In simpler models, by those older tests, costly help lasted or spread when it was assumed to be worth several times its cost and went mostly to other helpers or to relatives.
-- In PredPreyGrass, learning hunters approached adult deer with a partner nearby more often than chance, in a [hunt that needs two](/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt) and so gives a mutual benefit; this was compared with chance only, so no level.
+- In simpler models, by those partial tests, costly help lasted or spread when it was assumed to be worth several times its cost and went mostly to other helpers or to relatives.
+- In PredPreyGrass, learning hunters approached adult deer with a partner nearby more often than chance, in a [hunt that needs two](/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt) and so gives a mutual benefit. That is a partial test pointing to level 3: chance ignores that hunters gather where the deer are, and no world without the partner's benefit for adults was run.
 - Costly cooperation that lasts there when cheating pays [has not been shown](/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion).
 
 **2. How do nature and nurture combine?** This group has the project's strongest results on evolution and learning working together. They are about survival and bodies, not cooperation.

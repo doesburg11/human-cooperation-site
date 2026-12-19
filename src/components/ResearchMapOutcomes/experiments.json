@@ -741,7 +741,7 @@
     "arises": "not established",
     "lasts": "not established",
     "level1": "not tested",
-    "older": "level 2",
+    "partial": "level 2",
     "missing": [
      "arises and lasts tested in different models and mechanisms, never in the same setting against the same invaders",
      "network-reciprocity arises: the control is a lower b/c or a larger neighbourhood (k = 8), not a run with the mechanism removed (well-mixed)",
@@ -774,7 +774,7 @@
     "arises": "not established",
     "lasts": "not tested",
     "level1": "not tested",
-    "older": "level 3",
+    "partial": "level 3",
     "missing": [
      "no lasts test: no resident helping population invaded by named defectors (rare, repeated, compared with neutral)",
      "no registered level-1 run with named defectors arising",
@@ -801,7 +801,7 @@
     "arises": "not established",
     "lasts": "not tested",
     "level1": "not tested",
-    "older": "level 3",
+    "partial": "level 3",
     "missing": [
      "no neutral-marker arm: helping judged against Taylor's cancellation value 1/n and a shuffle control",
      "shuffle control also changes dispersal evolution and competition",
@@ -831,7 +831,7 @@
     "arises": "failed",
     "lasts": "not established",
     "level1": "not tested",
-    "older": "level 2",
+    "partial": "level 2",
     "missing": [
      "lasts: defectors present from the start (10% ALLD) or supplied by mutation, judged by endpoint shares against a shuffled control, not rare repeated introductions compared with neutral markers",
      "the rebase to q = 0.8 was chosen after two failures of rung 4a",
@@ -860,7 +860,7 @@
     "arises": "not tested",
     "lasts": "not established",
     "level1": "not tested",
-    "older": "level 2",
+    "partial": "level 2",
     "missing": [
      "maintenance from a 95% reciprocal start: ALLD present from the start or supplied by mutation, judged by endpoints against shuffled memory, not rare repeated introductions with fixation compared with neutral markers",
      "the shuffled control also cuts how long a record persists",
@@ -911,7 +911,7 @@
     "arises": "foothold only",
     "lasts": "failed",
     "level1": "not tested",
-    "older": "level 3",
+    "partial": "level 3",
     "missing": [
      "arises: the all-defector-start arm (P allD) is descriptive, not the registered test; the registered spread test used a seeded punisher group (a foothold)",
      "no neutral-marker lineages; the neutral reference is a neutral three-type arm",
@@ -939,7 +939,7 @@
     "arises": "not established",
     "lasts": "not tested",
     "level1": "not tested",
-    "older": "level 3",
+    "partial": "level 3",
     "missing": [
      "replication not met in full (arm D, groups of 16: 2/10)",
      "no neutral-marker baseline",
@@ -970,7 +970,7 @@
     "arises": "not established",
     "lasts": "not tested",
     "level1": "not tested",
-    "older": "level 3",
+    "partial": "level 3",
     "missing": [
      "one setting (N = 8, one value of each parameter), 10 seeds",
      "no neutral-marker baseline",
@@ -1017,7 +1017,7 @@
     "arises": "not established",
     "lasts": "failed",
     "level1": "not tested",
-    "older": "level 3",
+    "partial": "level 3",
     "missing": [
      "the rise from zero and the single-caller result are descriptive, with no registered bar",
      "no shuffled-call control for single callers among never-callers",
@@ -1070,7 +1070,7 @@
     "arises": "not tested",
     "lasts": "not established",
     "level1": "not tested",
-    "older": "level 2",
+    "partial": "level 2",
     "missing": [
      "no rare introductions of named invaders measured against neutral markers",
      "populations start from immigrants with random 50/50 flags (not a resident cooperative population, not a rare start)",
@@ -1100,7 +1100,7 @@
     "arises": "not established",
     "lasts": "not tested",
     "level1": "not tested",
-    "older": "level 3",
+    "partial": "level 3",
     "missing": [
      "no invasion test against named invaders in a resident caring population",
      "dilemma not measured (help goes to the helper's own offspring)",
@@ -1128,7 +1128,7 @@
     "arises": "not established",
     "lasts": "not tested",
     "level1": "not tested",
-    "older": "level 3",
+    "partial": "level 3",
     "missing": [
      "no invasion test (lasts)",
      "10 seeds per cell",
@@ -1183,7 +1183,7 @@
     "arises": "not established",
     "lasts": "not tested",
     "level1": "not tested",
-    "older": "level 3",
+    "partial": "level 3",
     "missing": [
      "one run per case",
      "no population-level control (hearing off was checked only per genome)",
@@ -1214,7 +1214,7 @@
     "arises": "not established",
     "lasts": "not established",
     "level1": "not tested",
-    "older": "level 2",
+    "partial": "level 2",
     "missing": [
      "no repeated rare introductions of named invaders against neutral markers (defectors start at 10% and arise by small-step mutation)",
      "a 3x benefit is assumed, not produced by the ecology (as a plain transfer cooperation collapsed, rung 16b)",
@@ -1244,7 +1244,7 @@
     "arises": "not tested",
     "lasts": "not established",
     "level1": "not tested",
-    "older": "level 2",
+    "partial": "level 2",
     "missing": [
      "no repeated rare introductions of named invaders against neutral markers (ALLD starts at 5%, others enter by mutation)",
      "a 3x benefit is assumed; gifts that only move energy failed in three pilots",
@@ -1271,7 +1271,7 @@
     "arises": "foothold only",
     "lasts": "failed",
     "level1": "not tested",
-    "older": "level 3",
+    "partial": "level 3",
     "missing": [
      "the registered rise test was spread from one seeded group (a foothold); the rise from all-defector groups is a descriptive cell",
      "fixed group size, no starvation, whole groups replaced",
@@ -1300,7 +1300,7 @@
     "arises": "not established",
     "lasts": "not established",
     "level1": "not established",
-    "older": "level 1",
+    "partial": "level 1",
     "missing": [
      "growth of single over-grazer lineages compared with neutral markers (only fixation was compared)",
      "an arm with the mechanism off for a rare restrainer",
@@ -1474,14 +1474,14 @@
     "arises": "not tested",
     "lasts": "not established",
     "level1": "not tested",
-    "older": "level 2",
+    "partial": "level 2",
     "missing": [
      "repeated introduction (10% of predators marked once, at step 300)",
      "fixation measured against neutral markers (only offspring ratios and end shares)",
      "control in which the same cheaters take over",
      "cheaters that can adapt (one trained model; cheaters move as the joiners learned to)"
     ],
-    "note": "Rare inherited cheaters were compared with labelled neutral predators over 600 seeds (419 usable). Always-refusers had 0.009 times and opportunists 0.71 times (0.63-0.81) the offspring of the same predators when only labelled, and both were selected out by the registered rule. Refusing would have paid in only 0.09% of joiner encounters (mean gain -2.26 energy). Fixation below neutral was not measured and there was no control in which cheaters spread, so lasts is not established by the framework's test; the older test points to level 2 with no dilemma (mutual benefit)."
+    "note": "Rare inherited cheaters were compared with labelled neutral predators over 600 seeds (419 usable). Always-refusers had 0.009 times and opportunists 0.71 times (0.63-0.81) the offspring of the same predators when only labelled, and both were selected out by the registered rule. Refusing would have paid in only 0.09% of joiner encounters (mean gain -2.26 energy). Fixation below neutral was not measured and there was no control in which cheaters spread, so lasts is not established by the framework's test; partial tests point to level 2 with no dilemma (mutual benefit)."
    }
   },
   {
@@ -1529,7 +1529,7 @@
     "arises": "not established",
     "lasts": "inconclusive",
     "level1": "inconclusive",
-    "older": "level 3",
+    "partial": "level 3",
     "missing": [
      "mechanism-off control for the rare-restrainer test (even grass was tested only with over-grazer invaders)",
      "registered level-1 verdict (INVALID because neutral trials did not resolve)",
@@ -1555,7 +1555,7 @@
     "arises": "not established",
     "lasts": "failed",
     "level1": "failed",
-    "older": "level 3",
+    "partial": "level 3",
     "missing": [
      "valid registered verdict (stage B INVALID: neutral trials unresolved, a censored lifetime)",
      "rare start for the evolving-trait arm (a mean stop level of 0.2, not single mutants)",
@@ -1930,16 +1930,17 @@
    "grade": {
     "level": "none",
     "dilemma": "no",
-    "arises": "not tested",
+    "arises": "not established",
     "lasts": "not tested",
     "level1": "not tested",
+    "partial": "level 3",
     "missing": [
      "pre-registered benefit-removal control for adult partnering (the registered tests compared with chance and fawns; chance is a description under the framework)",
      "low-start ceiling checked per arm",
      "named invader set (fixed defector, trained exploiter) for lasts",
      "only 3 runs per set"
     ],
-    "note": "From untrained policies, hunters approached adult deer with a partner near 1.15-1.23x chance (§1.1, met in 2 of 3 runs at iteration 1000; all 3 met at 250 and 500) and 1.12-1.21x chance with the touch rule (§2). §5's control world removed the partner's benefit for middle deer, and there the step above chance for large middle deer was absent in 3 of 3 runs. That is consistent with partnering following payoff, but it rests on absence, not on a direct test between worlds. An adult needs two hunters by rule and a lone hunter can live on fawns, so this is coordination with mutual benefit, not a dilemma. The effect is small and adult catches fell late in training. No defectors or exploiters were introduced. The control world removed the partner's benefit for middle deer, not for adult deer, so adult partnering was compared with chance only."
+    "note": "From untrained policies, hunters approached adult deer with a partner near 1.15-1.23x chance (§1.1, met in 2 of 3 runs at iteration 1000; all 3 met at 250 and 500) and 1.12-1.21x chance with the touch rule (§2). §5's control world removed the partner's benefit for middle deer, and there the step above chance for large middle deer was absent in 3 of 3 runs. That is consistent with partnering following payoff, but it rests on absence, not on a direct test between worlds. An adult needs two hunters by rule and a lone hunter can live on fawns, so this is coordination with mutual benefit, not a dilemma. The effect is small and adult catches fell late in training. No defectors or exploiters were introduced. The control world removed the partner's benefit for middle deer, not for adult deer, so adult partnering was compared with place-free chance and with fawns only (a partner near a fawn halves the meal, so that comparison flatters adults). A rise above chance counts as a partial test: it points to level 3 but gives no level."
    }
   },
   {
@@ -1957,16 +1958,17 @@
    "grade": {
     "level": "none",
     "dilemma": "mixed",
-    "arises": "not tested",
+    "arises": "not established",
     "lasts": "not tested",
     "level1": "not tested",
+    "partial": "level 3",
     "missing": [
-     "a benefit-removal control (group hunting was compared with chance only, which the framework reports as a description)",
+     "a benefit-removal control (group hunting was compared with place-free chance only)",
      "more than one seed per world",
      "named invader set for lasts",
      "for restraint: any arm in which it was learned"
     ],
-    "note": "Group hunting rose well above chance where it paid: mammoths 2.7-3.6x chance with rule prey, but the hunters overran the prey. In one later run (fat rabbits that need two hunters touching together), fat-rabbit approaches with a partner near were 1.18x chance with coexistence in 49 of 50 episodes. That was one seed, and it was later replicated in deer_stag_hunt. Restraint (leaving prey) failed in every world, including the individual and shared time-alive reward arms (0 of 50 coexisting). Dilemma: group hunting is mutual benefit (partner required by rule), while the commons dilemma of restraint was not measured. Rising above chance is a description under the framework, not a test of arising, so no level is given."
+    "note": "Group hunting rose well above chance where it paid: mammoths 2.7-3.6x chance with rule prey, but the hunters overran the prey. In one later run (fat rabbits that need two hunters touching together), fat-rabbit approaches with a partner near were 1.18x chance with coexistence in 49 of 50 episodes. That was one seed, and it was later replicated in deer_stag_hunt. Restraint (leaving prey) failed in every world, including the individual and shared time-alive reward arms (0 of 50 coexisting). Dilemma: group hunting is mutual benefit (partner required by rule), while the commons dilemma of restraint was not measured. A rise above place-free chance counts as a partial test: it points to level 3 but gives no level."
    }
   },
   {
