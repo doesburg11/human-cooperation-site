@@ -138,7 +138,7 @@ The [theory page](/learning-selection-interaction/theory) sets out a broader con
 				<tr>
 					<td>Testable prediction: repeated interaction → higher cooperation than one-shot</td>
 					<td>⚠️ Model 1 only</td>
-					<td>Clearly only in Model 1 (0.98 vs 0.00 of acts). Model 2, after its code was fixed (2026-12-19), cooperated in 0.63 of acts repeated against 0.62 one-shot (seed 42; over seeds 1 to 10, 0.62 against 0.58). Model 3's logged rate, a post-lifetime sample that includes refused pairs, is lower repeated (0.38 vs 0.45).</td>
+					<td>Clearly only in Model 1 (0.98 vs 0.00 of acts). Model 2, after its code was fixed (2026-12-19), cooperated in 0.63 of acts repeated against 0.62 one-shot (seed 42; over seeds 1 to 10, 0.62 against 0.58). Model 3's logged rate, a post-lifetime sample that includes refused pairs, is lower repeated (0.38 vs 0.45); in the games actually played it is higher repeated (0.82 vs 0.55 of acts), but 45% of repeated games were refused (6.5% one-shot).</td>
 				</tr>
 				<tr>
 					<td>Testable prediction: selection favors partner-discrimination parameters</td>
