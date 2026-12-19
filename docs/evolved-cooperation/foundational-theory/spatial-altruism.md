@@ -39,7 +39,7 @@ It represents a spatial population in which:
 
 One useful intuition is to imagine local plants, colonies, or lineages "seeding" for nearby space. Each occupied site contributes reproductive pressure toward itself and its neighbors, and the next occupant of each site is determined by a local genetic lottery. That setup is enough to generate the two comparisons that organize the page: the baseline outcome in Display 1 and the harsher empty-space regime in Display 2.
 
-## Display 1: The Baseline Result
+## The Baseline Result {/* #display-1-the-baseline-result */}
 
 Each patch has one of three visible states in the figures on this page and in the sampled browser replay:
 
@@ -94,7 +94,7 @@ So each local calculation uses exactly `5` patches.
 
 Display 1 and Display 2 use this same local update structure. The difference is that Display 1 leaves empty-space pressure turned off, while Display 2 turns it on strongly.
 
-## Why Display 2 Changes The Outcome
+## Why Empty-Space Pressure Changes The Outcome {/* #why-display-2-changes-the-outcome */}
 
 Display 2 changes one part of the selection environment: empty space becomes an active competitor in the local lottery.
 
@@ -142,7 +142,7 @@ Display 2 shows that altered selection environment.
   <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 2:</strong> Steady-state run with strong empty-space competition (<code>harshness = 0.96</code> and <code>disease = 0.213</code>), showing altruist survival under strong void pressure.</figcaption>
 </figure>
 
-## Reading Display 2
+## Reading The Harsh-Environment Run {/* #reading-display-2 */}
 
 Display 2 is a specific seeded run, not a schematic sketch. It uses the same initial population mix as Display 1, but under much stronger empty-space pressure. The main settings are:
 
@@ -156,15 +156,15 @@ Display 2 is a specific seeded run, not a schematic sketch. It uses the same ini
 
 The trajectory in the chart is easiest to read in three phases.
 
-### Phase 1: selfish patches lead in dense mixed regions
+### Phase 1: Selfish Patches Lead in Dense Mixed Regions
 
 At the beginning, selfish patches exploit altruist-produced benefit without paying the altruist cost. In this run, altruists start at `999` patches and selfish patches at `1033`, but by step `25` altruists have fallen to `516` while selfish patches remain higher at `860`.
 
-### Phase 2: the void expands and occupancy collapses
+### Phase 2: The Void Expands and Occupancy Collapses
 
 Then the empty state begins winning many local lotteries. `harshness = 0.96` makes empty sites almost as competitive as occupied ones even before the extra void term is added, and `disease = 0.213` pushes the lottery further toward emptiness. That is why the beige region spreads so rapidly and why the empty-patch curve rises from `569` initially to `1684` by step `50`, then to `1929` by step `100`.
 
-### Phase 3: altruists survive better in the sparse regime
+### Phase 3: Altruists Survive Better in the Sparse Regime
 
 Once empty space dominates, selfish patches lose the altruist neighbors they were exploiting. Altruist clusters, by contrast, still support one another locally. So even though altruists lost ground early, they become the majority among the remaining occupied patches later on. In this run, altruists are only about `37.5%` of occupied patches at step `25`, but about `59.4%` by step `100`, `76.6%` by step `150`, and `87.8%` by step `200`.
 
@@ -362,11 +362,11 @@ Stated plainly: Spatial Altruism touches three of Nowak's five mechanisms at onc
 
 It is not that the model "is" all three mechanisms simultaneously; it is that a single concrete model can be entered from three different angles depending on whether the question is what the code does, what the authors claim, or what the underlying math is in the simplest case. The three subsections below spell out each of those in full, with direct quotes from the paper.
 
-### Network Reciprocity — the mechanical match
+### Network Reciprocity — The Mechanical Match
 
 [Network Reciprocity](/evolved-cooperation/network-reciprocity) is the closest implementation-level relative. Both models share the same minimal ingredients: a lattice, purely local interaction, no memory, no reputation, no explicit lineage tracking. Cooperation, or its absence, is decided entirely by who is spatially adjacent to whom. Where they differ is scope: this page implements one specific historical model, Mitteldorf & Wilson (2000), with its own three-state lottery rule, while the Network Reciprocity page implements one of five matched, idealized routing-kernel Moran models built for direct, apples-to-apples comparison against the other four Nowak mechanisms.
 
-### Group Selection — the authors' own claim
+### Group Selection — The Authors' Own Claim
 
 Mechanically similar to network reciprocity is not, however, the paper's own account of what it demonstrates. Mitteldorf & Wilson open their Discussion by directly invoking the mid-20th-century group-selection debate:
 
@@ -378,7 +378,7 @@ David Sloan Wilson, the paper's second author, is one of the most prominent grou
 
 That is a between-group selection story — altruist "groups" (patches) out-reproducing non-altruist "groups" by sustaining higher density — layered on top of a within-group story where individual selfish patches out-compete individual altruist patches locally. It is the same logic [Group Selection](/evolved-cooperation/group-selection) formalizes on this site, just realized continuously and spatially here rather than through that page's explicit mechanism: a fixed number of discrete groups, with the best-performing group's contents periodically copied over the worst-performing group's. Mitteldorf & Wilson never partition the lattice into groups explicitly; patches emerge and dissolve as an implicit, moving consequence of the spatial lottery itself. So the kinship with Group Selection here is theoretical and rhetorical, not an implementation match — both are arguments for multilevel selection, built two different ways.
 
-### Kin Selection — the mechanism underneath the baseline case
+### Kin Selection — The Mechanism Underneath the Baseline Case
 
 There is a third thread, specific to the fixed-density baseline case shown in Display 1 above, where `harshness` and `disease` are both `0`. The paper derives its `b > 5c` viability threshold directly from Hamilton's rule, using the relatedness implied by the five-site neighborhood itself:
 
@@ -400,7 +400,7 @@ The site's later kin-selection tests were consistent with this distinction ([Lat
 
 In short, on this evidence the model shows costly help holding where harsh conditions remove selfish patches (a setting outside the paper's tested range), but not costly help spreading from rare where selfish patches can persist. The paper does not claim the latter: it reports stalemate values at settings where selfish populations are viable, does not report rare-start tests, and the tested benefit lies below its stalemate value for that cost. Variants that might change this (denser starts, larger benefits, mutation) were not run under this pre-registration's hard stop.
 
-### Net result
+### Net Result
 
 None of these three pages is simply "the same model as this one." Spatial Altruism sits at their intersection: implemented like Network Reciprocity, argued like Group Selection, and, in its simplest baseline form, mathematically derivable from Kin Selection's own Hamilton's-rule logic. That triangulation is itself a useful lesson about Nowak's taxonomy: the five mechanisms are a pedagogical decomposition of cooperation theory, not five mutually exclusive boxes that every real model falls cleanly into.
 

@@ -252,15 +252,15 @@ The canonical implementation and export logic live in the [EvolvedCooperation](h
 
 The replay is easiest to read as the interaction of three evolving quantities.
 
-### 1. Mean cooperation
+### 1. Mean Cooperation
 
 This shows whether the inherited cooperation trait is rising or falling in the population as a whole.
 
-### 2. Local assortment
+### 2. Local Assortment
 
 This shows how often agents are surrounded by same-lineage local recipients. When that value rises, retained benefit has a clearer channel back toward cooperators or their copies.
 
-### 3. Dominant-lineage share
+### 3. Dominant-Lineage Share
 
 This shows whether one lineage is spreading strongly enough to occupy a large share of the lattice. It is a rough indicator of successful local copying and spatial consolidation.
 

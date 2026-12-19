@@ -22,11 +22,11 @@ Cooperation is this project's flagship case study of that mechanism. It is one o
 
 A central question is **when selection favors inherited rewards or predispositions that enable agents to learn cooperation**. In models with evolvable motivations, the inherited reward system shapes which outcomes an agent learns to pursue; learning determines how it pursues them in its environment. Reproductive success determines which inherited variants spread, and need not be identical to the reward used for learning. The project asks when these levels align, when they conflict, and whether learned behavior changes the selection pressures acting on motivations.
 
-### What cooperation means here
+### What Cooperation Means Here
 
 In this project, cooperation means behavior that aligns with other actors through accommodation, support, or shared coordination rather than obstruction or opposition. For the fuller definition and the boundary with adversarial behavior, see [What is Cooperation?](/what-is-cooperation) and [What is Adversarial Behavior?](/what-is-adversarial-behavior).
 
-## Why cooperation is a puzzle
+## Why Cooperation Is a Puzzle
 
 Cooperation is easy to observe, but hard to explain. In many environments, individual incentives and collective outcomes pull in different directions. The same behavior may look cooperative at one timescale and exploitative at another.
 
@@ -40,11 +40,11 @@ Cooperation is easy to observe, but hard to explain. In many environments, indiv
 
 Any serious explanation of cooperation therefore has to account for both fast and slow adaptation: how agents change within a lifetime, and how populations change across generations.
 
-### Behavior as a cost-benefit investment
+### Behavior as a Cost-Benefit Investment
 
 Underlying this puzzle is a more basic question: what is behavior for in the first place? At the broadest level, behavior can be understood as action taken to benefit an individual's well-being — a well-being that can itself be increased by improving the well-being of others, including relatives and social partners. Every behavior, cooperative or otherwise, can be viewed as an investment with an uncertain payoff: agents weigh alternative actions against their probable returns before acting, consciously or not, and natural selection favors those that achieve the greatest payoff for the least cost. Cooperation is a specific case of this general logic — a bet that helping, sharing, or coordinating with others will return more than it costs, whether through reciprocity, reputation, kin benefit, or shared access to resources.
 
-### Nature and nurture as intertwined sources of cooperation
+### Nature and Nurture as Intertwined Sources of Cooperation
 
 Most research has focused either on evolutionary explanations for the emergence of cooperation or on learning-based explanations in isolation. This project's working hypothesis is that in natural systems cooperation arises from their interaction across two timescales.
 
@@ -108,7 +108,7 @@ Rather than prescribing cooperative behavior through direct engineering, this pr
 
 Display 2 gives the broad nature-versus-nurture split. The next section shows why that split matters for plasticity.
 
-## Plasticity: the missing link between evolved and learned cooperation
+## Plasticity: The Missing Link Between Evolved and Learned Cooperation
 
 Plasticity is the bridge between nature and nurture: evolution shapes the capacity to adapt, and learning uses that capacity to produce behavior. Here, it means an inherited capacity to adjust behavior in response to local conditions, social feedback, and accumulated experience.
 
@@ -174,7 +174,7 @@ The next display zooms in on plasticity itself: the specific learning machinery 
 <figcaption className="site-table-caption"><strong>Display 4:</strong> Evolution tunes plasticity parameters; learning uses them to adjust cooperation in context.</figcaption>
 </figure>
 
-### Why the feedback loop matters
+### Why the Feedback Loop Matters
 
 The relationship does not stop there. Learning changes ecological structure, ecological structure changes selection pressures, and selection changes which forms of plasticity persist.
 
@@ -201,7 +201,7 @@ The relationship does not stop there. Learning changes ecological structure, eco
 
 Plasticity closes that loop. In unstable environments, high plasticity may be favored because it supports rapid adjustment. In stable environments, lower plasticity may be favored because it reduces cost and preserves reliable behavior.
 
-## Research tools and questions
+## Research Tools and Questions
 
 **Tools**
 
@@ -223,23 +223,23 @@ This project studies both processes, evolution and learning, with Artificial Int
 
 ## Methodology
 
-### The limits of verification in evolutionary research
+### The Limits of Verification in Evolutionary Research
 
 A fundamental constraint runs through all research on the evolution of cooperation: it is not possible to prove that any particular mechanism was causally responsible for the emergence of cooperative behavior in human evolutionary history. Evolutionary history is unrepeatable. The selection pressures, population structures, and ecological conditions that shaped human behavior over millions of years cannot be reconstructed with sufficient precision to support the kind of controlled, statistical verification that would settle causal claims. This is sometimes called the historical sciences problem — the evidential record is always incomplete, events branch contingently, and retrospective inference is underdetermined no matter how rich the comparative or archaeological data. Kinship, reciprocity, reputation, punishment, and group selection are all plausible candidates, but demonstrating that any one of them was *necessary* for human cooperation to emerge, rather than merely consistent with it, lies beyond what current evidence can deliver.
 
-### From historical proof to predictive modeling
+### From Historical Proof to Predictive Modeling
 
 Given this constraint, the most defensible scientific strategy shifts from verification of past causes to prediction of present behavior. A model earns credibility not by reconstructing what happened but by generating specific, falsifiable predictions about what should be observable in human cooperative behavior today — and under which conditions those patterns should change. This is the standard the project aims for: models should eventually make ex ante predictions that can be tested against controlled laboratory experiments, field data, or cross-cultural comparisons of cooperative behavior. As of 2026-12-19 no model of the project has been tested against such data. The verification happens in the present, even if the mechanisms being modeled operate across evolutionary time.
 
-### The descriptive agenda
+### The Descriptive Agenda
 
 The multi-agent reinforcement learning literature has a name for this stance: the *descriptive agenda*, one of several distinct agendas a MARL project can pursue (Shoham, Powers, & Grenager, 2007; Albrecht, Christianos, & Schäfer, 2024). Rather than treating a learning algorithm as a tool to solve a task, the descriptive agenda uses it as an idealized model of how a real agent — human or animal — adapts its behavior from experience, and then asks whether a population of such agents converges to patterns that match controlled experiments or field data on the real thing. This project's use of PPO-trained agents in [PredPreyGrass](/learning-selection-interaction/predpreygrass) and the other simulations follows that agenda directly: the learning rule is a claim about how real adaptation works, and that claim is falsifiable exactly where model and observation disagree.
 
-### The tension between abstraction and behavioral fit
+### The Tension Between Abstraction and Behavioral Fit
 
 This creates a genuine methodological tension. On one side, abstract models with few prior assumptions have the greatest inferential discipline. When cooperation emerges from a model that assumes very little about human nature, the result is informative precisely because little was smuggled in. Axelrod's tournament models and Nowak's five mechanisms work this way: their value comes from parsimony. On the other side, a model that closely mirrors known features of human behavior — social preferences, reputation, language, institutions, cultural norms, and group structure — may fit observed patterns well but explain less, because part of the explanation has already been built into the assumptions. This is the overfitting problem in a theoretical register: a model calibrated to reproduce what we already know about human cooperation has fewer degrees of freedom left to surprise us. It becomes descriptively rich but explanatorily constrained.
 
-### A dual modeling strategy
+### A Dual Modeling Strategy
 
 To navigate this tension, this project plans two modeling approaches rather than choosing between them. As of 2026-12-19 only the first has results: the behaviorally anchored model has a first implementation in [EvolvedCooperation](https://github.com/doesburg11/EvolvedCooperation/tree/main/behaviorally_anchored_model), but no registered tests or published results, and neither approach has been tested against human data.
 
@@ -249,11 +249,11 @@ The second approach is a [**behaviorally anchored model**](/history-of-human-coo
 
 The logic of running both approaches is that convergence is more trustworthy than single-model conclusions. If the minimal generative model and the behaviorally anchored model produce overlapping predictions about when cooperation stabilizes and when it breaks down, those predictions do not depend on one particular set of assumptions. Where the two approaches diverge, the divergence itself is informative: it identifies which assumptions are doing the explanatory work. The richer model can also guide the sparse model by showing which missing capacities may be necessary, while the sparse model disciplines the richer one by testing whether those capacities are truly needed.
 
-### Computational experiments as a substitute for natural experiments
+### Computational Experiments as a Substitute for Natural Experiments
 
 Because evolutionary history cannot be replayed and the conditions that shaped human cooperation cannot be held constant in the field, this project uses computational experiments to substitute for natural ones. Agent-based simulations and reinforcement learning environments allow conditions to be set precisely, varied one parameter at a time, and replicated across thousands of runs. This makes it possible to ask causal questions — does cooperation increase when relatedness increases, or when memory extends, or when group size shrinks — under controlled conditions that field observation cannot provide. The predictions those experiments generate are then the empirical targets: patterns that should appear in human cooperative behavior if the model captures something real, and whose absence would count against it.
 
-## Why AI and agent-based models?
+## Why AI and Agent-Based Models?
 
 If cooperation depends on both lifetime learning and longer-run selection, then the research tools need to represent both timescales at once. That is why AI and agent-based modeling enter the picture here. They do not appear as add-ons to the argument; they follow from the structure of the problem itself.
 
@@ -267,7 +267,7 @@ If cooperation depends on both lifetime learning and longer-run selection, then 
 
 Multi-agent settings add something single-agent reinforcement learning does not have: every agent is adapting to other agents who are simultaneously adapting to it. This can produce *autocurricula* — self-generated sequences of increasingly sophisticated strategy, where each adaptation on one side creates new pressure the other side has to answer in turn, without any external change to the task itself (Baker et al., 2020). It is why studying cooperation and competition here needs genuinely multi-agent tools, not just a harder single-agent problem.
 
-## Where to go next
+## Where to Go Next
 
 - [**The Nature and Nurture of Cooperation and Competition:**](/) gives first-time readers a guided path through the argument, evidence, model pages, and research logs.
 

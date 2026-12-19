@@ -9,7 +9,7 @@ import BeyondBaldwinDiagram from '@site/src/components/BeyondBaldwinDiagram';
 
 # The Baldwin Effect
 
-## 1. The core idea in one sentence
+## 1. The Core Idea in One Sentence
 
 An organism's ability to *learn* or *adapt within its own lifetime* can change which genes are favored by natural selection over subsequent generations — even though nothing the organism learns is ever written back into its DNA.
 
@@ -17,7 +17,7 @@ This sounds paradoxical at first. Learning is not inherited. So how could learni
 
 One caution before going further, expanded on in §11: this idea is considerably more prominent in computer science than in evolutionary biology, and that asymmetry is not an accident.
 
-## 2. A short history
+## 2. A Short History
 
 The idea has been independently proposed several times, which is itself informative — it's the kind of insight that falls out naturally once you take both development and selection seriously.
 
@@ -29,7 +29,7 @@ The idea has been independently proposed several times, which is itself informat
 - **2007 — Erica Crispo** disentangled the Baldwin effect from Waddington's genetic assimilation, arguing the two are routinely conflated despite making opposite predictions about plasticity itself.
 - **2009 — Alexander Badyaev** provided empirical evidence from the house finch's colonization of North America — one of the few field-based (not simulated) demonstrations.
 
-## 3. The mechanism, step by step
+## 3. The Mechanism, Step by Step
 
 The Baldwin effect requires three ingredients working together:
 
@@ -46,7 +46,7 @@ Given all three, here's what happens over generations:
 
 The philosopher Daniel Dennett summarized the logic memorably: species can be said to "pretest" the value of different designs through individual exploration, and if a winning configuration is found this way, it creates a new selection pressure favoring genotypes closer to that configuration.
 
-### Important: this is *not* Lamarckism
+### Important: This Is *Not* Lamarckism
 
 It's easy to mistake this for the inheritance of acquired characteristics, because the end result — a learned behavior becoming innate — looks exactly like what Lamarck proposed. The mechanism is entirely different, though:
 
@@ -55,7 +55,7 @@ It's easy to mistake this for the inheritance of acquired characteristics, becau
 
 No information ever crosses from phenotype back into genotype. The loop closes entirely through differential survival and reproduction — standard natural selection, just applied to the capacity for adaptation rather than to a fixed trait.
 
-## 4. The classic computational demonstration: Hinton & Nowlan (1987)
+## 4. The Classic Computational Demonstration: Hinton & Nowlan (1987)
 
 The clearest illustration of the effect isn't biological at all — it's a small artificial model designed specifically to make the logic transparent: a 20-gene bit-string genome, an all-or-nothing needle-in-a-haystack fitness landscape, and learning reduced to its simplest possible form — blind guessing at the genome's undetermined (`?`) genes. With learning in the loop, a genome that's *close* to the single correct answer has a real, calculable chance of stumbling onto it within its own lifetime — turning an impossible spike into a landscape evolution can actually climb. Hinton and Nowlan reported that evolution without learning never solved the problem, while with learning incorrect alleles disappeared, correct alleles rose from about 25% to about 55%, and about 45% of alleles stayed plastic. This site's [rebuild](/learning-selection-interaction/hinton-nowlan-1987#10-this-sites-from-scratch-replication) shows the same pattern with different final levels (about 75% correct and 24% plastic).
 
@@ -63,7 +63,7 @@ The clearest illustration of the effect isn't biological at all — it's a small
 
 See **[Hinton & Nowlan (1987)](/learning-selection-interaction/hinton-nowlan-1987)** for the full mechanism, the algorithm step by step, and an interactive figure — three landscape shapes, the manufactured gradient in closed form, and a live genetic-algorithm race you can run yourself. A from-scratch reimplementation is available in the [HintonNowlan1987](https://github.com/doesburg11/HintonNowlan1987) repository.
 
-### Computational demonstrations beyond Hinton-Nowlan
+### Computational Demonstrations Beyond Hinton-Nowlan
 
 Hinton & Nowlan (1987) is the field's standard reference, but it isn't the only simulation to demonstrate the effect — and its abstract, single-optimum fitness landscape is a long way from a population of RL-capable agents in an ecology. Later work extends the model in several directions:
 
@@ -76,7 +76,7 @@ Hinton & Nowlan (1987) is the field's standard reference, but it isn't the only 
 
 A further extension worth noting is **Suzuki & Arita's** later work on spatial locality, which found that cooperative populations emerge more readily through the Baldwin effect as interaction becomes more local rather than random — connecting this line directly to the evolution of cooperation.
 
-## 5. The genotype–phenotype relation
+## 5. The Genotype–Phenotype Relation
 
 To see exactly *where* in an organism's construction the Baldwin effect operates, it helps to be precise about what a phenotype actually is.
 
@@ -96,7 +96,7 @@ The **OE** term is doing real work here. It's not "environment" as a static back
 
 The Baldwin effect specifically concerns this last category: the *behavioral, learned* slice of OE. It's the part of phenotype construction where an agent, not just a developing body, is exploring options and being reinforced (or not) by outcomes.
 
-## 6. Where reinforcement learning fits — and where it doesn't
+## 6. Where Reinforcement Learning Fits — And Where It Doesn't
 
 This is worth being precise about, because the analogy is genuinely illuminating but easy to overstate.
 
@@ -111,13 +111,13 @@ So the more accurate statement is: **RL is a reasonable formal model of the agen
 
 This is exactly why the Baldwin effect has become a natural framework in multi-agent reinforcement learning research: pair a genome (heritable parameters shaping an agent's physiology or starting conditions) with a shared or evolving RL policy (the "lifetime learning" layer), and you have a direct computational instantiation of the same G + OE → P loop biology describes.
 
-### A caveat rarely stated: the reward function is itself evolved
+### A Caveat Rarely Stated: The Reward Function Is Itself Evolved
 
 In biology, reward is not given — it is an evolved proxy. Hunger, pain, curiosity and social approval are signals natural selection tuned precisely *because* fitness itself is too sparse and too delayed to learn from directly. An animal does not receive reinforcement for the abstract fact of reproducing; it receives it for eating, for warmth, for mating — proximate correlates of fitness that are dense enough to support learning.
 
 Nearly every computational model hand-designs its reward function instead, which quietly moves a large piece of the adaptation out of the model and into the modeller. Making the reward function heritable and mutable would be a substantially more faithful model of the nature/nurture relationship — and would directly address the sparse-signal problems that simulations in this area routinely encounter.
 
-## 7. Four things that are not the same
+## 7. Four Things That Are Not the Same
 
 These are habitually conflated, and the distinctions determine whether a given setup *can* exhibit the Baldwin effect at all:
 
@@ -132,7 +132,7 @@ It appears only when a genome layer and a learning layer are combined **and kept
 
 Two further observations. NEAT extended with adaptive Hebbian synapses has been built and tested (Stanley, Bryant & Miikkulainen 2003); there, both plastic and non-plastic networks reached maximum fitness on the test domain, and synaptic strengths were inherited — so the study demonstrates that plasticity *can* be carried, not that a Baldwin effect occurred. And there is a real tension in NEAT more generally: complexification solves the multi-gene coadaptation problem by a *different* route, growing the search space incrementally rather than smoothing a fixed one. NEAT may therefore make the Baldwin effect less *necessary* rather than more available.
 
-## 8. A worked example: modeling the Baldwin effect in multi-agent RL
+## 8. A Worked Example: Modeling the Baldwin Effect in Multi-Agent RL
 
 To make this concrete, consider a predator–prey simulation where agents are trained with reinforcement learning (PPO) *and* carry a heritable genetic trait — say, a **metabolic rate** that scales how efficiently an agent converts food into energy, and how much energy it burns per step just staying alive.
 
@@ -151,7 +151,7 @@ This loop is exactly what the site's [PredPreyGrass](/learning-selection-interac
 
 The metabolic-rate scenario above is not hypothetical — it has been run for real, with a full neutral-drift control. The result: null, under the shared-PPO-policy architecture described in the previous paragraph. See the [Darwin/Baldwin Trial Log](/learning-selection-interaction/darwin-baldwin-trial-log) for that trial and the ten others that shared this architecture — and for the twelfth trial, which replaced it with a per-agent genome-and-network design and produced the track's first statistically decisive positive result (p < 0.00001 for combined evolution-and-learning against every degraded alternative), in a rebuild of Ackley & Littman's world rather than PredPreyGrass. A later trial (Trial 15) returned to a shared PPO policy, one that sees each animal's own genes, and found that whether the policy keeps learning changes how predator speed evolves (two branch points of one training run) — so sharing the policy is not by itself a barrier; see [Learning Steers Body Evolution](/learning-selection-interaction/predpreygrass-continuous/evolving-bodies).
 
-## 9. Why demonstrating it is hard
+## 9. Why Demonstrating It Is Hard
 
 Worth stating plainly, since simulation results in this area are easy to over-read.
 
@@ -165,7 +165,7 @@ Distinguishing a genuine bidirectional loop from a shared confound requires **in
 
 Two further practical traps are worth naming. A population founded at its fitness optimum will show no directional drift even while selection pressure is present throughout — there is simply nothing to correct, and the absence of movement is not the absence of selection. And the selective signal may only be strong within a narrow window: early on, an incompetent policy makes all genotypes fare alike; later, the trait converges on a neutral point and the gradient exhausts itself.
 
-## 10. The counter-hypothesis: the Mayr effect
+## 10. The Counter-Hypothesis: The Mayr Effect
 
 Any honest treatment must give the opposing prediction equal weight, because it is not a fringe objection.
 
@@ -179,7 +179,7 @@ That shape recurs across this literature with striking regularity. Arita & Suzuk
 
 **A practical corollary for simulation designers:** making a genome trait visible to the policy's observation space is not unambiguously helpful. It strengthens the Baldwin direction by letting the policy condition its behaviour on genotype, but it simultaneously strengthens the Mayr direction by improving compensation. Which effect dominates is an empirical question, and the answer is not knowable in advance.
 
-## 11. Status in evolutionary biology: contested and marginal
+## 11. Status in Evolutionary Biology: Contested and Marginal
 
 The Baldwin effect is far more prominent in computer science than in the field it purports to describe. This is worth stating clearly rather than glossing over.
 
@@ -193,14 +193,14 @@ The Baldwin effect is far more prominent in computer science than in the field i
 
 Taken together with the methodological criticism of Hinton & Nowlan's parameter choices and the halting effect found by Dopazo et al., a consistent pattern emerges: **the computational evidence is comparatively strong, the biological evidence is thin, and the two communities have drifted apart on how much that matters.** Anyone building simulations in this space should hold both facts at once — which is an argument for doing the work carefully, not for abandoning it.
 
-## 12. Common misconceptions, addressed directly
+## 12. Common Misconceptions, Addressed Directly
 
 - **"The Baldwin effect is just Lamarckism with extra steps."** No — see §3 above. The mechanism is entirely selectionist; nothing acquired is ever transmitted.
 - **"If a trait becomes innate, that proves the Baldwin effect happened."** Not on its own. A trait becoming more heritable and less dependent on learning over generations — a process called **genetic assimilation** — is a strong signature, but the two shouldn't be conflated. Genetic assimilation is one specific type of "genetic accommodation," and per Crispo the two make *opposite* predictions about plasticity itself: the Baldwin effect tends to leave plasticity unchanged or increase it, while genetic assimilation specifically decreases it.
 - **"Learning always speeds up evolution."** Not necessarily — see §10. If a policy or developmental system becomes *too* good at compensating for a poor genotype, it masks genetic differences from selection rather than amplifying them.
 - **"A simulation with agents that learn and reproduce demonstrates the effect."** Only if three conditions hold: genome and learning layer are architecturally separate, learned adjustments are genuinely lost at death rather than inherited, and — the hard part — the genome shift can be shown *causally* to have altered subsequent learning outcomes, rather than merely correlating with them. See §9.
 
-## 13. Related but distinct: other bridges between nature and nurture
+## 13. Related but Distinct: Other Bridges Between Nature and Nurture
 
 The Baldwin effect connects nature and nurture on one specific axis: the evolutionary timescale. Several other bridges exist, and for *human* behavior in particular the Baldwin effect is probably not the most promising of them.
 

@@ -80,9 +80,11 @@ Display 1 shows where the experiments belong. Its rows are the two questions, wi
 - In a [model of households](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/kin_selection/learning/README.md) in which care for kin is learned, populations lasted no better than with a small fixed amount of care.
 - In PredPreyGrass, most attempts stopped early or did not meet their tests. In one [hunt](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/stag_hunt_forward_view_nature_nurture/README.md), predators learn when to join and also inherit a tendency to cooperate, but whether selection favors that tendency was not tested against a control.
 
-## What to Read Next
+## Where to Start
 
-If you are new to the project, use this path:
+### New to the Project
+
+Read in this order:
 
 1. [How do nature and nurture combine to shape human behavior?](/nature-nurture-human-behavior) for the full conceptual argument.
 2. [Highlights](/highlights) for the strongest results in one short page, before the full audit.
@@ -94,7 +96,7 @@ If you are new to the project, use this path:
 8. [Interaction Evolved-Learned Cooperation](/learning-selection-interaction/theory) for the two-timescale argument connecting both processes.
 9. [Learning Steers Body Evolution](/learning-selection-interaction/predpreygrass-continuous/evolving-bodies) for an example of nature and nurture combined outside cooperation.
 
-## If You Want the Evidence First
+### Evidence First
 
 Start with [Evidence So Far](/evidence-so-far) for the current status of the argument, or go straight to its [colour map of all experiments](/evidence-so-far#experiment-map): every experiment in its cell of the research map, green for success, red for failure, grey for no verdict, each with its level and links to its code and results. Then use the source pages for each question.
 
@@ -116,7 +118,7 @@ Start with [Evidence So Far](/evidence-so-far) for the current status of the arg
 
 Read those pages as the evidential core of the site. Some model pages are demonstrations or conceptual probes; not every page is a final result.
 
-## If You Want the Model Library
+### Models First
 
 See the [Model Library](/model-library) for a catalog of the models that have their own page, sorted by the same two questions. Use this path instead if you want a guided reading order:
 

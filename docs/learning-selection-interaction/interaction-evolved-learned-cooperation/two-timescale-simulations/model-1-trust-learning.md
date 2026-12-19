@@ -11,7 +11,7 @@ Model 1 ([`two_timescale_reciprocity.py`](https://github.com/doesburg11/EvolvedA
 
 *Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), a demonstration with no level: neither part, cooperation arising or lasting, was tested by the framework's protocol. The run used one seed, started high (most agents cooperate with strangers from the start) and introduced no named invaders; the one-shot contrast below is consistent with a dilemma ([Experiment Map](/evidence-so-far#experiment-map), entry "Two-timescale simulations").
 
-## Key findings
+## Key Findings
 
 - In one-shot interaction, cooperation collapses to zero. Selection drives `trust_prior` strongly negative (−0.86) — innate suspicion is favored because unconditional cooperators are exploited with no chance to learn.
 - In repeated interaction (80 rounds), cooperation stabilises near 98% within ~40 generations.
@@ -19,7 +19,7 @@ Model 1 ([`two_timescale_reciprocity.py`](https://github.com/doesburg11/EvolvedA
 - `learning_rate` stays low (~0.19) in both conditions — fast forgetting is not favored because stable trust relationships are valuable.
 - The two timescales reinforce each other: evolution shapes the parameters that make learning effective, and learning produces the cooperation signal that selection acts on.
 
-## Learning during a lifetime
+## Learning During a Lifetime
 
 Each agent tracks partner-specific trust:
 
@@ -36,7 +36,7 @@ cooperate_i = score_i > 0.0
 
 The trust update rule follows a Rescorla–Wagner style prediction-error update — see [Appendix: Rescorla–Wagner style learning](/learning-selection-interaction/simulations/appendices#rescorlawagner-style-learning).
 
-## Evolution between generations
+## Evolution Between Generations
 
 Agents reproduce proportional to lifetime payoff. Offspring inherit and mutate:
 
@@ -44,7 +44,7 @@ Agents reproduce proportional to lifetime payoff. Offspring inherit and mutate:
 - `learning_rate`
 - `responsiveness`
 
-## Payoff structure
+## Payoff Structure
 
 Donation-game defaults:
 
@@ -57,7 +57,7 @@ For one-shot versus repeated scenario rationale, see [Appendix: Why compare one-
 
 > **Cooperation theory context:** For how this model relates to direct/network reciprocity and which mechanisms are out of scope, see [Appendix: Cooperation mechanisms and model scope](/learning-selection-interaction/simulations/appendices#cooperation-mechanisms-and-model-scope).
 
-## Results summary
+## Results Summary
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
@@ -106,32 +106,32 @@ For one-shot versus repeated scenario rationale, see [Appendix: Why compare one-
   <figcaption className="site-table-caption"><strong>Display 1:</strong> Evolved parameter values and cooperation outcomes for Model 1 (Trust Learning) under one-shot and repeated interaction.</figcaption>
 </figure>
 
-### One-shot interaction
+### One-Shot Interaction
 
 Without repeated contact, agents cannot learn who cooperates. Reciprocity never gets off the ground and cooperation collapses to zero.
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
 	<img src="/img/learning-selection-interaction/simulations/one_shot_cooperation.png" width="70%" alt="One-shot cooperation"/>
-	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> Model 1 cooperation trajectory in one-shot interaction.</figcaption>
+	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 2:</strong> Model 1 cooperation trajectory in one-shot interaction.</figcaption>
 </figure>
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
 	<img src="/img/learning-selection-interaction/simulations/one_shot_traits.png" width="70%" alt="One-shot traits"/>
-	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 2:</strong> Model 1 evolved trait trajectories in one-shot interaction.</figcaption>
+	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 3:</strong> Model 1 evolved trait trajectories in one-shot interaction.</figcaption>
 </figure>
 
-### Repeated interaction
+### Repeated Interaction
 
 With 80 rounds per generation, cooperation stabilises near full (~98%).
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
 	<img src="/img/learning-selection-interaction/simulations/repeated_cooperation.png" width="70%" alt="Repeated cooperation"/>
-	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 3:</strong> Model 1 cooperation trajectory in repeated interaction.</figcaption>
+	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 4:</strong> Model 1 cooperation trajectory in repeated interaction.</figcaption>
 </figure>
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
 	<img src="/img/learning-selection-interaction/simulations/repeated_traits.png" width="70%" alt="Repeated traits"/>
-	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 4:</strong> Model 1 evolved trait trajectories in repeated interaction.</figcaption>
+	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 5:</strong> Model 1 evolved trait trajectories in repeated interaction.</figcaption>
 </figure>
 
 ## Summary

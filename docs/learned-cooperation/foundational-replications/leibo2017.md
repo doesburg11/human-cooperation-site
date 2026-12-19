@@ -11,13 +11,13 @@ import GithubLink from '@site/src/components/GithubLink';
 
 <GithubLink href="https://github.com/doesburg11/Leibo2017" />
 
-## 1. The question the paper asks
+## 1. The Question the Paper Asks
 
 <div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>Matrix games like Prisoner's Dilemma have guided social-dilemma research for decades, but they force cooperate/defect into a single, atomic, one-shot choice. Real social dilemmas — over-fishing a commons, sharing space with a rival forager — unfold over many time steps in a shared environment, and whether an individual is "cooperating" at all has to be inferred from a whole trajectory of spatial behavior, not read off a payoff table. Leibo, Zambaldi, Lanctot, Marecki & Graepel (2017), *Multi-agent Reinforcement Learning in Sequential Social Dilemmas* (AAMAS 2017), ask what happens when independent reinforcement learners are dropped into environments with this structure, and whether the resulting policies still behave like a classical matrix-game dilemma once you look at them the right way.</div>
 
 Their answer: yes, but only in aggregate. A **Sequential Social Dilemma (SSD)** is a partially-observable Markov game that, when you empirically extract the payoffs induced by "cooperative" versus "defecting" *policies* — not actions — satisfies the same inequalities that define a matrix-game social dilemma (mutual cooperation beats mutual defection, beats being exploited, etc.). The Markov game itself is richer than the matrix game it reduces to, and that extra richness — specifically, how *hard* cooperation or defection are to actually implement, not just their payoff values — turns out to change which social outcomes are easy to learn.
 
-## 2. Two environments, deliberately structured to disagree
+## 2. Two Environments, Deliberately Structured to Disagree
 
 The paper chooses two Markov games that look alike under the classical analysis, then shows that they behave oppositely once their sequential structure is taken into account. In both games, some settings give the payoffs of a Prisoner's Dilemma. (In Wolfpack, other settings give a game of Chicken or a Stag Hunt.)
 
@@ -26,19 +26,19 @@ The paper chooses two Markov games that look alike under the classical analysis,
 
 The punchline: in Gathering, **cooperative policies are easier to learn** (they only need to track apples, largely ignoring the rival), while defection requires the harder skill of aiming a beam at a moving target. In Wolfpack it's reversed — **solo, lone-wolf capture is the easy default**, while joint capture requires the harder skill of coordinating with a partner. Manipulating network capacity makes this concrete: larger networks make Gathering agents *more* aggressive (defection is the thing that needed more capacity to learn) but make Wolfpack agents *more* cooperative (coordination was the thing that needed it) — the opposite direction, from the same manipulation, in environments that matrix-game analysis alone would treat as alike.
 
-## 3. Independent DQN as the learning mechanism
+## 3. Independent DQN as the Learning Mechanism
 
 Both games are trained with two fully independent deep Q-learners (Sec. 3.1) — each with its own small network (a two-hidden-layer, 32-unit-by-default MLP over an agent-centered, orientation-dependent RGB crop of the map), its own size-capped and constantly-refreshed replay buffer, and no communication or shared parameters. Each agent treats the other purely as a (slowly) non-stationary part of the environment — deliberately the simplest possible multi-agent learning rule, chosen so that whatever social structure emerges is attributable to the environment's own incentive structure, not to any built-in coordination mechanism.
 
-## 4. Recovering a matrix game from a Markov game
+## 4. Recovering a Matrix Game from a Markov Game
 
 To check that Gathering and Wolfpack really are SSDs and not just "games where sometimes people are mean to each other," the paper runs an **empirical game-theoretic analysis (EGTA)**: train policy pools under environment settings pushed toward one behavioral extreme (e.g. high apple abundance / low conflict-cost, or high capture-radius / high group-bonus) to get a cooperative pool Π<sup>C</sup>, and the opposite extreme to get a defecting pool Π<sup>D</sup>. Sampling pairs from Π<sup>C</sup>×Π<sup>C</sup>, Π<sup>D</sup>×Π<sup>D</sup>, and the two mixed combinations, then averaging returns, produces an empirical payoff matrix (R, P, S, T) — mutual-cooperation, mutual-defection, sucker, and temptation payoffs. Classifying that matrix by `fear = P − S` and `greed = T − R` sorts it into Prisoner's Dilemma, Chicken, Stag Hunt, or a non-dilemma outcome, using exactly the inequalities that define a *matrix* social dilemma — just applied to policies sampled from a *Markov* game rather than to atomic actions.
 
-## 5. Why this belongs beside the Baldwin-effect replications, but in its own category
+## 5. Why This Belongs Beside the Baldwin-Effect Replications, but in Its Own Category
 
 The rebuilt papers in the group **2. Nature and Nurture Combined** of the [Model Library](/model-library#2-nature-and-nurture-combined) ([Hinton & Nowlan](/learning-selection-interaction/hinton-nowlan-1987), [Ackley & Littman](/learning-selection-interaction/ackley-littman-1991), [Prosser](/learning-selection-interaction/prosser-2022)) all study how within-lifetime learning interacts with genetic evolution across generations. Leibo et al. (2017) has no evolutionary component at all: both learners exist for the whole run, nothing is selected or reproduced, and the entire phenomenon of interest — cooperation emerging or failing to emerge — plays out purely through learning within a single population of two. That's precisely why it's filed under **1. Cooperation Through Learning** instead: it's a foundational result about learning-driven cooperation on its own terms (rebuilt here, but not yet tested at the paper's scale), the same relationship Hinton & Nowlan / Ackley & Littman / Prosser have to the evolution × learning question.
 
-## 6. This site's from-scratch replication
+## 6. This Site's From-Scratch Replication
 
 A from-scratch replication of both environments, the paper's own independent-DQN method, and all three of its named experiments (the Fig. 4 abundance/conflict-cost and radius/group-bonus sweeps, the Fig. 5–6 EGTA classification, and the Fig. 7 hyperparameter ablations) is available in the [Leibo2017](https://github.com/doesburg11/Leibo2017) repository, alongside an optional Ray RLlib backend for training the same environments with a standard library's algorithms as a cross-check.
 

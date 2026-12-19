@@ -16,7 +16,7 @@ Before focusing on cooperation itself, it helps to clarify the broader frame. Hu
 
 The fuller definition of broad cooperation is developed in [What is Cooperation?](/what-is-cooperation). The adversarial side of the same interaction space is developed in [What is Adversarial Behavior?](/what-is-adversarial-behavior).
 
-### Why behavior is needed at all
+### Why Behavior Is Needed at All
 
 Before classifying behavior, it helps to ask what behavior is for. Maslow's hierarchy of needs offers one useful ordering: physiological survival needs sit at the base, and only once they are met does behavior tend to climb toward social needs such as belonging, esteem, and cooperation with others, as shown in Display 1.
 
@@ -98,7 +98,7 @@ Another way to sharpen the same distinction is to classify interaction by two ax
   <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 4:</strong> Four-quadrant model of cooperative and adversarial interaction by compatibility and organization.</figcaption>
 </figure>
 
-### Overlap between cooperation and adversarial behavior
+### Overlap Between Cooperation and Adversarial Behavior
 
 Cooperative and adversarial behavior can overlap rather than excluding one another cleanly.
 
@@ -141,13 +141,13 @@ A compact way to summarize the main overlap patterns is the following:
 <figcaption className="site-table-caption"><strong>Display 5:</strong> Main ways cooperative and adversarial behavior overlap in practice.</figcaption>
 </figure>
 
-### Interaction outside cooperative and adversarial behavior
+### Interaction Outside Cooperative and Adversarial Behavior
 
 If cooperation is interpreted broadly, then much ordinary interaction is already absorbed into cooperation. That means the region of human interaction strictly outside both cooperative and adversarial behavior becomes smaller.
 
 Still, some interaction remains outside both. The clearest cases are forms of social perception and mere expression that are socially oriented but not yet organized as either accommodation or opposition: noticing that someone looks anxious, making brief eye contact, watching another person's expression, blushing, nervous laughter, or tone of voice as an expressive cue. These cases involve social orientation, but they do not by themselves facilitate another person's action and they are not adversarial. A more borderline remainder consists of authority and hierarchy, such as a judge addressing a defendant, a security guard directing visitors, or a supervisor issuing routine instructions. These cases should be classified contextually rather than automatically placed outside both, because some are cooperative, some adversarial, and some remain mainly formal or procedural.
 
-### A compact taxonomy
+### A Compact Taxonomy
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
@@ -193,7 +193,7 @@ Still, some interaction remains outside both. The clearest cases are forms of so
 
 Borderline cases such as greeting, small talk, turn-taking, and authority should therefore be classified contextually. In most ordinary settings, greeting, small talk, and turn-taking belong inside broad cooperation because they sustain civility and mutual accommodation. Authority relations vary more sharply by context: some are cooperative, some adversarial, and some remain mainly formal rather than clearly either.
 
-### What this means for the diagram
+### What This Means for the Diagram
 
 A useful interpretation of the diagram is the following:
 
@@ -205,7 +205,7 @@ A useful interpretation of the diagram is the following:
 
 This prevents the outside region from being overloaded with examples that actually belong inside broad cooperation.
 
-### Concise conceptual summary
+### Concise Conceptual Summary
 
 > Human interaction is broader than cooperative and adversarial behavior, but these two categories capture many of its most important relational modes. If cooperation is understood broadly, it includes not only explicit teamwork but also helping, civility, tacit coordination, turn-taking, and routine social accommodation. Adversarial behavior includes both competition and conflict. Under that broad definition, much everyday interaction falls within cooperation rather than outside it. What remains outside cooperative and adversarial behavior consists mainly of social perception, expressive signaling, and some hierarchical relations that are not yet cooperative or adversarial.
 
@@ -232,7 +232,7 @@ An influential line of work associated with Dunbar's social brain hypothesis mak
 
 On that view, cooperation is not an isolated add-on to human life. It is one expression of a broader system in which inherited social capacities and lifetime learning jointly shape how people interact.
 
-### Fast and slow paths to a cooperative decision
+### Fast and Slow Paths to a Cooperative Decision
 
 Capacity is not the same as mechanism: knowing that humans are unusually well equipped for social cognition still leaves open how any single cooperative decision actually gets made. LeDoux's dual-pathway model of threat and stimulus processing offers one well-studied account, as shown in Display 8 (LeDoux, 1996, 2000). A "low road" pathway routes sensory input directly from the thalamus to the amygdala, producing a fast, largely automatic appraisal before slower reasoning has time to engage. A "high road" pathway routes the same input through sensory cortex first, allowing more detailed evaluation — slower, but better informed — before it also reaches the amygdala. A third, faster system exists alongside both: simple spinal reflexes, such as the knee-jerk response, bypass the brain entirely and never reach the thalamus at all, so they are not a third branch of this circuit but a separate system (Kandel et al., 2013). A reflex is, in any case, not itself an emotion (Lazarus, 1991).
 
@@ -251,11 +251,11 @@ This distinction matters directly for cooperation. It parallels a broader dual-p
 
 The low-road trust judgment is not just fast; it is also biologically tunable. Kosfeld, Heinrichs, Zak, Fischbacher, and Fehr (2005) found that intranasally administered oxytocin substantially increased trust behavior in an economic trust game — and that the effect was specific to trust in another person, not to risk tolerance more generally. Oxytocin does not decide whether a person cooperates, but it is one concrete mechanism through which the amygdala-based low road can be tuned toward or away from trusting another person before slower reasoning has a chance to weigh in.
 
-### Why cooperation needs an internal enforcer, not just external ones
+### Why Cooperation Needs an Internal Enforcer, Not Just External Ones
 
 Most of the mechanisms discussed on this site — reciprocity, reputation, punishment, kin selection — work by making defection costly through some external channel: a partner who stops cooperating, a community that notices, a relative who shares your genes. Frank (1988) makes the case for a complementary mechanism that requires no external observer at all: emotions such as guilt, shame, and moral anger function as *commitment devices*, internal signals that make cooperative or vengeful behavior credible even when it isn't, in the moment, in a person's narrow self-interest. A person disposed to feel guilt about cheating a trusting partner is more trustworthy precisely because that guilt is hard to fake convincingly — which is what makes it a credible signal to others in the first place, not just a private cost. This is why cooperation can persist even under conditions where external enforcement is absent, unlikely, or delayed: the enforcement has been moved inside the agent, where it no longer depends on being caught.
 
-### What follows
+### What Follows
 
 For a more explicit definition of the cooperative side, see [What is Cooperation?](/what-is-cooperation). For the opposing side of the same broader interaction space, see [What is Adversarial Behavior?](/what-is-adversarial-behavior). For the two-timescale explanation of how cooperation may emerge through evolution and learning, see [How do nature and nurture combine to shape human behavior?](/nature-nurture-human-behavior); for an overview of the site, return to [The Nature and Nurture of Cooperation and Competition](/).
 

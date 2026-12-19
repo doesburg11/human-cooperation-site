@@ -11,14 +11,14 @@ Model 2 ([`two_timescale_q_learning.py`](https://github.com/doesburg11/EvolvedAn
 
 *Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), a demonstration with no level: neither part, cooperation arising or lasting, was tested by the framework's protocol. The run used one seed, did not start from low or rare cooperation, and introduced no named invaders ([Experiment Map](/evidence-so-far#experiment-map), entry "Two-timescale simulations").
 
-## Key findings
+## Key Findings
 
 - Repeated-interaction payoff rises to **611** — nearly double Model 1's 313 — because Q-learning agents explicitly price in the future value of a cooperative relationship via the discount factor.
 - Repeated cooperation rate is lower than Model 1 (0.56 vs 0.98). Q-learning agents keep exploring (ε ~0.11 at convergence), occasionally defecting to probe partners.
 - In one-shot interaction, Q-learning achieves 0.445 cooperation — far above Model 1's zero — because `initial_q_bias` can encode a standing cooperative prior without needing learned history.
 - **Trust learning maximises cooperation rate; Q-learning maximises payoff** by retaining strategic exploration and leveraging future relationship value.
 
-## Learning during a lifetime
+## Learning During a Lifetime
 
 Each agent stores partner-specific Q-values for both actions:
 
@@ -35,7 +35,7 @@ new Q = old Q + alpha * (reward + gamma * max future Q - old Q)
 
 Action selection is epsilon-greedy: with probability ε the agent tries a random action, otherwise it picks the higher Q-value for that partner.
 
-## Evolution between generations
+## Evolution Between Generations
 
 Agents inherit and mutate four RL parameters:
 
@@ -44,7 +44,7 @@ Agents inherit and mutate four RL parameters:
 - `discount_factor` (`gamma`)
 - `initial_q_bias`
 
-## Results summary
+## Results Summary
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
@@ -98,28 +98,28 @@ Agents inherit and mutate four RL parameters:
   <figcaption className="site-table-caption"><strong>Display 1:</strong> Evolved parameter values and cooperation outcomes for Model 2 (Q-Learning) under one-shot and repeated interaction.</figcaption>
 </figure>
 
-### One-shot interaction
+### One-Shot Interaction
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
 	<img src="/img/learning-selection-interaction/simulations/q_one_shot_cooperation.png" width="70%" alt="Q-learning one-shot cooperation"/>
-	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> Model 2 cooperation trajectory in one-shot interaction.</figcaption>
+	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 2:</strong> Model 2 cooperation trajectory in one-shot interaction.</figcaption>
 </figure>
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
 	<img src="/img/learning-selection-interaction/simulations/q_one_shot_parameters.png" width="70%" alt="Q-learning one-shot parameters"/>
-	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 2:</strong> Model 2 evolved Q-learning parameters in one-shot interaction.</figcaption>
+	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 3:</strong> Model 2 evolved Q-learning parameters in one-shot interaction.</figcaption>
 </figure>
 
-### Repeated interaction
+### Repeated Interaction
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
 	<img src="/img/learning-selection-interaction/simulations/q_repeated_cooperation.png" width="70%" alt="Q-learning repeated cooperation"/>
-	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 3:</strong> Model 2 cooperation trajectory in repeated interaction.</figcaption>
+	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 4:</strong> Model 2 cooperation trajectory in repeated interaction.</figcaption>
 </figure>
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
 	<img src="/img/learning-selection-interaction/simulations/q_repeated_parameters.png" width="70%" alt="Q-learning repeated parameters"/>
-	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 4:</strong> Model 2 evolved Q-learning parameters in repeated interaction.</figcaption>
+	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 5:</strong> Model 2 evolved Q-learning parameters in repeated interaction.</figcaption>
 </figure>
 
 ## Summary

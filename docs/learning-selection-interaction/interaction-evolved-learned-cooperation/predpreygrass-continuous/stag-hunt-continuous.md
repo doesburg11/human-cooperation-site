@@ -9,7 +9,7 @@ slug: /learning-selection-interaction/predpreygrass-continuous/stag-hunt
 
 Can hunters in the continuous [PredPreyGrass](/learning-selection-interaction/predpreygrass-continuous) world learn a stag hunt: live on small prey alone, but hunt together for more? Hunters stand for humans, share one PPO policy, and are rewarded only for births. The aim was a world where hunters and prey keep coexisting (at least 45 of 50 evaluated episodes) and hunting shows cooperation above chance. About 30 runs over two modules, one seed each, reached both only once, in a final world where a fat rabbit can be caught only by two hunters together (below). The code and every number below are in the [`stag_hunt_continuous`](https://github.com/doesburg11/PredPreyGrass-archive/tree/main/stag_hunt_continuous) and [`stag_hunt_rule_prey`](https://github.com/doesburg11/PredPreyGrass-archive/tree/main/stag_hunt_rule_prey) modules, now in the PredPreyGrass-archive repository.
 
-## Key findings
+## Key Findings
 
 - **Group hunting is easy to learn where it pays.** With mammoths that only a party can kill, hunters arrived at mammoths together 2.7 to 3.6 times as often as chance, and mammoths became 87 to 92% of their food.
 - **Restraint was never learned.** In every world where hunters could overrun their prey, they did: none of the 50 evaluated episodes kept all species in any of the trained mammoth arms with rule-following prey.
@@ -20,7 +20,7 @@ Can hunters in the continuous [PredPreyGrass](/learning-selection-interaction/pr
 
 *Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), no level, dilemma mixed (group hunting is mutual benefit; the commons dilemma of restraint was not measured): group hunting is a partial test pointing to level 3 (cooperation arises), because it was compared with chance and not with a control in which hunting together gives no extra benefit, so arises is not established; restraint was never learned; lasts and level 1 not tested ([Experiment Map](/evidence-so-far#experiment-map), entry "Stag hunt and restraint"; full grade under [What this does and does not show](#what-this-does-and-does-not-show)).
 
-## Two modules
+## Two Modules
 
 In the first module, `stag_hunt_continuous`, hunters, rabbits and mammoths all learned with the same network. Over 20 calibration rounds the results lay along one trade-off: worlds with strong group hunting boomed and lost a prey species, and every brake that kept the prey also removed the hunters' interest in mammoths. The best mix (30 of 50 coexisting, mammoths 46% of food, joint arrivals 1.3x chance) moved to the stable side with more training.
 
@@ -46,13 +46,13 @@ Prey that learn as fast as human hunters are hard to defend, since prey adapt ov
 <figcaption className="site-table-caption"><strong>Display 1:</strong> The main worlds of the stag hunt line, one training run each, 50 evaluated episodes per row.</figcaption>
 </figure>
 
-## Lean and fat rabbits
+## Lean and Fat Rabbits
 
 To make the stag hunt as simple as possible, the mammoths were removed and the rabbits split by condition: a lone hunter always catches a lean rabbit, but its chance falls to zero for a fat one, while two hunters close together always catch it and share it. In this world hunters and rabbits coexisted in 46 of 50 episodes, the first world with rule-following prey to meet the coexistence target (with learning prey, hunters and rabbits alone had coexisted in 49 of 50, and two mammoth rounds in 47 and 50, all without a cooperation signal). But hunters approached fat rabbits with a partner nearby no more often than their time near other hunters would give by chance (31% against 33%), so the stag hunt was not being played. Trained twice as long, they ate the rabbits out more often (29 of 50) with cooperation unchanged.
 
 In these rule-prey runs the hunters could see where rabbits were but not their energy, so they could not tell fat from lean. A last run fixed this and let rabbits learn as well, in the world of round 1a. Hunters and rabbits coexisted in 46 of 50 episodes. Hunters approached lean rabbits with a partner near less often than chance (17%), but fat ones only at chance (24% against 25%): they seem to have learned which rabbits a lone hunter can take, not to bring a partner for the ones it cannot. The test set in advance for cooperation failed.
 
-## Catching together, and calls
+## Catching Together, and Calls
 
 Three follow-ups came after. Bigger fat rabbits (breeding only at higher energy) never bred: they were eaten before they grew. With rabbits born leaner and breeding sooner, hunters and rabbits coexisted in 46 of 50 episodes, but fat rabbits were approached with a partner near slightly *less* often than chance (13% against 15%).
 
@@ -62,11 +62,11 @@ This is the only world in the line that met both coexistence and cooperation abo
 
 A replication set in advance later took this world without calls, renamed the rabbits to deer, and trained it three times from scratch. Coordination above chance held in all three runs, and two of them met every test; the details are on [A Replicated Stag Hunt](/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt).
 
-## Rabbits that evolve
+## Rabbits That Evolve
 
 In the earlier runs with rule-following prey, hunters adapted and the prey did not. In the last run each rabbit carried two heritable genes, its flee distance and the energy at which it breeds, passed on with small mutations, alongside a reference run whose genes were carried but had no effect. Three tests were set in advance, and all three failed: coexistence 18 of 50, gene differences from the reference not distinguishable from drift (p = 0.12 and 0.63), and no cooperation. Exploratory, from the 14 lineages of one run: with the 11 lineages whose rabbits bred late, and so stayed fat and out of a lone hunter's reach, hunters died out in 22 of 39 test episodes (never with 2 of those lineages); with the 3 lineages that bred early, in 0 of 11. Hunters did not switch to hunting the fat rabbits in pairs: catches by more than one hunter were 33% of catches, against 54% in the reference run.
 
-## What this does and does not show
+## What This Does and Does Not Show
 
 *Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), group hunting is a partial test pointing to level 3 (cooperation arises): it rose above chance, but there was no control in which hunting together gives no extra benefit; group hunting was mutual benefit, and restraint was never learned ([Experiment Map](/evidence-so-far#experiment-map), entry "Stag hunt and restraint").
 

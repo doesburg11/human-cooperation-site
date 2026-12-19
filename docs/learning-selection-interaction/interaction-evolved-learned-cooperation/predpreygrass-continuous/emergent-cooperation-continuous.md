@@ -11,7 +11,7 @@ Can predators and prey in the continuous [PredPreyGrass](/learning-selection-int
 
 *Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), no level: whether cooperation arises failed in the exploratory sense (no detectable effect of training against its controls; not pre-registered), whether it lasts was not tested, and whether there was a dilemma was not measured ([Experiment Map](/evidence-so-far#experiment-map), entry "Searching for emergent cooperation").
 
-## Key findings
+## Key Findings
 
 - **No evidence of learned cooperation was found.** Where having a partner paid, it paid about as much for policies that had never trained under the rule: training added no measurable coordination.
 - **Prey grouping does not depend on seeing other prey.** Prey that could not see other prey grouped and aligned *more* than prey that could, in all three runs, which points to shared responses to grass and predators rather than social information. One possible reading: prey use the sight of each other to keep their distance.
@@ -19,7 +19,7 @@ Can predators and prey in the continuous [PredPreyGrass](/learning-selection-int
 - **Rules that make cooperation pay did not lead to learned coordination.** Sharing a catch's energy among nearby predators, or requiring a helper to catch large prey, changed who was fed, but trained predators did not coordinate more than predators untrained for the rule.
 - **Controls separate learned behaviour from imposed rules:** counterfactual replays from copied world states with a placebo for the hunting effects, and policies run under a rule they were never trained for in the sharing and large-prey tests.
 
-## The question and the safeguards
+## The Question and the Safeguards
 
 In Hahn et al.'s foraging task (2020), agents rewarded every step for staying near a target that most of them could not see learned to orient themselves to their neighbours, and agents trained without their neighbours' movement received lower rewards. Their earlier predator-escape study (Hahn et al., 2019) found swarming that turned out to be selfish: in some arena sizes the learned swarming formed a Nash equilibrium although a simple flee-from-the-predator policy survived longer (Hahn et al., 2020b). Ritz et al. (2021) found two forms of cooperation among selfish predators: not hunting the last prey, and group hunting when the catch is shared and lone predators rarely succeed.
 
@@ -30,7 +30,7 @@ Two kinds of control separate learned behaviour from what the environment impose
 - **Counterfactual replay.** At a moment where a second predator heads for the same prey, the whole world is copied and the same decision replayed with that predator stopped, following each branch for three decisions with the same random seed. The difference in outcomes is the second predator's causal effect, with no selection of easy prey. Each replay reproduced the real outcome (0 mismatches in tens of thousands), and a placebo (stopping a nearby predator that was *not* heading for the prey) gave effects near zero.
 - **Untrained policies under the rule.** A new rule is switched on at test time for policies trained without it. Whatever those policies show is the effect of the rule, not of learning.
 
-## Prey swarming
+## Prey Swarming
 
 Each animal sees its three nearest prey and one nearest predator, each with position and velocity. Prey were trained in three versions: seeing other prey's positions and velocities (A, the existing runs), positions only (B), or nothing about other prey (C).
 
@@ -52,7 +52,7 @@ Each animal sees its three nearest prey and one nearest predator, each with posi
 
 Seeing neighbours' movement made no measurable difference (B against A), and seeing other prey did not measurably help prey find grass: after losing sight of it, prey in all three versions got back to it at similar rates. The grouping that exists does not seem to depend on social information. One possible reading, not tested directly: prey that see each other avoid crowding at the same grass, a separation rule rather than cohesion.
 
-## Restraint and group hunting
+## Restraint and Group Hunting
 
 Predators were checked for the two behaviours Ritz et al. found. **Restraint** was not found: with fewer prey alive, predators chased about as hard and caught as often; they did stop more often, but the hungriest stopped most, which points to saving energy (most of the energy cost is movement) rather than sparing prey. Unlike Ritz et al.'s predators, these cannot see how many prey are left.
 
@@ -78,7 +78,7 @@ At first sight there was **group hunting**: when a second predator headed for th
 
 The second predator adds only its own catches and slightly lowers the first predator's: no synergy was detected. In this world the first predator to touch a prey gets all its energy, and the result is consistent with scramble competition.
 
-## A shared carcass
+## A Shared Carcass
 
 To give hunting together a payoff, a catch's energy was split among the catcher and every predator within 96 units (two runs; two more with slower predators as well, to make lone catches harder).
 
@@ -100,7 +100,7 @@ To give hunting together a payoff, a catch's energy was split among the catcher 
 
 Predators trained with sharing did not group more and pursued jointly slightly less often. All four sharing runs had fewer catches and more prey alive than the two baseline runs (one-sided p = 0.07 for four runs against two, the smallest these numbers allow; two of the four also had slower predators). Sharing makes being *near* a catch pay, not *helping* with it, and lone predators still caught about 19% of the prey they met.
 
-## Large prey that a lone predator cannot catch
+## Large Prey That a Lone Predator Cannot Catch
 
 Finally, prey with energy 6 or more could only be caught if a second predator was within 128 units, the energy shared between them. Trained from scratch, predators never reproduce under such a rule (with the only reward a birth, there is then nothing to learn from), and stricter versions wiped out even trained predators, so this mild version was trained for 1,000 iterations starting from the trained predators and prey (K), against the same start in the unchanged world (W).
 

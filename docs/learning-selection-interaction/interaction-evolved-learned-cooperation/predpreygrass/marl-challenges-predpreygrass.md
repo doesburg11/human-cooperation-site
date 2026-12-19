@@ -9,7 +9,7 @@ slug: /learning-selection-interaction/marl-challenges-predpreygrass
 
 Multi-agent reinforcement learning is a promising tool for studying emergent behavior, but it is genuinely harder than single-agent RL, not just a bigger version of it. Building [PredPreyGrass](/learning-selection-interaction/predpreygrass) surfaces most of the field's core difficulties in a concrete form.
 
-## What makes it hard
+## What Makes It Hard
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
@@ -71,21 +71,21 @@ Multi-agent reinforcement learning is a promising tool for studying emergent beh
 <figcaption className="site-table-caption"><strong>Display 1:</strong> The core difficulties of multi-agent reinforcement learning, as they appear in PredPreyGrass.</figcaption>
 </figure>
 
-## Reward design: sparse, and why magnitude matters
+## Reward Design: Sparse, and Why Magnitude Matters
 
 Rewards are the supervised part of an otherwise unsupervised-looking learning loop: whatever the designer chooses to reward is what gets optimized, which is a source of bias by construction. PredPreyGrass's [base configuration](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/base_environment/config_env.py) tries to minimize that bias by keeping the reward as sparse as possible: both predators and prey are rewarded only for reproducing, with no reward for eating, moving, or simply surviving a step. Chasing, evading, and foraging all emerge as instrumental behavior — an agent has to do those things to reach reproduction, not because any of them are directly rewarded. The [Darwin/Baldwin Trial Log](/learning-selection-interaction/darwin-baldwin-trial-log) later tested this design choice directly, comparing sparse rewards against four denser, shaped alternatives, and sparse rewards won on reproduction rate, population balance, and extinction avoidance.
 
 Sparse is not the same as small, though. In early experiments, raising the reproduction reward from 1.0 to 10.0 — with nothing else changed — was the difference between populations that survived and adapted, and populations that consistently collapsed. With PPO's reward normalization and advantage clipping, a signal of 1.0 for a rare event gets lost in the variance of an episode; 10.0 was large enough to produce a gradient update worth learning from. The base configuration's current [`reproduction_reward_predator`](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/base_environment/config_env.py) and `reproduction_reward_prey` are both `10.0` (values current at time of writing). The general point generalizes beyond this environment: in a sparse-reward setting, the magnitude of the rare positive signal is not a free parameter — too small, and it is invisible to the optimizer no matter how correct the sparsity choice was.
 
-## Agent activation order
+## Agent Activation Order
 
 A detail that is easy to overlook: the order in which agents take their turn can materially change a simulation's outcome, not just its runtime (Comer, 2014). Most multi-agent algorithms handle simultaneous stepping — all agents act at once — far more easily than strictly sequential stepping, which is much harder to reason about and to parallelize. This is a general property of agent-based and multi-agent systems, not specific to PredPreyGrass, but it is a design choice worth stating explicitly rather than leaving implicit, since a fixed versus random activation order is exactly the kind of detail that silently shapes emergent outcomes.
 
-## Centralized versus decentralized training
+## Centralized Versus Decentralized Training
 
 An early version of PredPreyGrass, built on [PettingZoo](https://pettingzoo.farama.org/) and Stable-Baselines3, trained predators and prey through a single, unified network — because SB3, like most single-agent RL libraries, was not originally designed for multiple independently-acting agents. That earlier setup is preserved as a [legacy repository](https://github.com/doesburg11/PredPreyGrass-pettingzoo-legacy) for comparison. The current [base environment](https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/non_evolutionary/base_environment) instead trains predators and prey as separate, decentralized policies using RLlib, letting each species specialize rather than sharing one network across fundamentally different roles. That specialization is not free: because concurrent agents are now genuinely part of the environment rather than folded into one combined "super-agent," the effective environment complexity — and with it, training time — increases substantially compared to the centralized setup.
 
-## What counts as a solution here
+## What Counts as a Solution Here
 
 Shoham, Powers, and Grenager's (2007) landmark paper on multi-agent learning identifies multiple distinct research agendas — computational, descriptive, normative, and two prescriptive variants (cooperative and non-cooperative) — and argues that much confusion in the field comes from not being explicit about which one a given project is pursuing. This project's PredPreyGrass work follows the *descriptive* agenda: the goal is to use MARL to model, and so describe, real behavior, with as few built-in assumptions as possible, rather than to prescribe what agents ought to do.
 

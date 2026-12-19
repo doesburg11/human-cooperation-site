@@ -101,15 +101,15 @@ The canonical implementation and supporting analysis live in the [EvolvedCoopera
 
 This frozen run is easiest to read in three phases.
 
-### Phase 1: predators begin low-cooperation but quickly exploit prey
+### Phase 1: Predators Begin Low-Cooperation but Quickly Exploit Prey
 
 At step `0`, the replay starts with `65` predators, `575` prey, and mean hunting investment `0.0874`, so the predator population begins with mostly low-investment hunters. Even so, the ecology quickly allows predators to expand. By step `500`, predators have risen to `185` while prey fall to `99`, and mean hunting investment has already increased to `0.1788`.
 
-### Phase 2: selection keeps pushing the trait upward
+### Phase 2: Selection Keeps Pushing the Trait Upward
 
 The important point is that the trait does not stop rising after the first predator boom. By step `2000`, the replay still shows mean hunting investment increasing, now to `0.2286`, even as prey recover to `196`. By step `5000`, mean investment reaches `0.5386`. That is the signature of selection on the inherited trait: predators that can sustain successful coalition hunting are leaving more descendants.
 
-### Phase 3: mean investment ends high in this replay {/* #phase-3-a-high-cooperation-predator-regime-emerges */}
+### Phase 3: Mean Investment Ends High in This Replay {/* #phase-3-a-high-cooperation-predator-regime-emerges */}
 
 By step `10000`, the replay ends with `200` predators, `286` prey, and mean hunting investment `0.8476`. So the outcome is not total prey elimination or a one-time transient spike. The run settles into an ecology where prey remain present, predators remain numerous, and the inherited hunting-investment trait has moved from a low-start range into a high-investment range.
 
@@ -243,6 +243,7 @@ It is not a kin-selection model by the site's [definition](/evolved-cooperation/
 
 <EvolvedCooperationCaseStudiesTable
 	currentCaseStudy="cooperative-hunting"
+	displayNumber="1"
 	caption="How Cooperative Hunting fits among the site's evolved-cooperation case studies."
 />
 

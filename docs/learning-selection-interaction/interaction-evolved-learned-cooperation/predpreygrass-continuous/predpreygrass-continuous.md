@@ -14,7 +14,7 @@ A continuous-space counterpart of [PredPreyGrass](/learning-selection-interactio
   <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> About 240 decisions of trained predators (hunters) and prey (antelopes) in the healthiest ecosystem of this line (as of 2026-12-19), with speed actions and a fixed energy cost; the shaded cones show what one predator (blue) and one prey (grey) can see.</figcaption>
 </figure>
 
-## Key findings
+## Key Findings
 
 - In every tournament of the first ecosystems (static grass, moving grass, predators seeing grass), prey kept adapting for thousands of iterations while predators stopped improving after a few hundred: newer prey were harder to catch in 96–98% of pairs, newer predators caught more in only 32–55%.
 - The predators' plateau sat at energy break-even, about 8 catches per predator per 1,000 physics steps, in every run and with scripted pursuit strategies alike.
@@ -24,7 +24,7 @@ A continuous-space counterpart of [PredPreyGrass](/learning-selection-interactio
 - Spreading the same grass over 20 small clusters instead of 5 large ones broke the ambush (coexistence 43 against 31 of 50, reproduced in two repeat runs with 44 and 42 of 50) and produced the longest arms race: both species improved against each other for about 2,000 iterations while staying evenly matched, then levelled off with both alive in 40 of 50 episodes. Two runs trained from scratch in the same world reached the same state (37 and 41 of 50). In a larger tournament test of three further runs, both species improved against each other in all three, and predators were still improving at 3,000 iterations in all of them. Two runs without the simulation's implementation quirks kept the arms race, with predators catching about half as often.
 - Making a catch a contest between the summed energy of nearby predators and the prey's energy produced the first arms race: over 1,500 iterations newer predators beat older ones in 88% of tournament pairs and newer prey in 78%. It did not last: the predators, now the struggling species, then degraded (30%), although more and more of their attacks had another predator nearby (20% of attacks, against 7% by chance). With a little more energy per catch, the predators stayed viable and made 64% of their catches in groups, but both species stopped improving after about 1,800 iterations, and the predators teamed up more often in general rather than specifically against the strong prey for which it pays.
 
-## From grid to continuous space
+## From Grid to Continuous Space
 
 The environment is built on [Aquarium](https://github.com/michaelkoelle/marl-aquarium), a physics-based predator–prey environment, and trained with [Proximal Policy Optimization (PPO)](https://en.wikipedia.org/wiki/Proximal_policy_optimization), one shared policy per species, using RLlib. Animals have position, velocity and limited acceleration and turning; a predator catches a prey when their bodies touch. Each animal sees through a view cone (predators 150°, prey 240°) and observes the nearest animals and grass patch in it, relative to itself.
 
@@ -70,7 +70,7 @@ The PredPreyGrass rules are carried over as directly as the change of space allo
 <figcaption className="site-table-caption"><strong>Display 2:</strong> How the PredPreyGrass grid rules carry over to the continuous arena.</figcaption>
 </figure>
 
-## Extensions, step by step
+## Extensions, Step by Step
 
 The repository adds one mechanism at a time, each in its own module, so every change can be compared with the world before it:
 
@@ -110,11 +110,11 @@ The repository adds one mechanism at a time, each in its own module, so every ch
 <figcaption className="site-table-caption"><strong>Display 3:</strong> The repository's modules, each adding one mechanism to the one before.</figcaption>
 </figure>
 
-### Movement energy
+### Movement Energy
 
 With speed actions, an animal can stop and wait, which made it natural to charge energy for movement. For animals on land, metabolic power rises roughly linearly with running speed (Taylor, Heglund and Maloiy, 1982), so the movement cost was made linear in speed, on top of a resting cost. The share of the cost paid for movement turned out to decide which species wins. A series of runs, each continuing the same trained policies, raised that share step by step: the more of the cost depended on movement, the more the predators gained, because they move slower than prey on average and wait at the grass, so the same behaviour simply became cheaper for them. Prey, which have to run to escape, saved little. Taylor, Heglund and Maloiy's measurements put the realistic share for a running animal at about 80–90% (running costs roughly 5 to 10 times as much as resting), far above the shares where the prey already collapsed. A realistic movement cost therefore only works together with other features of a realistic ecology, which the results below explore.
 
-### Group hunting
+### Group Hunting
 
 In the group-hunting module, a predator that touches a prey attacks, and succeeds with probability
 
@@ -124,7 +124,7 @@ $$
 
 where $S$ is the summed energy of all predators near the prey, $E$ the prey's energy, $w$ the prey's strength and $\gamma$ the steepness: a contest success function (Tullock, 1980). A successful catch is shared equally among the hunters, and a failed attacker must wait before attacking the same prey again. Nothing forces cooperation: a lone predator can still catch, just less often. With $\gamma = 2$, teaming up pays against strong, well-fed prey and not against weak ones, so predators would have to learn when to hunt together.
 
-## Results summary
+## Results Summary
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
@@ -236,7 +236,7 @@ Tournaments, in which every predator checkpoint plays every prey checkpoint, sep
 <figcaption className="site-table-caption"><strong>Display 5:</strong> Share of tournament pairs in which the newer checkpoint does better against a fixed opponent; co-adaptation needs both clearly above 50%.</figcaption>
 </figure>
 
-### Did the predators learn to team up against strong prey?
+### Did the Predators Learn to Team up Against Strong Prey?
 
 Teaming up pays only against well-fed prey, so purposeful cooperation would show as more company at attacks on strong prey. Predators also gather near grass, where prey are well fed, so the same link can arise without cooperation. The trained group hunters (three quarters energy per catch) were therefore compared with a control: predators never trained with group hunting, played in the same world, 20 episodes each.
 
@@ -284,7 +284,7 @@ Teaming up pays only against well-fed prey, so purposeful cooperation would show
 
 Both groups attack well-fed prey with company more often, and by the same amount, so that link comes from where predators and well-fed prey meet. The trained predators have learned to hunt in company more often overall, by about 15 percentage points, but not selectively against the prey for which it pays.
 
-### Realistic movement costs: ambush and spread-out food
+### Realistic Movement Costs: Ambush and Spread-Out Food
 
 With 75% of the cost from movement, predators stopped about half the time, mostly at the grass, and lunged at prey that came to eat: 87% of catches happened with the predator running, 70% near grass. Prey 10% or 20% faster than predators did not stop this. Spreading the same 100 grass patches over 20 small clusters instead of 5 large ones did, because predators can no longer wait at all the food. All runs below continue already trained policies for 1,000 iterations without walls: the first six from the healthiest earlier ecosystem, the last two, side by side, from the run with 75% and prey speed 6.0. Final checks use 50 episodes.
 
@@ -353,7 +353,7 @@ Continued for another 2,000 iterations, the world with spread-out grass gave the
   <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 9:</strong> The arms race over 3,000 iterations: each checkpoint's predators against all prey (orange, rising as they get better at hunting), its prey against all predators (blue, falling as they get better at escaping), and the checkpoint against its own training partner (green, roughly flat: still evenly matched); shaded, the plateau after about 2,200 iterations.</figcaption>
 </figure>
 
-### The arms race in three more runs
+### The Arms Race in Three More Runs
 
 To check whether this arms race belongs to the world or to one lucky training run, the same world was trained from scratch three more times, for at least 3,000 iterations each. These runs used a standalone version of the environment that reproduces the original decision for decision ([`base_environment_continuous`](https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/non_evolutionary/base_environment_continuous) in the PredPreyGrass repository). In each run, ten checkpoints (every 300 iterations up to 2,990) played against each other, 100 episodes per matchup with the same seeds: 30,000 episodes in all, ten times as many per matchup as the tournaments above.
 
@@ -364,7 +364,7 @@ The same directional pattern appeared in all three runs. Newer prey were harder 
   <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 10:</strong> The arms race in three runs trained from scratch (BE-01, BE-02, BE-03). Top: catch risk (prey caught per prey alive per 1,000 physics steps) of every predator checkpoint against every prey checkpoint; darker downwards means newer predators catch more, lighter to the right means newer prey escape more. Bottom: share of comparisons in which the newer checkpoint does better against a fixed opponent, with paired-seed bootstrap 95% intervals; the dashed line marks 50%, no trend. The intervals describe each run, not the variation between runs.</figcaption>
 </figure>
 
-### Without the simulation's quirks
+### Without the Simulation's Quirks
 
 The environment reproduces the original Aquarium-based simulation exactly, including eight implementation quirks that are not meant as rules of the world. The most consequential: animals move one after another, so later ones react to positions already updated in the same step; a prey bumping into another prey cannot steer during that step, while predators can; only the first animal touched counts in a crowd; and a stopping animal's view cone swings to an arbitrary direction. Each quirk can now be switched off. Two further runs (BE-04 and BE-05) trained the same world from scratch with all of them fixed, in the same way as BE-01 and BE-02.
 
@@ -377,7 +377,7 @@ These runs were also trained with a different software version and setup than BE
   <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 11:</strong> The arms race with and without the simulation's quirks: three runs in the exact environment (BE-01 to BE-03) and two with every quirk fixed (BE-04, BE-05), each trained from scratch. Top: catch risk of every predator checkpoint against every prey checkpoint, on a common scale. Bottom: share of comparisons in which the newer checkpoint does better against a fixed opponent, with paired-seed bootstrap 95% intervals; the dashed line marks 50%, no trend.</figcaption>
 </figure>
 
-## Population dynamics within an episode
+## Population Dynamics Within an Episode
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
   <img src="/img/learning-selection-interaction/interaction-evolved-learned-cooperation/predpreygrass-continuous/predator-prey-single-step.png" alt="Display 12: Exact predator and prey counts over 8,002 simulation steps, with predators ranging from 2 to 12 on the orange left axis and prey from 1 to 46 on the blue right axis" style={{ display: 'block', width: '100%', height: 'auto' }} />

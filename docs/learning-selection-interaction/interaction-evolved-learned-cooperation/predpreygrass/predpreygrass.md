@@ -40,14 +40,7 @@ PredPreyGrass gives a concrete simulation analogue for the general distinction b
 
 The general distinction is still the same: what matters is what crosses the generational boundary.
 
-<figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
-  <img
-    src="/img/learning-selection-interaction/interaction-evolved-learned-cooperation/lamarck-darwin-baldwin-waddington.svg"
-    alt="Diagram comparing Lamarckian inheritance, Darwinian evolution, the Baldwin effect, and Waddington's genetic assimilation"
-    style={{ display: 'block', width: '100%', height: 'auto' }}
-  />
-  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 3:</strong> Lamarckian inheritance passes acquired change directly, while the Baldwin effect lets learned behavior guide selection without direct inheritance of that learned behavior. Image by Ian Alexander, CC BY-SA 4.0.</figcaption>
-</figure>
+The diagram comparing Lamarckian inheritance, Darwinian evolution, the Baldwin effect and Waddington's genetic assimilation is Display 1 in [Baldwinian and Lamarckian Interaction](/learning-selection-interaction/theory#baldwinian-and-lamarckian-interaction).
 
 In [`predpreygrass.eco_evolutionary`](https://github.com/doesburg11/PredPreyGrass-archive/tree/main/eco_evolutionary), the active heritable trait is a speed genome. Offspring inherit the parent's speed genome with bounded mutation. The learned PPO policy weights are not part of the inherited genome in the base experiment.
 
@@ -69,7 +62,7 @@ A heritable speed genome is *morphological* evolution — the body changes, not 
       style={{ display: 'block', width: '100%', height: 'auto' }}
     />
   </div>
-  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 4:</strong> PredPreyGrass as a Baldwinian loop: inherited speed genomes shape movement mechanics, learned behavior changes ecological success, and offspring inherit mutated genomes rather than acquired policy weights.</figcaption>
+  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 3:</strong> PredPreyGrass as a Baldwinian loop: inherited speed genomes shape movement mechanics, learned behavior changes ecological success, and offspring inherit mutated genomes rather than acquired policy weights.</figcaption>
 </figure>
 
 ## Interpretation
@@ -113,5 +106,5 @@ A heritable speed genome is *morphological* evolution — the body changes, not 
     </tbody>
   </table>
 </div>
-  <figcaption className="site-table-caption"><strong>Display 5:</strong> PredPreyGrass changes interpretation depending on whether only the genome is inherited or learned policy state is copied forward.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 4:</strong> PredPreyGrass changes interpretation depending on whether only the genome is inherited or learned policy state is copied forward.</figcaption>
 </figure>

@@ -11,13 +11,13 @@ import GithubLink from '@site/src/components/GithubLink';
 
 <GithubLink href="https://github.com/doesburg11/BoydRicherson2009" />
 
-## 1. The question the paper asks
+*Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), no level, no dilemma. This culture model has no cooperation and no competition between groups, so it tests neither whether cooperation arises nor whether it lasts; the map entry, which also covers the companion voting-with-feet model, records arises as spread from a foothold only (from a seeded society) and lasts and level 1 as not tested ([Experiment Map](/evidence-so-far#experiment-map), entry "Boyd & Richerson (2009)").
+
+## 1. The Question the Paper Asks
 
 <div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>Ordinary group-selection theory has a well-known problem: migration between groups usually erases the between-group variation that selection needs something to act on. Boyd & Richerson (2009), "Culture and the Evolution of Human Cooperation" (<em>Phil. Trans. R. Soc. B</em>), ask why human societies nonetheless differ from each other far more than other primate groups do, and answer with a single ratio: culture can sustain a much lower migration/selection ratio than genetics ever could, preserving exactly the standing variation between groups that <a href="/evolved-cooperation/group-selection">group selection</a> requires as its raw material.</div>
 
-*Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), no level, no dilemma. This culture model has no cooperation and no competition between groups, so it tests neither whether cooperation arises nor whether it lasts; the map entry, which also covers the companion voting-with-feet model, records arises as spread from a foothold only (from a seeded society) and lasts and level 1 as not tested ([Experiment Map](/evidence-so-far#experiment-map), entry "Boyd & Richerson (2009)").
-
-## 2. The mechanism: a tug-of-war between two forces
+## 2. The Mechanism: A Tug-of-War Between Two Forces
 
 The model is a 256-subpopulation torus, each site holding a value on 3 frequency-dependent cultural traits. Two forces pull in opposite directions every generation:
 
@@ -26,13 +26,13 @@ The model is a 256-subpopulation torus, each site holding a value on 3 frequency
 
 Which force wins depends on the ratio `m/s`: high `m/s` homogenizes the whole population into one shared culture; low `m/s` preserves a lasting patchwork of different local norms. Genetics is stuck near `m/s ≈ 25` (fast dispersal, weak selection) — enough to homogenize primate groups before real differences can build up. Culture, the paper argues, gets both a faster effective `s` (rapid social learning) and a lower effective `m`: people who are absorbed into another group take over its norms by conformity or punishment, so people can move without their culture moving with them. (The paper says this about members of groups that lost a conflict.) That lets culture sustain a far lower ratio.
 
-## 3. This site's replication
+## 3. This Site's Replication
 
 A from-scratch, independently reviewed reproduction of the paper's illustrative Section 3(b)-(c) model, with no author-released code to check against, is available in the [BoydRicherson2009](https://github.com/doesburg11/BoydRicherson2009) repository's `culture_human_cooperation/` module.
 
 The model shows whether differences between groups last. It has no competition between groups and no cooperation, so it does not test group selection itself.
 
-## 4. Result: the pattern reproduces, with two differences
+## 4. Result: The Pattern Reproduces, with Two Differences
 
 The main pattern is the same as in the paper. The figure uses one chosen run per ratio:
 

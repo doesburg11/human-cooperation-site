@@ -11,13 +11,13 @@ import GithubLink from '@site/src/components/GithubLink';
 
 <GithubLink href="https://github.com/doesburg11/AckleyLittman1994" />
 
-## 1. The question the paper asks
-
 <div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>David Ackley and Michael Littman's follow-up to their own 1991 paper, *"Altruism in the Evolution of Communication"* (1994), asks a different question than [Ackley & Littman (1991)](/learning-selection-interaction/ackley-littman-1991) did. That paper was about the interaction of learning and evolution. This one drops learning entirely and asks something else: **can arbitrary signals evolve into useful communication, and last, even when the speaker gets no direct benefit from them?**</div>
+
+## 1. The Question the Paper Asks
 
 Communication is a puzzle for Darwinian evolution: a warning call helps the listener, while the speaker gains nothing directly and may even pay a price (attention from a predator, energy, lost opportunity). In this model speaking has no price in the score; the speaker just gets no reward for it. Existing computational models of the time sidestepped the puzzle by building the payoff in directly: reward the speaker whenever a listener acts correctly on their signal, so "truthful speech" and "right action" simply rain fitness down on both parties by construction. Ackley & Littman set out to show the harder result: that altruistic signaling can emerge *without* any such built-in reward, from initially arbitrary genes, using only a structural fact about populations — that communication tends to reach nearby individuals, and nearby individuals tend to be relatives.
 
-## 2. Individual level: a genome-grown network, and no learning at all
+## 2. Individual Level: A Genome-Grown Network, and No Learning at All
 
 Where 1991's agents carried two separate networks (an inherited *goal* and a lifetime-*learned* policy), this paper's agents have neither learning nor that split. Each individual is a single 32-unit linear-threshold network, entirely and permanently specified by a 448-bit genome, via an indirect, graph-traversal-style **developmental process** rather than a direct weight encoding:
 
@@ -25,7 +25,7 @@ Where 1991's agents carried two separate networks (an inherited *goal* and a lif
 - The remaining 19 initial-state bits set each computed unit's starting value fresh at the beginning of every trial; 24 unused "pseudo genes" pad the genome to its full specified length so crossover operates over the whole thing, without ever being decoded into anything.
 - Behavior is then completely fixed for that individual's entire life. There is no plasticity in this paper at all — a deliberate contrast with 1991, isolating a different question entirely: not what learning contributes, but what pure evolution plus population *structure* can do on its own.
 
-## 3. Local level: a day in the life of a subpopulation
+## 3. Local Level: A Day in the Life of a Subpopulation
 
 The environment ("World AL," reused and renamed from 1991, but restructured for this paper) is organized in three nested levels: individual, local, and global. The local level is a single subpopulation of 8 individuals living in a shared, partially-connected environment:
 
@@ -36,7 +36,7 @@ The environment ("World AL," reused and renamed from 1991, but restructured for 
 
 The paper states two numbers that can be checked independently. The best score anyone can reach *without* using signals is **-12**, so any higher score proves that the individual benefited from the signals of others. And an individual that never moves at all — by far the most probable outcome of a random genome — scores **exactly -696** over a full day. Both follow from the score table and the fixed starting places alone, with nothing tuned to hit them, so they are real checks of a rebuild.
 
-## 4. Global level: the paper's actual experimental variable
+## 4. Global Level: The Paper's Actual Experimental Variable
 
 Section 2.3 is where the paper's real content lives. A single subpopulation converges almost immediately to a degenerate, low-scoring strategy and stops changing — as the authors put it, "the tiny group converges, genetically, in a flash, usually with very poor behavioral scores." To get anywhere interesting, many subpopulations have to evolve at once, with individuals occasionally moving between them. That's the global level: a **128×128 torus** of these local subpopulations — 131,072 individuals in total — with two mechanisms, usable alone or combined, for letting individuals cross between cells.
 
@@ -63,13 +63,13 @@ Both mechanisms exist for the same reason: to make **communication range** (who 
 
 The runs use **no mutation**: new genomes arise only by crossover. The authors call this the most striking aspect of the study. In their earlier runs, all with wind, even a low mutation rate destroyed communicating groups. They leave open whether some mutation would help with festivals only.
 
-## 5. Why "mostly, not always" — the theoretical payoff
+## 5. Why "Mostly, Not Always" — The Theoretical Payoff
 
 If communication range and breeding range coincided perfectly, a subpopulation would converge to whatever it started with and never explore further — exactly the degenerate, single-cell failure mode the global level exists to avoid. If they were uncorrelated instead, an individual's signal would benefit strangers as often as kin, and ordinary kin selection (Hamilton's rule: help a relative in proportion to relatedness) would have nothing to grab onto: a signal that helps competitors just as much as relatives gives the signaler's genes no advantage. Migration that's frequent enough to prevent premature convergence, but structured enough that most of an individual's neighbors are still recent relatives, is what lets an initially arbitrary signal get a foothold through kin selection — "you'll be talking to family" most of the time, which is enough for the signal's benefit to redound, on average, to the signaler's own genetic line.
 
 The paper is equally about the other side of that coin: **communicating subpopulations are chronically exploitable.** A non-communicating or actively deceptive genotype that happens to invade a communicating group can profit from the signals without giving any, or mislead the others — an "information parasite." Whether communicators can hold territory against these parasites, and for how long, turned out to depend heavily on *which* migration mechanism was in play.
 
-## 6. Three case studies
+## 6. Three Case Studies
 
 The paper reports three cases at the full 128×128/131,072-individual scale. The first two are single runs; the third was run twice. The runs took, in the authors' words, "multiples of weeks" even on a dedicated parallel machine:
 
@@ -79,7 +79,7 @@ The paper reports three cases at the full 128×128/131,072-individual scale. The
 
 So the outcome depends on how individuals move and breed. With wind, communicators keep appearing but do not hold much ground. With festivals only, they take over, although parasites keep attacking them along the way.
 
-## 7. Why this is a different kind of demonstration than Ackley & Littman (1991) or Hinton & Nowlan (1987)
+## 7. Why This Is a Different Kind of Demonstration than Ackley & Littman (1991) or Hinton & Nowlan (1987)
 
 It's easy to assume a same-authors sequel demonstrates the same phenomenon at greater scale. It doesn't:
 
@@ -89,7 +89,7 @@ It's easy to assume a same-authors sequel demonstrates the same phenomenon at gr
 
 That's why this page is filed under **Evolved Cooperation** rather than alongside its same-authors predecessor: the adaptive mechanism under study is pure selection acting on population structure, not learning. Readers arriving from [Ackley & Littman (1991)](/learning-selection-interaction/ackley-littman-1991) should treat this as a related but structurally distinct sequel — same authors, same "World AL" lineage, a genuinely different question, and a useful contrast for this site's own replication work: what changes when you strip lifetime learning out of the picture entirely and vary reproductive and migratory structure instead.
 
-## 8. This site's from-scratch replication
+## 8. This Site's From-Scratch Replication
 
 *Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), the replication's result that signal users repeatedly emerged from random founders is a partial test pointing to level 3 (cooperation arises); whether they last against invaders was not tested, and a dilemma was not measured (speaking costs nothing in this rebuild) ([Experiment Map](/evidence-so-far#experiment-map), entry "Ackley & Littman (1994) signals").
 

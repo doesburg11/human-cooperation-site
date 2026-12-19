@@ -9,7 +9,7 @@ slug: /learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt
 
 The [stag hunt line](/learning-selection-interaction/predpreygrass-continuous/stag-hunt) of the continuous [PredPreyGrass](/learning-selection-interaction/predpreygrass-continuous) world gave both coexistence and cooperation above chance only once: in a single training run, in a world where a fat rabbit could be caught only by two hunters touching it together and where hunters could also call. Did that result depend on the calls, or on one lucky run? This page reports a replication set in advance: the same world without calls, renamed to deer, trained three times from scratch. The result held in all three runs. A second set of three runs then changed one rule, so that only touching a deer counts, and the result held again; in that world hunters also began to pair up on large young deer, where a partner pays but is not required, the stag hunt in its strict sense, and a control world in which a partner never pays for a young deer suggests that this pairing follows the payoff. The code, the pre-registrations and every number below are in the [`deer_stag_hunt`](https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/non_evolutionary/continuous_space/deer_stag_hunt) module of the PredPreyGrass repository ([RESULTS.md](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/continuous_space/deer_stag_hunt/RESULTS.md), sections 1, 2 and 5).
 
-## Key findings
+## Key Findings
 
 - **The result replicated.** By the verdict rule set before training (all tests met in at least 2 of 3 runs), it replicated: two runs met all three tests at iteration 1000, and the third met the two cooperation tests but kept hunters and deer together in 43 of 50 episodes, short of the 45 required.
 - **Cooperation above chance in every run.** Hunters approached adult deer with another hunter near 15 to 23% more often than their time near other hunters gives by chance, and more often than they approached fawns. The 95% interval was above zero in all three runs, at every checkpoint measured.
@@ -24,7 +24,7 @@ The [stag hunt line](/learning-selection-interaction/predpreygrass-continuous/st
 
 *Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), no level: pairing up at adult deer is a partial test pointing to level 3 (cooperation arises), with no dilemma, because it was compared with chance and not with a registered control in which a partner gives no extra benefit; lasting was not tested ([Experiment Map](/evidence-so-far#experiment-map), entry "Deer stag hunt"; full grade under [What this does and does not show](#what-this-does-and-does-not-show)).
 
-## The world
+## The World
 
 Hunters, standing for humans, and deer share an 800 by 800 continuous torus with clustered grass. Each species learns one shared PPO policy (Schulman et al., 2017), rewarded only for births. Deer eat grass and grow; what a deer is worth, and who can catch it, depends on its energy:
 
@@ -58,7 +58,7 @@ Hunters see up to four other hunters and two deer, with the deer's energy, in a 
   <figcaption className="site-table-caption"><strong>Display 3:</strong> Populations over the whole episode of Display 2. Both species are alive at the end, as in 49 of run_2's 50 evaluated episodes. In this episode hunters caught 636 young deer and 26 adults.</figcaption>
 </figure>
 
-## What was tested
+## What Was Tested
 
 Three runs (`run_1`, `run_2`, `run_3`) trained from scratch for 1000 iterations each, differing only by chance. Each final checkpoint was tested on:
 
@@ -94,7 +94,7 @@ The tests, the verdict rule and the hard stop (no change to the world after the 
 
 Cooperation above chance was there early and stayed: at iterations 250 and 500 all three runs coexisted in every episode, with adult ÷ chance between 1.17 and 1.25. What changed late was how much hunting of adults there was. In run_1, adult catches fell from 1481 to 243 between iterations 500 and 1000, hunter births fell from 1042 to 439, and 7 episodes lost all hunters; in run_3 adult catches halved. Approaches to adults still had a partner near more often than chance, but there were fewer of them. This experiment did not test why.
 
-## Only touching counts
+## Only Touching Counts
 
 In the world above, a hunter near a young deer shares it without touching it. That rule is not needed for a stag hunt, gives hunters a share for nothing, and builds in part of the fawn comparison. A second experiment, written down before training like the first, changed only that rule:
 
@@ -138,7 +138,7 @@ Adults are caught exactly as before. Three new runs (`touch_1`, `touch_2`, `touc
 
 So the sharing rule for young deer was not needed for this result. The limits carry over: adults were 1.5 to 3.2% of the deer caught, and adult catches again fell between iterations 500 and 1000, by 25 to 44%, though no run lost its hunters.
 
-### Pairing where a partner pays but is not required
+### Pairing Where a Partner Pays but Is Not Required
 
 Under the touch rule, a middle deer is a small stag hunt of its own. A hunter can try it alone and catch it with a chance that falls as the deer grows, or two hunters can take it for certain and split it. Per hunter, alone pays more below energy 3.5 and a partner pays more above it. Nothing forces a partner, so this is the stag hunt in its strict sense, which no earlier world of this line had shown.
 
@@ -153,7 +153,7 @@ After a first look at earlier checkpoints of touch_1 and touch_2, three tests we
 
 This is consistent with hunters pairing up where a partner pays without being required. It is not proof of choosing by payoff. The crossing of chance comes near energy 4.5, not at the break-even of 3.5. Large middle deer differ from adults only by a little energy, so they may share places with adults, or hunters may simply treat them like adults; a joint-touch level close to the adult one would look the same either way. A control world separates these explanations (next part).
 
-### A control world: when a partner never pays
+### A Control World: When a Partner Never Pays
 
 To tell payoff apart from place and looks, three more runs (`control_1` to `control_3`, 500 iterations) were trained in the touch world with one change, set in advance: one hunter catches any fawn or middle deer for certain. Adults still need two. A partner now never pays for a young deer, since sharing only halves a meal that is certain anyway, but the deer stand where they stood and look as they looked. If payoff drove the pairing on large middle deer, it should vanish here; if place or likeness to adults drove it, it should stay. The rule: payoff is supported if, in at least 2 of 3 runs that keep hunters and deer together (45 of 50 episodes or more), test B fails and joint touches on deer of energy 4 to 5 stay clearly below half the adult level.
 
@@ -180,7 +180,7 @@ To tell payoff apart from place and looks, three more runs (`control_1` to `cont
 
 It has limits. Partnering still rose with the deer's size in the control world, even more steeply, so place or likeness may explain part of that rise; what the control lacks is the step from just below chance to above it. Hunters teamed up on adults more often in the control world, which lowers the ratio in test C from the adult side too, so test B is the cleaner comparison. The two worlds also differ in food: easy catches feed the hunters more, and they stood closer together. The verdict rests on the pattern being absent in one world, not on a direct test of the difference, and the margins are a few percentage points.
 
-## Three follow-ups: instincts, sharing and selection between groups {/* #two-follow-ups-instincts-and-sharing */}
+## Three Follow-Ups: Instincts, Sharing and Selection Between Groups {/* #two-follow-ups-instincts-and-sharing */}
 
 Two experiments built on the touch world and a theory screen for a third, each pre-registered with a hard stop. None met its main test.
 
@@ -207,7 +207,7 @@ Where the instincts acted, evolution moved them the same way in all six runs: st
 
 **Selection between groups.** The textbook answer to a stag hunt is that groups which settle on the joint hunt outgrow or replace groups that do not. Before building it into the deer world, a theory screen tested it in the same stag hunt model, with 14 groups and two rules: the worst group replaced by a copy of the best, or a growing group splitting into a weaker neighbour. Neither let stag hunting take over, at any payoff ratio up to 1.75. The reason is arithmetic: when a hunt that needs two often fails and a missed meal costs more than a big one gains, even a group of only stag hunters is less fit than a group of hare hunters, so selection between groups has nothing to favour. Pooling the catch within the group would remove that cost; the two together were not tested. By the rule set in advance, this line too ends at the screen.
 
-## What this does and does not show
+## What This Does and Does Not Show
 
 *Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), pairing up at adult deer is a partial test pointing to level 3 (cooperation arises), with no dilemma: it was compared with chance, which ignores that hunters gather where the food is, and for adult deer there was no registered control in which a partner gives no extra benefit ([Experiment Map](/evidence-so-far#experiment-map), entry "Deer stag hunt").
 

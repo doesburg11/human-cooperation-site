@@ -16,7 +16,7 @@ The models are sorted by the two questions of the [research map](/#the-research-
 1. **When does cooperation arise, and when does it last?** Models of cooperation through evolution alone or through learning alone.
 2. **How do nature and nurture combine?** Models in which evolution and learning act together, about survival, bodies or abstract tasks, not about cooperation.
 
-After these come the models that work toward the goal, cooperation from both together, and the PredPreyGrass worlds in which experiments on both questions run.
+The PredPreyGrass worlds, in which experiments on both questions run, come first; the models that work toward the goal, cooperation from both together, come last.
 
 Each table has a **Process** column that says how behavior changes in the model:
 
@@ -28,7 +28,47 @@ For the cooperation models, "met" in a row means the model met its own registere
 
 Some tables list **published models rebuilt here** from scratch. Not every one of them reproduces its paper's main claim, and some did not test it; where that is so, the row says it.
 
-## 1. Cooperation Through Evolution
+## The PredPreyGrass Worlds
+
+The two versions of the project's main world. Experiments on both questions run in them: the hunts in Display 5 and the evolving bodies in Display 7 use the continuous version.
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+    <table className="site-table site-table--bordered site-table--striped">
+      <colgroup>
+        <col style={{ width: '18%' }} />
+        <col style={{ width: '15%' }} />
+        <col style={{ width: '48%' }} />
+        <col style={{ width: '19%' }} />
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Model</th>
+          <th>Process</th>
+          <th>What it shows</th>
+          <th>Explore</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>PredPreyGrass</td>
+          <td>Evolution + Learning</td>
+          <td>A predator-prey-grass ecology on a grid, the project's main world, in which predators stand for humans. Used to test whether the genome needs a direct channel into individual behavior for selection-driven behavioral evolution to become visible, and later whether costly cooperation can last there, which has <a href="/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion">not been shown</a>.</td>
+          <td><a href="/learning-selection-interaction/predpreygrass">PredPreyGrass</a></td>
+        </tr>
+        <tr>
+          <td>PredPreyGrassContinuous</td>
+          <td>Learning</td>
+          <td>The same ecosystem in open space with physical movement. Asks how predators and prey that keep learning against each other develop, and which settings let both survive.</td>
+          <td><a href="/learning-selection-interaction/predpreygrass-continuous">PredPreyGrassContinuous</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption className="site-table-caption"><strong>Display 1:</strong> The PredPreyGrass worlds, on a grid and in continuous space.</figcaption>
+</figure>
+
+## 1a. Cooperation Through Evolution {/* #1-cooperation-through-evolution */}
 
 ### Nowak Mechanisms {/* #nowak-mechanisms */}
 
@@ -85,12 +125,12 @@ Five models built on shared Moran-process code, one per classical mechanism for 
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 1:</strong> The five Nowak mechanisms, built on code from the shared <a href="/evolved-cooperation/interaction-kernel">Interaction Kernel</a>.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 2:</strong> The five Nowak mechanisms, built on code from the shared <a href="/evolved-cooperation/interaction-kernel">Interaction Kernel</a>.</figcaption>
 </figure>
 
 ### Ecological Models {/* #ecological-models */}
 
-Three case studies that embed a cooperation problem inside a spatial, ecological setting rather than an abstract Moran process, plus the kin-selection ladder, which rebuilds the Moran kin-selection model step by step towards such a setting. (Spatial Altruism, once a fourth case study here, is now in Display 3, because it rebuilds the model of one named paper rather than an original scenario built for this site.)
+Three case studies that embed a cooperation problem inside a spatial, ecological setting rather than an abstract Moran process, plus the kin-selection ladder, which rebuilds the Moran kin-selection model step by step towards such a setting. (Spatial Altruism, once a fourth case study here, is now in Display 4, because it rebuilds the model of one named paper rather than an original scenario built for this site.)
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
@@ -137,7 +177,7 @@ Three case studies that embed a cooperation problem inside a spatial, ecological
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 2:</strong> Ecological evolved-cooperation models; the three case studies each have a browser replay, and the ladder is documented on <a href="/evolved-cooperation/kin-selection-progress#the-ladder-in-detail">Kin Selection: Definition and Progress</a>.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 3:</strong> Ecological evolved-cooperation models; the three case studies each have a browser replay, and the ladder is documented on <a href="/evolved-cooperation/kin-selection-progress#the-ladder-in-detail">Kin Selection: Definition and Progress</a>.</figcaption>
 </figure>
 
 ### Published Models Rebuilt: Evolution
@@ -201,10 +241,10 @@ From-scratch rebuilds of named papers in which cooperation, or behavior close to
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 3:</strong> Published models of evolved cooperation, rebuilt from scratch.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 4:</strong> Published models of evolved cooperation, rebuilt from scratch.</figcaption>
 </figure>
 
-## 1. Cooperation Through Learning
+## 1b. Cooperation Through Learning {/* #1-cooperation-through-learning */}
 
 ### Models Built for This Site
 
@@ -255,7 +295,7 @@ The [Prisoner's Dilemma](/learned-cooperation/prisoners-dilemma) and [Repeated P
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 4:</strong> Models of learned cooperation built for this site, with no evolutionary component.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 5:</strong> Models of learned cooperation built for this site, with no evolutionary component.</figcaption>
 </figure>
 
 ### Published Models Rebuilt: Learning
@@ -307,12 +347,12 @@ From-scratch rebuilds of named papers in which agents learn to cooperate or fail
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 5:</strong> Published models of learned cooperation, rebuilt from scratch.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 6:</strong> Published models of learned cooperation, rebuilt from scratch.</figcaption>
 </figure>
 
 ## 2. Nature and Nurture Combined
 
-Models in which an inherited genome evolves while individuals learn. They are **not about cooperation**: they study abstract search tasks, survival and bodies. The first three rebuild published models and are behind the site's two-timescale claim; see [The Baldwin Effect](/learning-selection-interaction/baldwin-effect) for the underlying concept. The direct tests of that claim, that the two can work better together than either alone, are the Ackley and Littman (1991) rebuild in Display 6 and Trial 14 in the [trial log](/learning-selection-interaction/darwin-baldwin-trial-log). The same log covers the other trials with inherited traits in PredPreyGrass, most of which found no reliable effect.
+Models in which an inherited genome evolves while individuals learn. They are **not about cooperation**: they study abstract search tasks, survival and bodies. The first three rebuild published models and are behind the site's two-timescale claim; see [The Baldwin Effect](/learning-selection-interaction/baldwin-effect) for the underlying concept. The direct tests of that claim, that the two can work better together than either alone, are the Ackley and Littman (1991) rebuild in Display 7 and Trial 14 in the [trial log](/learning-selection-interaction/darwin-baldwin-trial-log). The same log covers the other trials with inherited traits in PredPreyGrass, most of which found no reliable effect.
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
@@ -359,7 +399,7 @@ Models in which an inherited genome evolves while individuals learn. They are **
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 6:</strong> Models that combine evolution and learning, outside cooperation.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 7:</strong> Models that combine evolution and learning, outside cooperation.</figcaption>
 </figure>
 
 ## Goal: Cooperation From Both Together
@@ -411,50 +451,10 @@ Models in which cooperation is both learned within a lifetime and shaped by sele
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 7:</strong> The two-timescale simulations, in which cooperation is learned and selected.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 8:</strong> The two-timescale simulations, in which cooperation is learned and selected.</figcaption>
 </figure>
 
 Two more models combine both processes but have no page here: a [model of households](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/kin_selection/learning/README.md) in which care for kin is learned, and a [hunt](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/stag_hunt_forward_view_nature_nurture/README.md) in PredPreyGrass with a learned choice to join and an inherited tendency to cooperate. The front page says [where they stand](/#where-each-question-stands).
-
-## The PredPreyGrass Worlds
-
-The two versions of the project's main world. Experiments on both questions run in them: the hunts in Display 4 and the evolving bodies in Display 6 use the continuous version.
-
-<figure className="site-table-figure">
-  <div className="site-table-scroll">
-    <table className="site-table site-table--bordered site-table--striped">
-      <colgroup>
-        <col style={{ width: '18%' }} />
-        <col style={{ width: '15%' }} />
-        <col style={{ width: '48%' }} />
-        <col style={{ width: '19%' }} />
-      </colgroup>
-      <thead>
-        <tr>
-          <th>Model</th>
-          <th>Process</th>
-          <th>What it shows</th>
-          <th>Explore</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>PredPreyGrass</td>
-          <td>Evolution + Learning</td>
-          <td>A predator-prey-grass ecology on a grid, the project's main world, in which predators stand for humans. Used to test whether the genome needs a direct channel into individual behavior for selection-driven behavioral evolution to become visible, and later whether costly cooperation can last there, which has <a href="/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion">not been shown</a>.</td>
-          <td><a href="/learning-selection-interaction/predpreygrass">PredPreyGrass</a></td>
-        </tr>
-        <tr>
-          <td>PredPreyGrassContinuous</td>
-          <td>Learning</td>
-          <td>The same ecosystem in open space with physical movement. Asks how predators and prey that keep learning against each other develop, and which settings let both survive.</td>
-          <td><a href="/learning-selection-interaction/predpreygrass-continuous">PredPreyGrassContinuous</a></td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-  <figcaption className="site-table-caption"><strong>Display 8:</strong> The PredPreyGrass worlds, on a grid and in continuous space.</figcaption>
-</figure>
 
 ## References
 

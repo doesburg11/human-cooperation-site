@@ -11,7 +11,7 @@ import GithubLink from '@site/src/components/GithubLink';
 
 <GithubLink href="https://github.com/doesburg11/SequentialSocialDilemmas" />
 
-## 1. The question the paper asks
+## 1. The Question the Paper Asks
 
 <div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>McKee, Hughes, Zhu, Chadwick, Koster, Castañeda, Beattie, Graepel, Botvinick & Leibo (2023), *A Multi-Agent Reinforcement Learning Model of Reputation and Cooperation in Human Groups*, asks whether an intrinsic motivation for <strong>reputation</strong> — an aversion to having a worse standing than the group average — can, on its own, produce the same group coordination strategies that DeepMind's human participants showed when they could see each other's contributions (an <strong>identifiable</strong> condition) versus when they couldn't (<strong>anonymous</strong>).</div>
 
@@ -19,7 +19,7 @@ This is the **learned, reinforcement-learning analog of indirect reciprocity** �
 
 It reuses the same **Cleanup** public-goods environment central to [Hughes et al. (2018)](/learned-cooperation/hughes2018) — a river that needs cleaning, an orchard whose regrowth depends on it — with an added reputation reward term and a manipulation of what each agent can observe about the group's contributions.
 
-## 2. The mechanism
+## 2. The Mechanism
 
 Each agent's reward is its ordinary Cleanup reward plus a reputation term:
 
@@ -34,11 +34,11 @@ Two metrics from the paper's own supplementary information are computed post-hoc
 - **Territoriality** — whether the same group members tend to visit the same river locations (low) or whether agents stake out disjoint "territories" (high). The paper predicts identifiability *lowers* this.
 - **Turn-taking** — a recency-weighted score over the sequence of agents entering the river. The paper predicts identifiability *raises* this, and that it's positively associated with collective return.
 
-## 3. This site's replication
+## 3. This Site's Replication
 
 An implementation of the reputation mechanism and both metrics, layered on top of the [SequentialSocialDilemmas](https://github.com/doesburg11/SequentialSocialDilemmas) repository's Cleanup environment (an engineering port of the original open-source SSD codebase to Ray RLlib's current API stack — see that repository's own README for how it relates to [Leibo2017](/learned-cooperation/leibo2017) and [Hughes2018](/learned-cooperation/hughes2018)), is available there under `cleanup_reputation`.
 
-## 4. Status: training collapsed before reputation could matter
+## 4. Status: Training Collapsed Before Reputation Could Matter
 
 <div style={{ backgroundColor: '#FBEAEA', border: '1px solid #F5D6D6', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>In the runs of 2026-09-09 this experiment did not produce meaningful cleaning behavior in <strong>either</strong> condition, so it could not test the paper's identifiable-vs-anonymous claim at all. A 6-run comparison (identifiable/anonymous × 3 seeds, PPO, 5 agents, 10M steps each) ends with near-zero return and near-zero successful cleaning across the board — split into two distinct patterns: total avoidance of the river (4 of 6 runs) versus agents occupying the river almost the entire episode and hardly cleaning it (the other 2: no cleaning action in one, 3 in the other, in 1,000 steps). Investigation stopped there (2026-09-09).</div>
 

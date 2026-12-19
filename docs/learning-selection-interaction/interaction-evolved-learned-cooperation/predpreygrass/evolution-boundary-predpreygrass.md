@@ -9,7 +9,7 @@ slug: /learning-selection-interaction/evolution-boundary-predpreygrass
 
 Populations can change over time for more than one reason, and it matters which one is doing the work. This page draws a precise line between three kinds of change that can look similar from the outside — ecological population dynamics, within-lifetime learning, and true Darwinian selection — and uses it to say exactly what each PredPreyGrass variant implements.
 
-## Three axes of Darwinian selection
+## Three Axes of Darwinian Selection
 
 Darwinian evolution is not one thing. It can act on three distinct kinds of heritable variation, each answering a different question:
 
@@ -19,11 +19,11 @@ Darwinian evolution is not one thing. It can act on three distinct kinds of heri
 
 A crucial distinction cuts across all three: **learning modifies behavior within a lifetime; evolution modifies which variants are inherited.** Learning alone is not evolution unless the resulting variation is itself heritable.
 
-### The same variable can belong to different axes
+### The Same Variable Can Belong to Different Axes
 
 Energy-related parameters are a useful test case, because the same kind of variable can fall on either side depending on what role it plays. A parameter that sets the ongoing cost of existing or acting — how much energy an agent burns just by being alive each step — is morphological: it describes the physiology of the body. A parameter that gates *when* reproduction happens — an energy threshold that must be crossed before an agent can reproduce — is life-history: it regulates timing and allocation, not the cost of existing. In PredPreyGrass's [base environment](https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/non_evolutionary/base_environment), `energy_loss_per_step_predator` and `energy_loss_per_step_prey` are morphological in this sense, while `predator_creation_energy_threshold` and `prey_creation_energy_threshold` are life-history (values current at time of writing — check [`config_env.py`](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/non_evolutionary/base_environment/config_env.py) for the current numbers). Notably, reproduction in the base environment is a pure energy-threshold rule with no separate cooldown timer and no aging mechanic — an agent can reproduce again as soon as it re-crosses the threshold.
 
-## What each PredPreyGrass variant actually implements
+## What Each PredPreyGrass Variant Actually Implements
 
 Applying these axes to the codebase gives three clearly different tiers, corresponding to three families of experiment already on this site:
 
@@ -47,7 +47,7 @@ Starting from an all-slow population, both predators and prey drifted toward the
 
 **Crossing into true behavioral (policy) evolution requires something further.** The [Darwin/Baldwin Trial Log](/learning-selection-interaction/darwin-baldwin-trial-log) documents this distinction empirically, without originally framing it this way: none of the ten trials (1-10) under the shared-policy architecture showed selection-driven drift against a neutral control, across six differently-mechanised heritable traits and two full statistical replications (seven null, one rejected, one paused, one stopped early; Trial 11, a positive control on the same architecture, gave only a weak predator signal). Trial 12 gave each agent its own genome-initialized network instead of a policy shared across the species, and it ran in a rebuild of the world of [Ackley & Littman (1991)](/learning-selection-interaction/ackley-littman-1991) instead of PredPreyGrass's own ecology. It produced the track's first statistically decisive positive result (p < 0.00001 against every degraded condition). Because both changed at once, that result does not show which of the two made the effect visible. In the terms of this page, Trials 1-10 never left the "ecology + learning + morphological evolution" tier, no matter which trait was varied, because the policy itself stayed shared. Trial 12 crossed into genuine behavioral evolution: policy identity became heritable, and differential reproduction could change which policy variants persisted.
 
-## A litmus test
+## A Litmus Test
 
 One question distinguishes ecology-with-learning from genuine behavioral evolution, regardless of which specific traits or mechanisms are involved:
 

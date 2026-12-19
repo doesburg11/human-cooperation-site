@@ -13,13 +13,13 @@ import FounderEffectReplay from '@site/src/components/FounderEffectReplay';
 
 This is the direct theoretical foundation for a question this site returns to repeatedly: [evolution shapes *what* an agent wants; within-lifetime learning shapes *how it gets it*](/learning-selection-interaction/theory). This paper is where that distinction is made computationally precise for the first time.
 
-## 1. The question the paper asks
+## 1. The Question the Paper Asks
 
 In computational RL, reward functions determine the problem an agent is trying to solve — but RL theory is "completely insensitive to the source of rewards." The paper argues this is misleading if you want to relate RL to real animal reward systems, for a specific reason: primary rewards in animals are hard-wired by evolution because of their relevance to reproductive success, but the precise *form* that hard-wiring takes is an open evolutionary design question, not something RL theory addresses.
 
 The paper's proposal: treat reward-function design itself as something evolution optimizes, and formalize what an *optimal* reward function means once fitness — not reward — is evolution's actual currency.
 
-## 2. All reward is internal
+## 2. All Reward Is Internal
 
 Before formalizing anything, the paper makes an argument about *where* reward signals live at all. The usual RL picture shows an agent receiving reward from its environment. But for an animal, "environment" is misleading shorthand — reward signals (a dopamine response, a hunger signal) are always generated *inside* the organism, by systems that are themselves part of what the organism must adapt to. Once you accept that, the internal/external distinction that usually organizes discussions of "intrinsic vs. extrinsic" reward stops being about where the signal is generated (always internal) and becomes a question about *what part of the internal architecture generated it, and for what*.
 
@@ -40,7 +40,7 @@ Before formalizing anything, the paper makes an argument about *where* reward si
 
 This reframing also dissolves a definitional headache. Psychologists distinguish *extrinsic* motivation (doing something for a specific rewarding outcome) from *intrinsic* motivation ("doing something because it is inherently interesting"), but the line between them is notoriously hard to draw precisely. The paper's move: both kinds of reward are primary, hard-wired signals — the only real difference is what regularity in the organism's evolutionary history each one tracks. Intrinsically motivated behaviors (exploration, play, manipulation) got wired in because *those behaviors themselves* paid off in fitness across generations, not because they were ever paired with satisfying a biological need in any individual's own lifetime.
 
-## 3. The Optimal Reward framework
+## 3. The Optimal Reward Framework
 
 The formal definition, stripped to its essentials:
 
@@ -53,7 +53,7 @@ The critical move is keeping **G** (fitness — evolution's actual currency) and
 
 This yields a specific hypothesis about *what kind of information* ends up in each function: since $i_A^*$ is optimized across a whole *distribution* of environments, it should end up encoding **regularities that hold across environments** (and interactions between the environment distribution and the agent's own fixed structure) — while the **value function an agent learns within a single lifetime** captures regularities specific to *that* environment, which don't generalize and don't need to. That is the same fast-timescale/slow-timescale split this site's [two-timescale framework](/learning-selection-interaction/theory#fast-and-slow-dynamics) runs on throughout — here it's the *reward function itself*, not just the policy, that sits on the slow, evolutionary side.
 
-## 4. Hungry-Thirsty domain: an emergent drive for water
+## 4. Hungry-Thirsty Domain: An Emergent Drive for Water
 
 The first experiment: a 6×6 gridworld (four 3×3 rooms connected by gaps in barriers), with one fixed food location and one fixed water location per sampled environment. An `eat` action only works at the food location; a `drink` action only works at the water location. Eating removes hunger for one step; **only not-being-hungry increments fitness** — there is *no* fitness credit anywhere for drinking. But thirst has a structural bite: a thirsty agent's `eat` action simply fails. An agent that ignores water eventually can't eat at all.
 
@@ -66,7 +66,7 @@ Two more findings from this experiment are worth carrying forward:
 - Fitness under a given reward function turned out to be **high-variance and multimodal** across otherwise-identical agent lifetimes — for all four reward functions tested, not just the good ones — and fitness-based reward (rewarding only the literal fitness event) did badly more than half the time.
 - Fitness as a function of the *size* of the thirst penalty is **sharply peaked**: a zero penalty (ignore thirst entirely) performs far worse, but so does too large a penalty. Only a narrow band of penalty magnitudes actually helps.
 
-## 5. Boxes domain: an emergent drive for exploration and manipulation
+## 5. Boxes Domain: An Emergent Drive for Exploration and Manipulation
 
 The second experiment isolates a different, more clearly *intrinsic*-flavored case. Two boxes sit at fixed locations; an `open` action opens a box, and food can only be eaten from a box that is both open *and* currently stocked. A closed box always has food; an open box only has food for one step right after being opened, then a 0.1 chance per step of swinging shut again. So getting fed requires: find a closed box, open it, eat *immediately*. Only eating increments fitness — opening a box, by itself, earns nothing under the literal fitness function.
 
@@ -76,14 +76,14 @@ The experiment ran two conditions. In **CONSTANT**, food is available in boxes f
 
 This is the paper's clearest illustration of a reward that would ordinarily be called "intrinsically motivated" (curiosity about manipulating objects, entirely decoupled from any currently-available payoff) emerging from nothing but evolutionary optimization for fitness under a *distal*, delayed relationship to that fitness.
 
-## 6. What the two experiments show, together
+## 6. What the Two Experiments Show, Together
 
 The paper draws two general conclusions that go beyond either individual experiment:
 
 1. **A single evolved reward function can implicitly combine multiple, differently-related aspects of the domain.** In Hungry-Thirsty, one reward function balances a directly fitness-relevant component (hunger) against an indirectly relevant one (thirst) in a single scalar. In Boxes, it balances hunger against curiosity about box state. The precise shape of the optimal reward is determined by the single global goal of maximizing fitness, but its relationship to that goal can be as indirect as "reward curiosity about the very object that will matter later."
 2. **Two genuinely different kinds of adaptation are doing the work, at two different timescales** — exactly the split named in §3 above: the *global*, cross-environment search for the reward function itself (evolution's job), and the *local*, within-lifetime adaptation of a value/policy function to the specifics of one sampled environment (ordinary RL's job). Neither one, alone, is what the paper is arguing for — it's their combination, with the reward function itself sitting on the slow, evolved side of the boundary rather than being handed to the agent from outside.
 
-## 7. Where this sits, and what it connects to on this site
+## 7. Where This Sits, and What It Connects to on This Site
 
 This paper is a close cousin of [Ackley & Littman (1991)](/learning-selection-interaction/ackley-littman-1991) but answers a different question with a different method. Ackley & Littman ask whether combining *an* evolved reward function (their fixed "evaluation network") with lifetime learning beats either mechanism alone, in one ecological architecture — and demonstrate it empirically at scale. Singh, Lewis & Barto instead formalize *why* an evolved reward function should be expected to diverge from the fitness criterion it's selected for, and demonstrate that divergence directly, by exhaustively searching small hand-parameterized reward spaces in two transparent toy domains with ordinary Q-learning as the lifetime learner. Together they make the same underlying claim from two different directions: one architectural and large-scale, one formal and small-scale.
 
@@ -153,7 +153,7 @@ The paper itself identifies its closest prior relative as Uchibe & Doya (2008), 
 
 This project's own work connects to this paper directly, not just by analogy: [Trial 12 of the Darwin/Baldwin Trial Log](/learning-selection-interaction/darwin-baldwin-trial-log) (the `eco_evolutionary_erl_baldwin` module, run in a rebuild of Ackley & Littman's world rather than in [PredPreyGrass](/learning-selection-interaction/predpreygrass)) already gives each agent an evolved, lifetime-fixed "evaluation network" — a reward function under genetic control, exactly as this paper formalizes — separate from a live action network adjusted by within-lifetime RL. Per-agent lineage logging now exists there specifically to ask this paper's question of that architecture directly: does the evolved reward converge on a dense, always-available proximate substitute (e.g. weighting immediate energy/health state heavily) rather than one that tracks reproduction events themselves — the same "food reward instead of maximize descendants" divergence this paper demonstrates in miniature. The result, at n=30, is in §8 below.
 
-## 8. A worked example: is a sparse "reproduction only" reward a fitness function in disguise?
+## 8. A Worked Example: Is a Sparse "Reproduction Only" Reward a Fitness Function in Disguise?
 
 This project's shared-policy PredPreyGrass modules mostly train on a deliberately sparse reward: a fixed bonus paid only at a reproduction event, nothing paid for anything else (see [PredPreyGrass](/learning-selection-interaction/predpreygrass): "agents are rewarded only for reproducing — a deliberately sparse signal"). That reward is worth examining through this paper's lens, because it's a real example of the $i_A$ / $G$ distinction from §3 collapsing rather than holding.
 
@@ -169,7 +169,7 @@ The module that does test this paper's real mechanism is `eco_evolutionary_erl_b
 
 One caveat survives replication unchanged: single-channel correlation isn't the same as causal irrelevance — fitness depends on the whole policy learned against all channels jointly, not any one channel in isolation. The mismatch between evolved weight and marginal correlation is consistent across 30 seeds and consistent with divergence, but it was not tested against a neutral-drift control, and it is not a causal decomposition of the policy. When Trial 13 ported the same question into PredPreyGrass and did apply a drift-versus-selection test to the evolving weights, they were statistically indistinguishable from drift ([Trial Log](/learning-selection-interaction/darwin-baldwin-trial-log), Trial 13). (The 30-seed combined analysis also surfaced a real memory bug — an early version loaded all 161M rows as Python objects and got OOM-killed at 89GB RAM — fixed by parsing straight into numpy arrays instead.) Full numbers live in the module's [`RESULTS.md` §17](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/eco_evolutionary_erl_baldwin/RESULTS.md).
 
-## 9. A single run: does a discovered reward survive as a fixed founder reward? {/* #9-a-running-experiment-does-a-discovered-reward-survive-as-a-fixed-founder-reward */}
+## 9. A Single Run: Does a Discovered Reward Survive as a Fixed Founder Reward? {/* #9-a-running-experiment-does-a-discovered-reward-survive-as-a-fixed-founder-reward */}
 
 Section 8 established that `eval_weights` diverges from `offspring_count` at the population level. That raises a sharper, more literal question: take one specific, real evolved genome — not a statistical summary of many — and clone its `eval_weights` into every founder of a brand-new population, with evolution switched off (`L` strategy: the genome is copied exactly, no mutation; only within-lifetime RL learning still runs). Does a population survive on a reward function whose only claim to validity is that one individual, once, was selected while carrying it?
 

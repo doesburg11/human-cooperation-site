@@ -20,7 +20,7 @@ Religion can be examined at several levels without assuming that every belief or
 <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> Four questions about the emergence and persistence of religious beliefs and practices.</figcaption>
 </figure>
 
-## Reading the four layers
+## Reading the Four Layers
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
@@ -66,7 +66,7 @@ Religion can be examined at several levels without assuming that every belief or
 
 The layers form a possible causal sequence, **mechanism → behavior → consequence → selection**. A present-day benefit does not by itself establish the original cause of a practice. A by-product can later be shaped by cultural selection, and a practice that strengthens cooperation within a group may also sharpen boundaries between groups.
 
-## A testable PredPreyGrass example
+## A Testable PredPreyGrass Example
 
 One hypothesis is **supernatural monitoring**: agents acquire a socially transmitted expectation that cheating is punished even without an observer. This might reduce cheating, change the stability of cooperation, and alter the reproduction or persistence of agents carrying the belief. Each arrow requires a separate test. A useful comparison would hold ecological conditions constant while varying belief transmission, the cost of rituals or compliance, and the availability of ordinary observation and punishment.
 

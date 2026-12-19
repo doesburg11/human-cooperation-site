@@ -7,7 +7,7 @@ slug: /learning-selection-interaction/open-ended-evolution
 
 # Open-Ended Evolution and How to Measure It
 
-## 1. The core idea in one sentence
+## 1. The Core Idea in One Sentence
 
 An evolving system is *open-ended* when it keeps producing new things, such as new
 forms, behaviours and ways of living together, instead of settling into a fixed end
@@ -21,7 +21,7 @@ Drift, mutation and turnover move a population even when nothing new and useful 
 being found. This page explains how the field separates real novelty from that
 background change, and how this project applies those ideas.
 
-## 2. Why it matters here
+## 2. Why It Matters Here
 
 The project asks whether cooperation, and eventually human-like behaviour, can emerge
 in agents that both evolve and learn. Open-endedness matters for this in two ways.
@@ -35,7 +35,7 @@ in agents that both evolve and learn. Open-endedness matters for this in two way
   has stopped moving. Before building such a signal, it is worth checking whether
   behaviour has in fact stopped moving.
 
-## 3. What counts as open-ended?
+## 3. What Counts as Open-Ended?
 
 There is no single agreed definition. A workshop review (Taylor et al., 2016) lists
 several *hallmarks* that are usually taken together:
@@ -51,7 +51,7 @@ A system can show some hallmarks without others. A population can change forever
 cycling between the same few states, which is change without novelty. Or it can be
 very diverse without anything new arising, which is ecology without innovation.
 
-## 4. The central problem: change is cheap
+## 4. The Central Problem: Change Is Cheap
 
 In any finite population, random genetic drift changes gene frequencies every
 generation, even with no selection at all. Mutation keeps adding variants that are
@@ -64,9 +64,9 @@ system. Another is a neutral marker that follows the actual family tree without 
 being expressed. Everything that follows is a different way of building that
 comparison.
 
-## 5. How the field measures it
+## 5. How the Field Measures It
 
-### Evolutionary activity statistics (Bedau & Packard)
+### Evolutionary Activity Statistics (Bedau & Packard)
 
 Bedau and Packard (1992) proposed measuring *evolutionary activity*.
 - Choose **components**, for example alleles or genotypes.
@@ -83,7 +83,7 @@ A known catch: a single component held in place by *stabilising* selection also 
 as long-lived activity. Persistence measures success; it does not by itself measure
 novelty.
 
-### The MODES toolbox (Dolson et al., 2019)
+### The MODES Toolbox (Dolson Et Al., 2019)
 
 MODES (Measurements of Open-ended Dynamics in Evolving Systems) defines four simple
 metrics over components that pass a filter:
@@ -114,7 +114,7 @@ The trade-off matters in practice:
 - With a shadow run, you need a faithful selection-free twin of your system, which can
   be hard to build.
 
-### Open-ended learning systems: POET and ANNECS
+### Open-Ended Learning Systems: POET and ANNECS
 
 In machine learning, *POET* (Wang, Lehman, Clune & Stanley, 2019) generates new
 training environments together with agents that solve them. *Enhanced POET* (Wang et
@@ -123,7 +123,7 @@ environments that were created and solved. An environment counts only if it is n
 passes a minimal "not too easy, not too hard" criterion, and is eventually solved by the
 system. It is an example of a "novelty that matters" count.
 
-## 6. Open-ended *learning*: learning progress
+## 6. Open-Ended *Learning*: Learning Progress
 
 Oudeyer and colleagues (Oudeyer, Kaplan & Hafner, 2007) proposed that an agent can
 drive its own development by seeking situations where its **learning progress** is
@@ -139,7 +139,7 @@ learning progress could restart exploration on the individual timescale. If the
 population never settles, that motivation is weaker. Either way, it is worth knowing
 which case you are in before adding such a signal.
 
-## 7. Worked example: three checks in PredPreyGrass
+## 7. Worked Example: Three Checks in PredPreyGrass
 
 The [`eco_evolutionary_erl_coevolution`](https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/evolutionary/discrete_space/eco_evolutionary_erl_coevolution)
 module (Trial 14 in the [trial log](/learning-selection-interaction/darwin-baldwin-trial-log))
@@ -199,7 +199,7 @@ the innate policy keep moving into new regions faster than drift?**
   Details, numbers and limits are in
   [RESULTS.md §11–13](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/eco_evolutionary_erl_coevolution/RESULTS.md).
 
-## 8. Common misconceptions
+## 8. Common Misconceptions
 
 - **"The population is still changing, so evolution is open-ended."** Drift alone keeps
   populations changing. You need a neutral comparison.

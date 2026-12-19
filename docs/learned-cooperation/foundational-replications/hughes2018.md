@@ -11,13 +11,13 @@ import GithubLink from '@site/src/components/GithubLink';
 
 <GithubLink href="https://github.com/doesburg11/Hughes2018" />
 
-## 1. The question the paper asks
+## 1. The Question the Paper Asks
 
 <div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>[Leibo et al. (2017)](/learned-cooperation/leibo2017) showed that independent reinforcement learners dropped into a spatial social dilemma don't automatically cooperate — the environment's own structure decides whether cooperation or defection is the easy default. Hughes, Leibo, Phillips, Tuyls, Dueñez-Guzmán, Castañeda, Dunning, Zhu, McKee, Koster, Roff & Graepel (2018), *Inequity Aversion Improves Cooperation in Intertemporal Social Dilemmas* (NeurIPS 2018), ask whether giving agents an *intrinsic* motivation — an aversion to unequal outcomes, borrowed from behavioral-economics models of human fairness preferences — can push that default toward cooperation, without any change to the extrinsic reward structure itself.</div>
 
 Their answer, in the paper: yes, and the mechanism matters in a specific, asymmetric way. An agent with **disadvantageous inequity aversion** feels bad about earning *less* than its groupmates (envy); one with **advantageous inequity aversion** feels bad about earning *more* (guilt). The paper's headline claim is that guilt — the advantageous term — is what actually drives cooperation up in **Cleanup**, a public-goods dilemma where apples only regrow if someone cleans a shared river that yields no reward itself. In **Harvest**, a tragedy-of-the-commons dilemma with no such division-of-labor structure, it is the other way round: the paper reports a small improvement from guilt and a much larger one from envy.
 
-## 2. The mechanism: subjective reward, not objective reward
+## 2. The Mechanism: Subjective Reward, Not Objective Reward
 
 Each agent's actual training reward is not its raw extrinsic payoff `r_e` (apples eaten) but a modified subjective reward:
 
@@ -27,18 +27,18 @@ r_i = r_e^i − (α / (n−1)) · Σ max(r_e^j − r_e^i, 0) − (β / (n−1)) 
 
 where the first sum (weighted by `α`) is the *disadvantageous* term — penalizing falling behind the group — and the second (weighted by `β`) is the *advantageous* term — penalizing exceeding it. Critically, this comparison is computed over each agent's own **temporally smoothed** trace of past extrinsic rewards, not the instantaneous per-step payoff — the paper's "intertemporal" framing: an agent compares its own recent trajectory to its groupmates', not this single step's payoff to this single step's payoff.
 
-## 3. Two environments, one mechanism, opposite predicted roles
+## 3. Two Environments, One Mechanism, Opposite Predicted Roles
 
 - **Cleanup.** Apples give reward; a shared river accumulates waste over time and stops producing apples once fully polluted. Cleaning the river costs an agent foraging time and yields no reward itself — a genuine public good. The paper's Fig. 3A claims **advantageous** inequity aversion (guilt), and not disadvantageous (envy), is what raises collective return over an unmodified baseline here, because guilt is what makes an agent willing to accept the personally costly, group-beneficial act of cleaning.
 - **Harvest.** Apples regrow faster wherever more apples already stand nearby, so over-harvesting collapses local regrowth for everyone, the harvester included. There's no division of labor to protect — cooperation here just means restraint — and here the paper's Fig. 4 reports a small improvement from guilt and a much larger one from envy, which leads agents to fine those who over-harvest.
 
-## 4. This site's from-scratch replication
+## 4. This Site's From-Scratch Replication
 
 A from-scratch reproduction of both environments and the inequity-aversion reward mechanism, with an independent actor-critic training loop (no dependency on any other author's or repository's code), is available in the [Hughes2018](https://github.com/doesburg11/Hughes2018) repository. It's a sibling to [Leibo2017](/learned-cooperation/leibo2017) in build philosophy (from-scratch, paper text only) and shares its environment family with the [SequentialSocialDilemmas](https://github.com/doesburg11/SequentialSocialDilemmas) engineering port, which includes a simpler, opt-in version of the same inequity-aversion mechanism and hosts [this site's McKee et al. (2023) reputation experiment](/learned-cooperation/mckee2023).
 
 **What's matched vs. simplified.** Cross-checked directly against DeepMind's own dmlab2d reference implementation and Eugene Vinitsky's independent open-source port, both environments' core mechanics (action space, observation window, beam) follow the paper. The apple respawn probability in Cleanup follows those two implementations, which agree with each other but not with the paper's text. The subjective-reward formula above is implemented as published, including the intertemporal smoothing. Since 17 December 2026 Cleanup also uses the paper's map (Fig. 1A) and the paper's weights for guilt and envy; before that it did not (see section 5). Harvest still uses the repository's own map.
 
-## 5. Status: the paper's claims did not get a fair test
+## 5. Status: The Paper's Claims Did Not Get a Fair Test
 
 <div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>The runs, which ended on 2026-12-17, neither confirm nor refute the paper. In <strong>Cleanup</strong>, guilt gave no gain, but training was far shorter than in the paper. In <strong>Harvest</strong>, guilt made no difference and envy a small one, but with episodes of 200 steps instead of the paper's 1,000. In both games guilt and envy were also much weaker than in the paper. A longer Cleanup run, with these faults corrected, was stopped early and gave no verdict.</div>
 

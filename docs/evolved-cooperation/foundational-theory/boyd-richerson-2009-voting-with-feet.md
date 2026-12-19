@@ -11,17 +11,17 @@ import GithubLink from '@site/src/components/GithubLink';
 
 <GithubLink href="https://github.com/doesburg11/BoydRicherson2009" />
 
-## 1. The question the paper asks
+*Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), no level, no dilemma (a coordination game: each behavior does best when common, so there is no temptation to defect): arises only as spread from a foothold (the group-beneficial behavior spread from a society holding 14% of the population, about 40% at high migration, not from 1%); lasts and level 1 not tested ([Experiment Map](/evidence-so-far#experiment-map), entry "Boyd & Richerson (2009)").
+
+## 1. The Question the Paper Asks
 
 <div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>The companion paper to <a href="/evolved-cooperation/boyd-richerson-2009-culture">Culture and the Evolution of Human Cooperation</a> — same authors, same year, distinct model. Boyd & Richerson (2009), "Voting With Your Feet: Payoff Biased Migration and the Evolution of Group Beneficial Behavior" (<em>J. Theor. Biol.</em>), ask what happens when migration is <strong>nonrandom</strong>: people tend to move from societies they perceive as worse to ones they perceive as better, and — if migrants assimilate to their new society's norms rather than converting it to their own — does that payoff-biased migration reliably spread whichever behavior is actually group-beneficial?</div>
 
-*Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), no level, no dilemma (a coordination game: each behavior does best when common, so there is no temptation to defect): arises only as spread from a foothold (the group-beneficial behavior spread from a society holding 14% of the population, about 40% at high migration, not from 1%); lasts and level 1 not tested ([Experiment Map](/evidence-so-far#experiment-map), entry "Boyd & Richerson (2009)").
-
-## 2. The mechanism
+## 2. The Mechanism
 
 Two subpopulations, each with a frequency of behavior 1. Within each, payoffs form a coordination game set by `d`, `h` and `g`: each behavior does best when it is common, and behavior 1 is the group-beneficial one, with the higher payoff when common. Each generation, individuals imitate a random group-mate with a probability proportional to the payoff difference (strength `beta`), which pulls each group toward its local majority. Then individuals migrate to the other subpopulation: `m0` sets the baseline migration rate, which is biased by `mu` toward the subpopulation with the higher average payoff ("voting with your feet"). Whether cultural diversity between the two societies survives, or one behavior sweeps the whole population, depends also on the payoff and bias parameters and the starting sizes; for fixed values of those, the comparison of migration with local imitation is summarized mainly by the ratio `m0 / beta`.
 
-## 3. This site's replication
+## 3. This Site's Replication
 
 A from-scratch, independently reviewed reproduction of the paper's model, using its own Fig. 6 parameters, is available in the [BoydRicherson2009](https://github.com/doesburg11/BoydRicherson2009) repository's `voting_with_feet/` module.
 
@@ -78,7 +78,7 @@ Display 1 compares the highest migration at which the two societies still differ
 
 Figure 6 matches closely. For Figure 7 the order is the same, but the range is 1.4 to 1.9 times as wide in the rebuild. The reason is not known. The printed values may contain a misprint: they give a tipping point of 0.6, while the caption says 0.7.
 
-## 4. Result: the paper's main claim holds for its Figure 6 settings, with a caveat about welfare
+## 4. Result: The Paper's Main Claim Holds for Its Figure 6 Settings, with a Caveat About Welfare
 
 <div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}><strong>Key message:</strong> if groups keep their own culture well and migrants prefer the better society, the attractive institution ends up the more common one and the alternative survives, from a broad range of starting sizes. If one society starts extremely small, one institution can take over even then. If migration dominates, one institution takes over everywhere. Which one depends both on how attractive it is and on the starting sizes: a large, less attractive society can swamp a small attractive one.</div>
 

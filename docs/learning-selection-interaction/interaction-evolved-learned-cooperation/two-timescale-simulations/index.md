@@ -19,7 +19,7 @@ The common architecture is:
 2. Slow timescale: selection across generations
 3. Shared topology: all three models place agents on a **ring network** — see [Appendix: The ring network](/learning-selection-interaction/simulations/appendices#the-ring-network) for the rationale and per-model neighbor counts.
 
-## Model progression
+## Model Progression
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
@@ -63,7 +63,7 @@ The common architecture is:
 	<figcaption className="site-table-caption"><strong>Display 1:</strong> Three-model progression in learning and social complexity.</figcaption>
 </figure>
 
-## Navigate the simulation docs
+## Navigate the Simulation Docs
 
 - [Model 1: Trust Learning](/learning-selection-interaction/simulations/model-1)
 - [Model 2: Q-learning](/learning-selection-interaction/simulations/model-2)
@@ -71,7 +71,7 @@ The common architecture is:
 - [Network diversity experiment](/learning-selection-interaction/simulations/network-diversity)
 - [Appendices](/learning-selection-interaction/simulations/appendices)
 
-## Core takeaway
+## Core Takeaway
 
 Across all three models, cooperation is not a fixed trait. It is an adaptive outcome that depends on interaction structure, learning dynamics, and selective pressures acting over generations.
 
@@ -79,7 +79,7 @@ For which cooperation mechanisms are included and which are out of scope, see [A
 
 ---
 
-## What the theory page predicts — and what these simulations test
+## What the Theory Page Predicts — And What These Simulations Test
 
 The [theory page](/learning-selection-interaction/theory) sets out a broader conceptual framework than any single simulation can cover. The table below maps each theoretical concept to its status in this simulation suite.
 

@@ -214,11 +214,11 @@ Understanding its dynamics is essential for explaining how cooperation can arise
 
 In PredPreyGrass, learned cooperation forms the **nurture component** of a two-timescale theory of cooperation.
 
-## Learned Cooperation: from Defection to Cooperation
+## Learned Cooperation: From Defection to Cooperation
 
 This section takes the **nurture** side of the nature and nurture of cooperation and competition: how cooperation can arise from learning.
 
-### Why start with defection?
+### Why Start with Defection?
 
 Cooperation is non-trivial. In many strategic settings, selfish behavior is the local default.
 So the right starting point is:

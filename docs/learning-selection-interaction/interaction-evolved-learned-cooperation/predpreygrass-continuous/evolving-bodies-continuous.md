@@ -9,7 +9,7 @@ slug: /learning-selection-interaction/predpreygrass-continuous/evolving-bodies
 
 What happens in the continuous [PredPreyGrass](/learning-selection-interaction/predpreygrass-continuous) world when animals' bodies evolve while their behaviour is learned? Every animal carries three heritable genes, top speed, view distance and field of view, passed to its offspring with small mutations; one shared PPO policy per species learns how to use whatever body an animal has. The question behind it is the project's long-term one: can learning and evolution drive each other, as in a [Baldwin effect](/learning-selection-interaction/baldwin-effect)? This is Trial 15 of the [Darwin/Baldwin Trial Log](/learning-selection-interaction/darwin-baldwin-trial-log). The code and every number below are in the [`eco_evolutionary_continuous_traits`](https://github.com/doesburg11/PredPreyGrass/tree/main/predpreygrass/evolutionary/continuous_space/eco_evolutionary_continuous_traits) module of the PredPreyGrass repository.
 
-## Key findings
+## Key Findings
 
 - **Learning changed the direction of body evolution, from two starting points.** From one branch point, predator speed rose in all six runs in which the predator policy kept learning and fell in all six in which it was frozen (in one of them by only 0.004). The difference, +0.18 on the gene's log scale, has a 95% interval of +0.14 to +0.22 (exact randomization p = 0.005). This was the test fixed in advance after a single exploratory run. From a second branch point, with much slower predators, the same test gave +0.19 (95% interval +0.09 to +0.28, p = 0.005).
 - **Speed pays more under the learned predator policies.** With predator speeds set by hand and the same starting prey, extra speed paid about twice as much under the policies predators had learned as under the frozen one. Under the frozen policy faster lineages had more offspring but a smaller share of them survived; the learned predators turned more of their extra offspring into survivors.
@@ -22,11 +22,11 @@ What happens in the continuous [PredPreyGrass](/learning-selection-interaction/p
 
 Each gene is a log-ratio to the species' base value, between half and double. A larger capacity raises the animal's resting metabolic cost, in line with the energy cost of vision found in animals (Niven et al., 2007; Moran et al., 2015); moving still costs energy per unit of speed. The cost weights (speed 1.0, view distance 0.5, field of view 0.25 per unit of relative change) are starting guesses, not measured values. Inheritance is asexual. Each episode's founders are drawn from the animals alive at the end of the previous episode, so the gene pool evolves across episodes, while the PPO policy, which sees each animal's own genes, learns across the same episodes. A neutral control carries the genes in the same way but without any effect on the body, which shows how far genes drift by chance.
 
-## Expensive bodies: cheap animals and a collapsing ecosystem
+## Expensive Bodies: Cheap Animals and a Collapsing Ecosystem
 
 In the pilot, a single run with the cost weights above, the genes evolved under persistent selection: predator speed and vision and prey vision fell and prey field of view rose, each with a selection differential of one sign in every iteration and 5–30 times larger than in the neutral control. But evolution found cheap bodies rather than better ones. Predators became slow and short-sighted, cutting their resting cost to 0.44 of the base, and became numerous: 34 predators and 3 prey on average at episode ends, against 12 and 22 in the neutral control. Both species survived in 13 of 50 test episodes, against 46 of 50 in the control, and newer policies no longer beat older opponents.
 
-## Cheaper bodies: shorter, wider vision
+## Cheaper Bodies: Shorter, Wider Vision
 
 At half and a quarter of the pilot's costs, both runs were stable, with both species surviving in every test episode:
 
@@ -48,11 +48,11 @@ At half and a quarter of the pilot's costs, both runs were stable, with both spe
 
 The speed decline while measured selection still favoured speed shows the measure is incomplete: survival to the end of an episode, which decides who founds the next one, is not in it, and drift through the founder bottleneck, mutation near the gene limits and the changing policies could all contribute.
 
-## Behaviour or bodies?
+## Behaviour or Bodies?
 
 In these runs, a newer checkpoint is a newer policy together with newer bodies, so a change in hunting success mixes learning with evolution. Playing policies from iterations 300, 1,500 and 2,990 with the gene pools of each of those iterations separates the two. The prey's improvement was behaviour: newer prey policies were harder to catch, while their evolved bodies made no difference or made them slightly easier to catch. In the run at half the pilot's costs, predators caught less mostly because of their evolved bodies: under one fixed policy, catch risk fell from 4.24 with an early gene pool to 1.52 with the last one. In the run at a quarter of the costs, predators declined only slightly, through behaviour. Catch risk is hunting success, not fitness; predators that catch less but spend less energy waiting near grass may still do well.
 
-## Does learning change how bodies evolve?
+## Does Learning Change How Bodies Evolve?
 
 If behaviour adapts to the bodies it drives, a trait may only be worth having while behaviour keeps learning to use it. To test this, the quarter-cost run was branched at iteration 1,500 into four arms: both species learning, both frozen, only predators frozen, only prey frozen. Every arm continued for the same number of steps, starting from the same policies and with founders drawn afresh from the same pooled gene pool. A frozen policy stays exactly as it was at the branch point while the genes keep evolving. A first round with one run per arm suggested that predator speed rose only where predators kept learning; that contrast was then fixed as the test, and the four arms were run again with three new seeds each.
 
@@ -77,7 +77,7 @@ Averaging the two learning arms against the two frozen arms gives +0.18 (95% int
 
 Other genes, not tested in advance: prey speed changed by 0.15 less when prey learned than when they were frozen, and predators' view distance changed by 0.04 more when predators learned. A fifth arm with genes switched off, meant as a drift reference, turned out not to fit: with every animal on the base body, populations were much smaller and the genes drifted far more than in the other arms.
 
-## A second starting point
+## A Second Starting Point
 
 The test was repeated from a later point of the same training run (iteration 2,500), where predators had become much slower (speed gene +0.06 against +0.19) and both species had wider fields of view. The design was the same, four arms with three seeds each and no gene-off arm.
 
@@ -100,7 +100,7 @@ The test was repeated from a later point of the same training run (iteration 2,5
 
 The pre-specified contrast is +0.19 (95% interval +0.09 to +0.28, p = 0.005), against +0.18 from the first branch point, and it holds within each prey setting (+0.21 and +0.16). Both branch points come from the same training run, so how the effect depends on, for example, the cost of capacity is still untested.
 
-## Why does speed pay more when predators learn?
+## Why Does Speed Pay More When Predators Learn?
 
 The branch runs show which way genes move, not why. Two readings were open: behaviour adapting to faster bodies, or learning and frozen predators living in different ecologies (where predators learned, there were about a quarter fewer prey). To separate them, predators were given fixed speed genes (−0.2, 0, +0.2 or +0.4, mixed within each episode) and scored under the frozen branch-point policy and under the six policies predators had learned by the end of their branches, all against the same starting prey. Fitness was counted as each founder's descendants alive at the end of an episode, the animals the next episode's founders are drawn from; 600 paired episodes per condition.
 
@@ -123,7 +123,7 @@ The slope of fitness on speed was +0.40 under the frozen policy and about twice 
 
 Splitting the change in an evolving population with both policies frozen, episode by episode, showed the same balance: faster lineages' extra births and their lower survival largely cancelled in every one of four simulated islands, so net selection on speed was small and inconsistent and speed mostly drifted. The selection measure logged in training counts offspring only, which is why it had suggested selection for speed in the frozen arms too. Why speed fell further when only predators were frozen while prey kept learning is still unexplained.
 
-## What this does and does not show
+## What This Does and Does Not Show
 
 The result is a case of learning changing the course of evolution, found at two branch points of one training run: from the first, branches drawn from the same gene pool showed opposite predator-speed trajectories depending on whether the predator policy kept adapting; from the second, predator speed rose more where it kept adapting. That is a broad Baldwin-style result, learning steering evolution (Baldwin, 1896; [Hinton and Nowlan, 1987](/learning-selection-interaction/hinton-nowlan-1987)). It is not the classic Baldwin effect, in which individual lifetime learning smooths the path for genes: here learning is one policy shared by a whole species and trained across generations.
 

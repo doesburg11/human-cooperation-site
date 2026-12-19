@@ -5,13 +5,13 @@ sidebar_position: 4
 slug: /learning-selection-interaction/simulations/model-3
 ---
 
-# Model 3 - Extended
+# Model 3 - Extended (Reputation, Partner Choice, Forgiveness)
 
 Model 3 ([`two_timescale_extended.py`](https://github.com/doesburg11/EvolvedAndLearnedCooperation/blob/main/two_timescale_extended.py)) adds three social mechanisms on top of Q-learning: reputation, partner choice (interaction refusal), and forgiveness after betrayal.
 
 *Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), a demonstration with no level: neither part, cooperation arising or lasting, was tested by the framework's protocol. The run used one seed, did not start from low or rare cooperation, and introduced no named invaders ([Experiment Map](/evidence-so-far#experiment-map), entry "Two-timescale simulations").
 
-## Key findings
+## Key Findings
 
 - Cooperation rate is lower than in Model 2 (0.38 vs 0.56) — not a failure, but a shift to *conditional cooperation with active monitoring*.
 - The rejection threshold evolves to be lenient (−0.69), meaning agents rarely exclude partners. But when they do, excluded agents lose further reputation, which compounds.
@@ -19,7 +19,7 @@ Model 3 ([`two_timescale_extended.py`](https://github.com/doesburg11/EvolvedAndL
 - Reputation weight evolves modest (0.38) — public reputation is used as a weak prior for strangers; personal Q-history takes over once direct experience exists.
 - Initial Q-bias goes negative (−0.52) in repeated play — agents are calibrated suspicious of strangers, relying on reputation to shift that prior upward for well-reputed partners.
 
-## Learning during a lifetime
+## Learning During a Lifetime
 
 Agents still update partner-specific Q-values, but now also:
 
@@ -27,7 +27,7 @@ Agents still update partner-specific Q-values, but now also:
 - **Partner choice**: before accepting an interaction, an agent checks the partner's reputation against its evolved `rejection_threshold`. If the partner falls below it, the interaction is refused — the partner earns no payoff and loses further reputation.
 - **Forgiveness**: after a betrayal the Q-value for the defecting partner is penalised. Each subsequent round the penalty decays toward zero at a rate set by the evolved `forgiveness_rate`, allowing the relationship to recover.
 
-## Evolution between generations
+## Evolution Between Generations
 
 Agents inherit Model 2 parameters plus three social parameters:
 
@@ -35,7 +35,7 @@ Agents inherit Model 2 parameters plus three social parameters:
 - `forgiveness_rate`
 - `reputation_weight`
 
-### How the social parameters interact
+### How the Social Parameters Interact
 
 - **Reputation** alone has no teeth unless agents can act on it.
 - **Partner choice** gives reputation teeth: agents below the rejection threshold receive no benefit and lose further reputation.
@@ -43,7 +43,7 @@ Agents inherit Model 2 parameters plus three social parameters:
 
 Together they form a coherent social-cognitive system: *assess strangers by reputation, exclude persistent defectors, repair relationships with those who reform.*
 
-## Results summary
+## Results Summary
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
@@ -117,38 +117,38 @@ Together they form a coherent social-cognitive system: *assess strangers by repu
   <figcaption className="site-table-caption"><strong>Display 1:</strong> Evolved parameter values and cooperation outcomes for Model 3 (Extended) under one-shot and repeated interaction.</figcaption>
 </figure>
 
-### One-shot interaction
+### One-Shot Interaction
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
 	<img src="/img/learning-selection-interaction/simulations/ext_one_shot_cooperation.png" width="70%" alt="Extended model one-shot cooperation"/>
-	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> Model 3 cooperation trajectory in one-shot interaction.</figcaption>
+	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 2:</strong> Model 3 cooperation trajectory in one-shot interaction.</figcaption>
 </figure>
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
 	<img src="/img/learning-selection-interaction/simulations/ext_one_shot_ql_params.png" width="70%" alt="Extended model one-shot Q-learning parameters"/>
-	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 2:</strong> Model 3 evolved Q-learning parameters in one-shot interaction.</figcaption>
+	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 3:</strong> Model 3 evolved Q-learning parameters in one-shot interaction.</figcaption>
 </figure>
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
 	<img src="/img/learning-selection-interaction/simulations/ext_one_shot_social_params.png" width="70%" alt="Extended model one-shot social parameters"/>
-	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 3:</strong> Model 3 evolved social parameters in one-shot interaction.</figcaption>
+	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 4:</strong> Model 3 evolved social parameters in one-shot interaction.</figcaption>
 </figure>
 
-### Repeated interaction
+### Repeated Interaction
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
 	<img src="/img/learning-selection-interaction/simulations/ext_repeated_cooperation.png" width="70%" alt="Extended model repeated cooperation"/>
-	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 4:</strong> Model 3 cooperation trajectory in repeated interaction.</figcaption>
+	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 5:</strong> Model 3 cooperation trajectory in repeated interaction.</figcaption>
 </figure>
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
 	<img src="/img/learning-selection-interaction/simulations/ext_repeated_ql_params.png" width="70%" alt="Extended model repeated Q-learning parameters"/>
-	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 5:</strong> Model 3 evolved Q-learning parameters in repeated interaction.</figcaption>
+	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 6:</strong> Model 3 evolved Q-learning parameters in repeated interaction.</figcaption>
 </figure>
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
 	<img src="/img/learning-selection-interaction/simulations/ext_repeated_social_params.png" width="70%" alt="Extended model repeated social parameters"/>
-	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 6:</strong> Model 3 evolved social parameters in repeated interaction.</figcaption>
+	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 7:</strong> Model 3 evolved social parameters in repeated interaction.</figcaption>
 </figure>
 
 ## Summary

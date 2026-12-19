@@ -7,7 +7,7 @@ slug: /learning-selection-interaction/simulations/appendices
 
 # Appendices
 
-## Ecological realism of benefit > cost
+## Ecological Realism of Benefit > Cost
 
 *Applies to: all three models.*
 
@@ -15,7 +15,7 @@ The donation game uses `benefit = 3.0` and `cost = 1.0`. This does not imply fre
 
 For pure resource transfer, conservation constraints imply `b <= c`. But for alarm signaling, collective defense, and division of labor, effective social benefit can exceed individual cost.
 
-## The ring network
+## The Ring Network
 
 *Applies to: all three models. Neighbor count differs per model (see table below).*
 
@@ -60,7 +60,7 @@ All three models are embedded in a ring topology with repeated local encounters.
 
 The ring is used because it provides repeated local interaction while minimizing additional geometric effects that are stronger on 2D lattices.
 
-## Why compare one-shot and repeated interaction?
+## Why Compare One-Shot and Repeated Interaction?
 
 *Applies to: Model 1 only. Models 2 and 3 run repeated interaction only.*
 
@@ -71,7 +71,7 @@ Model 1 runs both:
 
 This isolates whether cooperation emerges from actual partner-history learning or from static predispositions alone.
 
-## Cooperation mechanisms and model scope
+## Cooperation Mechanisms and Model Scope
 
 *Applies to: all three models (with differences noted below).*
 
@@ -80,23 +80,23 @@ This isolates whether cooperation emerges from actual partner-history learning o
 - Direct reciprocity (partner-specific learning)
 - Network reciprocity (local repeated interaction)
 
-### Out of scope
+### Out of Scope
 
-#### Kin selection
+#### Kin Selection
 
 Agents do not know who their relatives are. Kin selection is not implemented in any model.
 
-#### Population-wide indirect reciprocity
+#### Population-Wide Indirect Reciprocity
 
 **Included in Model 3 (local form):** Agents can observe a partner's reputation score and adjust behavior accordingly.
 
 **Not included (population-wide form):** Reputation does not spread across the entire population; only local observation.
 
-#### Group selection
+#### Group Selection
 
 Groups do not reproduce or die as units. All selection acts on individual payoff.
 
-## Strategic and psychological interpretation
+## Strategic and Psychological Interpretation
 
 *Applies to: Models 1 and 2 (direct comparison); Model 3 noted where relevant.*
 
@@ -106,13 +106,13 @@ Q-learning tends to cooperate less often while earning more by preserving strate
 
 The broader interpretation is that adaptive human cooperation resembles selective, future-oriented reciprocity rather than unconditional cooperation.
 
-## Rescorla–Wagner style learning
+## Rescorla–Wagner Style Learning
 
 *Applies to: Model 1 only.*
 
 Model 1 ([`two_timescale_reciprocity.py`](https://github.com/doesburg11/EvolvedAndLearnedCooperation/blob/main/two_timescale_reciprocity.py)) describes its trust update as "Rescorla–Wagner style". This appendix explains what that means.
 
-### The Rescorla–Wagner model
+### The Rescorla–Wagner Model
 
 The Rescorla–Wagner model (1972) is a mathematical rule for **classical conditioning**: it describes how the strength of a learned association changes after each trial.
 
@@ -159,12 +159,12 @@ Where:
     </tbody>
   </table>
 </div>
-  <figcaption className="site-table-caption"><strong>Display 2:</strong> Rescorla–Wagner model notation: symbols and their meanings.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 3:</strong> Rescorla–Wagner model notation: symbols and their meanings.</figcaption>
 </figure>
 
 **Key insight:** learning only occurs when the outcome is unexpected. If $V = \lambda$, the prediction error is zero and the association does not change. Surprise drives learning; confirmation does not.
 
-### How this maps onto Model 1
+### How This Maps Onto Model 1
 
 In Model 1, the trust update is:
 
@@ -207,12 +207,12 @@ This is structurally identical to the Rescorla–Wagner rule:
     </tbody>
   </table>
 </div>
-  <figcaption className="site-table-caption"><strong>Display 3:</strong> Mapping between Rescorla–Wagner terms and their Model 1 (Trust Learning) equivalents.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 4:</strong> Mapping between Rescorla–Wagner terms and their Model 1 (Trust Learning) equivalents.</figcaption>
 </figure>
 
 The agent updates its trust in partner `j` in proportion to how surprised it was by `j`'s behavior. If the agent already expected cooperation and got it, trust barely moves. If the agent was betrayed unexpectedly, trust drops sharply.
 
-### Relationship to reinforcement learning
+### Relationship to Reinforcement Learning
 
 The Rescorla–Wagner rule is the conceptual ancestor of the **TD (temporal-difference) prediction error** used in modern reinforcement learning:
 

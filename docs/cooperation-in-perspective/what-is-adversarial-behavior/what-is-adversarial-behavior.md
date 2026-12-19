@@ -10,7 +10,7 @@ Not all interaction is cooperative. Human interaction can also be **adversarial*
 
 Under this broader category, two major forms are **competition** and **conflict**.
 
-## Competition as adversarial behavior
+## Competition as Adversarial Behavior
 
 Competition is adversarial interaction organized around **rivalrous goals**, often under conditions of scarcity, comparison, or exclusion.
 
@@ -24,7 +24,7 @@ Examples:
 - athletes competing to win
 - political candidates competing for votes
 
-## Conflict as adversarial behavior
+## Conflict as Adversarial Behavior
 
 Conflict is adversarial interaction organized around **active opposition**, resistance, or attempts to block, defeat, constrain, or harm another actor.
 
@@ -42,7 +42,7 @@ Examples:
 - sabotage
 - legal disputes
 
-## How competition and conflict relate within adversarial behavior
+## How Competition and Conflict Relate Within Adversarial Behavior
 
 Competition and conflict are distinct forms of adversarial behavior, but they often overlap.
 

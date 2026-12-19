@@ -2,7 +2,7 @@
 id: pair-bonding-progress
 title: "Pair Bonding: Definition and Progress"
 sidebar_label: "Pair Bonding: Definition and Progress"
-sidebar_position: 1.65
+sidebar_position: 5.4
 slug: /evolved-cooperation/pair-bonding-progress
 ---
 
@@ -22,7 +22,7 @@ A result counts as **pair bonding** on this page only if all three of these hold
 
 Food that reaches mothers by a rule that every male follows, as in the fathers world described below, shows that provisioning helps children survive. By this definition it is not pair bonding.
 
-## The Plan
+### The Plan
 
 Three steps were agreed at the start, each with a hard stop; steps 4 and 5 were added later (below):
 
@@ -32,31 +32,35 @@ Three steps were agreed at the start, each with a hard stop; steps 4 and 5 were 
 
 Each step is pre-registered and reviewed before it is run, and its open choices are not tuned afterwards. One exception is marked below: the amendment of the engine check was written after its first data. Steps 3, 4 and 5 were designed after the step before them (see below): step 3 as planned, steps 4 (a male that stays near the mother) and 5 (a gentler way back) after step 3a was stopped. Step 5 was the last: the fathers line closed after it on 2026-12-10.
 
-## Where It Stands
-
-*Note, 2026-12-19.* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), the rebuild's choice test (provisioning and faithfulness rose from near zero; with pairs formed at random faithfulness stayed near zero and provisioning reached only about a third) is a partial test that points to level 3 (cooperation arises): it had no neutral comparison and one setting, and whether providing was a dilemma was not measured. The PredPreyGrass screens used fixed rules and test no level. The grade of each entry is on the [Experiment Map](/evidence-so-far#experiment-map).
+## The Steps at a Glance {/* #where-it-stands */}
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
     <table className="site-table site-table--bordered site-table--striped">
       <thead>
-        <tr><th>Step</th><th>What is tested</th><th>Result</th><th>Met its own test</th></tr>
+        <tr><th>Step</th><th>What is added or tested</th><th>Result</th><th>Met its own test</th></tr>
       </thead>
       <tbody>
-        <tr><td style={{ textAlign: 'center' }}>1a</td><td>Engine check: the paper's simpler mate-provisioning model (its Figure S3), two settings, 12 runs</td><td>First check (4,000 generations) not met: runs that started low had not arrived. Amended check (20,000 generations, written after seeing those data): 12 of 12 runs in band, mean provisioning 0.84 and 0.56 against the paper's 0.84 and 0.57</td><td style={{ textAlign: 'center' }}>✓ (amended)</td></tr>
-        <tr><td style={{ textAlign: 'center' }}>1b</td><td>Replication of the pair-bonding model (the paper's Figure 1), four settings, 10 seeds each</td><td>Three settings reproduced in 10 of 10 seeds. The fourth (groups of 16, shift to pair bonding) counted in 2 of 10: the shift was under way but far behind the paper at the same number of generations</td><td style={{ textAlign: 'center' }}>✗ (not in full)</td></tr>
-        <tr><td style={{ textAlign: 'center' }}>1c</td><td>Our addition: the shift setting with groups of 8, with pairs formed at random</td><td>Faithfulness stayed low in 10 of 10 seeds (0.06 against 0.85) and provisioning was 0.44 lower (0.34 against 0.78). Repeated with the gene copies added instead of averaged (2026-12-17): the same test met again, 10 of 10 seeds</td><td style={{ textAlign: 'center', backgroundColor: '#D6E4F5' }}>✓</td></tr>
-        <tr><td style={{ textAlign: 'center' }}>2</td><td>PredPreyGrass screen without training: providers and keepers mixed; the father is the nearest male, or the male who last fed her</td><td>Passed (2026-12-09), 300 episodes per arm. Children that grew up per provider against per keeper: 2.16 times (1.91 to 2.45) when the male who last fed her is the father, 1.68 times (1.51 to 1.87) when the nearest male is; the first lead is 1.28 times the second (1.18 to 1.40). Fixed rules, kinds not inherited</td><td style={{ textAlign: 'center', backgroundColor: '#D6E4F5' }}>✓</td></tr>
-        <tr><td style={{ textAlign: 'center' }}>3</td><td>Heritable kind of male and mother's rule in PredPreyGrass</td><td>Part 3a, a screen without heredity in which the male who fed her is the father only if he is within 100 units of her: stopped by a futility rule after 1,000 of 6,000 episodes (2026-12-09). The rule changed the father in 0.9% of conceptions (bar 2%). Part 3b, the heritable traits, was not built</td><td style={{ textAlign: 'center' }}>✗ (stopped)</td></tr>
-        <tr><td style={{ textAlign: 'center' }}>4</td><td>PredPreyGrass screen without training: a male that stays near the mother of his dependent child; the father is the nearest male</td><td>Not passed (2026-12-09), 4,000 episodes. After a staying provider the same father recurred somewhat more often (by 0.056, bar 0.10), but a staying provider had 0.56 times (0.53 to 0.59) the children that grew up of a provider that did not stay</td><td style={{ textAlign: 'center' }}>✗</td></tr>
-        <tr><td style={{ textAlign: 'center' }}>5</td><td>PredPreyGrass screen without training: step 4's staying male, with a gentler way back (half speed) and, as a check, a way back that costs him no movement energy</td><td>Not met (2026-12-10), 2,000 episodes per arm on the same seeds. At half speed a staying provider had 0.54 times (0.50 to 0.58) the children that grew up of a provider that did not stay (bar 1.10); with a free way back 0.67 times. The fathers line in this module closes, as agreed in advance</td><td style={{ textAlign: 'center' }}>✗</td></tr>
+        <tr><td style={{ textAlign: 'center' }}>1a</td><td>Engine check: the paper's simpler mate-provisioning model (its Figure S3), two settings, 12 runs</td><td>First check (4,000 generations) not met: runs that started low had not arrived. Amended check (20,000 generations, written after seeing those data): 12 of 12 runs in band, mean provisioning 0.84 and 0.56 against the paper's 0.84 and 0.57</td><td style={{ textAlign: 'center', backgroundColor: '#D6E4F5' }}>Passed (amended)</td></tr>
+        <tr><td style={{ textAlign: 'center' }}>1b</td><td>Replication of the pair-bonding model (the paper's Figure 1), four settings, 10 seeds each</td><td>Three settings reproduced in 10 of 10 seeds. The fourth (groups of 16, shift to pair bonding) counted in 2 of 10: the shift was under way but far behind the paper at the same number of generations</td><td style={{ textAlign: 'center', backgroundColor: '#F8D7DA' }}>Not passed (not in full)</td></tr>
+        <tr><td style={{ textAlign: 'center' }}>1c</td><td>Our addition: the shift setting with groups of 8, with pairs formed at random</td><td>Faithfulness stayed low in 10 of 10 seeds (0.06 against 0.85) and provisioning was 0.44 lower (0.34 against 0.78). Repeated with the gene copies added instead of averaged (2026-12-17): the same test met again, 10 of 10 seeds</td><td style={{ textAlign: 'center', backgroundColor: '#D6E4F5' }}>Passed</td></tr>
+        <tr><td style={{ textAlign: 'center' }}>2</td><td>PredPreyGrass screen without training: providers and keepers mixed; the father is the nearest male, or the male who last fed her</td><td>Passed (2026-12-09), 300 episodes per arm. Children that grew up per provider against per keeper: 2.16 times (1.91 to 2.45) when the male who last fed her is the father, 1.68 times (1.51 to 1.87) when the nearest male is; the first lead is 1.28 times the second (1.18 to 1.40). Fixed rules, kinds not inherited</td><td style={{ textAlign: 'center', backgroundColor: '#D6E4F5' }}>Passed</td></tr>
+        <tr><td style={{ textAlign: 'center' }}>3</td><td>Heritable kind of male and mother's rule in PredPreyGrass</td><td>Part 3a, a screen without heredity in which the male who fed her is the father only if he is within 100 units of her: stopped by a futility rule after 1,000 of 6,000 episodes (2026-12-09). The rule changed the father in 0.9% of conceptions (bar 2%). Part 3b, the heritable traits, was not built</td><td style={{ textAlign: 'center', backgroundColor: '#F8D7DA' }}>Stopped (futility rule)</td></tr>
+        <tr><td style={{ textAlign: 'center' }}>4</td><td>PredPreyGrass screen without training: a male that stays near the mother of his dependent child; the father is the nearest male</td><td>Not passed (2026-12-09), 4,000 episodes. After a staying provider the same father recurred somewhat more often (by 0.056, bar 0.10), but a staying provider had 0.56 times (0.53 to 0.59) the children that grew up of a provider that did not stay</td><td style={{ textAlign: 'center', backgroundColor: '#F8D7DA' }}>Not passed</td></tr>
+        <tr><td style={{ textAlign: 'center' }}>5</td><td>PredPreyGrass screen without training: step 4's staying male, with a gentler way back (half speed) and, as a check, a way back that costs him no movement energy</td><td>Not met (2026-12-10), 2,000 episodes per arm on the same seeds. At half speed a staying provider had 0.54 times (0.50 to 0.58) the children that grew up of a provider that did not stay (bar 1.10); with a free way back 0.67 times. The fathers line in this module closes, as agreed in advance</td><td style={{ textAlign: 'center', backgroundColor: '#F8D7DA' }}>Not passed</td></tr>
       </tbody>
     </table>
   </div>
   <figcaption className="site-table-caption"><strong>Display 1:</strong> The pair-bonding line. Steps 1a to 1c are an abstract model with groups, generations and genes, without space or food. Step 2 is the first step in the PredPreyGrass world.</figcaption>
 </figure>
 
+## Where It Ended
+
+*Note, 2026-12-19.* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), the rebuild's choice test (provisioning and faithfulness rose from near zero; with pairs formed at random faithfulness stayed near zero and provisioning reached only about a third) is a partial test that points to level 3 (cooperation arises): it had no neutral comparison and one setting, and whether providing was a dilemma was not measured. The PredPreyGrass screens used fixed rules and test no level. The grade of each entry is on the [Experiment Map](/evidence-so-far#experiment-map).
+
 **What has been shown.** In a rebuild of Gavrilets' abstract model, the shift from fighting to providing appeared in the setting with groups of 8 where the paper shows it, did not appear in the two settings where the paper shows none, and came later than in the paper, a little with groups of 8 and much with groups of 16. In that rebuild, most males provided in the arm with the pairing preference and only the weakest in the arm with random pairs; this comparison was run at one setting, with gene copies averaged and with gene copies added. In a world with space, food and movement, the PredPreyGrass screen of step 2 showed that providers father about twice as many children that grow up as keepers when a fixed rule ties fathering to feeding; that the tie arises, or that staying near the mother pays a male, was not shown (steps 3a to 5).
+
+**Closing decision (2026-12-10).** Under the hard-coded rule of steps 4 and 5, at this mix of kinds and with frozen policies, staying went with about half as many children that grew up, at either speed. As agreed in advance, the fathers line in this PredPreyGrass module closes here: no further fixed rules, rewards or settings for fathers' giving or staying are proposed. This does not show that staying cannot pay in another form, in a world where children cost more, or under learned behaviour.
 
 ## The Model of Gavrilets (2012)
 
@@ -216,7 +220,7 @@ What the rows show beyond the tests, without having been tested:
 
 So this hard-coded staying rule did not meet the registered tests, and at this mix of kinds the males it held near the mother had fewer children that grew up than those that left. Another way of staying, for example one that does not run at top speed or keeps hunting on the way, was not tested.
 
-## Step 5: A Gentler Way Back (Not Met)
+## Step 5: A Gentler Way Back (Not Passed) {/* #step-5-a-gentler-way-back-not-met */}
 
 Step 4 left open whether the rush back to her was what cost a staying male. Step 5 played step 4's world again with three versions of staying, on the same 2,000 seeds each: step 4's rule (back at top speed), a gentler rule (back at half speed), and, as a check rather than a behaviour, the top-speed rule with the way back free of movement energy. Halving the speed saves no energy on the same path (a distance costs the same at any speed), so the check was added to take that cost away directly. Also agreed in advance: if staying at half speed did not pay a male in his own children that grew up, the fathers line in this module would close.
 
@@ -238,8 +242,6 @@ Step 4 left open whether the rush back to her was what cost a staying male. Step
 
 - **The gentler way back did not help.** At half speed a staying male was far from her for more of his time and paid about the same movement energy, spread over more steps.
 - **The free way back helped somewhat, below the bar.** Part of that change came from males that left doing a little worse when staying males paid nothing for the way back (they share the world), and a staying provider was still about a third behind one that left. Which other cost of staying matters most (time steered instead of hunting, hunting where she hunts) is not separated.
-
-So under this hard-coded rule, at this mix of kinds and with frozen policies, staying went with about half as many children that grew up, at either speed. As agreed in advance, the fathers line in this PredPreyGrass module closes here: no further fixed rules, rewards or settings for fathers' giving or staying are proposed. This does not show that staying cannot pay in another form, in a world where children cost more, or under learned behaviour.
 
 ## What Was Not Shown {/* #what-is-not-shown-yet */}
 

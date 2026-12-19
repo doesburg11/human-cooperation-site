@@ -218,3 +218,9 @@
   max-width: none !important;
   margin-left: auto !important;
 }
+
+/* Wide display formulas scroll inside their block instead of widening the page on phones */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+}

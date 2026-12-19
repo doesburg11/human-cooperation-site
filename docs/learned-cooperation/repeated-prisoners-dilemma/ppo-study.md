@@ -49,7 +49,7 @@ It also includes two robustness workflows:
 - `stability_sweep`: checks variance and stability across random seeds.
 - `sweep_n_rounds_pd`: measures how cooperation changes as horizon length changes.
 
-## Main Reported Fixed-Horizon Result (50 rounds)
+## Main Reported Fixed-Horizon Result (50 Rounds)
 
 The README reports that for `n_rounds = 50`, both agents converge to all-defect behavior in evaluation:
 

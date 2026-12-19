@@ -29,7 +29,7 @@ $$
 
 **The re-encounter probability $w$ is the critical variable.** Everything below follows from whether it meets this threshold.
 
-### Stability vs. origin — two separate questions
+### Stability vs. Origin — Two Separate Questions
 
 This condition answers one specific question: *can ALLD invade a population already dominated by TFT?* If $w > 0.41$, the answer is no. TFT–TFT pairs accumulate mutual cooperation payoff ($R$ each round) and outcompete any defector that enters, because the defector's short-term gain from exploiting a cooperator is offset by the subsequent rounds of mutual punishment.
 
@@ -39,7 +39,7 @@ When TFT is rare, it encounters mostly ALLD opponents. In that first interaction
 
 This is the core distinction: **direct reciprocity can maintain cooperation once it is common, but it cannot originate cooperation from a population dominated by defectors.** The four steps below test both questions in sequence, and the results are consistent with this distinction.
 
-### Three phases of cooperation
+### Three Phases of Cooperation
 
 This origin–stability distinction is an instance of a principle that runs through the Nowak mechanisms: the reciprocity conditions describe maintenance (ESS), not spread from rare, while the network and group conditions, as tested on these pages, concern a single cooperator's chance to take over. See [Nowak Mechanisms — Spread vs. maintenance](/evolved-cooperation/nowak-mechanisms#spread-vs-maintenance) for the full cross-mechanism comparison.
 
@@ -138,7 +138,7 @@ This satisfies $T > R > P > S$ — the standard definition of the Prisoner's Dil
 
 Four steps, on three models (the well-mixed model at two settings, then two scaffolds), test direct reciprocity progressively, adding one feature at a time.
 
-### Step 1 — Pure direct reciprocity fails
+### Step 1 — Pure Direct Reciprocity Fails
 
 **Model:** [`well_mixed/`](https://github.com/doesburg11/EvolvedCooperation/tree/main/moran_models/nowak_mechanisms/direct_reciprocity/well_mixed) with `partner_persistence_probability = 0.0`
 
@@ -152,7 +152,7 @@ This is far below 0.41. Memory is useless: even if TFT punished a defector last 
 
 **Result: ALLD dominates. Cooperation cannot emerge.**
 
-### Step 2 — Partner persistence is necessary but not sufficient from a random start
+### Step 2 — Partner Persistence Is Necessary but Not Sufficient from a Random Start
 
 **Model:** [`well_mixed/`](https://github.com/doesburg11/EvolvedCooperation/tree/main/moran_models/nowak_mechanisms/direct_reciprocity/well_mixed) with `partner_persistence_probability = 0.9`
 
@@ -173,7 +173,7 @@ There is, however, a narrow exception under specific finite-population condition
 
 **Result: Cooperation does not emerge from a random start despite the condition being met.** The $w > 0.41$ condition is necessary but not sufficient — it is a maintenance condition, not an emergence condition. A cooperative founding population or spatial structure is also required.
 
-### Step 3 — A spatial grid fixes the partners {/* #step-3-spatial-structure-adds-network-reciprocity */}
+### Step 3 — A Spatial Grid Fixes the Partners {/* #step-3-spatial-structure-adds-network-reciprocity */}
 
 **Model:** [`scaffolds/spatial_clustering/`](https://github.com/doesburg11/EvolvedCooperation/tree/main/moran_models/nowak_mechanisms/direct_reciprocity/scaffolds/spatial_clustering)
 
@@ -246,7 +246,7 @@ Simulation runs of 500 steps are consistent with this. Cooperation reaches ≈98
 
 **Result: Cooperation met this page's threshold (≈96–98%) in 5 of 5 seeds from each starting condition tested. Spatial structure, partner memory, and multiple rounds are all necessary — removing any one of them causes full collapse.**
 
-### Step 4 — Partner permanence, not spatial clustering, is the origin mechanism
+### Step 4 — Partner Permanence, Not Spatial Clustering, Is the Origin Mechanism
 
 **Model:** [`scaffolds/kin_clustering/`](https://github.com/doesburg11/EvolvedCooperation/tree/main/moran_models/nowak_mechanisms/direct_reciprocity/scaffolds/kin_clustering)
 
@@ -322,10 +322,41 @@ Measured against the site's [definition of kin selection](/evolved-cooperation/k
     </tbody>
   </table>
 </div>
-  <figcaption className="site-table-caption"><strong>Display 5:</strong> Proof-of-mechanism results for the kin-clustering model (500 steps, 5 seeds each). Success criteria: cooperation ≥ 0.60, reciprocal frequency ≥ 0.50, ALLD ≤ 0.25.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 4:</strong> Proof-of-mechanism results for the kin-clustering model (500 steps, 5 seeds each). Success criteria: cooperation ≥ 0.60, reciprocal frequency ≥ 0.50, ALLD ≤ 0.25.</figcaption>
 </figure>
 
 **Result: Cooperation met this page's threshold (≈98–99%) in 5 of 5 seeds under each starting condition tested, with or without kin bias. The origin mechanism is partner permanence — a completely static interaction graph. Removing memory or multiple rounds causes full collapse regardless of graph structure.**
+
+## Threshold Test of w > c/b
+
+A separate minimal model checks the rule itself. Tit-for-Tat (TFT) and Always-Defect (ALLD) play the repeated donation game in a well-mixed population of 1,000: every pair meets once per generation, a cooperating player pays `c` = 1 and the partner gains `b`, and after each round another follows with probability `w`. Fitness is `1 + 0.1·(average payoff)`, and the next generation is drawn in proportion to fitness (Wright-Fisher). From the expected payoffs, a rare ALLD (1% of the population) gains ground exactly when `w` is below `w* = 1 − (b − c)(N − n − 1)/(b(N − n) + c·n)`, which is 0.336 for `b` = 3 and 0.503 for `b` = 2, within 0.003 of Nowak's `c/b`. The same payoffs say a rare TFT (1%) can spread only if `w` exceeds about 0.98. Each cell has 20,000 one-generation runs from each start.
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+  <table className="site-table site-table--striped">
+    <thead>
+      <tr><th><em>b</em> (<em>c/b</em>)</th><th><em>w</em></th><th>Rare ALLD: change per generation</th><th>Predicted</th><th>Rare TFT: change per generation</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>3 (0.333)</td><td>0.15</td><td>+0.00049</td><td>+0.00053</td><td>−0.00093</td></tr>
+      <tr><td>3 (0.333)</td><td>0.25</td><td>+0.00030</td><td>+0.00027</td><td>−0.00099</td></tr>
+      <tr><td>3 (0.333)</td><td>0.30</td><td>+0.00010</td><td>+0.00012</td><td>−0.00101</td></tr>
+      <tr><td>3 (0.333)</td><td>0.375</td><td>−0.00015</td><td>−0.00014</td><td>−0.00095</td></tr>
+      <tr><td>3 (0.333)</td><td>0.45</td><td>−0.00045</td><td>−0.00045</td><td>−0.00100</td></tr>
+      <tr><td>3 (0.333)</td><td>0.55</td><td>−0.00098</td><td>−0.00098</td><td>−0.00097</td></tr>
+      <tr><td>2 (0.5)</td><td>0.30</td><td>+0.00051</td><td>+0.00050</td><td>−0.00101</td></tr>
+      <tr><td>2 (0.5)</td><td>0.40</td><td>+0.00029</td><td>+0.00029</td><td>−0.00102</td></tr>
+      <tr><td>2 (0.5)</td><td>0.45</td><td>+0.00020</td><td>+0.00016</td><td>−0.00098</td></tr>
+      <tr><td>2 (0.5)</td><td>0.55</td><td>−0.00023</td><td>−0.00017</td><td>−0.00099</td></tr>
+      <tr><td>2 (0.5)</td><td>0.60</td><td>−0.00038</td><td>−0.00038</td><td>−0.00098</td></tr>
+      <tr><td>2 (0.5)</td><td>0.70</td><td>−0.00100</td><td>−0.00098</td><td>−0.00096</td></tr>
+    </tbody>
+  </table>
+</div>
+<figcaption className="site-table-caption"><strong>Display 5:</strong> TFT against ALLD in a well-mixed population of 1,000: mean one-generation change in frequency of a rare ALLD and of a rare TFT (each starting at 1%), with the expected-payoff prediction for ALLD. Details and intervals in the module's <a href="https://github.com/doesburg11/EvolvedCooperation/blob/main/threshold_models/direct_reciprocity_tft/RESULTS.md">RESULTS.md</a>.</figcaption>
+</figure>
+
+The rule held as registered. A rare ALLD rose in every cell below `w*` and fell in every cell above it, including the two cells on either side of 0.336, and the size of the change matched the prediction in 11 of 12 cells. A rare TFT lost about a tenth of its share per generation at every tested `w`: alone among defectors, it pays `c` in the first round against almost every partner and is repaid by almost none. The condition `w > c/b` is therefore a maintenance condition, as the steps above found in the richer models: once common, TFT holds; it does not get started on its own.
 
 ## Ecological Counterpart
 
@@ -415,38 +446,6 @@ One plausible reading of the logic: with a static graph, a TFT agent exploited b
 This is worth distinguishing carefully from Nowak's Rule 4 (network reciprocity). Nowak's network reciprocity operates through spatial clustering *without* memory: cooperators survive on a lattice as long as the benefit-to-cost ratio exceeds the degree, $b/c > k$. With our parameters ($T = 1.7$, $R = 1.0$, $P = 0.0$, $S = -0.5$) and degree $k = 4$, the ratio is approximately $b/c \approx 2.4$, which falls short of the threshold $k = 4$. The no-memory ablation confirms this: even on a static graph, removing partner memory causes full collapse. The static graph in our models does not supply cooperation through network reciprocity in Nowak's sense. What it supplies is $w = 1.0$ — a re-encounter probability high enough that Nowak's Rule 2 (direct reciprocity) becomes fully effective. The graph is the delivery mechanism for Rule 2, not an independent instance of Rule 4. Both rules operate in nature; these models are specifically in the parameter regime where Rule 2 does the work and the graph's role is to make Rule 2 possible.
 
 This suggests a possible biological reading, as a hypothesis rather than a result of these abstract models. In early human populations, small stable bands — where the same individuals interacted repeatedly over long periods — may have provided the partner permanence that makes direct reciprocity viable as a maintenance mechanism, and the bands themselves (created by geography, kinship, or social structure) may have acted as the origin mechanism. In these models, no single mechanism did everything: partner permanence enabled direct reciprocity, which then protected cooperation against the ALLD invaders tested here.
-
-
-## Threshold Test of w > c/b
-
-A separate minimal model checks the rule itself. Tit-for-Tat (TFT) and Always-Defect (ALLD) play the repeated donation game in a well-mixed population of 1,000: every pair meets once per generation, a cooperating player pays `c` = 1 and the partner gains `b`, and after each round another follows with probability `w`. Fitness is `1 + 0.1·(average payoff)`, and the next generation is drawn in proportion to fitness (Wright-Fisher). From the expected payoffs, a rare ALLD (1% of the population) gains ground exactly when `w` is below `w* = 1 − (b − c)(N − n − 1)/(b(N − n) + c·n)`, which is 0.336 for `b` = 3 and 0.503 for `b` = 2, within 0.003 of Nowak's `c/b`. The same payoffs say a rare TFT (1%) can spread only if `w` exceeds about 0.98. Each cell has 20,000 one-generation runs from each start.
-
-<figure className="site-table-figure">
-  <div className="site-table-scroll">
-  <table className="site-table site-table--striped">
-    <thead>
-      <tr><th><em>b</em> (<em>c/b</em>)</th><th><em>w</em></th><th>Rare ALLD: change per generation</th><th>Predicted</th><th>Rare TFT: change per generation</th></tr>
-    </thead>
-    <tbody>
-      <tr><td>3 (0.333)</td><td>0.15</td><td>+0.00049</td><td>+0.00053</td><td>−0.00093</td></tr>
-      <tr><td>3 (0.333)</td><td>0.25</td><td>+0.00030</td><td>+0.00027</td><td>−0.00099</td></tr>
-      <tr><td>3 (0.333)</td><td>0.30</td><td>+0.00010</td><td>+0.00012</td><td>−0.00101</td></tr>
-      <tr><td>3 (0.333)</td><td>0.375</td><td>−0.00015</td><td>−0.00014</td><td>−0.00095</td></tr>
-      <tr><td>3 (0.333)</td><td>0.45</td><td>−0.00045</td><td>−0.00045</td><td>−0.00100</td></tr>
-      <tr><td>3 (0.333)</td><td>0.55</td><td>−0.00098</td><td>−0.00098</td><td>−0.00097</td></tr>
-      <tr><td>2 (0.5)</td><td>0.30</td><td>+0.00051</td><td>+0.00050</td><td>−0.00101</td></tr>
-      <tr><td>2 (0.5)</td><td>0.40</td><td>+0.00029</td><td>+0.00029</td><td>−0.00102</td></tr>
-      <tr><td>2 (0.5)</td><td>0.45</td><td>+0.00020</td><td>+0.00016</td><td>−0.00098</td></tr>
-      <tr><td>2 (0.5)</td><td>0.55</td><td>−0.00023</td><td>−0.00017</td><td>−0.00099</td></tr>
-      <tr><td>2 (0.5)</td><td>0.60</td><td>−0.00038</td><td>−0.00038</td><td>−0.00098</td></tr>
-      <tr><td>2 (0.5)</td><td>0.70</td><td>−0.00100</td><td>−0.00098</td><td>−0.00096</td></tr>
-    </tbody>
-  </table>
-</div>
-<figcaption className="site-table-caption"><strong>Display 7:</strong> TFT against ALLD in a well-mixed population of 1,000: mean one-generation change in frequency of a rare ALLD and of a rare TFT (each starting at 1%), with the expected-payoff prediction for ALLD. Details and intervals in the module's <a href="https://github.com/doesburg11/EvolvedCooperation/blob/main/threshold_models/direct_reciprocity_tft/RESULTS.md">RESULTS.md</a>.</figcaption>
-</figure>
-
-The rule held as registered. A rare ALLD rose in every cell below `w*` and fell in every cell above it, including the two cells on either side of 0.336, and the size of the change matched the prediction in 11 of 12 cells. A rare TFT lost about a tenth of its share per generation at every tested `w`: alone among defectors, it pays `c` in the first round against almost every partner and is repaid by almost none. The condition `w > c/b` is therefore a maintenance condition, as the steps above found in the richer models: once common, TFT holds; it does not get started on its own.
 
 ## References
 

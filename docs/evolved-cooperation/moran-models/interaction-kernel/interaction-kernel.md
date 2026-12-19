@@ -829,12 +829,12 @@ The matrix below scores the papers already discussed in this section against the
 - Débarre, F., Hauert, C., & Doebeli, M. (2014). *Social evolution in structured populations*. *Nature Communications*, 5, 3409. https://doi.org/10.1038/ncomms4409
 - Hamilton, W. D. (1964). *The genetical evolution of social behaviour. I*. *Journal of Theoretical Biology*, 7(1), 1-16. https://doi.org/10.1016/0022-5193(64)90038-4
 - Lehmann, L., Keller, L., & Sumpter, D. J. T. (2007). *The evolution of helping and harming on graphs: the return of the inclusive fitness effect*. *Journal of Evolutionary Biology*, 20(6), 2284-2295. https://doi.org/10.1111/j.1420-9101.2007.01414.x
-- Maynard Smith, J., & Price, G. R. (1973). *The logic of animal conflict*. *Nature*, 246, 15-18. https://doi.org/10.1038/246015a0
 - Maynard Smith, J. (1982). *Evolution and the Theory of Games*. Cambridge University Press.
+- Maynard Smith, J., & Price, G. R. (1973). *The logic of animal conflict*. *Nature*, 246, 15-18. https://doi.org/10.1038/246015a0
 - McGlothlin, J. W., Moore, A. J., Wolf, J. B., & Brodie III, E. D. (2010). *Interacting phenotypes and the evolutionary process. III. Social evolution*. *Evolution*, 64(9), 2558-2574. https://doi.org/10.1111/j.1558-5646.2010.01012.x
 - Moore, A. J., Brodie, E. D., & Wolf, J. B. (1997). *Interacting phenotypes and the evolutionary process: I. Direct and indirect genetic effects of social interactions*. *Evolution*, 51(5), 1352-1362. https://doi.org/10.1111/j.1558-5646.1997.tb01458.x
 - Nowak, M. A. (2006). *Five rules for the evolution of cooperation*. *Science*, 314(5805), 1560-1563. https://doi.org/10.1126/science.1133755
 - Ohtsuki, H., Hauert, C., Lieberman, E., & Nowak, M. A. (2006). *A simple rule for the evolution of cooperation on graphs and social networks*. *Nature*, 441(7092), 502-505. https://doi.org/10.1038/nature04605
 - Peña, J., Wu, B., Arranz, J., & Traulsen, A. (2016). *Evolutionary Games of Multiplayer Cooperation on Graphs*. *PLOS Computational Biology*, 12(8), e1005059. https://doi.org/10.1371/journal.pcbi.1005059
-- YouTube. (n.d.). *Evolutionary Dynamics on Graphs: Steering Evolution*. https://www.youtube.com/watch?v=m2ZCW4oLmB8
 - West, S. A., Griffin, A. S., & Gardner, A. (2007). *Evolutionary explanations for cooperation*. *Current Biology*, 17(16), R661-R672. https://doi.org/10.1016/j.cub.2007.06.004
+- YouTube. (n.d.). *Evolutionary Dynamics on Graphs: Steering Evolution*. https://www.youtube.com/watch?v=m2ZCW4oLmB8

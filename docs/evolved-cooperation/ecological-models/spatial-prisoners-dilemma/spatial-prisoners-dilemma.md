@@ -70,7 +70,7 @@ In the viewer, empty cells are beige. Occupied cells are colored by the strategy
 
 That means the replay is intentionally showing one layer of the state rather than every variable at once. The underlying export also keeps each agent's trait label and separate other-trait response.
 
-## Display 1: Frozen Overview
+## Frozen Overview {/* #display-1-frozen-overview */}
 
 Display 1 gives one static read of the same frozen run used by the replay below. It combines three sampled lattice states with the full same-trait strategy history from the canonical export.
 
@@ -144,15 +144,15 @@ The canonical implementation and supporting export logic live in the [EvolvedCoo
 
 This frozen run is easiest to read in three phases.
 
-### Phase 1: a sparse world fills very quickly
+### Phase 1: A Sparse World Fills Very Quickly
 
 At step `0`, the run starts with `576` occupied cells and mean energy `50.564`. The initial same-trait strategy mix is already varied: `141` co-op, `130` defect, `171` tit-for-tat, and `134` random. Because the world begins sparse, many agents still have empty neighboring cells available for expansion. By step `25`, the population has already risen to `1799`, mean energy has climbed to `103.966`, and same-trait tit-for-tat has grown to `613` agents while same-trait defect reaches `312`.
 
-### Phase 2: local interaction replaces exploration
+### Phase 2: Local Interaction Replaces Exploration
 
 The world first reaches the hard cap of `1800` agents at step `26`, and by step `50` mean energy has risen further to `141.273`. Movement is then almost gone because most agents no longer spend whole steps isolated from play: step `50` records `5345` interaction pairs but only `1` successful move. Turnover becomes low as well: there are `1244` births in steps `0`–`25`, but only `97` births and `96` deaths in all of steps `26`–`200`, roughly half of each per step, and mutation is switched off in this configuration. Agents keep playing, but individual energy is capped at `150` and mean energy approaches that cap (`146.6` at step `200`), while culling at the population cap removes agents in fixed order rather than by energy. So once the lattice is full, payoff differences have little demographic effect.
 
-### Phase 3: a mixed conditional regime persists
+### Phase 3: A Mixed Conditional Regime Persists
 
 The late replay is not a march to one universal rule, and it barely changes at all. By step `200`, same-trait tit-for-tat is the largest same-trait family at `626` (`613` at step `25`), defect is the smallest at `299` (`312` at step `25`), co-op remains at `457`, and random remains at `418`. The encoding mix also stays mostly contingent rather than collapsing to pure same-and-other symmetry: `1359` agents are contingent at step `200`, versus `441` pure encodings.
 

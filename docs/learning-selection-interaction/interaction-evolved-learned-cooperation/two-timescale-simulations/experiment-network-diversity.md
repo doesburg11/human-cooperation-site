@@ -11,7 +11,7 @@ This is not a new model — no new agent architecture is introduced. It takes al
 
 *Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), a demonstration with no level: neither part, cooperation arising or lasting, was tested by the framework's protocol. Each model ran with one seed per stranger fraction, did not start from low or rare cooperation, and met no named invaders ([Experiment Map](/evidence-so-far#experiment-map), entry "Two-timescale simulations").
 
-## Key findings
+## Key Findings
 
 - Trust learning collapses completely at high stranger exposure (0.0 payoff at 75–100% strangers) — without repeated contact it has nothing to learn.
 - Q-learning is robust at intermediate stranger fractions (peak payoff 268 at 75%) but drops back at 100%.
@@ -123,7 +123,7 @@ The manipulated variable is `stranger_fraction`: the probability that each inter
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
 	<img src="/img/learning-selection-interaction/simulations/experiment_network_diversity.png" width="80%" alt="Payoff versus stranger exposure across models"/>
-	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 2:</strong> Final payoff as stranger exposure increases across all three models.</figcaption>
+	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 3:</strong> Final payoff as stranger exposure increases across all three models.</figcaption>
 </figure>
 
 ## Summary

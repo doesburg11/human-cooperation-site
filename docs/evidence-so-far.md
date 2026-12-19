@@ -91,7 +91,7 @@ None of the 55 cooperation entries reaches a level by the full test. Most older 
 
 **Where no level is in sight.** A part failed, that is, missed its registered criterion or showed no detectable effect in an exploratory test, in 13 entries, among them the gifts of rotting meat, the rescue-gift simulation, joint harvest, sharing among stag hunters, Mitteldorf and Wilson's (2000) model tested from a rare start, the [search for emergent cooperation](/learning-selection-interaction/predpreygrass-continuous/emergent-cooperation) in PredPreyGrass, where training added no measurable coordination (not pre-registered), and the [PPO study](/learned-cooperation/repeated-prisoners-dilemma/ppo-study) of the repeated Prisoner's Dilemma, where no (horizon, player) result was significant at `alpha = 0.05` after Holm correction across 40 comparisons. Three are inconclusive, among them the port of reputation-based helping into PredPreyGrass, where helping also lasted with shuffled reputations. One, Boyd and Richerson (2009), spread only from a foothold. In 15 neither part was tested: among them PredPreyGrass screens that stopped because help was worth too little compared with its cost, or was not shown to be repaid, and the demonstrations.
 
-### The three ladders into PredPreyGrass
+### The Three Ladders into PredPreyGrass
 
 Kin selection, indirect reciprocity and direct reciprocity were each built up one ingredient at a time from an abstract model towards PredPreyGrass, and each stopped before it or at it.
 
@@ -134,7 +134,7 @@ The question was whether cooperation among predators, which stand for humans her
 
 **What this does not mean.** It does not show that costly cooperation is impossible in such a world. Not tried, among other things: cheaters that learn to cheat better, and human features such as language or institutions. In simpler models costly cooperation did last, but there its benefit was assumed rather than produced by the ecology.
 
-### Why the lines fell short
+### Why the Lines Fell Short
 
 *A reading across lines that were each designed for their own question, made after the results; no experiment has tested it.*
 
@@ -157,13 +157,13 @@ For costly help to last, two things have to be true at once: helping must create
 
 Two further readings, each consistent with part of the evidence and not tested as such. **Newborns next to their parent blur the controls**: help goes largely to relatives, so shuffling reputations or memory does not remove it, and kin structure is a likely confound when testing reciprocity in PredPreyGrass. **Regulation by starvation may strengthen selection within groups**: only the punishment line looked at this, through design estimates that were never run.
 
-### Moved energy
+### Moved Energy
 
 *A reading made after the results, 2026-12-16; not tested.*
 
 No costly gift that only moves energy from one predator to another both passed its registered tests and clearly raised the number of predators. In most screens a gift was worth one to three times its cost: kin gifts to newborns and to dependent or hungry infants 2.9, 1.7 and 1.0 (8.8 needed); gifts to the starving about 1 with births as they are; gifts in a world with two necessary foods 1.3 to 1.6 where everybody gives. Where a gift was worth clearly more, it fell short in another way: no cost to the giver was shown (specialists with a birth wait or with seasons; meat gifts in the two-food world), it was too seldom or not stable (fruit gifts worth 6 to 7 times), or the population hardly gained: with all predators giving, the same food supported only 0.7 to 1.2% more of them ([rescue_gift_simulation](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/continuous_space/rescue_gift_simulation/RESULTS.md)). One plausible reason lies in the energy rules: a birth costs the parent exactly what the child receives and a starved predator has almost nothing left, so saving a life frees almost no food. Help that brings in more food instead of moving it is outside this reading.
 
-### What wore the protection away
+### What Wore the Protection Away
 
 *A comparison of finished lines made after their results, 2026-12-13, updated 2026-12-17; not a test. The lines differ in many ways at once, so no single difference is shown to be the cause.*
 

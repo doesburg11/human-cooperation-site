@@ -11,7 +11,7 @@ import GithubLink from '@site/src/components/GithubLink';
 
 <GithubLink href="https://github.com/doesburg11/Prosser2022" />
 
-## 1. The question the thesis asks
+## 1. The Question the Thesis Asks
 
 <div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>Nearly every prior model of the Baldwin effect — [Hinton & Nowlan (1987)](/learning-selection-interaction/hinton-nowlan-1987) included, and [Ackley & Littman (1991)](/learning-selection-interaction/ackley-littman-1991) too — treats behavioural or genetic traits as independent: each locus, each weight, is mutated and potentially assimilated on its own. David Prosser's 2022 PhD thesis, *The Interaction Between Lifetime Learning and Evolution* (University of Southampton), asks what changes when learning instead acts on *correlated groups* of traits, with the correlation structure itself evolving alongside the traits it links.</div>
 
@@ -22,7 +22,7 @@ The thesis tests this question through two different causal mechanisms rather th
 
 Both, the thesis argues, relax the classical necessary conditions for genetic assimilation — a cost of learning, a correlation between genotype-space and phenotype-space movement, a stable learnt target — that models like Hinton & Nowlan's depend on. Whether that relaxation looks the same for both mechanisms is the thesis's central empirical question.
 
-## 2. The shared substrate
+## 2. The Shared Substrate
 
 Both models are built on the same underlying object and evaluated against the same pair of synthetic landscapes.
 
@@ -84,11 +84,11 @@ Both models are built on the same underlying object and evaluated against the sa
 
 **Headline effect: the Baldwin Expediting Effect.** Learning accelerates evolution — reaching high fitness markedly faster — but does not guarantee optimality. With small enough mutations, evolution alone also reaches the optimum reliably, about seven times more slowly.
 
-## 5. Why the classical assimilation conditions aren't required
+## 5. Why the Classical Assimilation Conditions Aren't Required
 
 The textbook account of genetic assimilation (see [The Baldwin Effect, §10](/learning-selection-interaction/baldwin-effect#10-the-counter-hypothesis-the-mayr-effect) on the Mayr effect, and Mayley's cost argument) treats three ingredients as more or less necessary: a fitness cost to learning, a correlation between movement in genotype-space and movement in phenotype-space, and a stable target for the learnt trait to be assimilated toward. The thesis argues that its models relax these conditions: learning has no cost, the usual problem of neighbourhood correlation does not arise, and the learnt outcome may change from one lifetime to the next. Both models still show a learning–evolution interaction. In the thesis's account, the evolving correlation structure makes the difference.
 
-## 6. Why Optimizing differs from Expediting: a causal-space distinction
+## 6. Why Optimizing Differs from Expediting: A Causal-Space Distinction
 
 The two effects are easy to read as different strengths of the same thing. The thesis interprets them as two different causal routes.
 
@@ -97,16 +97,16 @@ The two effects are easy to read as different strengths of the same thing. The t
 
 The two models differ in more than this route, so the comparison does not show that the route causes the difference.
 
-## 7. Why this is a meaningfully different demonstration than Hinton & Nowlan or Ackley & Littman
+## 7. Why This Is a Meaningfully Different Demonstration than Hinton & Nowlan or Ackley & Littman
 
 All three sit in the same lineage, but each isolates something the others can't:
 
-- Hinton & Nowlan's genome is a flat 20-bit string over an all-or-nothing single-optimum landscape — no local optima exist at all, only the one spike and a featureless plain. Ackley & Littman's genome specifies two neural networks (goal and policy) embedded in a spatial ecology. Prosser's genome is neither a raw bit-string nor a network — it's a correlation matrix over traits, tested against landscapes (MC, CS) engineered to contain genuine local optima a naive search can get trapped in.
+- Hinton & Nowlan's genome is a flat 20-bit string over an all-or-nothing single-optimum landscape (one spike and a featureless plain); Ackley & Littman's specifies two neural networks in a spatial ecology (the two are compared point by point on the [Hinton & Nowlan (1987)](/learning-selection-interaction/hinton-nowlan-1987#9-why-this-is-a-meaningfully-different-demonstration-than-ackley--littman) page). Prosser's genome is neither a raw bit-string nor a network — it's a correlation matrix over traits, tested against landscapes (MC, CS) engineered to contain genuine local optima a naive search can get trapped in.
 - This is the first model in the lineage where escaping a local optimum, not merely finding a gradient where none existed, is the thing learning has to accomplish — Hinton & Nowlan's landscape has no local optima to escape, and Ackley & Littman's ecology doesn't isolate the question in landscape terms at all.
 - Because the thesis publishes every equation it uses, this replication is implemented directly from the thesis's own numbered equations (§4.1, §5.3, §6.2–6.3, §7.2–7.3) rather than reconstructed from a verbal description — a higher-fidelity starting point than Ackley & Littman (1991), which leaves most of its own constants unpublished.
 - The link with the two older papers is in the question, not in the design. The thesis cites Ackley & Littman once, in its literature review, and its models do not build on theirs.
 
-## 8. This site's from-scratch replication
+## 8. This Site's From-Scratch Replication
 
 A from-scratch Python replication of both models — Correlated Behaviours and Environment Selection, against the Modular Constraints landscape — is available in the [Prosser2022](https://github.com/doesburg11/Prosser2022) repository.
 
