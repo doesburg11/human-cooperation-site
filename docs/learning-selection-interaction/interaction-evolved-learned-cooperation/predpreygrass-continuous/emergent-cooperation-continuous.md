@@ -7,7 +7,9 @@ slug: /learning-selection-interaction/predpreygrass-continuous/emergent-cooperat
 
 # Searching for Emergent Cooperation
 
-Can predators and prey in the continuous [PredPreyGrass](/learning-selection-interaction/predpreygrass-continuous) world develop cooperation out of individual self-interest, with no reward for cooperating? Starting from Hahn et al.'s foraging swarms (2020), five candidates were tested in turn: prey swarming, predators holding back when prey are scarce, group hunting, a shared carcass, and large prey that a lone predator cannot catch. The only reward was always the same: +10 for each birth. The code and every number below are in the [`foraging_swarms`](https://github.com/doesburg11/PredPreyGrass-archive/tree/main/foraging_swarms) module of the PredPreyGrass repository.
+Can predators and prey in the continuous [PredPreyGrass](/learning-selection-interaction/predpreygrass-continuous) world develop cooperation out of individual self-interest, with no reward for cooperating? Starting from Hahn et al.'s foraging swarms (2020), five candidates were tested in turn: prey swarming, predators holding back when prey are scarce, group hunting, a shared carcass, and large prey that a lone predator cannot catch. The only reward was always the same: +10 for each birth. The code and every number below are in the [`foraging_swarms`](https://github.com/doesburg11/PredPreyGrass-archive/tree/main/foraging_swarms) module, now in the PredPreyGrass-archive repository.
+
+*Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), no level: whether cooperation arises failed in the exploratory sense (no detectable effect of training against its controls; not pre-registered), whether it lasts was not tested, and whether there was a dilemma was not measured ([Experiment Map](/evidence-so-far#experiment-map), entry "Searching for emergent cooperation").
 
 ## Key findings
 

@@ -9,6 +9,8 @@ slug: /learning-selection-interaction/simulations/model-2
 
 Model 2 ([`two_timescale_q_learning.py`](https://github.com/doesburg11/EvolvedAndLearnedCooperation/blob/main/two_timescale_q_learning.py)) keeps the same two-timescale framework as Model 1 but replaces scalar trust with action-value learning, giving agents a more principled reinforcement-learning algorithm.
 
+*Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), a demonstration with no level: neither part, cooperation arising or lasting, was tested by the framework's protocol. The run used one seed, did not start from low or rare cooperation, and introduced no named invaders ([Experiment Map](/evidence-so-far#experiment-map), entry "Two-timescale simulations").
+
 ## Key findings
 
 - Repeated-interaction payoff rises to **611** — nearly double Model 1's 313 — because Q-learning agents explicitly price in the future value of a cooperative relationship via the discount factor.
@@ -128,7 +130,7 @@ Agents inherit and mutate four RL parameters:
 
 **Q-learning agents stay strategically selective.** They never fully stop exploring — they defect not randomly, but informationally, probing whether a partner is still worth cooperating with. Because γ > 0, they also know a good cooperative relationship has compounding future value, so they actively protect it. Q-learning agents detect and punish defectors faster, value long-term relationships more accurately, and don't blindly cooperate with everyone.
 
-**Humans are probably closer to the Q-learning model than the trust model.** We don't cooperate unconditionally even with close partners; we maintain low-level vigilance in trusted relationships; we discount the future more heavily in unstable environments and cooperate more when the future feels secure. The high payoff of Q-learning reflects an evolutionary logic: strategic, selective cooperation with future-orientation outperforms both pure defection and unconditional cooperation.
+**One reading, not tested here: humans may be closer to the Q-learning model than to the trust model.** We don't cooperate unconditionally even with close partners; we maintain low-level vigilance in trusted relationships; we discount the future more heavily in unstable environments and cooperate more when the future feels secure. The high payoff of Q-learning, in one seed, is consistent with an evolutionary logic in which strategic, selective cooperation with future-orientation outperforms both pure defection and unconditional cooperation.
 
 For a deeper analysis of what this trade-off means for human psychology, see [Appendix: Strategic and psychological interpretation](./appendices#strategic-and-psychological-interpretation).
 

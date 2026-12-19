@@ -6,7 +6,7 @@ slug: /cooperation-in-perspective
 
 # Cooperation in Perspective
 
-The front page asks how cooperation emerges from evolution and learning. This page asks a different question: where cooperation belongs within the broader map of human behavior. It therefore focuses mainly on conceptual placement rather than on retelling the full nature-and-nurture story.
+The page [How do nature and nurture combine to shape human behavior?](/nature-nurture-human-behavior) asks how cooperation emerges from evolution and learning. This page asks a different question: where cooperation belongs within the broader map of human behavior. It therefore focuses mainly on conceptual placement rather than on retelling the full nature-and-nurture story.
 
 Cooperation should not be treated as an isolated topic. It is one of the major relational modes through which people coordinate, accommodate, support, teach, regulate, and live with one another. To understand what cooperation is, it helps to place it alongside adversarial behavior and alongside the smaller remainder of interaction that is neither clearly cooperative nor clearly adversarial.
 
@@ -31,9 +31,9 @@ Before classifying behavior, it helps to ask what behavior is for. Maslow's hier
   <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> Maslow's hierarchy of needs and the path to cooperation.</figcaption>
 </figure>
 
-This project's [PredPreyGrass](/learning-selection-interaction/predpreygrass) simulations give a concrete, minimal illustration of the base of that hierarchy. Predators, prey, and grass are agents driven purely by the need to obtain energy: prey must find and consume grass, predators must hunt prey, and agents that fail to meet that physiological need perish. Nothing resembling cooperation is possible before that layer is secured. Once survival pressure eases, the same kind of multi-agent system can start to show agents forming alliances, sharing resources, or coordinating action — the belonging layer of the hierarchy, and the layer this site's broader cooperation research focuses on.
+This project's [PredPreyGrass](/learning-selection-interaction/predpreygrass) simulations give a concrete, minimal illustration of the base of that hierarchy. Predators, prey, and grass are agents driven purely by the need to obtain energy: prey must find and consume grass, predators must hunt prey, and agents that fail to meet that physiological need perish. Nothing resembling cooperation is possible before that layer is secured. A working hypothesis of this site is that, once survival pressure eases, the same kind of multi-agent system could start to show agents forming alliances, sharing resources, or coordinating action — the belonging layer of the hierarchy, and the layer this site's broader cooperation research focuses on. In PredPreyGrass, coordination in which both hunters gain was found; costly cooperation that lasts when cheating pays [has not been shown there](/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion).
 
-Needs-based framings like this are a complement to, not a replacement for, the two-timescale (nature and nurture) account developed on [the front page](/): the hierarchy explains *why* cooperative behavior tends to appear only once survival is not in question, while nature and nurture explain *how* cooperative capacities are built and expressed.
+Needs-based framings like this are a complement to, not a replacement for, the two-timescale (nature and nurture) account developed on [How do nature and nurture combine to shape human behavior?](/nature-nurture-human-behavior): the hierarchy explains *why* cooperative behavior tends to appear only once survival is not in question, while nature and nurture explain *how* cooperative capacities are built and expressed.
 
 <figure style={{ textAlign: 'center' }}>
   <img src="/img/cooperation-in-perspective/display-1.svg" alt="Display 2: Cooperation within the broader landscape of human behavior and human interaction" width="900" />
@@ -211,7 +211,7 @@ This prevents the outside region from being overloaded with examples that actual
 
 ## Why Cooperation Matters Especially for Humans
 
-The front page explains cooperation as a two-timescale problem shaped by evolution and learning. This page does not repeat that full argument, but it does clarify why cooperation deserves such a central place in it. Human life is deeply structured by interdependence, so any account of behavior has to explain how people become able to coordinate, accommodate, and learn from one another.
+The page [How do nature and nurture combine to shape human behavior?](/nature-nurture-human-behavior) explains cooperation as a two-timescale problem shaped by evolution and learning. This page does not repeat that full argument, but it does clarify why cooperation deserves such a central place in it. Human life is deeply structured by interdependence, so any account of behavior has to explain how people become able to coordinate, accommodate, and learn from one another.
 
 Herrmann et al. (2007) help make that point more precise. The comparison with closely related ape species suggests that the human difference is especially large in the social domain rather than across every kind of problem-solving.
 
@@ -219,7 +219,7 @@ Herrmann et al. (2007) help make that point more precise. The comparison with cl
   <div style={{ width: '100%', maxWidth: '1180px', margin: '0 auto', overflow: 'hidden' }}>
     <div className="blue-banner">
       <div className="blue-banner-title">Comparative Performance in Physical and Social Domains</div>
-      <div className="blue-banner-subtitle">Comparison human children versus other primates in the physical domain (A) and the social domain(B).</div>
+      <div className="blue-banner-subtitle">Comparison of human children with other primates in the physical domain (A) and the social domain (B).</div>
     </div>
     <img src="/img/cooperation-in-perspective/display-2.png" alt="Display 7: 2.5-year-old children performed roughly like chimpanzees in the physical domain, with orangutans lower, but far better than both ape species in the social domain (Herrmann et al., 2007)" style={{ display: 'block', width: '100%', height: 'auto' }} />
   </div>
@@ -257,7 +257,7 @@ Most of the mechanisms discussed on this site — reciprocity, reputation, punis
 
 ### What follows
 
-For a more explicit definition of the cooperative side, see [What is Cooperation?](/what-is-cooperation). For the opposing side of the same broader interaction space, see [What is Adversarial Behavior?](/what-is-adversarial-behavior). For the two-timescale explanation of how cooperation emerges through evolution and learning, return to [The Nature and Nurture of Cooperation and Competition](/).
+For a more explicit definition of the cooperative side, see [What is Cooperation?](/what-is-cooperation). For the opposing side of the same broader interaction space, see [What is Adversarial Behavior?](/what-is-adversarial-behavior). For the two-timescale explanation of how cooperation may emerge through evolution and learning, see [How do nature and nurture combine to shape human behavior?](/nature-nurture-human-behavior); for an overview of the site, return to [The Nature and Nurture of Cooperation and Competition](/).
 
 ---
 

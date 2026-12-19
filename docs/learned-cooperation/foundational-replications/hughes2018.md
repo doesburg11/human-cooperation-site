@@ -38,9 +38,11 @@ A from-scratch reproduction of both environments and the inequity-aversion rewar
 
 **What's matched vs. simplified.** Cross-checked directly against DeepMind's own dmlab2d reference implementation and Eugene Vinitsky's independent open-source port, both environments' core mechanics (action space, observation window, beam) follow the paper. The apple respawn probability in Cleanup follows those two implementations, which agree with each other but not with the paper's text. The subjective-reward formula above is implemented as published, including the intertemporal smoothing. Since 17 December 2026 Cleanup also uses the paper's map (Fig. 1A) and the paper's weights for guilt and envy; before that it did not (see section 5). Harvest still uses the repository's own map.
 
-## 5. Status: the paper's claims have not had a fair test yet
+## 5. Status: the paper's claims did not get a fair test
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>The runs so far neither confirm nor refute the paper. In <strong>Cleanup</strong>, guilt gave no gain, but training was far shorter than in the paper. In <strong>Harvest</strong>, guilt made no difference and envy a small one, but with episodes of 200 steps instead of the paper's 1,000. In both games guilt and envy were also much weaker than in the paper. A longer Cleanup run, with these faults corrected, was stopped early and gave no verdict.</div>
+<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>The runs, which ended on 2026-12-17, neither confirm nor refute the paper. In <strong>Cleanup</strong>, guilt gave no gain, but training was far shorter than in the paper. In <strong>Harvest</strong>, guilt made no difference and envy a small one, but with episodes of 200 steps instead of the paper's 1,000. In both games guilt and envy were also much weaker than in the paper. A longer Cleanup run, with these faults corrected, was stopped early and gave no verdict.</div>
+
+*Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), no level; dilemma not measured: arises inconclusive (the registered Cleanup run was stopped at about 19 of 170 million steps, before any test); lasts and level 1 not tested ([Experiment Map](/evidence-so-far#experiment-map), entry "Hughes et al. (2018)").
 
 **Cleanup.** In the two rounds that could be re-measured, with different environment settings, guilt and the unmodified baseline were each ahead in 3 of 6 seed comparisons. Envy stayed below the baseline in all six. These runs lasted about 4.3 million steps (about 21 million if the steps of all five agents are added up). The paper trained for about 170 million, and most of guilt's lead appears after about 80 million (Fig. 3A). So short training is a plausible reason for seeing no gain, and the headline claim has not been tested at its own scale.
 
@@ -96,7 +98,7 @@ The reason was a look at the agents saved at 17 million steps:
 
 The guilt agents were ahead, but only because they did not fine each other. They cleaned less and ate fewer apples. Success had therefore become unlikely (estimated at about 10%, down from 30%), and it would have taken about 42 more hours of computing. This work was to end after the run, whatever the result. This does not show that guilt fails: there were only two runs per condition, and in the paper most of guilt's lead appears much later in training. The details are in the repository's [RESULTS.md](https://github.com/doesburg11/Hughes2018/blob/main/RESULTS.md).
 
-**What a fair test still needs.** For Cleanup, the full training length. For Harvest, episodes of 1,000 steps, the paper's weights and the paper's map, which is not built yet. No further runs are planned. The repository's [README](https://github.com/doesburg11/Hughes2018#known-gaps-from-the-paper) has the results of every round.
+**What a fair test still needs.** For Cleanup, the full training length. For Harvest, episodes of 1,000 steps, the paper's weights and the paper's map, which was not built. No further runs are planned. The repository's [README](https://github.com/doesburg11/Hughes2018#known-gaps-from-the-paper) has the results of every round.
 
 ## References
 

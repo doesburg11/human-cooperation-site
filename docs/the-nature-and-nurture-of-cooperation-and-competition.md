@@ -67,7 +67,7 @@ Display 1 shows where the experiments belong. Its rows are the two questions, wi
 
 - In simpler models, by those partial tests, costly help lasted or spread when it was assumed to be worth several times its cost and went mostly to other helpers or to relatives.
 - In PredPreyGrass, learning hunters approached adult deer with a partner nearby more often than chance, in a [hunt that needs two](/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt) and so gives a mutual benefit. That is a partial test pointing to level 3: chance ignores that hunters gather where the deer are, and no world without the partner's benefit for adults was run.
-- Costly cooperation that lasts there when cheating pays [has not been shown](/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion).
+- Costly cooperation that lasts there when cheating pays [has not been shown](/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion). The owner stopped the search for it on 2026-12-14, with a few exceptions approved later; the last of those lines (gifts of meat that rots, between foragers) closed on 2026-12-17, goal not reached.
 
 **2. How do nature and nurture combine?** This group has the project's strongest results on evolution and learning working together. They are about survival and bodies, not cooperation.
 
@@ -86,7 +86,7 @@ If you are new to the project, use this path:
 
 1. [How do nature and nurture combine to shape human behavior?](/nature-nurture-human-behavior) for the full conceptual argument.
 2. [Highlights](/highlights) for the strongest results in one short page, before the full audit.
-3. [Evidence So Far](/evidence-so-far) for what is confirmed, null, demonstrated, or still open.
+3. [Evidence So Far](/evidence-so-far) for which tests passed, failed, were inconclusive or were not tested, which levels partial tests point to, and which results on the second question are null.
 4. [What is Cooperation?](/what-is-cooperation) for the definition used across the site.
 5. [Cooperation in Perspective](/cooperation-in-perspective) for where cooperation fits within human behavior more broadly.
 6. [Evolved Cooperation](/evolved-cooperation) for cooperation shaped by selection across generations.
@@ -101,7 +101,7 @@ Start with [Evidence So Far](/evidence-so-far) for the current status of the arg
 **1. When does cooperation arise, and when does it last?**
 
 - [Kin Selection](/evolved-cooperation/kin-selection-progress), [Direct Reciprocity](/evolved-cooperation/direct-reciprocity-progress) and [Indirect Reciprocity](/evolved-cooperation/indirect-reciprocity-progress) follow three mechanisms step by step from simple models toward an ecology, including the steps that failed.
-- [A Replicated Stag Hunt](/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt) documents learned cooperation in PredPreyGrass where both hunters gain.
+- [A Replicated Stag Hunt](/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt) documents learned partnering in PredPreyGrass where both hunters gain: a partial test pointing to level 3, with no dilemma.
 - [Costly Cooperation in PredPreyGrass](/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion) explains what was not shown there.
 
 **2. How do nature and nurture combine?** (survival and bodies, not cooperation)
@@ -114,7 +114,7 @@ Start with [Evidence So Far](/evidence-so-far) for the current status of the arg
 
 - [Two-Timescale Simulations](/learning-selection-interaction/simulations) documents the models in which cooperation is both learned and selected.
 
-Read those pages as the current evidential core of the site. Some model pages are demonstrations or conceptual probes; not every page is a final result.
+Read those pages as the evidential core of the site. Some model pages are demonstrations or conceptual probes; not every page is a final result.
 
 ## If You Want the Model Library
 

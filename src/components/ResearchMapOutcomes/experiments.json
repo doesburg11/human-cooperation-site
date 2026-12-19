@@ -1044,6 +1044,16 @@
      "https://github.com/doesburg11/BoydRicherson2009",
      "BoydRicherson2009"
     ]
+   ],
+   "site": [
+    [
+     "/evolved-cooperation/boyd-richerson-2009-culture",
+     "Boyd & Richerson (2009) Culture"
+    ],
+    [
+     "/evolved-cooperation/boyd-richerson-2009-voting-with-feet",
+     "Boyd & Richerson (2009) Voting With Your Feet"
+    ]
    ]
   },
   {
@@ -1440,6 +1450,12 @@
     [
      "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/retained_benefit/README.md",
      "README.md"
+    ]
+   ],
+   "site": [
+    [
+     "/evolved-cooperation/retained-benefit",
+     "Retained Benefit"
     ]
    ]
   },

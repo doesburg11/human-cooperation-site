@@ -24,9 +24,9 @@ Each table has a **Process** column that says how behavior changes in the model:
 - **Learning**: within-lifetime adaptation only, with no evolutionary component.
 - **Evolution + Learning**: both act in the same model. That the two can work better together than either alone is the site's central two-timescale claim.
 
-For the cooperation models, "met" in a row means the model met its own registered test. By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md) (level 3: cooperation arises from rare; level 2: once common it lasts against the defectors tested; level 1: both, while defectors keep arising) no model graded so far reaches a level; for some, partial tests point to one. The grades are in the [Experiment Map](/evidence-so-far#experiment-map), which can also arrange them by level.
+For the cooperation models, "met" in a row means the model met its own registered test. By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md) (level 3: cooperation arises from rare; level 2: once common it lasts against the defectors tested; level 1: both, while defectors keep arising) no model graded on 2026-12-19 reaches a level; for some, partial tests point to one. The grades are in the [Experiment Map](/evidence-so-far#experiment-map), which can also arrange them by level.
 
-Some tables list **published models rebuilt here** from scratch. Not every one of them reproduces its paper's main claim, and some have not tested it yet; where that is so, the row says it.
+Some tables list **published models rebuilt here** from scratch. Not every one of them reproduces its paper's main claim, and some did not test it; where that is so, the row says it.
 
 ## 1. Cooperation Through Evolution
 
@@ -283,7 +283,7 @@ From-scratch rebuilds of named papers in which agents learn to cooperate or fail
         <tr>
           <td>Leibo et al. (2017)</td>
           <td>Learning</td>
-          <td>Whether independent reinforcement learners dropped into spatial, temporally extended social dilemmas still produce policies that behave like a classical matrix-game dilemma once cooperation is measured at the policy level, not the action level. The games and learners are built, but the paper's claim has not been tested at its scale.</td>
+          <td>Whether independent reinforcement learners dropped into spatial, temporally extended social dilemmas still produce policies that behave like a classical matrix-game dilemma once cooperation is measured at the policy level, not the action level. The games and learners are built, but the paper's claim was not tested at its scale. One small payoff measurement in Wolfpack, with undertrained policies, did not form a dilemma.</td>
           <td><a href="/learned-cooperation/leibo2017">Leibo et al. (2017)</a></td>
         </tr>
         <tr>
@@ -295,13 +295,13 @@ From-scratch rebuilds of named papers in which agents learn to cooperate or fail
         <tr>
           <td>Hughes et al. (2018)</td>
           <td>Learning</td>
-          <td>Whether an intrinsic aversion to unequal outcomes (inequity aversion) raises cooperation in Cleanup and Harvest. Neither game has had a fair test yet. In Cleanup, aversion to being ahead (guilt) gave no gain, but training was far shorter than in the paper. In Harvest, guilt made no difference and aversion to being behind (envy) raised the group's reward by about 3%, with episodes of 200 steps instead of 1,000. In both games, guilt and envy were also much weaker than in the paper.</td>
+          <td>Whether an intrinsic aversion to unequal outcomes (inequity aversion) raises cooperation in Cleanup and Harvest. Neither game had a fair test; a longer Cleanup run was stopped early on 2026-12-17. In Cleanup, aversion to being ahead (guilt) gave no gain, but training was far shorter than in the paper. In Harvest, guilt made no difference and aversion to being behind (envy) raised the group's reward by about 3%, with episodes of 200 steps instead of 1,000. In both games, guilt and envy were also much weaker than in the paper.</td>
           <td><a href="/learned-cooperation/hughes2018">Hughes et al. (2018)</a></td>
         </tr>
         <tr>
           <td>McKee et al. (2023)</td>
           <td>Learning</td>
-          <td>Whether an intrinsic reputation motivation — the learned analog of <a href="/evolved-cooperation/indirect-reciprocity">indirect reciprocity</a> — produces less territorial, more turn-taking behavior when agents are identifiable versus anonymous. Training currently collapses before cleaning behavior emerges in either condition, so the claim can't yet be tested.</td>
+          <td>Whether an intrinsic reputation motivation — the learned analog of <a href="/evolved-cooperation/indirect-reciprocity">indirect reciprocity</a> — produces less territorial, more turn-taking behavior when agents are identifiable versus anonymous. In the runs of 2026-09-09, training collapsed before cleaning behavior emerged in either condition, so the claim could not be tested.</td>
           <td><a href="/learned-cooperation/mckee2023">McKee et al. (2023)</a></td>
         </tr>
       </tbody>

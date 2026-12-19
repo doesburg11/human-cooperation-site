@@ -414,8 +414,8 @@ So the model uses a material-like local payoff channel, but the real question is
 That is why the slogan on this page is intentionally broad. The claim is not that cooperation requires one special substance called feedback. The claim is that cooperation requires some channel, material, immaterial, informational, structural, or fitness-relevant, through which the consequences of cooperation come back toward cooperators or their copies.
 
 That claim is more abstract than the special-case logic of altruism,
-reciprocity, or hunting. Retained Benefit is therefore the site's most direct
-current model for asking what the minimal conditions of cooperation might look
+reciprocity, or hunting. Retained Benefit is the site's model for asking, in
+one abstract lattice, what the minimal conditions of cooperation might look
 like in general.
 
 ## References

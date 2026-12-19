@@ -109,7 +109,7 @@ Both this paper and [Ackley & Littman (1991)](/learning-selection-interaction/ac
 - This model has, in effect, one condition: learning is either in the loop (plastic genes present) or not, and the contrast is implicit in the fitness formula itself. Ackley & Littman's five-condition design (ERL/E/L/F/B) isolates evolution's and learning's separate contributions explicitly.
 - Nothing here is spatial, social, or behavioral — it's a pure demonstration of gradient manufacture. Ackley & Littman add functional-constraint and shielding analyses that give the effect a measurable, lineage-level genetic signature within a population of agents that actually move, eat, and fight.
 
-The two papers are usually cited together for exactly this reason: Hinton & Nowlan proves the logic works in its purest, least contestable form; Ackley & Littman shows the same logic survives being embedded in something structurally much closer to an evolving population of situated, behaving creatures.
+The two papers are usually cited together for exactly this reason: Hinton & Nowlan shows the logic at work in its purest, least contestable form, in one idealised model; Ackley & Littman shows the same logic survives being embedded in something structurally much closer to an evolving population of situated, behaving creatures.
 
 ## 10. This site's from-scratch replication
 

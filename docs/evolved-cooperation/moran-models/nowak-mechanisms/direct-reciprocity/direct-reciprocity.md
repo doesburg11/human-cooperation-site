@@ -37,15 +37,15 @@ It does not answer a second, harder question: *can TFT invade a population alrea
 
 When TFT is rare, it encounters mostly ALLD opponents. In that first interaction TFT cooperates and ALLD defects — TFT receives $S = -0.5$ while ALLD receives $T = 1.7$. TFT retaliates from the second encounter onward, but in a well-mixed population the pair is unlikely to persist long enough and is surrounded by enough ALLD to recover that initial deficit. Rare TFT cannot outcompete common ALLD even when $w > 0.41$.
 
-This is the core distinction: **direct reciprocity can maintain cooperation once it is common, but it cannot originate cooperation from a population dominated by defectors.** The four steps below test both questions in sequence — and the results track this distinction exactly.
+This is the core distinction: **direct reciprocity can maintain cooperation once it is common, but it cannot originate cooperation from a population dominated by defectors.** The four steps below test both questions in sequence, and the results are consistent with this distinction.
 
 ### Three phases of cooperation
 
 This origin–stability distinction is an instance of a principle that runs through the Nowak mechanisms: the reciprocity conditions describe maintenance (ESS), not spread from rare, while the network and group conditions, as tested on these pages, concern a single cooperator's chance to take over. See [Nowak Mechanisms — Spread vs. maintenance](/evolved-cooperation/nowak-mechanisms#spread-vs-maintenance) for the full cross-mechanism comparison.
 
-For direct reciprocity specifically, the three phases play out as follows. Initiation is easy — any finite population with at least one TFT agent can produce a cooperative TFT–TFT pair by chance. Spread is hard: the fitness advantage of that pair (4.0 vs. ALLD–ALLD 1.0) must survive long enough to propagate, which requires async replacement, weak selection, and an absence of unconditional cooperators (ALLC). Maintenance is clean: the Nowak condition $w > 0.41$ is precisely the ESS condition, and 100 of 100 seeds hold cooperation when cooperators are already common.
+For direct reciprocity specifically, the three phases play out as follows. Initiation is easy — any finite population with at least one TFT agent can produce a cooperative TFT–TFT pair by chance. Spread is hard: the fitness advantage of that pair (4.0 vs. ALLD–ALLD 1.0) must survive long enough to propagate, which requires async replacement, weak selection, and an absence of unconditional cooperators (ALLC). Maintenance has a clean condition: the Nowak condition $w > 0.41$ is the ESS condition, and in the well-mixed module's stability test (`coop_majority_no_allc`: 95% reciprocal, 5% ALLD, no unconditional cooperators) cooperation met the module's threshold in 100 of 100 seeds ([module README](https://github.com/doesburg11/EvolvedCooperation/blob/main/moran_models/nowak_mechanisms/direct_reciprocity/README.md)).
 
-The simulation results below track all three phases. Phase 3 is reliably demonstrated. Phase 2 is stochastic: cooperation established from a 5% reciprocal foothold in 62 of 100 seeds, and from a single TFT invader in only 15 of 100. Phase 1 is not solved by the mechanism — the ignition is luck.
+The simulation results below cover all three phases. Phase 3 met the module's threshold in 100 of 100 seeds, in a run that starts with cooperation common (not an invasion test). Phase 2 is stochastic: cooperation established from a 5% reciprocal foothold in 62 of 100 seeds, and from a single TFT invader in only 15 of 100. Phase 1 is not solved by the mechanism — the ignition is luck.
 
 ## Payoff Matrix
 
@@ -188,7 +188,7 @@ The two ingredients therefore work in sequence on two distinct problems:
 
 Removing either one causes complete collapse — as the ablation tests confirm. The grid alone without partner memory fails (no direct reciprocity means no sustained cooperation within pairs). Partner memory without the grid also fails (Step 2). In these runs both were necessary; neither was sufficient alone.
 
-Simulation runs of 500 steps confirm this is highly robust. Cooperation reaches ≈98% from a random mixed start and ≈96% even from a rare 5% reciprocal cluster, with 100% success across all seeds in both cases. Two ablation tests reveal what is essential: removing partner memory or reducing to a single round per pair both cause complete collapse (cooperation ≈0.7%, ALLD ≈99%) — identical to the well-mixed model without spatial structure. The grid alone is not enough; memory and repeated rounds are required.
+Simulation runs of 500 steps are consistent with this. Cooperation reaches ≈98% from a random mixed start and ≈96% from a rare 5% reciprocal cluster, meeting this page's threshold in 5 of 5 seeds in both cases. Two ablation tests reveal what is essential: removing partner memory or reducing to a single round per pair both cause complete collapse (cooperation ≈0.7%, ALLD ≈99%) — identical to the well-mixed model without spatial structure. The grid alone is not enough; memory and repeated rounds are required.
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
@@ -244,7 +244,7 @@ Simulation runs of 500 steps confirm this is highly robust. Cooperation reaches 
   <figcaption className="site-table-caption"><strong>Display 3:</strong> Proof-of-mechanism results for the spatial clustering model (500 steps, 5 seeds each). Success criteria: cooperation ≥ 0.60, reciprocal frequency ≥ 0.50, ALLD ≤ 0.25.</figcaption>
 </figure>
 
-**Result: Cooperation emerges reliably (≈97–98%) from every starting condition tested. Spatial structure, partner memory, and multiple rounds are all necessary — removing any one of them causes full collapse.**
+**Result: Cooperation met this page's threshold (≈96–98%) in 5 of 5 seeds from each starting condition tested. Spatial structure, partner memory, and multiple rounds are all necessary — removing any one of them causes full collapse.**
 
 ### Step 4 — Partner permanence, not spatial clustering, is the origin mechanism
 
@@ -325,7 +325,7 @@ Measured against the site's [definition of kin selection](/evolved-cooperation/k
   <figcaption className="site-table-caption"><strong>Display 5:</strong> Proof-of-mechanism results for the kin-clustering model (500 steps, 5 seeds each). Success criteria: cooperation ≥ 0.60, reciprocal frequency ≥ 0.50, ALLD ≤ 0.25.</figcaption>
 </figure>
 
-**Result: Cooperation emerges reliably (≈97–99%) under every starting condition tested, with or without kin bias. The origin mechanism is partner permanence — a completely static interaction graph. Removing memory or multiple rounds causes full collapse regardless of graph structure.**
+**Result: Cooperation met this page's threshold (≈98–99%) in 5 of 5 seeds under each starting condition tested, with or without kin bias. The origin mechanism is partner permanence — a completely static interaction graph. Removing memory or multiple rounds causes full collapse regardless of graph structure.**
 
 ## Ecological Counterpart
 
@@ -398,7 +398,7 @@ Its ablations point the same way as the Moran results above, on average: with pa
   <figcaption className="site-table-caption"><strong>Display 6:</strong> Outcome comparison across all four direct reciprocity implementations (discrete strategies, Prisoner's Dilemma payoffs).</figcaption>
 </figure>
 
-The shared feature of the two successful models is a completely static interaction graph ($w = 1.0$), not spatial or genetic clustering specifically. The kin_clustering no-kin-bias ablation (random fixed graph) produces the same outcome as the full kin-biased model, confirming that partner permanence is the load-bearing mechanism.
+The shared feature of the two models that met this page's threshold is a completely static interaction graph ($w = 1.0$), not spatial or genetic clustering specifically. The kin_clustering no-kin-bias ablation (random fixed graph) produces the same outcome as the full kin-biased model, consistent with partner permanence being the load-bearing mechanism in these runs.
 
 The four steps together tell a single, coherent story — but it is not the story that a naive reading of the condition $w > 0.41$ would suggest.
 
@@ -406,15 +406,15 @@ The four steps together tell a single, coherent story — but it is not the stor
 
 This reveals a general principle that holds across evolutionary game theory. Evolutionary stability (ESS) and evolutionary origin are separate questions with separate answers. A strategy can be an ESS — impossible to invade once fixed — while simultaneously being unable to invade from rare. TFT is exactly such a strategy in a well-mixed population. It is both stable when common and unable to spread when rare. Proving that direct reciprocity can sustain cooperation is therefore not the same as explaining how cooperation got started.
 
-**Step 4 sharpens what Steps 1–3 revealed.** Step 3 showed that a spatial grid combined with partner memory and multiple rounds produces robust cooperation — but it left open whether it was the *clustering* of cooperators or the *permanence* of the interaction graph that mattered. Step 4 answers this directly: the kin-clustering scaffold with zero kin bias (a purely random fixed graph) produces cooperation just as strongly as the kin-biased version. The origin mechanism is **partner permanence** — a completely static interaction graph — not any form of clustering.
+**Step 4 sharpens what Steps 1–3 revealed.** Step 3 showed that a spatial grid combined with partner memory and multiple rounds produces high cooperation in 5 of 5 seeds — but it left open whether it was the *clustering* of cooperators or the *permanence* of the interaction graph that mattered. Step 4 answers this directly: the kin-clustering scaffold with zero kin bias (a purely random fixed graph) produces cooperation just as strongly as the kin-biased version. The origin mechanism is **partner permanence** — a completely static interaction graph — not any form of clustering.
 
-The logic is precise. With a static graph, a TFT agent exploited by ALLD in round 1 locks ALLD into mutual defection ($P = 0$) from round 2 onward — permanently. ALLD cannot escape to exploit fresh cooperators. TFT–TFT pairs keep accumulating $R = 1.0$ each round. TFT outcompetes ALLD in fitness not through geographic or genetic clustering but through freezing the punishment. This is why Step 2's $p = 0.9$ was insufficient: a 10% dissolution probability per step allows ALLD to occasionally refresh the exploitation cycle against a new cooperating partner. A completely static graph ($p = 1.0$) closes that loophole entirely.
+One plausible reading of the logic: with a static graph, a TFT agent exploited by ALLD in round 1 locks ALLD into mutual defection ($P = 0$) from round 2 onward — permanently. ALLD cannot escape to exploit fresh cooperators. TFT–TFT pairs keep accumulating $R = 1.0$ each round. TFT outcompetes ALLD in fitness not through geographic or genetic clustering but through freezing the punishment. This is why Step 2's $p = 0.9$ was insufficient: a 10% dissolution probability per step allows ALLD to occasionally refresh the exploitation cycle against a new cooperating partner. A completely static graph ($p = 1.0$) closes that loophole entirely.
 
 **What is required is partner permanence plus direct reciprocity.** Partner permanence solves the *origin* problem: it prevents ALLD from escaping the consequences of exploiting TFT. Direct reciprocity (partner memory + multiple rounds) solves the *maintenance* problem: it sustains cooperation within established pairs and ensures that TFT–TFT interactions remain more profitable than TFT–ALLD interactions. Removing either one causes full collapse — as the ablation tests in both Step 3 and Step 4 confirm.
 
 This is worth distinguishing carefully from Nowak's Rule 4 (network reciprocity). Nowak's network reciprocity operates through spatial clustering *without* memory: cooperators survive on a lattice as long as the benefit-to-cost ratio exceeds the degree, $b/c > k$. With our parameters ($T = 1.7$, $R = 1.0$, $P = 0.0$, $S = -0.5$) and degree $k = 4$, the ratio is approximately $b/c \approx 2.4$, which falls short of the threshold $k = 4$. The no-memory ablation confirms this: even on a static graph, removing partner memory causes full collapse. The static graph in our models does not supply cooperation through network reciprocity in Nowak's sense. What it supplies is $w = 1.0$ — a re-encounter probability high enough that Nowak's Rule 2 (direct reciprocity) becomes fully effective. The graph is the delivery mechanism for Rule 2, not an independent instance of Rule 4. Both rules operate in nature; these models are specifically in the parameter regime where Rule 2 does the work and the graph's role is to make Rule 2 possible.
 
-This has a direct biological implication. In early human populations, small stable bands — where the same individuals interacted repeatedly over long periods — provided the partner permanence that made direct reciprocity viable as a maintenance mechanism. The bands themselves (created by geography, kinship, or social structure) were the origin mechanism. The evolution of cooperation is not the story of a single mechanism doing everything. It is the story of partner permanence enabling direct reciprocity, which then protects cooperation from invasion and maintains it indefinitely.
+This suggests a possible biological reading, as a hypothesis rather than a result of these abstract models. In early human populations, small stable bands — where the same individuals interacted repeatedly over long periods — may have provided the partner permanence that makes direct reciprocity viable as a maintenance mechanism, and the bands themselves (created by geography, kinship, or social structure) may have acted as the origin mechanism. In these models, no single mechanism did everything: partner permanence enabled direct reciprocity, which then protected cooperation against the ALLD invaders tested here.
 
 
 ## Threshold Test of w > c/b

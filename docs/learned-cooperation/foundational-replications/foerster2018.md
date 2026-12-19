@@ -46,6 +46,8 @@ A from-scratch reproduction of both the exact-gradient and policy-gradient metho
 
 One difference is unexplained: in the paper 20.8% of the naive pairs end up playing something like tit-for-tat, here none do. The repository's README gives all numbers and lists what was checked against the authors' own code.
 
+*Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), no level, with a dilemma (by construction of the game): partial tests point to level 3 (cooperation rose against a mechanism-off arm of two naive learners, but not from a low start and without a benefit-removal control), so arises is not established; lasts and level 1 not tested ([Experiment Map](/evidence-so-far#experiment-map), entry "Foerster et al. (2018) LOLA").
+
 ## References
 
 - Foerster, J., Chen, R. Y., Al-Shedivat, M., Whiteson, S., Abbeel, P., & Mordatch, I. (2018). "Learning with Opponent-Learning Awareness." *Proceedings of the 17th International Conference on Autonomous Agents and MultiAgent Systems* (AAMAS 2018), 122–130.

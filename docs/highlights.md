@@ -107,10 +107,10 @@ A pre-registered sweep of the [Retained Benefit](/evolved-cooperation/retained-b
 - [Prosser (2022)](/learning-selection-interaction/prosser-2022), on learning that acts on linked traits: the main pattern appeared in 30 runs per condition, at a much smaller scale.
 - [Gavrilets (2012)](/evolved-cooperation/pair-bonding-progress), on pair bonding: three of the four runs in the paper's main figure were reproduced; in the fourth the change came much later than in the paper. In PredPreyGrass one screen on males feeding mothers passed and three later ones did not.
 
-**Not tested properly yet**
+**Not tested properly**
 
 - [Hughes et al. (2018)](/learned-cooperation/hughes2018): in the game Cleanup, guilt gave no gain, but training was far shorter than in the paper. In the second game, Harvest, episodes were five times shorter than in the paper. In both, guilt and envy were also much weaker than in the paper.
-- [McKee et al. (2023)](/learned-cooperation/mckee2023): not testable here so far. Training collapsed to almost no cooperation in every run, also with the reputation mechanism switched off.
+- [McKee et al. (2023)](/learned-cooperation/mckee2023): not tested here. In the runs of 2026-09-09, training collapsed to almost no cooperation in every run, also with the reputation mechanism switched off.
 - [Leibo et al. (2017)](/learned-cooperation/leibo2017): the games and learners are built, but the paper's claim has not been tested at its scale. One small payoff measurement did not show a dilemma.
 
 ## 10. Lessons for Building These Models

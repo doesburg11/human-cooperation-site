@@ -21,8 +21,8 @@ These processes operate on entirely different timescales:
 In natural systems they interact. The two-timescale simulation family in this section provides a controlled framework where both processes can be analyzed together.
 
 <div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '1rem 1.25rem', margin: '1rem 0 1.5rem 0', color: '#1F2D3D' }}>
-  <p style={{ margin: '0 0 0.5rem 0' }}><strong style={{ color: '#0F3368' }}>Confirmed: nature and nurture combined beat either alone.</strong> A from-scratch replication of <a href="https://github.com/doesburg11/AckleyLittman1991">Ackley &amp; Littman (1991)</a> — the original computational demonstration that evolution and learning combined can outperform either alone — reproduced that result with real statistical power: combined nature-and-nurture significantly beat evolution alone, learning alone, no adaptation, and pure random behavior, <strong>p &lt; 0.00001 against all four (Mann-Whitney U, n = 100 seeds per condition)</strong>. Some details differ from the paper; see <a href="/learning-selection-interaction/ackley-littman-1991">the paper's page</a>.</p>
-  <p style={{ margin: '0' }}>That result concerns general fitness-enhancing survival behavior in a predator-prey world, not cooperation specifically — it doesn't itself demonstrate cooperation emerging — but it is direct evidence for the core two-timescale mechanism this whole framework depends on. Full detail in the <a href="/learning-selection-interaction/darwin-baldwin-trial-log">Darwin/Baldwin Trial Log</a>.</p>
+  <p style={{ margin: '0 0 0.5rem 0' }}><strong style={{ color: '#0F3368' }}>Replicated: nature and nurture combined beat either alone in that world.</strong> A from-scratch replication of <a href="https://github.com/doesburg11/AckleyLittman1991">Ackley &amp; Littman (1991)</a> — the original computational demonstration that evolution and learning combined can outperform either alone — reproduced that result with real statistical power: combined nature-and-nurture significantly beat evolution alone, learning alone, no adaptation, and pure random behavior, <strong>p &lt; 0.00001 against all four (Mann-Whitney U, n = 100 seeds per condition)</strong>. Some details differ from the paper; see <a href="/learning-selection-interaction/ackley-littman-1991">the paper's page</a>.</p>
+  <p style={{ margin: '0' }}>That result concerns general fitness-enhancing survival behavior in a predator-prey world, not cooperation specifically — it doesn't itself demonstrate cooperation emerging — but it is consistent with the core two-timescale mechanism this whole framework depends on. Full detail in the <a href="/learning-selection-interaction/darwin-baldwin-trial-log">Darwin/Baldwin Trial Log</a>.</p>
 </div>
 
 <figure style={{ margin: '0 0 1.25rem 0', textAlign: 'center' }}>
@@ -369,7 +369,7 @@ The interaction between learning and selection:
 - couples fast behavioral adaptation with slow population change
 - enables the Baldwin effect
 - allows plasticity to guide evolution
-- offers one candidate explanation of how cooperation emerges, stabilizes, or collapses; in this project's runs that is not yet shown at any level of the research framework
+- offers one candidate explanation of how cooperation emerges, stabilizes, or collapses; in this project's runs that was not shown at any level of the research framework (as of 2026-12-19)
 
 This interaction forms the core mechanism linking nurture and nature in the integrated two-timescale cooperation simulations.
 

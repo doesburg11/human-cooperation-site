@@ -11,7 +11,7 @@ import GithubLink from '@site/src/components/GithubLink';
 
 <GithubLink href="https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/cooperative_hunting" />
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>Cooperative Hunting is the more ecological evolved-cooperation case study on this site. It asks **how a costly inherited tendency to invest in group hunting can spread when each predator pays the cost privately, but the payoff arrives only through successful shared hunts.**</div>
+<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>Of the three ecological case studies in this section, Cooperative Hunting is the only one with a food web (predators, prey and regrowing grass). It asks **how an inherited tendency to invest in group hunting can spread when each predator pays the cost privately, but the payoff arrives only through successful shared hunts.** The kill is shared in proportion to contribution, so part of the payoff returns to the investor; whether there is a dilemma (a low investor doing better than a high investor in the same group) was not measured.</div>
 
 ## The Puzzle
 
@@ -109,11 +109,11 @@ At step `0`, the replay starts with `65` predators, `575` prey, and mean hunting
 
 The important point is that the trait does not stop rising after the first predator boom. By step `2000`, the replay still shows mean hunting investment increasing, now to `0.2286`, even as prey recover to `196`. By step `5000`, mean investment reaches `0.5386`. That is the signature of selection on the inherited trait: predators that can sustain successful coalition hunting are leaving more descendants.
 
-### Phase 3: a high-cooperation predator regime emerges
+### Phase 3: mean investment ends high in this replay {/* #phase-3-a-high-cooperation-predator-regime-emerges */}
 
-By step `10000`, the replay ends with `200` predators, `286` prey, and mean hunting investment `0.8476`. So the outcome is not total prey elimination or a one-time transient spike. The run settles into an ecology where prey remain present, predators remain numerous, and the inherited hunting-investment trait has moved from a low-start range into a strongly cooperative regime.
+By step `10000`, the replay ends with `200` predators, `286` prey, and mean hunting investment `0.8476`. So the outcome is not total prey elimination or a one-time transient spike. The run settles into an ecology where prey remain present, predators remain numerous, and the inherited hunting-investment trait has moved from a low-start range into a high-investment range.
 
-The replay therefore shows cooperation emerging here as an evolutionary population shift, not as a one-off act of coordination. What changes over time is the distribution of inherited predator tendencies.
+The replay therefore shows, in one seed, the rise of hunting investment as an evolutionary population shift, not as a one-off act of coordination. What changes over time is the distribution of inherited predator tendencies.
 
 ## Formal Ingredients
 
@@ -237,7 +237,7 @@ The integrated replay exposes a lighter subset of that state: the world grid, ag
 
 This model belongs under evolved cooperation because it studies cooperation through inherited variation and selection across generations.
 
-Within the site's evolved-cooperation set, Cooperative Hunting is the most ecological agent-based case study.
+Of the three ecological case studies in this section, it is the only one with a food web: predators, prey and regrowing grass.
 
 It is not a kin-selection model by the site's [definition](/evolved-cooperation/kin-selection-progress). The kill is shared in proportion to contribution, so a high-investment predator gets a larger share back: the benefit returns to the helper itself (mutual benefit through joint hunting), and relatedness among hunters is not tracked, although offspring are placed near their parent. It does contain almost every ecological element of the kin-selection goal: an energy budget, regrowing grass as limited food, starvation, and agents that move. Births are limited by a crowding cap rather than by free space. That makes it a possible host for the open kin-selection goals, not evidence for them.
 
@@ -264,7 +264,7 @@ The replay is one seed. The repository's [fixed 2×2 comparison](https://github.
 This case study gives an ecological picture of how an inherited cooperative trait can be amplified once coordinated hunting is feasible.
 
 - cooperation does not rise here because predators become nicer or more intelligent; it rises because an inherited hunting-investment trait changes survival and reproduction inside a spatial food web
-- the trait is costly at the individual level, so the result is not trivial; higher investment can be favored when it helps predators participate in sufficiently successful group hunts to offset that cost
+- the trait has a private cost every tick, but the kill is shared in proportion to contribution, so part of the benefit returns to the investor; whether a low investor does better than a high investor in the same group (a dilemma) was not measured. Higher investment can be favored when it helps predators take part in group hunts successful enough to offset that cost
 - the frozen replay shows that kind of selection pressure in one seed; mean hunting investment rises from about `0.087` at the start to about `0.848` by step `10000`, in a regime that reached a mean of at least 0.50 in 3 of 5 seeds
 - the end state is not pure collapse or simple prey extinction; predators and prey both remain present, but the predator population has shifted toward a much more cooperative inherited strategy
 - prey also tend to form local clusters in the replay, but in this model that should be read as an emergent spatial consequence of local reproduction, movement, and predation pressure rather than as an explicitly modeled cooperative strategy by prey

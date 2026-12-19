@@ -22,6 +22,8 @@ The [stag hunt line](/learning-selection-interaction/predpreygrass-continuous/st
 
 - **Two follow-ups did not strengthen it.** Adding inherited instincts that evolve did not make hunters better at adults than learning alone, and the instincts evolved towards easy young deer and away from adults. Switched off, the hunters partnered on adults more but caught fewer. Sharing a caught adult with nearby hunters did not raise partnering on adults either (see [Two follow-ups](#two-follow-ups-instincts-and-sharing)).
 
+*Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), no level: pairing up at adult deer is a partial test pointing to level 3 (cooperation arises), with no dilemma, because it was compared with chance and not with a registered control in which a partner gives no extra benefit; lasting was not tested ([Experiment Map](/evidence-so-far#experiment-map), entry "Deer stag hunt"; full grade under [What this does and does not show](#what-this-does-and-does-not-show)).
+
 ## The world
 
 Hunters, standing for humans, and deer share an 800 by 800 continuous torus with clustered grass. Each species learns one shared PPO policy (Schulman et al., 2017), rewarded only for births. Deer eat grass and grow; what a deer is worth, and who can catch it, depends on its energy:

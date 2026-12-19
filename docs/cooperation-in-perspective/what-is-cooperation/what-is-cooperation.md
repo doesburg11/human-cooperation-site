@@ -293,11 +293,11 @@ The distribution would likely differ across:
 
 In care-heavy households, **active support** would probably take a larger share. In highly institutionalized settings, **norm-sustaining cooperation** might increase. In collective labor or hunting settings, **shared coordination** could become even more dominant.
 
-So the table above should be read as a **defensible empirical working estimate**, not a final measurement.
+So the figure above should be read as a **rough working estimate**, informed by time-use data but not derived from them, not as a measurement.
 
 ### Concise interpretation
 
-If cooperation is divided into these four forms, the best empirical approximation is that **shared coordination** occupies the largest portion of cooperative time in modern adult life, **norm-sustaining cooperation** forms the next largest share, and **active support** and **mutual accommodation** each occupy smaller but still important portions.
+If cooperation is divided into these four forms, a rough approximation is that **shared coordination** occupies the largest portion of cooperative time in modern adult life, **norm-sustaining cooperation** forms the next largest share, and **active support** and **mutual accommodation** each occupy smaller but still important portions.
 
 ### References
 

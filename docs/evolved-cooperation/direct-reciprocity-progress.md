@@ -72,7 +72,7 @@ The ladder starts from a result that already existed: the well-mixed Moran model
 
 Rung 0 adds nothing. It reran that setting with the current code, to make sure the ladder stands on the result as recorded. All three endpoints were met in 100 of 100 runs (the registered bar was 95), and defectors were lost in every run. For all 100 seeds the final values equal those in the file recorded in May 2026.
 
-Rung 0 is a **baseline**, not yet direct reciprocity by the definition above: there is no control that removes the personal history. That is rung 1.
+Rung 0 is a **baseline**, not direct reciprocity by the definition above: there is no control that removes the personal history. That is rung 1.
 
 ## The Control (Rung 1)
 
@@ -230,7 +230,7 @@ The ladder was closed after this pilot (2026-12-08). The last step on the plan, 
 
 **Final state of the ladder (2026-12-08).** A pre-registration for the 7-step window was drafted and reviewed, and then not run, by decision: the pilot made a pass predictable, the run would have cost several hours, and it would not have brought the goal closer, since the ladder was to stop after that rung whatever came out. The ladder therefore ends here. Rungs 0 to 13d are met (side rung 11c is not). Rung 14a is piloted only. **Direct reciprocity is not established in the PredPreyGrass world.** Between rung 13d and that world stand three things the ladder tested: gifts that only move food (failed in three pilots), gifts tied strictly to a catch (failed in two pilots, held only with a 7-step window), and the PredPreyGrass world itself, where the test could not separate reciprocity from help to relatives. Not tried: predators that search, prey that flee, and predators that learn to share.
 
-## What Is Not Shown Yet
+## What Was Not Shown {/* #what-is-not-shown-yet */}
 
 - **Spread from rare.** Every rung starts from a reciprocal majority. Whether reciprocators can take over from a small foothold was planned as a separate side rung and was not run. Rung 8a's unconditional arm gave a first hint: in 4 of 100 runs reciprocators came back after defectors had reached about 95% (2 of 100 in rung 8b; in rung 9a, with starvation and a raised birth bar, 42 of 100 met the endpoints, against 4 of 100 on the same seeds with the raised bar alone; in rung 10, with its demographic package, 100 of 100), but that arm was not designed or registered to test spread.
 - **Ecology.** Rungs 0 to 10 are a well-mixed population and rungs 11a to 13d a grid with random movement, all with imposed payoffs (a gift still creates energy); food arrived at random up to rung 11b, in catches since rung 8b, grows as grass on the grid in rung 12, appears as prey that wait on the grid in rung 13a, comes from prey that breed in rung 13b, from prey that breed and move in rung 13c, and from prey that also eat grass and starve in rung 13d; since rung 9a individuals can starve, and since rung 10 the population size follows food. Gifts that only move energy failed in three pilots (see above). Predators that search for prey, prey that flee and the PredPreyGrass implementation itself were not built: the last step stopped at its first screen, and the first ingredient added on the way to it (gifts tied to a catch) failed in its strict form and held only with a 7-step window, in a pilot (see above).

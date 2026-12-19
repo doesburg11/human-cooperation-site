@@ -15,6 +15,8 @@ import GithubLink from '@site/src/components/GithubLink';
 
 <div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>Ordinary group-selection theory has a well-known problem: migration between groups usually erases the between-group variation that selection needs something to act on. Boyd & Richerson (2009), "Culture and the Evolution of Human Cooperation" (<em>Phil. Trans. R. Soc. B</em>), ask why human societies nonetheless differ from each other far more than other primate groups do, and answer with a single ratio: culture can sustain a much lower migration/selection ratio than genetics ever could, preserving exactly the standing variation between groups that <a href="/evolved-cooperation/group-selection">group selection</a> requires as its raw material.</div>
 
+*Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), no level, no dilemma. This culture model has no cooperation and no competition between groups, so it tests neither whether cooperation arises nor whether it lasts; the map entry, which also covers the companion voting-with-feet model, records arises as spread from a foothold only (from a seeded society) and lasts and level 1 as not tested ([Experiment Map](/evidence-so-far#experiment-map), entry "Boyd & Richerson (2009)").
+
 ## 2. The mechanism: a tug-of-war between two forces
 
 The model is a 256-subpopulation torus, each site holding a value on 3 frequency-dependent cultural traits. Two forces pull in opposite directions every generation:

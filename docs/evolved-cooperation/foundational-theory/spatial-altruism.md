@@ -278,7 +278,7 @@ There is no material model addition here beyond what the paper itself already sp
 
 ## Culling Variants
 
-The repository now implements the full three-variant Mitteldorf-Wilson set:
+The repository implements the full three-variant Mitteldorf-Wilson set:
 
 - `steady_state`: void competition with continuous empty-patch lottery mass
 - `uniform_culling`: scheduled random evacuation of a fixed share of sites

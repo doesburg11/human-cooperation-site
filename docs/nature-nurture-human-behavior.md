@@ -10,7 +10,7 @@ slug: /nature-nurture-human-behavior
 
 This project studies how natural selection across generations and learning within lifetimes interact to shape human behavior. Its central hypothesis is that inherited predispositions, learning and ecological feedback jointly help explain when cooperation and competition emerge.
 
-A [replication of a landmark 1991 evolutionary-computation experiment](/learning-selection-interaction/theory) provides one model-specific result: combined evolution and lifetime learning improved population survival over evolution alone, learning alone, no adaptation and random behavior in the tested World AL task (p < 0.00001 against each control, n = 100 seeds per condition, a 1,000,000-step ceiling). This supports combining the mechanisms in that model. It does not establish that either process alone is insufficient to explain human cooperation, or directly demonstrate cooperation in humans.
+A [replication of a landmark 1991 evolutionary-computation experiment](/learning-selection-interaction/ackley-littman-1991) provides one model-specific result: combined evolution and lifetime learning improved population survival over evolution alone, learning alone, no adaptation and random behavior in the tested World AL task (p < 0.00001 against each control, n = 100 seeds per condition, a 1,000,000-step ceiling). This supports combining the mechanisms in that model. It does not establish that either process alone is insufficient to explain human cooperation, or directly demonstrate cooperation in humans.
 
 - **Nature** → traits and tendencies shaped across generations by natural selection
 
@@ -46,7 +46,7 @@ Underlying this puzzle is a more basic question: what is behavior for in the fir
 
 ### Nature and nurture as intertwined sources of cooperation
 
-Most research has focused either on evolutionary explanations for the emergence of cooperation or on learning-based explanations in isolation. Yet in natural systems, cooperation emerges from their interaction across two timescales.
+Most research has focused either on evolutionary explanations for the emergence of cooperation or on learning-based explanations in isolation. This project's working hypothesis is that in natural systems cooperation arises from their interaction across two timescales.
 
 Human cooperative behavior can be understood as present-day action running on ancestral hardware. Its origins span multiple timescales, from evolutionary changes millions of years ago to learning processes unfolding fractions of a second ago.
 
@@ -202,11 +202,14 @@ The relationship does not stop there. Learning changes ecological structure, eco
 Plasticity closes that loop. In unstable environments, high plasticity may be favored because it supports rapid adjustment. In stable environments, lower plasticity may be favored because it reduces cost and preserves reliable behavior.
 
 ## Research tools and questions
+
 **Tools**
-This project studies both with Artificial Intelligence (AI) and Agent-Based Modeling (ABM).
+
+This project studies both processes, evolution and learning, with Artificial Intelligence (AI), mainly reinforcement learning, and with Agent-Based Modeling (ABM).
 
 **Questions**
-- Under which ecological conditions does human cooperation emerge at all?
+
+- When does cooperation arise, and when does it last, and under which ecological conditions? This is the project's first question. On 2026-12-19 no experiment reached a level of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md) on it; for 23 of the 55 cooperation entries partial tests point to one ([Evidence So Far](/evidence-so-far)).
 
 - When should selection favor fixed cooperative tendencies, and when should it favor plasticity?
 
@@ -226,7 +229,7 @@ A fundamental constraint runs through all research on the evolution of cooperati
 
 ### From historical proof to predictive modeling
 
-Given this constraint, the most defensible scientific strategy shifts from verification of past causes to prediction of present behavior. A model earns credibility not by reconstructing what happened but by generating specific, falsifiable predictions about what should be observable in human cooperative behavior today — and under which conditions those patterns should change. This is the standard this project holds itself to: models should make ex ante predictions that can be tested against controlled laboratory experiments, field data, or cross-cultural comparisons of cooperative behavior. The verification happens in the present, even if the mechanisms being modeled operate across evolutionary time.
+Given this constraint, the most defensible scientific strategy shifts from verification of past causes to prediction of present behavior. A model earns credibility not by reconstructing what happened but by generating specific, falsifiable predictions about what should be observable in human cooperative behavior today — and under which conditions those patterns should change. This is the standard the project aims for: models should eventually make ex ante predictions that can be tested against controlled laboratory experiments, field data, or cross-cultural comparisons of cooperative behavior. As of 2026-12-19 no model of the project has been tested against such data. The verification happens in the present, even if the mechanisms being modeled operate across evolutionary time.
 
 ### The descriptive agenda
 
@@ -238,7 +241,7 @@ This creates a genuine methodological tension. On one side, abstract models with
 
 ### A dual modeling strategy
 
-To navigate this tension, this project pursues two modeling approaches in parallel rather than choosing between them.
+To navigate this tension, this project plans two modeling approaches rather than choosing between them. As of 2026-12-19 only the first has results: the behaviorally anchored model has a first implementation in [EvolvedCooperation](https://github.com/doesburg11/EvolvedCooperation/tree/main/behaviorally_anchored_model), but no registered tests or published results, and neither approach has been tested against human data.
 
 The first approach is a **minimal generative model**. It starts with agents that have no pre-specified social preferences, interact under simple ecological rules, and possess only the capacity to learn from local experience. From this sparse starting point, the goal is to build upward: add structure only when its absence prevents the emergence of cooperation or produces behavior that is clearly unlike the target phenomenon. This approach is theoretically disciplined because every added assumption has to earn its place. Its weakness is practical: a model can be elegant and still fail to generate the kinds of cooperative and competitive behavior that human societies actually display.
 

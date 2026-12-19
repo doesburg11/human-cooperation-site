@@ -75,7 +75,7 @@ Key observations summarized from the README:
 - Somewhat higher means around `n=35`, `50`, `65`, and `75` are not significant after correction, and may be seed noise.
 - The lowest settings were `n=5`, `10`, `15`, `25`.
 
-**Grade.** Cooperation was not shown to arise (failed); lasting was not tested; dilemma by construction. See the [Experiment Map](/evidence-so-far#experiment-map).
+*Grade (2026-12-19).* By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), no level, with a dilemma (by construction of the payoff matrix): arises failed (cooperation was not shown to rise); lasts and level 1 not tested ([Experiment Map](/evidence-so-far#experiment-map), entry "Repeated Prisoner’s Dilemma PPO").
 
 ## Interpretation
 

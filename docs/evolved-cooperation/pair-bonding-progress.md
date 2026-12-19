@@ -20,7 +20,7 @@ A result counts as **pair bonding** on this page only if all three of these hold
 2. **Giving is tied to fathering.** A male that provides fathers more children that grow up than a male that does not, because females end up with, or stay with, the males that provide.
 3. **Against a control that cuts the tie.** The registered test compares the tested arm with an arm in which who fathers a child does not depend on who provided: pairs formed at random, or the father being whichever male is nearest.
 
-Food that reaches mothers by a rule that every male follows, as in the fathers world described below, shows that provisioning helps children survive. By this definition it is not yet pair bonding.
+Food that reaches mothers by a rule that every male follows, as in the fathers world described below, shows that provisioning helps children survive. By this definition it is not pair bonding.
 
 ## The Plan
 
@@ -241,9 +241,9 @@ Step 4 left open whether the rush back to her was what cost a staying male. Step
 
 So under this hard-coded rule, at this mix of kinds and with frozen policies, staying went with about half as many children that grew up, at either speed. As agreed in advance, the fathers line in this PredPreyGrass module closes here: no further fixed rules, rewards or settings for fathers' giving or staying are proposed. This does not show that staying cannot pay in another form, in a world where children cost more, or under learned behaviour.
 
-## What Is Not Shown Yet
+## What Was Not Shown {/* #what-is-not-shown-yet */}
 
-- **Pair bonding that arises in an ecology.** In PredPreyGrass the tie between feeding and fathering has only been imposed by a fixed rule (step 2). Whether it evolves or is learned and whether providers spread from being rare are open. With nearness required the rule hardly acted (step 3a), and in screens where a fixed rule held a male near the mother, he had fewer children that grew up, also when the way back was slower or free of movement cost (steps 4 and 5).
+- **Pair bonding that arises in an ecology.** In PredPreyGrass the tie between feeding and fathering has only been imposed by a fixed rule (step 2). Whether it evolves or is learned and whether providers spread from being rare were not tested before the fathers line closed. With nearness required the rule hardly acted (step 3a), and in screens where a fixed rule held a male near the mother, he had fewer children that grew up, also when the way back was slower or free of movement cost (steps 4 and 5).
 - **The paper's speed and its larger groups.** The shift in groups of 16 was not completed within the paper's number of generations, and the rebuild was slower than the paper throughout.
 - **How far the choice result reaches.** It was run at one setting.
 - **Courtship.** Whether what a male gives before any child can tell a female that he will provide later has not been modelled here. Published models of that idea exist (Wachtmeister and Enquist 1999; Sozou and Seymour 2005; McNamara et al. 2009).

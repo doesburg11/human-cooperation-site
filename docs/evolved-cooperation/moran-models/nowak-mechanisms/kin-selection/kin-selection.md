@@ -16,7 +16,7 @@ import GithubLink from '@site/src/components/GithubLink';
 
 ## What Counts as Kin Selection Here
 
-The site's definition of kin selection, its goal (kin selection in a full ecological setting) and the stepwise table of what has and has not been achieved are on their own page: **[Kin Selection: Definition and Progress](/evolved-cooperation/kin-selection-progress)**. In short: a result counts only if helping has a real net cost to the helper, the benefit goes to relatives by descent (own offspring included), and helping spreads from rare against a registered control. The Moran model on this page has a fixed population size and its spread from rare is weak altruism, so it is step 1 there, a warm-up; the kin selection ladder below supplies steps 2 to 5. That table also lists two published models: Kanwal and Gardner (2022) as a reference row (tested from no helping and met, consistent with kin selection among non-offspring relatives, with a fixed population size), and Mitteldorf and Wilson (2000), tested and not met.
+The site's definition of kin selection, its goal (kin selection in a full ecological setting) and the stepwise table of which steps met their registered tests (the goal was not reached when the lines closed) are on their own page: **[Kin Selection: Definition and Progress](/evolved-cooperation/kin-selection-progress)**. In short: a result counts only if helping has a real net cost to the helper, the benefit goes to relatives by descent (own offspring included), and helping spreads from rare against a registered control. The Moran model on this page has a fixed population size and its spread from rare is weak altruism, so it is step 1 there, a warm-up; the kin selection ladder below supplies steps 2 to 5. That table also lists two published models: Kanwal and Gardner (2022) as a reference row (tested from no helping and met, consistent with kin selection among non-offspring relatives, with a fixed population size), and Mitteldorf and Wilson (2000), tested and not met.
 
 
 <div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.6rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>
@@ -316,7 +316,7 @@ Hamilton's rule maps onto these parameters as $r \approx w_{\text{same}} / (w_{\
 
 ## Simulation Results
 
-*Note, 2026-12-19.* "Maintenance", "spread from rare", "emerges" and "success" on this page mean that runs met this page's own thresholds; none reaches a level of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md). A run that starts with cooperation common and ends high is not an invasion test. The Nowak mechanisms as a whole are graded on the [Experiment Map](/evidence-so-far#experiment-map) (entry "Nowak mechanisms"): partial tests point to level 2 (cooperation lasts), from the threshold tests of direct and indirect reciprocity in which a rare defector lost ground, followed for one generation instead of being introduced rare and repeatedly and compared with neutral markers. Where a helper's own share of its benefit covers its cost, the help is not costly and there is no dilemma.
+*Note, 2026-12-19.* "Maintenance", "spread from rare", "emerges" and "success" on this page mean that runs met this page's own thresholds; none reaches a level of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md). A run that starts with cooperation common and ends high is not an invasion test. The Nowak mechanisms as a whole are graded on the [Experiment Map](/evidence-so-far#experiment-map) (entry "Nowak mechanisms"): partial tests point to level 2 (cooperation lasts), from the threshold tests of direct and indirect reciprocity in which a rare defector lost ground, followed for one generation instead of being introduced rare and repeatedly and compared with neutral markers. Where a helper's own share of its benefit covers its cost, the help is not costly and there is no dilemma. Two other map entries link to this page and grade the later kin tests: "Kin selection, Moran and islands (steps 2 to 5)" (no level, with a dilemma: partial tests point to level 3, cooperation arises, because costly help rose from a low start in 20 of 20 runs against 0 of 20 with the gift pooled, but that control changes more than relatedness; lasts and level 1 not tested) and "Kin selection, care for own young (R1 to R4)" (no level, dilemma not measured: partial tests point to level 3, care reached the endpoint in 18 to 20 of 20 runs per step; lasts and level 1 not tested).
 
 The [Nowak Mechanisms overview](/evolved-cooperation/nowak-mechanisms#spread-vs-maintenance) reports kin selection as **Yes** for both spread from rare and maintenance. The runs below meet this page's thresholds for both and show how the mechanism operates; the spread from a low start is weak altruism (the helper keeps part of its own benefit), which the site's [definition of kin selection](/evolved-cooperation/kin-selection-progress) counts as a warm-up.
 
@@ -368,7 +368,7 @@ From a starting frequency of 5%, cooperation spreads to 87% on average across se
           <td>spread_from_rare_kin_bias</td>
           <td style={{ backgroundColor: '#D6E4F5' }}>5 / 5</td>
           <td style={{ backgroundColor: '#D6E4F5' }}>0.872</td>
-          <td>Spread threshold met from a low start. Cooperation invades reliably from 5% with kin bias.</td>
+          <td>Spread threshold met from a low start. Cooperation rose from 5% in 5 of 5 seeds with kin bias.</td>
         </tr>
         <tr>
           <td>no_kin_bias_ablation (spatial)</td>
@@ -386,12 +386,12 @@ From a starting frequency of 5%, cooperation spreads to 87% on average across se
           <td>below_hamiltons_rule (spatial)</td>
           <td style={{ backgroundColor: '#FFFFFF' }}>0 / 5</td>
           <td style={{ backgroundColor: '#FFFFFF' }}>0.008</td>
-          <td>$B/C = 0.25$ ($rB$ &lt; $C$). Cooperation collapses from 90% to near zero — Hamilton's rule boundary confirmed within the spatial model.</td>
+          <td>$B/C = 0.25$ ($rB$ &lt; $C$). Cooperation collapses from 90% to near zero, consistent with Hamilton's rule boundary within the spatial model.</td>
         </tr>
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 4:</strong> Proof-of-mechanism results. 5 seeds per scenario, 1000 steps. Success = mean final trait ≥ 0.60.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 4:</strong> Results of steps 1 to 3, scored against this page's threshold, not a level. 5 seeds per scenario, 1000 steps. Success = mean final trait ≥ 0.60.</figcaption>
 </figure>
 
 **What the ablations show.** The no-kin-bias ablation removes lineage weighting while keeping local reproduction, leaving only the spatial assortment from offspring proximity. The result — 1/5 seeds, mean 0.488 — is the baseline from local reproduction alone. Kin-biased routing raised that to 5/5 at this run length by preferentially recirculating benefit within same-lineage clusters, including back to the helper itself; later, longer tests found uniform routing also spreading (see Later tests below). The well-mixed control shows the other side: kin preference without kin proximity produced no detectable effect (0/5, mean 0.006 — identical to the no-kin-bias well-mixed control at 0.005). Kin proximity — automatically provided by local reproduction — was required in the tested controls (well-mixed 0/5 here; global-competitor replacement 1/20 in the later tests); kin-biased routing made spread faster on top of it, without being separated from the extra self-return it brings.

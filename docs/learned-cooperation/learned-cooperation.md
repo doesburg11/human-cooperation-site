@@ -65,7 +65,7 @@ Learned cooperation differs fundamentally:
   <figcaption className="site-table-caption"><strong>Display 1:</strong> Contrasting features of evolutionary and learned cooperation.</figcaption>
 </figure>
 
-Thus, cooperation can emerge **without requiring genetic relatedness or population selection**, purely through experience.
+In principle, then, cooperation could emerge **without genetic relatedness or population selection**, through experience alone. On this site that has been supported only by partial tests (see [below](#learned-cooperation-in-predpreygrass) and the [Experiment Map](/evidence-so-far#experiment-map)).
 
 ---
 
@@ -97,12 +97,12 @@ This creates:
 
 ## Learned Cooperation in Social Dilemmas
 
-Multi-agent reinforcement learning studies show that:
+Multi-agent reinforcement learning studies suggest, in the settings they examine, that (a summary, not a systematic review; for two examples see [Leibo et al., 2017](/learned-cooperation/leibo2017) and [Foerster et al., 2018](/learned-cooperation/foerster2018)):
 
 - Cooperation can emerge in repeated interactions
-- It is sensitive to exploration noise
+- It can be sensitive to exploration noise
 - It may collapse under non-stationarity
-- Stable cooperation often requires spatial or temporal structure
+- Stable cooperation may require spatial or temporal structure
 
 Key mechanisms include:
 
@@ -143,7 +143,7 @@ This distinction was formalized directly by Leibo, Zambaldi, Lanctot, Marecki & 
 
 There are no explicit cooperation rewards.
 
-Cooperation can therefore be learned only if it **increases survival and reproductive success during the agent’s lifetime**. What has been tested so far:
+Cooperation can therefore be learned only if it **increases survival and reproductive success during the agent’s lifetime**. What was tested (all three lines are closed):
 
 - [Searching for Emergent Cooperation](/learning-selection-interaction/predpreygrass-continuous/emergent-cooperation) looked for prey swarming, predators holding back when prey are scarce, group hunting, a shared carcass and large prey that one predator cannot catch alone. No evidence of learned cooperation was found: cooperation did not arise (failed, in an exploratory test without a registered criterion).
 - In [the stag hunt and restraint](/learning-selection-interaction/predpreygrass-continuous/stag-hunt), hunters learned to hunt together where it paid, above chance (a partial test pointing to level 3), but never learned to leave prey for later.
@@ -191,9 +191,9 @@ PredPreyGrass provides a system in which both processes can be studied simultane
 
 ## Research Questions
 
-The study of learned cooperation in PredPreyGrass focuses on:
+The study of learned cooperation in PredPreyGrass was organised around these questions:
 
-- Under what ecological conditions does cooperation emerge through learning alone?
+- When does cooperation arise through learning alone, and when does it last, and under which ecological conditions? This is the framework's first question. On 2026-12-19 no learning experiment in PredPreyGrass reached a level; for two hunting lines partial tests point to level 3 (arises), and lasting was not tested.
 - How stable is learned cooperation without selection?
 - When do cooperative and defective policies coexist?
 - How does population structure affect policy convergence?
