@@ -257,3 +257,11 @@
 @media (max-width: 900px) {
   .cells { grid-template-columns: minmax(0, 1fr); }
 }
+
+.level {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  font-style: italic;
+  color: var(--ifm-font-color-base);
+}

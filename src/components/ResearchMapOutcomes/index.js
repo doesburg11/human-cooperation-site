@@ -63,6 +63,29 @@ function Row({row}) {
   );
 }
 
+// Re-grade of 2026-12-19 with the research framework's two labels (level and
+// dilemma), applied strictly; "older" is the level the older tests point to.
+// Records keep their own verdicts, which the colour shows.
+function gradeLabel(g) {
+  const level = g.level === 'none' ? 'No level' : g.level.charAt(0).toUpperCase() + g.level.slice(1);
+  const dilemma = {yes: 'dilemma', no: 'no dilemma', mixed: 'dilemma differs by setting'}[g.dilemma] || 'dilemma not measured';
+  return `${level}, ${dilemma}` + (g.older ? ` · older tests point to ${g.older}` : '');
+}
+
+function Grade({g}) {
+  const missing = g.missing && g.missing.length > 0 ? g.missing.join('; ') : null;
+  return (
+    <div className={styles.part}>
+      <h4>Levels (re-grade of 2026-12-19)</h4>
+      <p>
+        <b>{gradeLabel(g)}.</b> Arises: {g.arises}. Lasts: {g.lasts}. Level-1 run: {g.level1}.
+        {missing && <> Missing for the framework's test: {missing}.</>}
+      </p>
+      <p>{g.note}</p>
+    </div>
+  );
+}
+
 function Entry({entry, open}) {
   const shared = entry.rows.some((id) => useCount[id] > 1);
   return (
@@ -81,6 +104,7 @@ function Entry({entry, open}) {
             ))}
           </span>
         )}
+        {entry.grade && <span className={styles.level}>{gradeLabel(entry.grade)}</span>}
       </summary>
       <div className={styles.more}>
         {shared && (
@@ -91,6 +115,7 @@ function Entry({entry, open}) {
         {entry.rows.length > 1 && (
           <p className={styles.note}>Built from {entry.rows.length} tracks.</p>
         )}
+        {entry.grade && <Grade g={entry.grade} />}
         {entry.rows.map((id) => (
           <Row key={id} row={data.rows[id]} />
         ))}
