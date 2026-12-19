@@ -16,9 +16,9 @@ Model 3 ([`two_timescale_extended.py`](https://github.com/doesburg11/EvolvedAndL
 
 - The logged cooperation rate is 0.38 in repeated play (0.45 one-shot). It is a sample of each agent's next action toward each ring neighbour, drawn after the lifetime, and includes pairs that would refuse to play; it is not the share of cooperative actions in games actually played (a fact-check rerun, not in the repository, found about 0.82 among accepted games in the last generation). Model 2 takes the same kind of post-lifetime sample: 0.48 in repeated play after its code was fixed (2026-12-19, see [Model 2](/learning-selection-interaction/simulations/model-2)). The two can be compared as such samples, with the caveat that Model 3's includes refused pairs; neither measures cooperation in games actually played.
 - Although the rejection threshold evolved lenient (−0.69), the same rerun found that about 45% of neighbour games were refused in the final generation of repeated play (about 6.5% one-shot). A refused partner loses a little reputation.
-- Forgiveness evolves high (0.76 in repeated play) — agents that recover quickly from betrayals maintain more cooperative relationships over time.
-- Reputation weight evolves modest (0.38) — public reputation is used as a weak prior for strangers; personal Q-history takes over once direct experience exists.
-- Initial Q-bias goes negative (−0.52) in repeated play — agents are calibrated suspicious of strangers, relying on reputation to shift that prior upward for well-reputed partners.
+- Forgiveness ends high (0.76 in repeated play; it started between 0 and 0.5). One reading is that agents that recover quickly from betrayals keep more cooperative relationships; it also rose in one-shot play (0.60), where it has little to act on, so drift is another possible reason (not tested).
+- Reputation weight ends modest (0.38; it started between 0 and 1). In the code it shifts both action values for a partner by the same amount, so it does not change the first greedy choice; on Model 3's ring every partner is a fixed neighbour. The reading that reputation serves as a weak prior for strangers was not tested.
+- Initial Q-bias goes negative (−0.52) in repeated play. It sets both action values alike, so it is not by itself a bias against cooperating; what it does to behaviour was not tested.
 
 ## Learning During a Lifetime
 
@@ -40,9 +40,9 @@ Agents inherit Model 2 parameters plus three social parameters:
 
 - **Reputation** alone has no teeth unless agents can act on it.
 - **Partner choice** gives reputation teeth: agents below the rejection threshold receive no benefit and lose further reputation.
-- **Forgiveness** prevents partner choice from leading to permanent exclusion. Agents who start cooperating again gradually recover their Q-value relationship with a betrayed partner.
+- **Forgiveness** lets agents who start cooperating again gradually recover their Q-value relationship with a betrayed partner. It acts on the Q-values only: refusal depends on reputation alone, so forgiveness does not by itself end an exclusion.
 
-Together they form a coherent social-cognitive system: *assess strangers by reputation, exclude persistent defectors, repair relationships with those who reform.*
+The intended design is a social-cognitive system: *assess strangers by reputation, exclude persistent defectors, repair relationships with those who reform.*
 
 ## Results Summary
 
@@ -156,11 +156,11 @@ Together they form a coherent social-cognitive system: *assess strangers by repu
 
 **The logged cooperation rate ends at 0.38 in repeated play.** It samples each agent's next action toward each neighbour after the lifetime, including pairs that would refuse to play, so it is not the cooperation rate in games played. Model 2's sample of the same kind is 0.48 (corrected code); Model 3's includes refused pairs. The rejection threshold evolved lenient (−0.69), yet about 45% of neighbour games were refused in the final generation (fact-check rerun, one seed). One reading is *conditional cooperation with active monitoring*; it was not tested.
 
-**Forgiveness evolves to be high (0.76) in the repeated case.** Agents that recover quickly from betrayals maintain more cooperative relationships over time. This matches the human pattern: we forgive persistent partners faster than strangers, because the long-term value of the relationship outweighs the cost of a single defection.
+**Forgiveness ends high (0.76) in the repeated case.** One reading is that agents that recover quickly from betrayals keep more cooperative relationships, which would resemble how people forgive long-term partners; but forgiveness also rose in one-shot play (0.60, from a start of 0 to 0.5), where it has little to act on, so drift may contribute (not tested).
 
-**Reputation weight evolves to be modest (0.38).** Agents use public reputation as a weak prior for unknowns, but rely more on personal Q-learning history once they have direct experience. This mirrors how humans use social proof: it matters most when we have *no* personal experience with someone.
+**Reputation weight ends modest (0.38).** It adds the same amount to both action values of a partner, so it does not change the first greedy choice, and on Model 3's ring every partner is a fixed neighbour. The reading that agents use reputation as a weak prior for unknowns, as humans use social proof, was not tested.
 
-**Initial Q-bias goes negative (−0.52) in repeated play.** Agents start slightly pessimistic about new partners, but rely on their evolved `reputation_weight` to shift that prior upward for well-reputed strangers. This is *calibrated suspicion* — not naive trust, not paranoid rejection.
+**Initial Q-bias goes negative (−0.52) in repeated play.** It lowers the starting value of cooperating and defecting alike, so it is not by itself suspicion of a partner; a reading as *calibrated suspicion* was not tested.
 
 **The payoff (288 in repeated play) is lower than basic Q-learning's 403** after Model 2's code was fixed (2026-12-19); the two models schedule the same number of encounters and count payoffs the same way (one seed each). Refused interactions yield zero for both parties, which is one plausible reason. No run tests whether the mechanisms make cooperation more robust or exclude defectors early. One reading, not tested here, is that the three mechanisms resemble how human cooperation scales beyond small trusted groups.
 

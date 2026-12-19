@@ -77,7 +77,7 @@ Helpers who [remember their partners](/evolved-cooperation/direct-reciprocity-pr
 
 ## 7. Ethnocentrism Fell When Colour Stopped Tracking Descent
 
-In a port of the [Ethnocentrism model](/evolved-cooperation/kin-selection#kin-cues-the-ethnocentrism-model) of Hammond and Axelrod (2006), agents that help only their own colour become about three quarters of the population. When colour was no longer inherited, their share fell from 75.5% to 12.9%, while help was given about as often. Shuffling positions, which brought relatedness among neighbours down to the level of random mixing, went with help falling from 75.6% to 11.0% of meetings. A pre-registered prediction from Hamilton's rule got the direction right in all 8 conditions far from the threshold; close to it the test was inconclusive (6 of 8).
+In a port of the [Ethnocentrism model](/evolved-cooperation/kin-selection#kin-cues-the-ethnocentrism-model) of Hammond and Axelrod (2006), agents that help only their own colour become about three quarters of the population. When colour was no longer inherited, their share fell from 75.5% to 12.9%, while help was given about as often. Shuffling positions, which brought relatedness among neighbours down to the level of random mixing, went with help falling from 75.6% to 11.0% of meetings. A pre-registered prediction from Hamilton's rule got the direction right in all 8 conditions far from the threshold; close to it the test was inconclusive (6 of 8 correct, 2 unclear, none wrong).
 
 **Grade.** Partial tests point to level 2, with a dilemma: invaders were not introduced rare and repeatedly and compared with neutral markers.
 

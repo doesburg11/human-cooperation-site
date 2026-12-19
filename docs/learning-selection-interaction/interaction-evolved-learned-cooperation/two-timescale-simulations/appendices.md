@@ -70,7 +70,7 @@ Each model runs both:
 - `lifetime_rounds = 1` (one-shot dominant)
 - `lifetime_rounds = 80` (repeated interaction)
 
-This isolates whether cooperation emerges from actual partner-history learning or from static predispositions alone.
+This contrasts settings with and without much chance to learn about partners. It does not by itself separate learning from inherited predispositions: there is no run with learning switched off.
 
 ## Cooperation Mechanisms and Model Scope
 
@@ -101,7 +101,7 @@ Groups do not reproduce or die as units. All selection acts on individual payoff
 
 *Applies to: Models 1 and 2 (direct comparison); Model 3 noted where relevant.*
 
-Trust-learning tends toward high cooperation rates in repeated settings, but can be exploitable.
+Trust learning reached high cooperation in repeated play (Model 1, one seed); whether it can be exploited was not tested.
 
 An earlier version said Q-learning cooperates less often while earning more. That rested on two bugs in Model 2's code (an inverted cooperation metric and double-counted payoffs), fixed on 2026-12-19. In the corrected run trust learning cooperated more in repeated play (0.98 vs 0.63 of acts) and earned more per act (1.96 vs 1.26), one seed each (see [Model 2](/learning-selection-interaction/simulations/model-2)). In the network experiment, which uses the same accounting for all models, trust learning out-earned Q-learning at 0% strangers (315.7 vs 199.2, one seed).
 

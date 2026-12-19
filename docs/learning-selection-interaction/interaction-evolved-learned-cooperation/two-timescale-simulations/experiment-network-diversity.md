@@ -14,9 +14,9 @@ This is not a new model architecture. The script re-implements simplified versio
 
 ## Key Findings
 
-- Trust learning collapses completely at high stranger exposure (0.0 payoff at 75–100% strangers) — without repeated contact it has nothing to learn.
+- Trust learning collapses completely at high stranger exposure (0.0 payoff at 75–100% strangers); one plausible reading is that without repeated contact it has little to learn (one seed per setting).
 - Q-learning is robust at intermediate stranger fractions (peak payoff 268 at 75%) but drops back at 100%.
-- The extended model is the only one that holds payoff above 240 at 100% strangers, consistent with reputation providing a prior for first encounters (not isolated: no run without reputation, one seed).
+- The extended model is the only one that holds payoff above 240 at 100% strangers, consistent with refusal of poorly-reputed partners before any personal interaction (not isolated: no run without reputation, one seed; in the code the reputation prior shifts both action values equally, so it does not change a greedy first move).
 - **The best model changes with the share of strangers (one seed per setting).** At low shares trust learning and Q-learning alternated; trust learning paid best at 25% strangers and collapsed between 25% and 50%; the model with reputation and partner choice overtook Q-learning only between 75% and 100%, where it alone kept its payoff above 240.
 - One reading, not tested here: this resembles the transition in human evolutionary history from small stable bands (direct reciprocity suffices) to anonymous market societies (reputation systems required).
 
@@ -108,7 +108,7 @@ The manipulated variable is `stranger_fraction`: the probability that each inter
         <td>75%</td>
         <td>0.0</td>
         <td>268.4</td>
-        <td><strong>251.5</strong></td>
+        <td>251.5</td>
       </tr>
       <tr>
         <td>100%</td>
@@ -129,11 +129,11 @@ The manipulated variable is `stranger_fraction`: the probability that each inter
 
 ## Summary
 
-**Trust learning collapses completely at high stranger exposure (0.0 payoff at 75–100%).** Without repeated contact with the same partners, agents cannot build the personal trust that drives cooperation. In a fully anonymous market, trust learning is helpless.
+**Trust learning collapses completely at high stranger exposure (0.0 payoff at 75–100%).** One plausible reading is that without repeated contact with the same partners, agents cannot build the personal trust that drives cooperation (one seed per setting; not tested).
 
-**Q-learning is robust at intermediate stranger fractions (peak 268 at 75%), but drops back at 100%.** Q-learning agents exploit the discount factor well when they meet a mix of regulars and strangers, but in a fully random environment they can't build partner-specific Q-histories either.
+**Q-learning is robust at intermediate stranger fractions (peak 268 at 75%), but drops back at 100%.** One plausible reading, not tested: Q-learning agents use partner-specific values well when they meet a mix of regulars and strangers, but in a fully random environment they cannot build partner-specific Q-histories either.
 
-**The extended model is the only one that holds payoff above 240 at 100% strangers.** This is consistent with reputation providing a prior for unknown partners, letting agents cooperate with well-reputed strangers and refuse poorly-reputed ones *before* any personal interaction. It is not isolated: no run removes reputation, and there is one seed per setting. One plausible reading is that a similar mechanism lets humans trade with, lend to, and cooperate with people they have never met.
+**The extended model is the only one that holds payoff above 240 at 100% strangers.** This is consistent with reputation letting agents refuse poorly-reputed strangers *before* any personal interaction. (In the code the reputation prior adds the same amount to both action values, so it does not make agents cooperate more with well-reputed strangers on a first greedy move.) It is not isolated: no run removes reputation, and there is one seed per setting. One plausible reading is that a similar mechanism lets humans trade with, lend to, and cooperate with people they have never met.
 
 **The best model changes with the share of strangers, one seed per setting.** At low shares trust learning and Q-learning alternated. Trust learning paid best at 25% strangers, where personal history may be sufficient, and collapsed between 25% and 50%. Q-learning paid best at 50% and 75%; the extended model overtook it only between 75% and 100%, and at 100% strangers it alone kept its payoff above 240.
 

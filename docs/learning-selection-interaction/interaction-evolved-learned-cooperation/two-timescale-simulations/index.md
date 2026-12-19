@@ -74,7 +74,7 @@ The common architecture is:
 
 ## Core Takeaway
 
-Across all three models, cooperation is not a fixed trait. It is an adaptive outcome that depends on interaction structure, learning dynamics, and selective pressures acting over generations.
+Across all three models (one seed each), cooperation was not a fixed trait: it varied with interaction structure, learning and selection over generations. These runs are demonstrations, not tests of what causes it.
 
 For which cooperation mechanisms are included and which are out of scope, see [Appendix: Cooperation mechanisms and model scope](/learning-selection-interaction/simulations/appendices#cooperation-mechanisms-and-model-scope).
 
@@ -108,7 +108,7 @@ The [theory page](/learning-selection-interaction/theory) sets out a broader con
 				<tr>
 					<td>Slow timescale — selection across generations</td>
 					<td>✅ Implemented</td>
-					<td>All three models. Payoff-proportional reproduction with mutation.</td>
+					<td>All three models. Reproduction weighted by payoff (Model 1: softmax of standardized payoff; Models 2–3: proportional to payoff shifted above the minimum), with mutation.</td>
 				</tr>
 				<tr>
 					<td>Selection on learning parameters</td>
@@ -117,18 +117,18 @@ The [theory page](/learning-selection-interaction/theory) sets out a broader con
 				</tr>
 				<tr>
 					<td>Fitness landscape smoothing by learning</td>
-					<td>✅ Demonstrated</td>
-					<td>Agents discover cooperation during life, raising their fitness and guiding selection toward cooperation-friendly parameters.</td>
+					<td>⚠️ Shown in the runs, not isolated</td>
+					<td>In repeated play agents learn cooperation during life and inherited parameters shift (one seed). Whether learning smooths the fitness landscape was not tested: no run switches learning off.</td>
 				</tr>
 				<tr>
 					<td>Interaction regimes (learning accelerates / masks / opposes evolution)</td>
 					<td>⚠️ Partial</td>
-					<td>The one-shot vs repeated comparison tests the accelerating and masking regimes. The opposing regime (short-term defection winning) appears transiently as invasion events but is not isolated experimentally.</td>
+					<td>The one-shot vs repeated comparison bears on the accelerating and masking regimes but does not separate them (no learning-off arm). The opposing regime (short-term defection winning) may appear in Model 1's crash between about generations 29 and 52, read as an invasion; lineages were not tracked, so this is not isolated.</td>
 				</tr>
 				<tr>
 					<td>Baldwin effect — steps 1 &amp; 2 (plasticity enables cooperation; selection favors learnability)</td>
-					<td>✅ Demonstrated</td>
-					<td>Agents that learn cooperation reproduce more; selection shifts the population toward parameter combinations that make learning succeed faster and more robustly.</td>
+					<td>⚠️ Shown in the runs, not isolated</td>
+					<td>Cooperation is learned during life, and in Model 1 selection raised <code>trust_prior</code> and <code>responsiveness</code> in repeated play (one seed). That selection favours learnability as such was not tested (no learning-off arm; <code>learning_rate</code> changed little).</td>
 				</tr>
 				<tr>
 					<td>Baldwin effect — step 3 (genetic assimilation: learned behavior becomes innate)</td>
@@ -138,7 +138,7 @@ The [theory page](/learning-selection-interaction/theory) sets out a broader con
 				<tr>
 					<td>Testable prediction: repeated interaction → higher cooperation than one-shot</td>
 					<td>⚠️ Model 1 only</td>
-					<td>Clearly only in Model 1 (0.98 vs 0.00 of acts). Model 2, after its code was fixed (2026-12-19), cooperated in 0.63 of acts repeated against 0.62 one-shot (seed 42; over seeds 1 to 10, 0.62 against 0.58). Model 3's logged rate is lower repeated (0.38 vs 0.45).</td>
+					<td>Clearly only in Model 1 (0.98 vs 0.00 of acts). Model 2, after its code was fixed (2026-12-19), cooperated in 0.63 of acts repeated against 0.62 one-shot (seed 42; over seeds 1 to 10, 0.62 against 0.58). Model 3's logged rate, a post-lifetime sample that includes refused pairs, is lower repeated (0.38 vs 0.45).</td>
 				</tr>
 				<tr>
 					<td>Testable prediction: selection favors partner-discrimination parameters</td>
@@ -158,5 +158,5 @@ The [theory page](/learning-selection-interaction/theory) sets out a broader con
 			</tbody>
 		</table>
 	</div>
-	<figcaption className="site-table-caption"><strong>Display 2:</strong> Theory–simulation correspondence. "Shown in the runs" and "Demonstrated" mean seen in the simulations, which were not tests set in advance (one seed). By the levels of the <a href="https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md">research framework</a> these models are demonstrations and reach no level: cooperation did not start rare, and no named defectors were introduced (<a href="/evidence-so-far#experiment-map">Experiment Map</a>).</figcaption>
+	<figcaption className="site-table-caption"><strong>Display 2:</strong> Theory–simulation correspondence. "Shown in the runs" means seen in the simulations, which were not tests set in advance (one seed). By the levels of the <a href="https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md">research framework</a> these models are demonstrations and reach no level: cooperation did not start rare, and no named defectors were introduced (<a href="/evidence-so-far#experiment-map">Experiment Map</a>).</figcaption>
 </figure>

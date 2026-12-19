@@ -18,7 +18,7 @@ Model 2 ([`two_timescale_q_learning.py`](https://github.com/doesburg11/EvolvedAn
 
 - In repeated play agents cooperated in 63% of their acts during the last lifetime, about as often as in one-shot play (62%), in one seed. Across seeds 1 to 10 (descriptive) the means were 0.62 repeated and 0.58 one-shot, higher with repetition in 7 of 10 seeds: the observed mean difference was small in these ten seeds.
 - Model 1's trust learners cooperated more in repeated play (98% of acts against 63%) and earned more per act (1.96 against 1.26), one seed each. Total payoffs (313 and 403) are not comparable, because Model 2 agents play about twice as many games (about 4 acts per round against about 2).
-- Exploration fell to about 0.09 in repeated play and stayed high (about 0.61) in one-shot play.
+- Exploration fell to about 0.09 in repeated play and rose to about 0.61 in one-shot play (it started between 0.1 and 0.5).
 - The one-shot case is not strictly one-shot: each pair meets twice per round, once in each direction, with a Q-update in between.
 
 ## Learning During a Lifetime

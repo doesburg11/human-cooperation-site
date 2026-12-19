@@ -122,7 +122,7 @@ The [Moran kin-selection model](/evolved-cooperation/kin-selection) is a full gr
         </tr>
         <tr>
           <td>Care for own offspring, then survival, ages, energy, birth costs, starvation and limited food</td>
-          <td style={{ backgroundColor: '#D6E4F5' }}>Care for one's own young spread at every step (18 to 20 of 20 runs at a benefit-to-cost ratio of 6, against 0/20 for help to young neighbours); at the survival step only in the second registered version, after 0/20 when care acted on survival alone. It also spread when offspring settled anywhere on the grid, so this site counts it as kin selection through parental care (see <a href="/evolved-cooperation/kin-selection-progress">Kin Selection: Definition and Progress</a>), not kin selection among non-offspring relatives; it did not depend on relatives living close together, and the comparison does not isolate parentage alone.</td>
+          <td style={{ backgroundColor: '#D6E4F5' }}>Care for one's own young spread at every step (18 to 20 of 20 runs at a benefit-to-cost ratio of 6, against 0/20 for the same help to neighbours, or to young neighbours from the ages step on); at the survival step only in the second registered version, after 0/20 when care acted on survival alone. It also spread when offspring settled anywhere on the grid, so this site counts it as kin selection through parental care (see <a href="/evolved-cooperation/kin-selection-progress">Kin Selection: Definition and Progress</a>), not kin selection among non-offspring relatives; it did not depend on relatives living close together, and the comparison does not isolate parentage alone.</td>
         </tr>
         <tr>
           <td>Empty space</td>
