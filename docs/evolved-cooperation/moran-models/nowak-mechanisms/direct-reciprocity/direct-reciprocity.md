@@ -12,7 +12,11 @@ import GithubLink from '@site/src/components/GithubLink';
 
 <div className="site-box">Direct reciprocity is cooperation sustained by repeated encounters between the same individuals. A cooperator can punish a defector in the next round and reward a cooperator — but only if they meet again.</div>
 
-## The Condition
+## How It Is Implemented Here
+
+The condition the models test, the payoff matrix and the strategies they use are set out below.
+
+### The Condition
 
 Cooperation is stable when the re-encounter probability $w$ is high enough. Nowak (2006) shows the condition is:
 
@@ -30,7 +34,7 @@ $$
 
 **The re-encounter probability $w$ is the critical variable.** Everything below follows from whether it meets this threshold.
 
-### Stability vs. Origin — Two Separate Questions
+#### Stability vs. Origin — Two Separate Questions
 
 This condition answers one specific question: *can ALLD invade a population already dominated by TFT?* If $w > 0.41$, the answer is no. TFT–TFT pairs accumulate mutual cooperation payoff ($R$ each round) and outcompete any defector that enters, because the defector's short-term gain from exploiting a cooperator is offset by the subsequent rounds of mutual punishment.
 
@@ -40,7 +44,7 @@ When TFT is rare, it encounters mostly ALLD opponents. In that first interaction
 
 This is the core distinction: **direct reciprocity can maintain cooperation once it is common, but it cannot originate cooperation from a population dominated by defectors.** The four steps below test both questions in sequence, and the results are consistent with this distinction.
 
-### Three Phases of Cooperation
+#### Three Phases of Cooperation
 
 This origin–stability distinction is an instance of a principle that runs through the Nowak mechanisms: the reciprocity conditions describe maintenance (ESS), not spread from rare, while the network and group conditions, as tested on these pages, concern a single cooperator's chance to take over. See [Nowak Mechanisms — Spread vs. maintenance](/evolved-cooperation/nowak-mechanisms#spread-vs-maintenance) for the full cross-mechanism comparison.
 
@@ -48,7 +52,7 @@ For direct reciprocity specifically, the three phases play out as follows. Initi
 
 The simulation results below cover all three phases. Phase 3 met the module's threshold in 100 of 100 seeds, in a run that starts with cooperation common (not an invasion test). Phase 2 is stochastic: cooperation established from a 5% reciprocal foothold in 62 of 100 seeds, and from a single TFT invader in only 15 of 100. Phase 1 is not solved by the mechanism — the ignition is luck.
 
-## Payoff Matrix
+### Payoff Matrix
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
@@ -84,7 +88,7 @@ The simulation results below cover all three phases. Phase 3 met the module's th
 
 This satisfies $T > R > P > S$ — the standard definition of the Prisoner's Dilemma. Defection is individually tempting ($T > R$), mutual cooperation beats mutual defection ($R > P$), and defecting is the safe choice ($P > S$). The dilemma is that rational individuals defect even though both would be better off cooperating.
 
-## Strategies
+### Strategies
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
@@ -133,7 +137,7 @@ This satisfies $T > R > P > S$ — the standard definition of the Prisoner's Dil
   <figcaption className="site-table-caption"><strong>Display 2:</strong> The five strategies implemented in the direct reciprocity models and their decision rules.</figcaption>
 </figure>
 
-## Four Implementations
+## Simulation Results {/* #four-implementations */}
 
 *Note, 2026-12-19.* "Maintenance", "spread from rare", "emerges" and "success" on this page mean that runs met this page's own thresholds; none reaches a level of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md). A run that starts with cooperation common and ends high is not an invasion test. The Nowak mechanisms as a whole are graded on the [Experiment Map](/evidence-so-far#experiment-map) (entry "Nowak mechanisms"): partial tests point to level 2 (cooperation lasts), from the threshold tests of direct and indirect reciprocity in which a rare defector lost ground, followed for one generation instead of being introduced rare and repeatedly and compared with neutral markers. Where a helper's own share of its benefit covers its cost, the help is not costly and there is no dilemma. A start from a small reciprocal cluster or foothold is spread from a foothold, which is not a level.
 
@@ -328,7 +332,7 @@ Measured against the site's [definition of kin selection](/evolved-cooperation/k
 
 **Result: Cooperation met this page's threshold (≈98–99%) in 5 of 5 seeds under each starting condition tested, with or without kin bias. The origin mechanism is partner permanence — a completely static interaction graph. Removing memory or multiple rounds causes full collapse regardless of graph structure.**
 
-## Threshold Test of w > c/b
+### Threshold Test of w > c/b
 
 A separate minimal model checks the rule itself. Tit-for-Tat (TFT) and Always-Defect (ALLD) play the repeated donation game in a well-mixed population of 1,000: every pair meets once per generation, a cooperating player pays `c` = 1 and the partner gains `b`, and after each round another follows with probability `w`. Fitness is `1 + 0.1·(average payoff)`, and the next generation is drawn in proportion to fitness (Wright-Fisher). From the expected payoffs, a rare ALLD (1% of the population) gains ground exactly when `w` is below `w* = 1 − (b − c)(N − n − 1)/(b(N − n) + c·n)`, which is 0.336 for `b` = 3 and 0.503 for `b` = 2, within 0.003 of Nowak's `c/b`. The same payoffs say a rare TFT (1%) can spread only if `w` exceeds about 0.98. Each cell has 20,000 one-generation runs from each start.
 
@@ -366,6 +370,64 @@ The EvolvedCooperation repository also has an [ecological version](https://githu
 Its ablations point the same way as the Moran results above, on average: with partners reshuffled every step the high-helper frequency fell by 0.038, and with memory frozen it stayed nearly flat (−0.002), against the rise of 0.041 in the baseline. These are means over 5 seeds, and the seeds differ more than the scenarios do (the baseline itself ran from −0.13 to +0.12, rising in 4 of 5 seeds). So the runs are consistent with partner fidelity and memory both mattering; they do not demonstrate it. Longer partnerships (persistence 0.97) gave about the same mean rise as the baseline (+0.049 against +0.041), with a lower value than the baseline in 4 of the 5 seeds, so these runs do not show a best partnership length (corrected 2026-12-18; this page said they did). Very long partnerships (0.99) and a higher benefit per step lowered the high-helper frequency in exploratory runs that are not in the proof table (a rerun on 2026-12-18: −0.042 and −0.051, below the baseline in 4 of 5 seeds each). The module's explanation, that a cooperator stays locked with a defector for longer before memory lets it leave, was not measured. Like the Moran model, this shows a modest rise in high-helper frequency from a 10% foothold under the right partnership structure, not a substantial spread of the helping trait or a reliable origin of cooperation.
 
 **Stepwise ladder.** A separate, pre-registered ladder rebuilds direct reciprocity one ingredient at a time, from the async Moran model above towards a predator-prey-grass ecology in which solo hunters share catches with partners they remember. Rung 0 reproduces the model above. Rungs 1 to 5 are each tested against a shuffled-memory control, in which every reciprocal read uses the record of a random other partner, and each met the pass rule with 100/100 test runs against 0/100 shuffled: the control itself, donation payoffs, one-way acts taken in turn, failed help (the forgiving GTFT became dominant) and mutation. Rung 6a repeated rung 5 with 2,000 instead of 200 individuals and also met (100/100 against 0/100), and rung 6b, which limits each individual's memory to its 5 most recent partners, met as well (100/100 against 0/100), and so did rung 7a, in which reproduction depends on an energy store averaged over recent steps (100/100 against 0/100), rung 7b, in which a birth costs the parent energy (100/100 against 0/100), rung 8a, in which food arrives at random individuals instead of as a fixed income (100/100 against 0/100), rung 8b, in which the same food arrives as catches of 20 units (100/100 against 0/100), and rung 9a, in which an individual whose energy store falls below a line dies and is replaced (100/100 against 0/100). The later rungs were also met, each against the shuffled control: a population size that follows food (rung 10), a grid with random movement and births on the parent's cell (rungs 11a and 11b), food from grass (rung 12), and predators that catch prey which breed, move, eat grass and starve (rungs 13a to 13d); from rung 11a on the results are reported as consistent with direct reciprocity, and side rung 11c (slower movement) was not met. The ladder was closed on 2026-12-08: every met rung assumes that a gift is worth three times its cost, and gifts that only move energy lost to defectors in three pilots, so the last step, the predator-prey-grass implementation, was not built. A port into the PredPreyGrass world then stopped at its first screen, and a further rung, gifts tied to a catch (14a), was piloted only: gifts allowed only in the step after a catch or within 3 steps did not hold, a 7-step window held in 3 of 3 runs per arm, and the registered run was not made. Direct reciprocity is not established in the PredPreyGrass world. See [Direct Reciprocity: Definition and Progress](/evolved-cooperation/direct-reciprocity-progress).
+
+## Python Module Layout
+
+```text
+moran_models/nowak_mechanisms/direct_reciprocity/
+  __init__.py
+  well_mixed/                       # steps 1 and 2
+    __init__.py
+    direct_reciprocity_well_mixed_model.py
+    direct_reciprocity_well_mixed_async_model.py
+    direct_reciprocity_well_mixed_pygame_ui.py
+    direct_reciprocity_well_mixed_grid_pygame_ui.py
+    direct_reciprocity_well_mixed_linked_pygame_ui.py
+    config/
+      direct_reciprocity_well_mixed_config.py
+      direct_reciprocity_well_mixed_async_config.py
+    utils/
+      proof_of_mechanism.py
+      proof_stability_vs_invasion.py
+      proof_sync_vs_async_replacement.py
+    data/
+  scaffolds/
+    spatial_clustering/             # step 3
+      spatial_clustering_model.py
+      spatial_clustering_pygame_ui.py
+      config/
+        spatial_clustering_config.py
+      utils/
+        proof_of_mechanism.py
+      data/
+    kin_clustering/                 # step 4
+      kin_clustering_model.py
+      config/
+        kin_clustering_config.py
+      utils/
+        proof_of_mechanism.py
+      data/
+```
+
+## Usage
+
+```bash
+./.conda/bin/python -m moran_models.nowak_mechanisms.direct_reciprocity.well_mixed.direct_reciprocity_well_mixed_model
+./.conda/bin/python -m moran_models.nowak_mechanisms.direct_reciprocity.well_mixed.direct_reciprocity_well_mixed_async_model
+```
+
+Live viewer:
+
+```bash
+./.conda/bin/python -m moran_models.nowak_mechanisms.direct_reciprocity.well_mixed.direct_reciprocity_well_mixed_pygame_ui
+```
+
+Proof scenarios:
+
+```bash
+./.conda/bin/python -m moran_models.nowak_mechanisms.direct_reciprocity.well_mixed.utils.proof_of_mechanism
+./.conda/bin/python -m moran_models.nowak_mechanisms.direct_reciprocity.scaffolds.spatial_clustering.utils.proof_of_mechanism
+```
 
 ## Summary
 

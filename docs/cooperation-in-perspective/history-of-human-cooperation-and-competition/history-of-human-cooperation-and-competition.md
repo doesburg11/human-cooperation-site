@@ -7,7 +7,7 @@ slug: /history-of-human-cooperation-and-competition
 
 # The History of Human Cooperation and Competition
 
-This page gives the historical background for the **behaviorally anchored model** introduced on the page [How do nature and nurture combine to shape human behavior?](/nature-nurture-human-behavior#a-dual-modeling-strategy). The aim is not to reconstruct a single linear story of human origins. The evidence does not support that level of certainty. The aim is more modest: identify the recurring features of human social life that a realistic model of cooperation and competition should be able to reproduce.
+This page gives the historical background for the **behaviorally anchored model** introduced on the page [How Evolution and Learning Shape Cooperation and Competition](/nature-nurture-human-behavior#a-dual-modeling-strategy). The aim is not to reconstruct a single linear story of human origins. The evidence does not support that level of certainty. The aim is more modest: identify the recurring features of human social life that a realistic model of cooperation and competition should be able to reproduce.
 
 The central claim is that human cooperation did not evolve as pure altruism. It evolved as conditional, plastic, reputation-sensitive, norm-governed, group-bounded cooperation under ecological pressure. Competition evolved alongside it, not outside it. Humans cooperate, but often within groups, coalitions, families, alliances, institutions, and moral communities that also compete with other actors.
 

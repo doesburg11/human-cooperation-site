@@ -15,15 +15,6 @@ import GithubLink from '@site/src/components/GithubLink';
 
 <div className="site-box">Kin selection is the first of Nowak's five mechanisms for the evolution of cooperation. Cooperation spreads when the benefit delivered to a recipient, weighted by genetic relatedness, exceeds the private cost paid by the actor — Hamilton's rule: $rB > C$.</div>
 
-## What Counts as Kin Selection Here
-
-The site's definition of kin selection, its goal (kin selection in a full ecological setting) and the stepwise table of which steps met their registered tests (the goal was not reached when the lines closed) are on their own page: **[Kin Selection: Definition and Progress](/evolved-cooperation/kin-selection-progress)**. In short: a result counts only if helping has a real net cost to the helper, the benefit goes to relatives by descent (own offspring included), and helping spreads from rare against a registered control. The Moran model on this page has a fixed population size and its spread from rare is weak altruism, so it is step 1 there, a warm-up; the kin selection ladder below supplies steps 2 to 5. That table also lists two published models: Kanwal and Gardner (2022) as a reference row (tested from no helping and met, consistent with kin selection among non-offspring relatives, with a fixed population size), and Mitteldorf and Wilson (2000), tested and not met.
-
-
-<div className="site-box">
-<strong>Robust spread from a low start.</strong> Of the five Nowak mechanisms, kin selection spread cooperation from a low start most reliably in these runs, as weak altruism (see the qualification below). It works because offspring inherit the parent's cooperative trait and stay nearby — automatically clustering cooperators together. This spatial proximity is a trivial consequence of reproduction itself, requiring no additional biological conditions. Other mechanisms that also spread cooperation from rare (direct reciprocity with a spatial scaffold) depend on partner stability and memory that are not automatically given. The <a href="/evolved-cooperation/nowak-mechanisms#spread-vs-maintenance">Nowak Mechanisms overview</a> maps this distinction across all five mechanisms. In these runs, though, a helper keeps part of its own benefit (weak altruism) and help with a real net cost did not spread (<a href="#later-tests-self-benefit-and-speed">Later tests</a>), so by the site's <a href="/evolved-cooperation/kin-selection-progress">definition</a> this spread is step 1 of the stepwise table, a warm-up, not kin selection itself. Where costly help did spread, and how much narrower the result is with energy, limited food and births into free space, is in <a href="/evolved-cooperation/kin-selection-progress#the-ladder-in-detail">The Ladder in Detail</a>.
-</div>
-
 ## How It Is Implemented Here
 
 Relatedness is operationalised through **lineage labels**. Every site carries an inherited lineage identifier. The positive routing kernel assigns higher weight to same-lineage neighbors than to other-lineage neighbors:
@@ -38,7 +29,7 @@ $$
 
 with row normalization applied afterward. Because offspring inherit the parent's lineage label, cooperator clusters accumulate same-lineage neighbors over time, which progressively recirculates more of the cooperative benefit back toward cooperators — the positive feedback that makes cooperation viable.
 
-## One Step
+### One Step
 
 One full synchronous kin-selection update runs as follows. All sites update simultaneously.
 
@@ -158,7 +149,7 @@ Variables in Display 1 (the row-normalized weights in step 3 sum to 1 for each p
 - $W_i$ is the fitness score used for local replacement
 - $w_0$ is the fixed baseline fitness shared by all sites, which dampens selection intensity
 
-## Worked Example
+### Worked Example
 
 Consider a focal site $i$ with four von Neumann neighbors, two same-lineage (A) and two other-lineage (B):
 
@@ -291,6 +282,10 @@ Hamilton's rule maps onto these parameters as $r \approx w_{\text{same}} / (w_{\
 
 The [Nowak Mechanisms overview](/evolved-cooperation/nowak-mechanisms#spread-vs-maintenance) reports kin selection as **Yes** for both spread from rare and maintenance. The runs below meet this page's thresholds for both and show how the mechanism operates; the spread from a low start is weak altruism (the helper keeps part of its own benefit), which the site's [definition of kin selection](/evolved-cooperation/kin-selection-progress) counts as a warm-up.
 
+<div className="site-box">
+<strong>Robust spread from a low start.</strong> Of the five Nowak mechanisms, kin selection spread cooperation from a low start most reliably in these runs, as weak altruism (see the qualification below). It works because offspring inherit the parent's cooperative trait and stay nearby — automatically clustering cooperators together. This spatial proximity is a trivial consequence of reproduction itself, requiring no additional biological conditions. Other mechanisms that also spread cooperation from rare (direct reciprocity with a spatial scaffold) depend on partner stability and memory that are not automatically given. The <a href="/evolved-cooperation/nowak-mechanisms#spread-vs-maintenance">Nowak Mechanisms overview</a> maps this distinction across all five mechanisms. In these runs, though, a helper keeps part of its own benefit (weak altruism) and help with a real net cost did not spread (<a href="#later-tests-self-benefit-and-speed">Later tests</a>), so by the site's <a href="/evolved-cooperation/kin-selection-progress">definition</a> this spread is step 1 of the stepwise table, a warm-up, not kin selection itself. Where costly help did spread, and how much narrower the result is with energy, limited food and births into free space, is in <a href="/evolved-cooperation/kin-selection-progress#the-ladder-in-detail">The Ladder in Detail</a>.
+</div>
+
 Scripts: [`utils/proof_of_mechanism.py`](https://github.com/doesburg11/EvolvedCooperation/blob/main/moran_models/nowak_mechanisms/kin_selection/utils/proof_of_mechanism.py) and [`well_mixed/utils/proof_of_mechanism.py`](https://github.com/doesburg11/EvolvedCooperation/blob/main/moran_models/nowak_mechanisms/kin_selection/well_mixed/utils/proof_of_mechanism.py). 5 seeds per scenario, 1000 steps each. Success threshold: mean final cooperation trait ≥ 0.60.
 
 ### Step 1 — Maintenance: Cooperation Holds When Common
@@ -367,7 +362,7 @@ From a starting frequency of 5%, cooperation spreads to 87% on average across se
 
 **What the ablations show.** The no-kin-bias ablation removes lineage weighting while keeping local reproduction, leaving only the spatial assortment from offspring proximity. The result — 1/5 seeds, mean 0.488 — is the baseline from local reproduction alone. Kin-biased routing raised that to 5/5 at this run length by preferentially recirculating benefit within same-lineage clusters, including back to the helper itself; later, longer tests found uniform routing also spreading (see Later tests below). The well-mixed control shows the other side: kin preference without kin proximity produced no detectable effect (0/5, mean 0.006 — identical to the no-kin-bias well-mixed control at 0.005). Kin proximity — automatically provided by local reproduction — was required in the tested controls (well-mixed 0/5 here; global-competitor replacement 1/20 in the later tests); kin-biased routing made spread faster on top of it, without being separated from the extra self-return it brings.
 
-## Why Kin Bias Speeds up Spread: The Self-Routing Advantage
+### Why Kin Bias Speeds up Spread: The Self-Routing Advantage
 
 The cluster-growth story — cooperators form patches, patches expand — explains maintenance. It does not explain why the kin-biased arm formed patches more reliably than spatial structure alone at the proof's run length. A lone cooperator on the grid surrounded entirely by other-lineage defectors would seem to gain little from kin routing.
 
@@ -383,7 +378,7 @@ Even before a cluster forms, a lone cooperator on the spatial grid already outco
 
 Later matched tests (20 runs per arm, 2026-11-19) qualify the 1/5 versus 5/5 contrast above. Label-biased routing spread in 14/20 runs at 1000 steps, uniform routing in 3/20; but by 3000 steps uniform routing had also spread in 20/20 runs, as far as label-biased routing. So the label-biased arm spread faster, and these tests do not separate the bias from the extra self-return it brings; in the arm with self removed from routing (which also changes how the benefit is distributed), label-biased routing failed in 0/20 runs. With uniform routing, a lone helper keeps 0.2·h of its own benefit, exactly its cost; with the label bias it keeps 0.5·h. Where helping had a net direct cost at some number of related neighbours, it failed in every arm (0/20). The spread in this model is therefore consistent with weak altruism (no net direct cost to the helper) in a population where offspring stay near their parents; there was no sign of kin *discrimination* making costly helping pay. Details: the caveat in the [Moran kin-selection README](https://github.com/doesburg11/EvolvedCooperation/tree/main/moran_models/nowak_mechanisms/kin_selection) and the ladder's [RESULTS.md](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/kin_selection/ladder/RESULTS.md) (steps 0-0c).
 
-## Live Simulation
+### Live Simulation
 
 Both grids below start from the **same random initial state** — roughly 5% cooperators, 18 lineages, kin bias 0.8/0.2. Left satisfies Hamilton's rule ($B/C = 5$, $rB > C$). Right violates it ($B/C = 0.2$, $rB < C$) — cost swamps benefit even with kin-biased routing. Press **Play** to watch spatial kin clusters grow on the left and collapse on the right. Press **Reset** to start a new random configuration.
 
@@ -392,11 +387,23 @@ Both grids below start from the **same random initial state** — roughly 5% coo
 <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 5:</strong> Live kin-selection comparison. Both grids start from the same random initial state (~5% cooperators, 18 lineages, kin bias 0.8/0.2). Left: Hamilton's rule satisfied ($B/C = 5$, $rB$ &gt; $C$ — cooperation spreads). Right: Hamilton's rule violated ($B/C = 0.2$, $rB$ &lt; $C$ — cooperation collapses).</figcaption>
 </figure>
 
-## From the Moran Model to an Ecological Model
+## Ecological Counterpart
+
+The site's definition of kin selection and the steps from this Moran model towards an ecological model are tracked on their own page, [Kin Selection: Definition and Progress](/evolved-cooperation/kin-selection-progress).
+
+### What Counts as Kin Selection Here
+
+The site's definition of kin selection, its goal (kin selection in a full ecological setting) and the stepwise table of which steps met their registered tests (the goal was not reached when the lines closed) are on their own page: **[Kin Selection: Definition and Progress](/evolved-cooperation/kin-selection-progress)**. In short: a result counts only if helping has a real net cost to the helper, the benefit goes to relatives by descent (own offspring included), and helping spreads from rare against a registered control. The Moran model on this page has a fixed population size and its spread from rare is weak altruism, so it is step 1 there, a warm-up; the kin selection ladder below supplies steps 2 to 5. That table also lists two published models: Kanwal and Gardner (2022) as a reference row (tested from no helping and met, consistent with kin selection among non-offspring relatives, with a fixed population size), and Mitteldorf and Wilson (2000), tested and not met.
+
+### From the Moran Model to an Ecological Model
 
 How far kin selection has been taken from this Moran model towards an ecological model is tracked in one place, on [Kin Selection: Definition and Progress](/evolved-cooperation/kin-selection-progress): the stepwise table, the kin selection ladder in detail ([The Ladder in Detail](/evolved-cooperation/kin-selection-progress#the-ladder-in-detail)), the earlier ecological kin-selection model, the step-5 restart, an external check and test of Kanwal and Gardner (2022) (met, consistent with kin selection among non-offspring relatives, fixed population size), Mitteldorf and Wilson's (2000) empty-site model, tested against the definition on 2026-11-25 (not met: costly help did not spread from rare), and step 5 in a ported empty-site island model after Alizon and Taylor (2008), met three times (2026-11-25/26). Both kin lines are now closed: the ladder on 2026-11-26 and the PredPreyGrass line on 2026-12-16, without a costly-help result.
 
-## Kin Cues: The Ethnocentrism Model
+## Related Models
+
+Two separate models test kin selection outside the Moran engine: one with a visible kin cue, one with Hamilton's rule where it is exact.
+
+### Kin Cues: The Ethnocentrism Model
 
 The models above track lineage directly. Real organisms usually cannot see relatedness; at most they see a cue that tends to go with it. Hammond and Axelrod's (2006) ethnocentrism model is a simple test case. Agents on a 51×51 torus have an inherited colour (one of four) and two inherited flags: help neighbours of the same colour or not, and help neighbours of another colour or not. Helping costs the helper 0.01 and gives the neighbour 0.03 in chance to reproduce; offspring are placed next to the parent, and agents die at random (10% per tick), which keeps empty space available. In the original model, ethnocentrics (who help only their own colour) become the most common strategy, at about three quarters of the population.
 
@@ -477,7 +484,7 @@ The last experiment asks a sharper question: not only whether helping depends on
 
 Far from the threshold the prediction held at every relatedness level. Near it, it held at the two higher relatedness levels and was unclear, but not reversed, at the two lower ones. The descriptive crossing of the helper-share difference (interpolated from the four k values) lay slightly above k = 1 and rose as relatedness fell, from about 1.02 to 1.21. This supports the pre-registered quantitative benchmark: relatedness measured in advance, with the raw payoffs, predicted the direction of the late-run change in the share of helpers far from the threshold. Two limits remain. In a lattice model like this, kin selection and spatial (network) reciprocity are two descriptions of the same process, so no result here can favour one over the other. And why the crossing lies above 1 and rises with shuffling was not tested. Relatedness under selection was somewhat lower than without it, which could explain the rise; competition among relatives for empty cells is another possible, untested contributor.
 
-## Hamilton's Rule in a Minimal Sibling Model
+### Hamilton's Rule in a Minimal Sibling Model
 
 The models above test kin selection in lattices and ecologies, where it is hard to tell the helper's own return, the benefit to relatives and local structure apart. As a clean reference, a minimal model checks the rule itself where it is exact: costly help to siblings, with kin association built in and global competition. It follows Primer's sibling alarm-call simulation (2021), rebuilt from the video's transcript.
 
@@ -509,6 +516,48 @@ A tempting shortcut uses `p`, the probability that a sibling carries the altruis
 </figure>
 
 Altruism spread wherever `b·r − c` was positive, drifted without direction where it was 0, and was lost where it was negative, including the two cells where the shortcut predicts spread. The measured relatedness between an alarm-sounder and the siblings it saved was 0.500 in every sexual cell, while the share of those siblings carrying the allele was 0.75: saving copies that are not identical by descent does not change the allele's share of a capped population. The realised one-generation change matched the exact expression in every cell. This is a demonstration under the conditions where the rule is exact, with kin association built in and competition global; it says nothing about when relatives meet or compete in an ecology, which is what the ladder tests.
+
+## Python Module Layout
+
+```text
+moran_models/nowak_mechanisms/kin_selection/
+  __init__.py
+  kin_selection_model.py
+  kin_selection_pygame_ui.py
+  kin_selection_invasion_pygame_ui.py
+  config/
+    kin_selection_config.py
+  utils/
+    proof_of_mechanism.py
+    sweep_kin_selection_phase.py
+    plot_invasion_trajectories.py
+  data/                       # proof, sweep and chart outputs
+  well_mixed/                 # well-mixed control, no spatial structure
+    __init__.py
+    config/
+      kin_selection_well_mixed_config.py
+    utils/
+      proof_of_mechanism.py
+    data/
+```
+
+## Usage
+
+```bash
+./.conda/bin/python -m moran_models.nowak_mechanisms.kin_selection.kin_selection_model
+```
+
+Live viewer:
+
+```bash
+./.conda/bin/python -m moran_models.nowak_mechanisms.kin_selection.kin_selection_pygame_ui
+```
+
+Parameter sweep over kin bias and benefit-cost ratio:
+
+```bash
+./.conda/bin/python -m moran_models.nowak_mechanisms.kin_selection.utils.sweep_kin_selection_phase
+```
 
 ## In Plain Terms
 

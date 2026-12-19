@@ -1,12 +1,12 @@
 ---
 id: nature-nurture-human-behavior
-title: How do nature and nurture combine to shape human behavior?
+title: How Evolution and Learning Shape Cooperation and Competition
 description: The full conceptual argument for how evolution across generations and learning within lifetimes jointly shape cooperation and competition.
 sidebar_position: 2
 slug: /nature-nurture-human-behavior
 ---
 
-# How do nature and nurture combine to shape human behavior?
+# How Evolution and Learning Shape Cooperation and Competition
 
 This project studies how natural selection across generations and learning within lifetimes interact to shape human behavior. Its central hypothesis is that inherited predispositions, learning and ecological feedback jointly help explain when cooperation and competition emerge.
 

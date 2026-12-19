@@ -86,7 +86,7 @@ Display 1 shows where the experiments belong. Its rows are the two questions, wi
 
 Read in this order:
 
-1. [How do nature and nurture combine to shape human behavior?](/nature-nurture-human-behavior) for the full conceptual argument.
+1. [How Evolution and Learning Shape Cooperation and Competition](/nature-nurture-human-behavior) for the full conceptual argument.
 2. [Highlights](/highlights) for the strongest results in one short page, before the full audit.
 3. [Evidence So Far](/evidence-so-far) for which tests passed, failed, were inconclusive or were not tested, which levels partial tests point to, and which results on the second question are null.
 4. [What is Cooperation?](/what-is-cooperation) for the definition used across the site.
@@ -132,7 +132,7 @@ See the [Model Library](/model-library) for a catalog of the models that have th
 
 The site mixes three kinds of material:
 
-- **Concept pages** define the argument and vocabulary: [How do nature and nurture combine to shape human behavior?](/nature-nurture-human-behavior), [What is Cooperation?](/what-is-cooperation), [What is Adversarial Behavior?](/what-is-adversarial-behavior), [Cooperation in Perspective](/cooperation-in-perspective), [Evolved Cooperation](/evolved-cooperation), [Learned Cooperation](/learned-cooperation), and [Interaction Evolved-Learned Cooperation](/learning-selection-interaction/theory).
+- **Concept pages** define the argument and vocabulary: [How Evolution and Learning Shape Cooperation and Competition](/nature-nurture-human-behavior), [What is Cooperation?](/what-is-cooperation), [What is Adversarial Behavior?](/what-is-adversarial-behavior), [Cooperation in Perspective](/cooperation-in-perspective), [Evolved Cooperation](/evolved-cooperation), [Learned Cooperation](/learned-cooperation), and [Interaction Evolved-Learned Cooperation](/learning-selection-interaction/theory).
 - **Evidence overview** gives the status of the two questions, grades every experiment with the research framework's levels, and holds the colour map of all experiments: [Evidence So Far](/evidence-so-far).
 - **Model pages** describe simulation systems and what each one is meant to isolate — see the [Model Library](/model-library) for the full catalog: [Nowak Mechanisms](/evolved-cooperation/nowak-mechanisms), [Spatial Altruism](/evolved-cooperation/spatial-altruism), [Cooperative Hunting](/evolved-cooperation/cooperative-hunting), [Spatial Prisoner's Dilemma](/evolved-cooperation/spatial-prisoners-dilemma), [Retained Benefit](/evolved-cooperation/retained-benefit), [PredPreyGrass](/learning-selection-interaction/predpreygrass), and [Two-Timescale Simulations](/learning-selection-interaction/simulations).
 - **Research-log pages** preserve trial history, null results, failures, and open questions: [Darwin/Baldwin Trial Log](/learning-selection-interaction/darwin-baldwin-trial-log) and [Related Research](/learning-selection-interaction/related-research-predpreygrass) (including a foldable Nature/Nurture mindmap).
