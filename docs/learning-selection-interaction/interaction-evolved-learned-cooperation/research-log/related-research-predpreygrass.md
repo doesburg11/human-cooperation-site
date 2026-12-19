@@ -254,7 +254,7 @@ Across this body of work, no single framework we are aware of combines all of: a
       </tr>
       <tr>
         <td>Co-evolution of behavior</td>
-        <td>✓</td>
+        <td>~ (co-adaptation by learning; coevolution not shown)</td>
         <td>—</td>
         <td>—</td>
         <td>~ (manual)</td>

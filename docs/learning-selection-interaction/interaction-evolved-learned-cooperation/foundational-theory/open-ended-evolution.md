@@ -196,7 +196,8 @@ the innate policy keep moving into new regions faster than drift?**
   damp the averaged measure and make discrete types easier to flip.
 - This is **not** evidence that evolution stagnates: "not shown" is not "shown to be
   absent". It also concerns innate policies, not what animals do after learning.
-- The checks were designed and frozen in advance, with an agreed stop after §13.
+- Each check's rule was fixed before it ran (§13, a secondary reanalysis, was designed
+  after §12's result), with an agreed stop after §13.
   Details, numbers and limits are in
   [RESULTS.md §11–13](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/eco_evolutionary_erl_coevolution/RESULTS.md).
 
