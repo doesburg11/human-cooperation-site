@@ -15,16 +15,19 @@ This page gives the main results in short form: what was shown, what was not, an
 
 - Evolution and learning together kept populations alive longer than either alone.
 - Learning changed how a body trait evolved.
-- Learning hunters cooperated where both of them gain.
+- Learning hunters approached prey with a partner more often than chance, in a hunt that needs two.
 - In simpler models, costly help lasted or spread when it was assumed to be worth several times its cost and went mostly to other helpers or to relatives.
+
+For cooperation these are partial tests: they point to a level of the research framework but do not reach it (see below).
 
 **Not shown**
 
 - **Costly cooperation that lasts in PredPreyGrass when cheating pays.** PredPreyGrass is the project's main world, in which predators stand for humans.
-- Costly cooperation that starts rare in that world and spreads while cheaters keep arising.
+- Costly cooperation that starts rare in that world and spreads while cheaters keep arising: level 1 among predators in PredPreyGrass, the project's target.
+- Any level by the framework's full test, in any model. Partial tests point to a level in 22 of 53 cooperation experiments; the [Experiment Map](/evidence-so-far#experiment-map) can arrange them by level.
 - A finished model of human cooperation. Language, norms and institutions, among other things, are still missing.
 
-Two terms used below: *pre-registered* means that the test and its pass mark were written down before the run. A *control* is the same model with the mechanism under test switched off or scrambled.
+Terms used below: *pre-registered* means that the test and its pass mark were written down before the run. A *control* is the same model with the mechanism under test switched off or scrambled. Cooperation results are graded with the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md): *level 3*, cooperation arises from rare; *level 2*, once common it lasts against the defectors tested; *level 1*, both, while defectors keep arising. A *partial test* passed only a weaker comparison than the framework asks for: it points to a level but is not the level. *No dilemma* means cheating did not pay, the easy case. The full list of terms is in [How Results Are Graded](/evidence-so-far#how-to-read-the-evidence).
 
 ## 1. Evolution and Learning Together Beat Either Alone
 
@@ -38,15 +41,17 @@ In [Trial 15](/learning-selection-interaction/predpreygrass-continuous/evolving-
 
 **Limits.** Both branch points come from one training run. The learning is shared by the species, not individual, and the learned policies differ from the frozen one in more than their use of speed. No arms race between predator and prey bodies appeared.
 
-## 3. Hunters Cooperated Where Both Gain
+## 3. Hunters Approached Prey in Pairs Where a Catch Needs Two
 
 In a [deer hunt](/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt) in PredPreyGrass, an adult deer can be caught only by two hunters together. In all six training runs, hunters approached adults with a partner near 12 to 23% more often than chance. Five of the six runs met every pre-registered test.
+
+**Grade.** Partial tests point to level 3, no dilemma: chance ignores that hunters gather where the food is, and for adult deer there was no registered control in which hunting in pairs gives no extra benefit (a later control removed that benefit for deer of middle size only).
 
 **Limits.** The effect is small, and a partner is required by rule. Both hunters gain, so this is mutual benefit, not cooperation against a temptation to cheat. In an [older hunt](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/stag_hunt_inherited_defectors/RESULTS.md) where predators can refuse to help, cheaters by birth were selected out, but refusing would have paid in only 0.09% of encounters.
 
 ## 4. Costly Cooperation Was Not Shown to Last in PredPreyGrass
 
-The hard case is cooperation when cheating pays. In [every line tried in PredPreyGrass](/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion), cheating did not pay, cooperation did not last, or the test could not tell.
+The hard case is cooperation when cheating pays. In [every line tried in PredPreyGrass](/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion), cheating did not pay (no dilemma), cooperation did not last (failed), or the test could not tell (inconclusive); where help was worth too little, the test was not reached. No PredPreyGrass experiment reaches a level; partial tests point to one in five, none with a dilemma shown for the part that passed.
 
 - **Gifts of food** were worth only about one to three times their cost in several screens. Where they were worth more, they fell short in another way.
 - **Reputation:** helping also lasted when reputations were shuffled.
@@ -58,11 +63,15 @@ The hard case is cooperation when cheating pays. In [every line tried in PredPre
 
 Helpers who [remember their partners](/evolved-cooperation/direct-reciprocity-progress) held out against defectors in 100 of 100 runs, up to a grid world where predators catch living prey. With the memory shuffled they never did. Helpers who go by [reputation](/evolved-cooperation/indirect-reciprocity-progress) did the same on a grid with energy, food and starvation (100 of 100 runs, control 0 of 100).
 
+**Grade.** Partial tests point to level 2, with a dilemma: defectors were not introduced rare and repeatedly and compared with neutral markers.
+
 **Limits.** Help was assumed to be worth three times its cost. On the memory line, gifts that only move food from one animal to another failed. These tests start with helpers common. In one later test, reputation-based helpers that started at 2% took over in 73 of 100 runs. The first version with private opinions missed its pass mark (45 of 100 runs, 80 needed).
 
 ## 6. Costly Help to Relatives Spread Under Narrow Conditions
 
 [Kin selection](/evolved-cooperation/kin-selection-progress) here means costly help that spreads because it goes to relatives, own offspring included. In an island model, help to neighbours other than own offspring, worth 28 times its cost, spread from a low start in 20 of 20 runs. When the gift was pooled for other islands, it did so in none. Care for own young also spread in a model with energy, starvation and limited food.
+
+**Grade.** Partial tests point to level 3: for help on the islands with a dilemma, for care of own young with the dilemma not measured. The controls change several things at once, and whether help lasts against invaders was not tested.
 
 **Limits.** These results are consistent with kin selection, but the controls change more than relatedness. Costly help to relatives has not been shown with agents that move in search of food; the line in PredPreyGrass was closed on 2026-12-16. The linked page has every step, including the failed ones.
 
@@ -70,11 +79,15 @@ Helpers who [remember their partners](/evolved-cooperation/direct-reciprocity-pr
 
 In a port of the [Ethnocentrism model](/evolved-cooperation/kin-selection#kin-cues-the-ethnocentrism-model) of Hammond and Axelrod (2006), agents that help only their own colour become about three quarters of the population. When colour was no longer inherited, their share fell from 75.5% to 12.9%, while help was given about as often. Shuffling positions, which brought relatedness among neighbours down to the level of random mixing, went with help falling from 75.6% to 11.0% of meetings. A pre-registered prediction from Hamilton's rule got the direction right in all 8 conditions far from the threshold; close to it the test was inconclusive (6 of 8).
 
+**Grade.** Partial tests point to level 2, with a dilemma: invaders were not introduced rare and repeatedly and compared with neutral markers.
+
 **Limits.** This is one lattice model, in which kin selection and network reciprocity describe the same process. The experiments narrow other differences between conditions but do not remove them.
 
 ## 8. Help That Pays the Helper Back Spread Most Reliably
 
 A pre-registered sweep of the [Retained Benefit](/evolved-cooperation/retained-benefit#a-pre-registered-sweep-of-the-retained-fraction) model varied how much of the benefit stays with the helper and its lineage. With a benefit of three times the cost, cooperation ended below the neutral level when none was kept (0.090 against 0.190) and at 0.792 when all was kept. At eight times the cost it rose at every setting. Read together with items 6 and 7, help spread most reliably when it paid the helper back.
+
+**Grade.** Partial tests point to level 3; whether there is a dilemma depends on how much benefit is kept.
 
 **Limits.** This is one abstract model. It cannot separate the helper's own share from benefit to relatives, and it does not show that keeping benefit is necessary.
 
@@ -83,7 +96,7 @@ A pre-registered sweep of the [Retained Benefit](/evolved-cooperation/retained-b
 **Reproduced**
 
 - Boyd and Richerson (2009), on [culture](/evolved-cooperation/boyd-richerson-2009-culture) and on [migration](/evolved-cooperation/boyd-richerson-2009-voting-with-feet): the main patterns were reproduced, with differences in the details. In the migration model, spreading the group-beneficial behavior did not reliably raise welfare.
-- [Boyd et al. (2003)](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/altruistic_punishment/RESULTS.md) on punishment and [Pepper and Smuts (2000)](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/restrained_grazing/RESULTS.md) on restrained grazing: the patterns were reproduced. For punishment, the levels match the paper's figure only at twice the stated conflict rate. Follow-up tests did not give stable restraint.
+- [Boyd et al. (2003)](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/altruistic_punishment/RESULTS.md) on punishment and [Pepper and Smuts (2000)](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/restrained_grazing/RESULTS.md) on restrained grazing: the patterns were reproduced. For punishment, the levels match the paper's figure only at twice the stated conflict rate. Restrained grazing came closest of all experiments to a level (partial tests point to level 1, with a dilemma in one setting), but follow-up tests did not give stable restraint: milder over-grazers took over.
 - [Kanwal and Gardner (2022)](/evolved-cooperation/kin-selection-progress#external-check-kanwal-and-gardner-2022), on costly help to patch-mates.
 - [Mitteldorf and Wilson (2000)](/evolved-cooperation/spatial-altruism), on help between neighbors: in all fifteen of the paper's settings with empty sites, the advantage passes from free-riders to helpers close to the benefit the paper gives. Help did not spread from a rare start in a later test.
 
@@ -108,7 +121,7 @@ A pre-registered sweep of the [Retained Benefit](/evolved-cooperation/retained-b
 
 ## What This Adds Up To
 
-The strongest results are about evolution and learning working together, on survival and on bodies. For cooperation, one reading across the lines, not a test, is this. Where costly cooperation clearly held against its control, the benefit of helping was assumed. Where the ecology had to produce that benefit, cooperation failed at least one registered test. Joining the two is the open problem; [What wore the protection away](/evidence-so-far#what-wore-the-protection-away) compares the lines in detail.
+The strongest results are about evolution and learning working together, on survival and on bodies. For cooperation no experiment reaches a level by the framework's full test; the best are partial tests, and in PredPreyGrass none with a dilemma. One reading across the lines, not a test, is this. Where costly cooperation clearly held against its control, the benefit of helping was assumed. Where the ecology had to produce that benefit, cooperation failed at least one registered test. Joining the two is the open problem; [What wore the protection away](/evidence-so-far#what-wore-the-protection-away) compares the lines in detail.
 
 ## References
 
