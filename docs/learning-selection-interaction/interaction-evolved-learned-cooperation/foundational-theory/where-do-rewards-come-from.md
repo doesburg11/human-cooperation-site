@@ -1,7 +1,7 @@
 ---
 id: where-do-rewards-come-from
 title: Where Do Rewards Come From?
-description: "Singh, Lewis & Barto's Where Do Rewards Come From? (2009/2010): evolving the internal reward that serves fitness, its two domains, and a single related run in this project."
+description: "Singh, Lewis & Barto's Where Do Rewards Come From? (2009): evolving the internal reward that serves fitness, its two domains, and a single related run in this project."
 sidebar_position: 12
 slug: /learning-selection-interaction/where-do-rewards-come-from
 ---
@@ -10,9 +10,9 @@ import FounderEffectReplay from '@site/src/components/FounderEffectReplay';
 
 # Where Do Rewards Come From?
 
-<div className="site-box">Standard reinforcement learning takes the reward function as given — an agent maximizes whatever scalar signal it's handed, and RL theory has nothing to say about where that signal comes from. Singh, Lewis &amp; Barto's *"Where Do Rewards Come From?"* (2009/2010) answers that question by placing reward itself inside an evolutionary loop: evolution searches for the internal reward function that best serves reproductive fitness, and the resulting reward — an agent's proximate, moment-to-moment motivation — need not resemble the ultimate fitness criterion it was selected for at all.</div>
+<div className="site-box">Standard reinforcement learning takes the reward function as given — an agent maximizes whatever scalar signal it's handed, and RL theory has nothing to say about where that signal comes from. Singh, Lewis &amp; Barto's *"Where Do Rewards Come From?"* (2009) answers that question by placing reward itself inside an evolutionary loop: evolution searches for the internal reward function that best serves reproductive fitness, and the resulting reward — an agent's proximate, moment-to-moment motivation — need not resemble the ultimate fitness criterion it was selected for at all.</div>
 
-This is the direct theoretical foundation for a question this site returns to repeatedly: [evolution shapes *what* an agent wants; within-lifetime learning shapes *how it gets it*](/learning-selection-interaction/theory). This paper is where that distinction is made computationally precise for the first time.
+This is the direct theoretical foundation for a question this site returns to repeatedly: [evolution shapes *what* an agent wants; within-lifetime learning shapes *how it gets it*](/learning-selection-interaction/theory). This paper gives that distinction a formal, computational framework; the authors name Ackley & Littman (1991) and Uchibe & Doya (2008) as earlier work closer to their aims.
 
 ## 1. The Question the Paper Asks
 
@@ -36,7 +36,7 @@ Before formalizing anything, the paper makes an argument about *where* reward si
       style={{ display: 'block', width: '100%', height: 'auto' }}
     />
   </div>
-  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> Recreated from Singh, Lewis &amp; Barto's (2009/2010) Figure 1.</figcaption>
+  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> Recreated from Singh, Lewis &amp; Barto's (2009) Figure 1.</figcaption>
 </figure>
 
 This reframing also dissolves a definitional headache. Psychologists distinguish *extrinsic* motivation (doing something for a specific rewarding outcome) from *intrinsic* motivation ("doing something because it is inherently interesting"), but the line between them is notoriously hard to draw precisely. The paper's move: both kinds of reward are primary, hard-wired signals — the only real difference is what regularity in the organism's evolutionary history each one tracks. Intrinsically motivated behaviors (exploration, play, manipulation) got wired in because *those behaviors themselves* paid off in fitness across generations, not because they were ever paired with satisfying a biological need in any individual's own lifetime.
@@ -64,16 +64,16 @@ The agent learns within its lifetime via ε-greedy Q-learning; the paper searche
 
 Two more findings from this experiment are worth carrying forward:
 
-- Fitness under a given reward function turned out to be **high-variance and multimodal** across otherwise-identical agent lifetimes — for all four reward functions tested, not just the good ones — and fitness-based reward (rewarding only the literal fitness event) did badly more than half the time.
+- **Many reward functions beat the fitness-based ones** (rewarding only the literal fitness event) in mean cumulative fitness over the whole lifetime, and the best simple fitness-based reward did very poorly; the 2009 paper reports these comparisons as significant at p < 10⁻⁵ (paired t tests).
 - Fitness as a function of the *size* of the thirst penalty is **sharply peaked**: a zero penalty (ignore thirst entirely) performs far worse, but so does too large a penalty. Only a narrow band of penalty magnitudes actually helps.
 
 ## 5. Boxes Domain: An Emergent Drive for Exploration and Manipulation
 
 The second experiment isolates a different, more clearly *intrinsic*-flavored case. Two boxes sit at fixed locations; an `open` action opens a box, and food can only be eaten from a box that is both open *and* currently stocked. A closed box always has food; an open box only has food for one step right after being opened, then a 0.1 chance per step of swinging shut again. So getting fed requires: find a closed box, open it, eat *immediately*. Only eating increments fitness — opening a box, by itself, earns nothing under the literal fitness function.
 
-The experiment ran two conditions. In **CONSTANT**, food is available in boxes for the agent's whole 10,000-step lifetime. In **STEP** — the more revealing condition — **no box has ever contained food for the first 5,000 steps**, and food only starts appearing after that. STEP simulates, in an extreme deliberately exaggerated form, a developmental period with no fitness-relevant activity available at all.
+The experiment ran two conditions. In **CONSTANT**, food is available in boxes for the agent's whole 10,000-step lifetime. In **STEP** — the more revealing condition — the lifetime is 20,000 steps and **no box contains food for the first 10,000 steps**; food only starts appearing after that. STEP simulates, in an extreme deliberately exaggerated form, a developmental period with no fitness-relevant activity available at all.
 
-**The best reward function for STEP** gives a full reward for not being hungry, but also a small positive reward for having *both* boxes open while hungry, zero for one box open, and a small penalty for both closed. That is: the optimal reward explicitly rewards **opening boxes as such**, independent of whether food is currently obtainable. The payoff shows up exactly where you'd predict: agents trained under this reward spend the food-free first half of their lives opening boxes anyway, so that the moment food starts appearing at step 5,000, they are already fluent box-openers and start converting that skill into fitness immediately — a constant fitness-growth slope from that point on. Agents trained under the plain fitness-based reward have no signal to learn anything during the first half, so they only start learning to open boxes *after* food appears — a visibly slower, accelerating fitness curve that never catches up within the run.
+**The best reward function for STEP** gives 0.5 for not being hungry with both boxes open and 0.3 with one open; while hungry, it gives a small penalty of −0.01 when a box is half-open and a larger penalty of −0.05 otherwise. That is: by making the half-open state less bad than the rest when hungry, the best reward rewards **opening boxes as such**, independent of whether food is currently obtainable. The payoff shows up exactly where you'd predict: agents trained under this reward spend the food-free first half of their lives opening boxes anyway, so that the moment food starts appearing at step 10,000, they are already fluent box-openers and start converting that skill into fitness immediately — a nearly constant fitness-growth slope from that point on. Agents trained under the plain fitness-based reward have no signal to learn anything during the first half, so they only start learning to open boxes *after* food appears — a visibly slower, accelerating fitness curve that never catches up within the run.
 
 This is the paper's clearest illustration of a reward that would ordinarily be called "intrinsically motivated" (curiosity about manipulating objects, entirely decoupled from any currently-available payoff) emerging from nothing but evolutionary optimization for fitness under a *distal*, delayed relationship to that fitness.
 
@@ -88,7 +88,7 @@ The paper draws two general conclusions that go beyond either individual experim
 
 This paper is a close cousin of [Ackley & Littman (1991)](/learning-selection-interaction/ackley-littman-1991) but answers a different question with a different method. Ackley & Littman ask whether combining *an* evolved reward function (their fixed "evaluation network") with lifetime learning beats either mechanism alone, in one ecological architecture — and demonstrate it empirically at scale. Singh, Lewis & Barto instead formalize *why* an evolved reward function should be expected to diverge from the fitness criterion it's selected for, and demonstrate that divergence directly, by exhaustively searching small hand-parameterized reward spaces in two transparent toy domains with ordinary Q-learning as the lifetime learner. Together they make the same underlying claim from two different directions: one architectural and large-scale, one formal and small-scale.
 
-Put more sharply: 1991 is an early **existence proof** that an evolved reward distinct from fitness, paired with lifetime learning, works — Ackley & Littman never frame "what should a reward look like relative to fitness" as a question in its own right, never search reward-function space systematically, and never characterize *when or why* divergence from fitness helps. Their evolved evaluation network may well diverge from raw fitness; the paper touches this only through its shielding analysis (evaluation genes about carnivores drift once avoidance is innate; see [Ackley &amp; Littman, §8](/learning-selection-interaction/ackley-littman-1991#8-two-further-findings-beyond-the-basic-baldwin-effect)), not as directly as Hungry-Thirsty's four-number reward table makes it visible. 2010 is the **theory** that explains why 1991's architecture should be expected to work, made small enough to see the mechanism directly. Tellingly, the two lines of work aren't even connected by their own authors: Singh, Lewis & Barto's reference list doesn't cite Ackley & Littman at all — this is a connection this site's own reading draws, not one the original papers draw themselves.
+Put more sharply: 1991 is an early **existence proof** that an evolved reward distinct from fitness, paired with lifetime learning, works — Ackley & Littman never frame "what should a reward look like relative to fitness" as a question in its own right, never search reward-function space systematically, and never characterize *when or why* divergence from fitness helps. Their evolved evaluation network may well diverge from raw fitness; the paper touches this only through its shielding analysis (evaluation genes about carnivores drift once avoidance is innate; see [Ackley &amp; Littman, §8](/learning-selection-interaction/ackley-littman-1991#8-two-further-findings-beyond-the-basic-baldwin-effect)), not as directly as Hungry-Thirsty's four-number reward table makes it visible. 2009 is the **theory** that explains why 1991's architecture should be expected to work, made small enough to see the mechanism directly. Singh, Lewis & Barto do name Ackley & Littman as related work, but only briefly, as work that "directly evolves secondary reward functions and lacks a theoretical framework"; the detailed comparison below is this site's own reading.
 
 **What the two papers share:**
 
@@ -110,7 +110,7 @@ Put more sharply: 1991 is an early **existence proof** that an evolved reward di
       <tr>
         <th></th>
         <th>Ackley &amp; Littman (1991)</th>
-        <th>Singh, Lewis &amp; Barto (2010)</th>
+        <th>Singh, Lewis &amp; Barto (2009)</th>
       </tr>
     </thead>
     <tbody>
@@ -142,15 +142,15 @@ Put more sharply: 1991 is an early **existence proof** that an evolved reward di
       <tr>
         <td><strong>Scale</strong></td>
         <td>This site's own replication: 500 runs, full statistical comparative study</td>
-        <td>Original paper: ~320-agent batches per candidate reward, no formal cross-seed significance testing</td>
+        <td>Original paper: mean cumulative fitness estimated over many sampled environments per candidate reward (best over a coarse grid of learning parameters); comparisons reported significant at p &lt; 10⁻⁵ (paired t tests, 2009)</td>
       </tr>
     </tbody>
   </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 2:</strong> Where Ackley &amp; Littman (1991) and Singh, Lewis &amp; Barto (2010) share the same underlying claim and where their methods diverge.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 2:</strong> Where Ackley &amp; Littman (1991) and Singh, Lewis &amp; Barto (2009) share the same underlying claim and where their methods diverge.</figcaption>
 </figure>
 
-The paper itself identifies its closest prior relative as Uchibe & Doya (2008), which proposes *embodied evolution* as a concrete mechanism for evolving reward — but stays tied to combining internal reward with an externally-supplied one. This paper's framework dispenses with external reward entirely and aims for maximum generality instead. A companion, fuller treatment of the same framework — with a gradient-based (rather than exhaustive-search) method for finding good reward functions — appeared the following year as Singh, Lewis, Barto & Sorg (2010), *"Intrinsically Motivated Reinforcement Learning: An Evolutionary Perspective"* (IEEE TAMD).
+The 2009 paper names two works as closer to its aims: Ackley & Littman (1991), which "directly evolves secondary reward functions and lacks a theoretical framework", and Uchibe & Doya (2008), which proposes *embodied evolution* as a mechanism for evolving reward but stays tied to combining intrinsic and extrinsic rewards. This paper's framework dispenses with pre-defined extrinsic reward and aims for maximum generality instead. A companion, fuller treatment of the same framework, with the same coarse search over reward values, appeared the following year as Singh, Lewis, Barto & Sorg (2010), *"Intrinsically Motivated Reinforcement Learning: An Evolutionary Perspective"* (IEEE TAMD); it names Elfwing et al. as the study closest to its own.
 
 This project's own work connects to this paper directly, not just by analogy: [Trial 12 of the Darwin/Baldwin Trial Log](/learning-selection-interaction/darwin-baldwin-trial-log) (the `eco_evolutionary_erl_baldwin` module, run in a rebuild of Ackley & Littman's world rather than in [PredPreyGrass](/learning-selection-interaction/predpreygrass)) already gives each agent an evolved, lifetime-fixed "evaluation network" — a reward function under genetic control, exactly as this paper formalizes — separate from a live action network adjusted by within-lifetime RL. Per-agent lineage logging now exists there specifically to ask this paper's question of that architecture directly: does the evolved reward converge on a dense, always-available proximate substitute (e.g. weighting immediate energy/health state heavily) rather than one that tracks reproduction events themselves — the same "food reward instead of maximize descendants" divergence this paper demonstrates in miniature. The result, at n=30, is in §8 below.
 
@@ -224,7 +224,7 @@ This is a single case, not a systematic result — one real genome, tested once.
 
 ## References
 
-- Singh, S., Lewis, R. L., & Barto, A. G. (2009/2010). "Where Do Rewards Come From?" Originally *Proceedings of the 31st Annual Conference of the Cognitive Science Society*, 2601–2606 (2009); reprinted in *Proceedings of the International Symposium on AI-Inspired Biology* (AISB 2010 convention), 111–116.
+- Singh, S., Lewis, R. L., & Barto, A. G. (2009). "Where Do Rewards Come From?" *Proceedings of the 31st Annual Conference of the Cognitive Science Society*, 2601–2606. [PDF](https://escholarship.org/content/qt2v29r0b6/qt2v29r0b6.pdf)
 - Singh, S., Lewis, R. L., Barto, A. G., & Sorg, J. (2010). "Intrinsically Motivated Reinforcement Learning: An Evolutionary Perspective." *IEEE Transactions on Autonomous Mental Development*, 2(2), 70–82.
 - Uchibe, E., & Doya, K. (2008). "Finding Intrinsic Rewards by Embodied Evolution and Constrained Reinforcement Learning." *Neural Networks*, 21(10), 1447–1455.
 - Ackley, D. H., & Littman, M. L. (1991). "Interactions Between Learning and Evolution." In *Artificial Life II*, 487–509. Addison-Wesley.

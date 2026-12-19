@@ -60,7 +60,7 @@ No information ever crosses from phenotype back into genotype. The loop closes e
 
 The clearest illustration of the effect isn't biological at all — it's a small artificial model designed specifically to make the logic transparent: a 20-gene bit-string genome, an all-or-nothing needle-in-a-haystack fitness landscape, and learning reduced to its simplest possible form — blind guessing at the genome's undetermined (`?`) genes. With learning in the loop, a genome that's *close* to the single correct answer has a real, calculable chance of stumbling onto it within its own lifetime — turning an impossible spike into a landscape evolution can actually climb. Hinton and Nowlan reported that evolution without learning never solved the problem, while with learning incorrect alleles disappeared, correct alleles rose from about 25% to about 55%, and about 45% of alleles stayed plastic. This site's [rebuild](/learning-selection-interaction/hinton-nowlan-1987#10-this-sites-from-scratch-replication) shows the same pattern with different final levels (about 75% correct and 24% plastic).
 
-*(This model has also drawn methodological criticism — some analyses argue its specific population size and trial-budget parameters were chosen in ways that flatter the effect, and that the advantage shrinks or vanishes under more realistic, resource-bounded assumptions. It remains the field's standard illustration, but not an uncontested one.)*
+*(The model shows the effect "under some very specific and stringent limitations" (Puentedura 2003): a single-spike fitness landscape and no mutation. Its "persistent question marks", where fitness levels off before every learnable allele is fixed, come from hitchhiking in a limited population without mutation (Harvey 1993); a little mutation removes them. It is often used as an illustration, but its parameters are not biologically calibrated.)*
 
 See **[Hinton & Nowlan (1987)](/learning-selection-interaction/hinton-nowlan-1987)** for the full mechanism, the algorithm step by step, and an interactive figure — three landscape shapes, the manufactured gradient in closed form, and a live genetic-algorithm race you can run yourself. A from-scratch reimplementation is available in the [HintonNowlan1987](https://github.com/doesburg11/HintonNowlan1987) repository.
 
@@ -254,6 +254,8 @@ A structural note for anyone modelling these. Cultural transmission is **lossy**
 
 - Santos, M., Szathmáry, E., & Fontanari, J. F. (2015). "Phenotypic plasticity, the Baldwin effect, and the speeding up of evolution: the computational roots of an illusion." *Journal of Theoretical Biology*. Preprint: arXiv:1411.6843.
 - Futuyma, D. J. (2021). On the Extended Evolutionary Synthesis debate.
+- Harvey, I. (1993). "The puzzle of the persistent question marks: A case study of genetic drift." In S. Forrest (ed.), *Proceedings of the Fifth International Conference on Genetic Algorithms (ICGA-93)*. Morgan Kaufmann.
+- Puentedura, R. R. (2003). "The Baldwin Effect in the Age of Computation." In B. H. Weber & D. J. Depew (eds.), *Evolution and Learning: The Baldwin Effect Reconsidered*, 219–234. MIT Press.
 
 **Bridges between nature and nurture**
 

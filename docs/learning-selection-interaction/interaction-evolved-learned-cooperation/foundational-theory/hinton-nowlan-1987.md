@@ -99,7 +99,7 @@ The architectural rule that makes this a real test of Baldwin's proposal, rather
 
 ## 8. A Model Built to Be Extreme — And Criticized for It
 
-Hinton & Nowlan's landscape is deliberately the harshest possible case: truly zero partial credit anywhere except the single optimum. That's what makes the result unambiguous, but it's also the model's most criticized feature. Some later analyses argue that the paper's specific population size (1,000) and learning-trial budget (~1,000) were chosen in a region of parameter space that flatters the effect, and that the advantage shrinks — or vanishes — under smaller populations or tighter, more resource-realistic learning budgets. It remains the field's standard illustration of the Baldwin effect precisely because it isolates the mechanism so cleanly, but it is not an uncontested demonstration, and its numeric parameters shouldn't be read as biologically calibrated.
+Hinton & Nowlan's landscape is deliberately the harshest possible case: truly zero partial credit anywhere except the single optimum. That's what makes the result unambiguous, but it also limits how far the result reaches. Puentedura (2003) sums the model up as showing the Baldwin effect "under some very specific and stringent limitations". Its best-known puzzle, the "persistent question marks" (fitness levels off before every `?` is replaced by a fixed allele), was traced by Harvey (1993) to hitchhiking in a limited population with no mutation: once all 1,000 members carry `?` at a locus, nothing can replace it; adding even a little mutation removes the plateau. It is often used to illustrate the Baldwin effect because it isolates the mechanism so cleanly, but its numeric parameters shouldn't be read as biologically calibrated.
 
 ## 9. Why This Is a Meaningfully Different Demonstration than Ackley & Littman
 
@@ -131,3 +131,5 @@ The interactive figure in §4 above runs the same 20-locus lock and the same lea
 - Baldwin, J. M. (1896). "A New Factor in Evolution." *The American Naturalist*, 30(354), 441–451 & 536–553.
 - Santos, M., Szathmáry, E., & Fontanari, J. F. (2015). "Phenotypic plasticity, the Baldwin effect, and the speeding up of evolution: the computational roots of an illusion." *Journal of Theoretical Biology*. Preprint: arXiv:1411.6843.
 - Ackley, D. H., & Littman, M. L. (1991). "Interactions Between Learning and Evolution." In C. G. Langton, C. Taylor, J. D. Farmer, & S. Rasmussen (Eds.), *Artificial Life II*, 487–509. Addison-Wesley.
+- Harvey, I. (1993). "The puzzle of the persistent question marks: A case study of genetic drift." In S. Forrest (ed.), *Proceedings of the Fifth International Conference on Genetic Algorithms (ICGA-93)*. Morgan Kaufmann.
+- Puentedura, R. R. (2003). "The Baldwin Effect in the Age of Computation." In B. H. Weber & D. J. Depew (eds.), *Evolution and Learning: The Baldwin Effect Reconsidered*, 219–234. MIT Press.

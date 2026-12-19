@@ -167,8 +167,8 @@ the innate policy keep moving into new regions faster than drift?**
     real genome.
   - They are never expressed and have no direct fitness effect.
   - This is an in-run version of the shadow idea.
-  - Because only 1 in 20 prey were logged, MODES's persistence filter could not be
-    rebuilt.
+  - Only 1 in 20 prey were logged, and MODES's persistence filter was not rebuilt from
+    these logs.
   - §13 used a simple occupancy filter instead: a type had to be carried by at least 2
     of the 300 sampled animals in a period.
 
