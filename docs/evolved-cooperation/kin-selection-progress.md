@@ -6,7 +6,7 @@ sidebar_position: 1.5
 slug: /evolved-cooperation/kin-selection-progress
 ---
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>This page states what this site counts as kin selection and tracks, step by step, how far the experiments have come towards establishing it in a full ecological setting. The kin selection ladder is described below; the other experiments are on their own pages: the <a href="/evolved-cooperation/kin-selection">Moran kin-selection model</a> (with the ethnocentrism model), the ecological kin model, and the <a href="/evolved-cooperation/network-reciprocity#ecological-counterpart">ecological network model</a>.</div>
+<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>This page states what this site counts as kin selection and tracks, step by step, how far the experiments have come towards establishing it in a full ecological setting. The kin selection ladder is described below; the other experiments are on their own pages: the <a href="/evolved-cooperation/kin-selection">Moran kin-selection model</a> (with the ethnocentrism model), the ecological kin model, and the <a href="/evolved-cooperation/network-reciprocity#ecological-counterpart">ecological network model</a>. By the levels of the <a href="https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md">research framework</a>, no step reaches a level: steps 2 to 5, with costly help, met their own tests and are partial tests pointing to level 3 (cooperation arises); step 1, without a net cost to the helper, is a warm-up, and whether help lasts against invaders was not tested. Grades: <a href="/evidence-so-far#experiment-map">Experiment Map</a>.</div>
 
 ## Definition
 
@@ -23,7 +23,7 @@ These are the ingredients of a test of Hamilton's rule, $rB > C$: the relatednes
 
 **The goal.** To establish kin selection, in this broad sense, in an **ecological setting**: individuals with energy reserves, a limited renewable food supply, death by starvation, births that need resources and go into free space, and individuals that move in search of food, so that population size and empty space follow resources rather than a fixed replacement rule.
 
-**Where it stands.** Each row is one step. The rows are grouped by how the population is regulated: in the first block, a Moran-style replacement rule keeps the population size fixed (every death is refilled at once by a neighbour's offspring, so the grid stays full); in the second, population size is not fixed and follows births, deaths and resources, as the goal requires. The Yes/No columns show which elements its model contains, and the last two columns say whether helping spread from rare and where the experiment is. Yes/No = the element is in the model or not; ✓ = achieved, ✗ = not achieved yet.
+**Where it stands.** Each row is one step. The rows are grouped by how the population is regulated: in the first block, a Moran-style replacement rule keeps the population size fixed (every death is refilled at once by a neighbour's offspring, so the grid stays full); in the second, population size is not fixed and follows births, deaths and resources, as the goal requires. The Yes/No columns show which elements its model contains, and the last two columns say whether the step met its own registered test and where the experiment is. Yes/No = the element is in the model or not; ✓ = met its registered test, ✗ = not met or not reached yet.
 
 *Note, 2026-12-19.* ✓ means a step met its own registered test. In most steps helping rose from a low start in the whole population, not from a few rare helpers. By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md), the achieved steps are therefore partial tests that point to level 3 (cooperation arises): the framework asks that rare helpers' lineages outgrow neutral markers introduced the same way. No step tested whether helping lasts against invading non-helpers (level 2). The grade of each entry is on the [Experiment Map](/evidence-so-far#experiment-map).
 
@@ -36,7 +36,7 @@ These are the ingredients of a test of Hamilton's rule, $rB > C$: the relatednes
           <th rowSpan={2}>Population size</th>
           <th colSpan={3}>The help</th>
           <th colSpan={4}>Ecology</th>
-          <th rowSpan={2}>Achieved</th>
+          <th rowSpan={2}>Met its own test</th>
           <th rowSpan={2}>Experiment</th>
         </tr>
         <tr>

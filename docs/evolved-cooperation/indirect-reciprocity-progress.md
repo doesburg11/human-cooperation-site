@@ -6,7 +6,7 @@ sidebar_position: 1.6
 slug: /evolved-cooperation/indirect-reciprocity-progress
 ---
 
-<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>This page states what this site counts as indirect reciprocity and tracks, rung by rung, how far a stepwise ladder came from Nowak's threshold model towards indirect reciprocity in an ecological setting. The original ladder ended at rung 5a; a separately registered gossip follow-up also did not meet its maintenance criterion. An external check of the authors' own gossip model (Kawakatsu, Kessinger and Plotkin 2024) met its registered replication criteria. It is built like the <a href="/evolved-cooperation/kin-selection-progress">kin-selection ladder</a>. The basic model is on the <a href="/evolved-cooperation/indirect-reciprocity">Indirect Reciprocity</a> page.</div>
+<div style={{ backgroundColor: '#EAF2FB', border: '1px solid #D6E4F5', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}>This page states what this site counts as indirect reciprocity and tracks, rung by rung, how far a stepwise ladder came from Nowak's threshold model towards indirect reciprocity in an ecological setting. The original ladder ended at rung 5a; a separately registered gossip follow-up also did not meet its maintenance criterion. An external check of the authors' own gossip model (Kawakatsu, Kessinger and Plotkin 2024) met its registered replication criteria. It is built like the <a href="/evolved-cooperation/kin-selection-progress">kin-selection ladder</a>. The basic model is on the <a href="/evolved-cooperation/indirect-reciprocity">Indirect Reciprocity</a> page. By the levels of the <a href="https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md">research framework</a>, no rung reaches a level: the rungs that met their maintenance test are partial tests pointing to level 2 (cooperation lasts). Grades: <a href="/evidence-so-far#experiment-map">Experiment Map</a>.</div>
 
 <div style={{ backgroundColor: '#F8D7DA', border: '1px solid #E8B4B8', padding: '0.4rem 1.25rem', margin: '0 0 1.5rem 0', color: '#1F2D3D' }}><strong>Closed (2026-12-02).</strong> The ladder met its contrast in the abstract setting through rung 17a2; no step towards the predator-prey-grass ecology kept it, and helping there is consistent with kin selection or spatial assortment. See <a href="#conclusion-of-the-ladder-2026-12-02">the conclusion</a>.</div>
 
@@ -30,7 +30,7 @@ In Nowak's simplest form indirect reciprocity is bistable: discriminators (who h
   <div className="site-table-scroll">
     <table className="site-table site-table--bordered site-table--striped">
       <thead>
-        <tr><th>Rung</th><th>Ingredient added</th><th>Result</th><th>Achieved</th></tr>
+        <tr><th>Rung</th><th>Ingredient added</th><th>Result</th><th>Met its own test</th></tr>
       </thead>
       <tbody>
         <tr><td style={{ textAlign: 'center' }}>0</td><td>Base: Nowak's threshold model (discriminators against defectors, probability <em>q</em> of knowing a reputation)</td><td>Reproduced: discriminators resist defectors exactly above the predicted threshold; a rare discriminator loses</td><td style={{ textAlign: 'center', backgroundColor: '#D6E4F5' }}>✓</td></tr>
