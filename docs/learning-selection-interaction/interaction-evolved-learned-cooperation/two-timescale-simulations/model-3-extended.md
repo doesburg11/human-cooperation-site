@@ -133,7 +133,7 @@ The intended design is a social-cognitive system: *assess strangers by reputatio
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
 	<img src="/img/learning-selection-interaction/simulations/ext_one_shot_cooperation.png" width="70%" alt="Extended model one-shot cooperation"/>
-	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 2:</strong> Model 3 in one-shot interaction: post-lifetime cooperation sample, cooperation in games played, share of games refused, and mean reputation (values below −0.1 are cut off).</figcaption>
+	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 2:</strong> Model 3 in one-shot interaction: post-lifetime cooperation sample, cooperation in games played, share of games refused, and mean reputation (on its own scale from −1 to 1).</figcaption>
 </figure>
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
@@ -150,7 +150,7 @@ The intended design is a social-cognitive system: *assess strangers by reputatio
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
 	<img src="/img/learning-selection-interaction/simulations/ext_repeated_cooperation.png" width="70%" alt="Extended model repeated cooperation"/>
-	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 5:</strong> Model 3 in repeated interaction: post-lifetime cooperation sample, cooperation in games played, share of games refused, and mean reputation (values below −0.1 are cut off).</figcaption>
+	<figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 5:</strong> Model 3 in repeated interaction: post-lifetime cooperation sample, cooperation in games played, share of games refused, and mean reputation (on its own scale from −1 to 1).</figcaption>
 </figure>
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
