@@ -229,11 +229,8 @@ controls and caveats.
   most biologically robust initiator tested, because its precondition, offspring staying near their parents, comes
   with local reproduction itself.
 - **That spread was mostly weak altruism.** In the kin-selection model a helper keeps part of its own benefit, so
-  helping has no net direct cost; help with a real net cost to the helper failed there. By the site's definition
-  that spread is step 1 of the stepwise table, a warm-up, not kin selection. In a later variant with
-  overlapping generations, costly help to neighbours did spread when offspring settled locally, at benefit-to-cost
-  ratios of 12 and 24; at 12 it failed under global-competitor replacement (step 2; no ecology was added to it). This is consistent with kin selection through viscosity, but was not separated
-  from network reciprocity ([Kin Selection](/evolved-cooperation/kin-selection#later-tests-self-benefit-and-speed)).
+  helping has no net direct cost; by the site's definition that spread is a warm-up (step 1), not kin selection. Costly
+  help spread only in later variants ([Kin Selection](/evolved-cooperation/kin-selection#later-tests-self-benefit-and-speed)).
 - **Ethnocentrism tracked descent.** In a Python port of the Ethnocentrism model, the share of ethnocentric agents
   (who help only their own colour) fell from 75.5% to 12.9% when colour no longer passed from parent to offspring
   (how often help was given hardly changed, 77% vs 76% of meetings), and a
@@ -241,27 +238,13 @@ controls and caveats.
   conditions far from the threshold and in 6 of 8 close to it, with none reversed
   ([Kin cues](/evolved-cooperation/kin-selection#kin-cues-the-ethnocentrism-model)).
 - **Kin selection held with part of the ecology, not all of it.** By the site's
-  [broad definition](/evolved-cooperation/kin-selection-progress) (costly help to relatives by descent, offspring included), a stepwise
-  rebuild from the Moran model found what the site counts as kin selection through parental care: costly care for one's own young spread from
-  rare at every step through energy, starvation and limited food (steps 3 and 4), also without local settlement, on an almost-full
-  grid. It did not reach its endpoint once births went into free space on its lattice (step 5), and the rebuild did not carry costly help
-  to non-offspring relatives into its ecological steps. Later attempts at the free-space step did not get there either: a
-  smaller restart of step 5 (births into free space, no energy) reached its endpoint in 4 of 20 runs; in a pre-registered
-  test of the [Mitteldorf and Wilson (2000)](/evolved-cooperation/spatial-altruism) model, costly help starting rare spread
-  in 0 of 50 runs, against 50 of 50 for help that pays for itself (at the site's harsher demo setting, outside the range the paper
-  tested, all-selfish populations died out on their own, so it was tested at the closest setting where they persist;
-  the tested benefit was below the stalemate value the paper's own table implies for that cost,
-  so the result does not contradict the paper); and a replication of
-  Taylor-Davies et al. (2024), where parents evolve to feed their young in a gridworld with movement, stopped before any
-  test because too few of the tested populations survived (4 of 24 and 3 of 24 in the two viability pilots). A
-  replication of [Kanwal and Gardner (2022)](/evolved-cooperation/kin-selection-progress#external-check-kanwal-and-gardner-2022)
-  matched the paper's published result, and a pre-registered test from no helping then met the site's criteria (10 of
-  10 runs at each of two settings, 0 of 10 with juveniles shuffled across patches); with a fixed number of breeders and a
-  shuffle control that also changes dispersal evolution, it is consistent with kin selection among non-offspring
-  relatives, and it does not test the free-space step. The first result at the free-space step (the first in the table's second block, where population size is not fixed) to meet its registered criteria came from porting a published model instead: in [empty-site islands](/evolved-cooperation/kin-selection-progress#step-5-in-empty-site-islands-2026-11-25) after Alizon and Taylor (2008), costly help to patch-mates spread from a low-helping start in 20 of 20 runs (above a neutral reference in 19 of 20 seed pairs) and stayed low when the gift was shared among everyone in the population instead (0 of 20); own offspring were not excluded there, so two follow-ups (2026-11-26) separated the sub-cases, each against a control that pools the gift to breeders in other patches of the same size: help that excluded the helper's own offspring, at a benefit-to-cost ratio of 28, reached the endpoint in 20 of 20 runs (control 0 of 20), and help only to the helper's own offspring that settled at home, at 14, also in 20 of 20 (control 0 of 20), although about four-fifths of that gift amount found no recipient. The second is help to offspring after they settle, not care of dependent young (the model has no juvenile stage), and offspring are near-clones of their parent. The controls also stop a patch from benefiting from its own gifts, and the model has no energy, limited food, starvation or movement, so these results are consistent with kin selection at step 5, not the full goal. The goal was to establish it in a full ecological setting, with births that
-  need free space and agents that move in search of food; steps 1 to 4 met their registered tests and step 5 has met its registered criteria three times (by the framework's levels, steps 2 to 5 are partial tests pointing to level 3; step 1, without a net cost to the helper, is a warm-up), in that island model (help to patch-mates with own offspring not excluded; help among non-offspring relatives with own offspring excluded; and help to own offspring after they settle, not care of dependent young; all consistent with kin selection), both goal rows (care for own offspring and help to other relatives) were not reached when the lines closed, and costly help to relatives has not been shown with agents that move in search of food. The ladder paused there on 2026-11-26, as agreed before its last two rungs. A restart in PredPreyGrass, where predators do move, stopped before any help gene was built, and the line was closed on 2026-12-16, goal not reached ([account](/evolved-cooperation/kin-selection-progress#predpreygrass-costly-help-by-fertile-adults-by-place-2026-12-15-to-2026-12-16)).
-  An earlier model with sexual reproduction and households could not separate helping from population survival
-  ([stepwise table](/evolved-cooperation/kin-selection-progress)).
+  [broad definition](/evolved-cooperation/kin-selection-progress) (costly help to relatives by descent, offspring included),
+  costly care for one's own young spread from rare with energy, starvation and limited food on an almost-full grid, and
+  costly help spread in a ported empty-site island model where births need free space; it was not shown with agents that
+  move in search of food. Both kin lines are closed, the PredPreyGrass line on 2026-12-16 with its goal not reached. By the
+  framework's levels no step reaches a level (steps 2 to 5 are partial tests pointing to level 3). The full account, with
+  the external checks of Mitteldorf and Wilson (2000), Kanwal and Gardner (2022) and Taylor-Davies et al. (2024), is on
+  [Kin Selection: Definition and Progress](/evolved-cooperation/kin-selection-progress).
 - **No cooperation without feedback.** Across the ecological case studies below, cooperation persists only where
   enough of the benefit it creates returns to cooperators or to copies of the cooperative rule; without that,
   selfish behaviour usually wins. A pre-registered sweep of the

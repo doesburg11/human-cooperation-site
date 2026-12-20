@@ -68,44 +68,8 @@ A heritable speed genome is *morphological* evolution — the body changes, not 
 
 ## Interpretation
 
-<figure className="site-table-figure">
-  <div className="site-table-scroll">
-  <table className="site-table site-table--striped">
-    <colgroup>
-      <col style={{ width: '22%' }} />
-      <col style={{ width: '28%' }} />
-      <col style={{ width: '28%' }} />
-      <col style={{ width: '22%' }} />
-    </colgroup>
-    <thead>
-      <tr>
-        <th>Mechanism</th>
-        <th>What is learned during life</th>
-        <th>What is inherited</th>
-        <th>PredPreyGrass interpretation</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>Baldwinian</td>
-        <td>Behavior or policy improves through experience.</td>
-        <td>Parameters that support learning, not the acquired behavior itself.</td>
-        <td>Best fit for the base eco-evolutionary speed-genome experiments.</td>
-      </tr>
-      <tr>
-        <td>Lamarckian</td>
-        <td>Behavior, policy weights, or acquired parameter state changes through experience.</td>
-        <td>The acquired state itself is copied into descendants or replacement populations.</td>
-        <td>Closest fit for variants with policy cloning, continued weights, or PBT-style copying.</td>
-      </tr>
-      <tr>
-        <td>Darwinian selection without learning</td>
-        <td>No within-lifetime policy learning is required.</td>
-        <td>Heritable traits vary and are filtered by reproductive success.</td>
-        <td>Baseline when speed affects movement and fitness, but policy behavior is blind to the genome.</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
-  <figcaption className="site-table-caption"><strong>Display 4:</strong> PredPreyGrass changes interpretation depending on whether only the genome is inherited or learned policy state is copied forward.</figcaption>
-</figure>
+Which mechanism PredPreyGrass stands for depends on what is passed on across generations (the general table is Display 2 in [Baldwinian and Lamarckian Interaction](/learning-selection-interaction/theory#baldwinian-and-lamarckian-interaction)):
+
+- **Baldwinian**: best fit for the base eco-evolutionary speed-genome experiments, where the inherited speed genome changes movement mechanics, while learned policy weights are not inherited.
+- **Lamarckian**: closest fit for variants with policy cloning, continued weights, or PBT-style copying, where learned state is copied forward.
+- **Darwinian selection without learning**: the baseline when speed affects movement and fitness, but policy behavior is blind to the genome.
