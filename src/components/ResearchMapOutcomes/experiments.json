@@ -899,7 +899,7 @@
    "world": "s",
    "outcome": "ok",
    "name": "Kanwal & Gardner (2022)",
-   "result": "Replicated; help rose from zero in 10/10 runs (0/10 shuffled); rare helper lineages out-grew neutral markers (level 3); once common, helping kept out rare defectors at 1,000 breeders (level 2, second attempt).",
+   "result": "Replicated; help rose from zero in 10/10 runs (0/10 shuffled); rare helper lineages out-grew neutral markers; once common, helping kept out rare defectors (second attempt); at 1,000 breeders helping rose from zero and held for 200,000 generations while defectors kept arriving (level 1).",
    "badges": [
     "pre-registered"
    ],
@@ -907,21 +907,21 @@
     "290ee3"
    ],
    "grade": {
-    "level": "level 2",
+    "level": "level 1",
     "dilemma": "yes",
     "arises": "passed",
     "lasts": "passed",
-    "level1": "not tested",
-    "updated": "2026-12-21",
+    "level1": "passed",
+    "updated": "2026-12-22",
     "missing": [
-     "level 1: arises passed at 50,000 breeders and lasts at 1,000; no run tested both at one size with defectors arising by mutation",
+     "level 1 holds against the two named invaders (unconditional defectors and half-helpers, one immigrant every 200 generations, plus mutation); not a general stability claim",
      "lasts passed at the second registered attempt (the first was stopped at its budget check; the second was chosen after its partial counts pointed the same way, disclosed)",
      "in the secondary cell (five breeders per patch) half-helpers were not shown to grow more slowly than markers",
      "the shuffle control also removes the helper's cost when helpers are scattered and changes kin competition and drift, so relatedness is not isolated; in the lasts test's shuffled control helping among residents declines by itself, so it shows invasion of a collapsing helping population",
      "helper outcomes were seen in a reviewer's pilot before the level-3 test was registered (disclosed)",
      "fixed number of breeders; no energy or movement"
     ],
-    "note": "Level-3 test (pre-registered, run 2026-12-20). 500 helper founders and 500 neutral marker founders, each alone in its patch, were placed in a population without helping whose dispersal genes had evolved under the authors' density-dependent rule; mutation off. At generation 100 helper lineages had 64.0 times as many breeders as marker lineages at n = 2 (95% interval 57.9-71.5) and 7.72 times at n = 5 (7.04-8.50); with juveniles shuffled across patches 1.81 and 1.25, with 95% intervals that include 1 (lower bounds 0.58 and 0.90). Both cells met all three registered criteria, so arises passed. With the shuffle and helpers starting at half of all breeders, their share fell to 0.085 and 0.116 by generation 100: with relatedness removed helpers lose, while a patch of helpers survives better (the dilemma). The earlier test (amendment A1 rerun, 2026-11-26) had shown help rising from an all-zero start in 10/10 runs, 0/10 shuffled. Lasts (pre-registered, 1,000 breeders, 2026-12-21): passed at the second attempt in the primary cell (n = 2) against both named invaders. Unconditional defectors fixed 0 times against 64 neutral-marker fixations (growth by generation 50: 0.26 of the markers'), half-helpers 12 times against 60 (growth 0.90); with juveniles shuffled across patches both spread (defectors 407 fixations against 38). The first attempt was stopped at its budget check (inconclusive). At n = 5 defectors were also kept out, but half-helpers were not shown to grow more slowly (growth 1.05). So the model reaches level 2 at 1,000 breeders, with the dilemma shown in the level-3 test; not level 1."
+    "note": "Level-3 test (pre-registered, run 2026-12-20). 500 helper founders and 500 neutral marker founders, each alone in its patch, were placed in a population without helping whose dispersal genes had evolved under the authors' density-dependent rule; mutation off. At generation 100 helper lineages had 64.0 times as many breeders as marker lineages at n = 2 (95% interval 57.9-71.5) and 7.72 times at n = 5 (7.04-8.50); with juveniles shuffled across patches 1.81 and 1.25, with 95% intervals that include 1 (lower bounds 0.58 and 0.90). Both cells met all three registered criteria, so arises passed. With the shuffle and helpers starting at half of all breeders, their share fell to 0.085 and 0.116 by generation 100: with relatedness removed helpers lose, while a patch of helpers survives better (the dilemma). The earlier test (amendment A1 rerun, 2026-11-26) had shown help rising from an all-zero start in 10/10 runs, 0/10 shuffled. Lasts (pre-registered, 1,000 breeders, 2026-12-21): passed at the second attempt in the primary cell (n = 2) against both named invaders. Unconditional defectors fixed 0 times against 64 neutral-marker fixations (growth by generation 50: 0.26 of the markers'), half-helpers 12 times against 60 (growth 0.90); with juveniles shuffled across patches both spread (defectors 407 fixations against 38). The first attempt was stopped at its budget check (inconclusive). At n = 5 defectors were also kept out, but half-helpers were not shown to grow more slowly (growth 1.05). Level-1 test (pre-registered, one attempt, 1,000 breeders, 2026-12-22): passed at n = 2. A single rare helper left 5.9 times as many descendant breeders as a neutral marker by generation 50 (lower bound 5.7; 12,215 against 47 fixations); with juveniles shuffled it left fewer (0.75) and never fixed. With the shuffle, helpers starting at half of all breeders fell to a share of 0.04 by generation 100 (the dilemma at this size). In 20 of 20 runs of 200,000 generations from no helping, with the authors' mutation and an unconditional defector or half-helper immigrating every 200 generations, mean helping rose to about 0.38, and its 1,000-generation moving average never fell below the floor of 0.24 after generation 5,000; with the shuffle it stayed near 0.10 in 20 of 20. So the model reaches level 1 at 1,000 breeders (n = 2, c = 0.8), with a dilemma. At n = 5 all three parts of this test also passed, but lasts had failed there against half-helpers, so that cell is not level 1."
    },
    "code": [
     [
