@@ -209,7 +209,7 @@ This project studies both processes, evolution and learning, with Artificial Int
 
 **Questions**
 
-- When does cooperation arise, and when does it last, and under which ecological conditions? This is the project's first question. On 2026-12-19 no experiment reached a level of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md) on it; since 2026-12-20 two models outside PredPreyGrass reach level 3 (arises), and for 22 of the 55 cooperation entries partial tests point to one ([Evidence So Far](/evidence-so-far)).
+- When does cooperation arise, and when does it last, and under which ecological conditions? This is the project's first question. On 2026-12-19 no experiment reached a level of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md) on it; since 2026-12-20 two models outside PredPreyGrass reach a level (one of them, Kanwal and Gardner's, level 2 since 2026-12-21, at 1,000 breeders; the other level 3), and for 22 of the 55 cooperation entries partial tests point to one ([Evidence So Far](/evidence-so-far)).
 
 - When should selection favor fixed cooperative tendencies, and when should it favor plasticity?
 

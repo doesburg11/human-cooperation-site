@@ -28,7 +28,7 @@ const OUTCOMES = [
 
 // The by-level view: every entry in one group, checked in this order (the
 // first match wins). Levels reached by the framework's full test come first;
-// from 2026-12-21 two entries reach level 3 (re-grade third addendum).
+// from 2026-12-21 one entry reaches level 2 and one level 3 (re-grade fifth addendum).
 const PROCESS_NAME = {evo: 'Evolution', learn: 'Learning', both: 'Nature and nurture', goal: 'Goal row'};
 const WORLD_NAME = {s: 'simple world', e: 'ecological world', p: 'PredPreyGrass'};
 const LEVEL_GROUPS = [
