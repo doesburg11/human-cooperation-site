@@ -899,7 +899,7 @@
    "world": "s",
    "outcome": "ok",
    "name": "Kanwal & Gardner (2022)",
-   "result": "Replicated; help rose from zero in 10/10 runs, 0/10 with juveniles shuffled.",
+   "result": "Replicated; help rose from zero in 10/10 runs (0/10 shuffled); later, rare helper lineages out-grew neutral markers 64x and 7.7x (level 3).",
    "badges": [
     "pre-registered"
    ],
@@ -907,20 +907,20 @@
     "290ee3"
    ],
    "grade": {
-    "level": "none",
+    "level": "level 3",
     "dilemma": "yes",
-    "arises": "not established",
+    "arises": "passed",
     "lasts": "not tested",
     "level1": "not tested",
-    "partial": "level 3",
+    "updated": "2026-12-21",
     "missing": [
-     "no neutral-marker arm: helping judged against Taylor's cancellation value 1/n and a shuffle control",
-     "shuffle control also changes dispersal evolution and competition",
-     "10 runs per cell, two cells",
-     "no lasts test with named defectors",
-     "no registered level-1 run"
+     "lasts: no resident helping population invaded by named non-helpers, introduced rare and repeatedly against neutral markers",
+     "no registered level-1 run",
+     "the shuffle control also removes the helper's cost when helpers are scattered and changes kin competition and drift, so relatedness is not isolated",
+     "helper outcomes were seen in a reviewer's pilot before the level-3 test was registered (disclosed)",
+     "fixed number of breeders; no energy or movement"
     ],
-    "note": "Pre-registered test (amendment A1 rerun). From an all-zero start, with helping entering only by mutation, costly help to patch-mates rose above 1/n in 10/10 runs at n = 2 and n = 5 (A 0.62 and 0.44). With juveniles shuffled across patches (X) it was 0/10, with A about 0.11, the mutation floor. The net-cost check passed (1.00 of help at a net direct cost to the helper), so with relatedness removed helpers lose: a dilemma. Stage V showed helping held above 1/n from a random start (20/20 cells), but no defectors were introduced, so lasts is not tested."
+    "note": "Level-3 test (pre-registered, run 2026-12-20). 500 helper founders and 500 neutral marker founders, each alone in its patch, were placed in a population without helping whose dispersal genes had evolved under the authors' density-dependent rule; mutation off. At generation 100 helper lineages had 64.0 times as many breeders as marker lineages at n = 2 (95% interval 57.9-71.5) and 7.72 times at n = 5 (7.04-8.50); with juveniles shuffled across patches 1.81 and 1.25, not shown above 1. Both cells met all three registered criteria, so arises passed. With the shuffle and helpers starting at half of all breeders, their share fell to 0.085 and 0.116 by generation 100: with relatedness removed helpers lose, while a patch of helpers survives better (the dilemma). The earlier test (amendment A1 rerun, 2026-11-26) had shown help rising from an all-zero start in 10/10 runs, 0/10 shuffled. Lasts is not tested."
    },
    "code": [
     [
@@ -934,6 +934,10 @@
     [
      "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/density_dependent_dispersal/PREREG_KIN_TEST.md",
      "PREREG_KIN_TEST.md"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level3_arises/RESULTS.md",
+     "level3_arises/RESULTS.md"
     ]
    ]
   },
@@ -1556,7 +1560,7 @@
    "world": "e",
    "outcome": "ok",
    "name": "Indirect reciprocity, rungs 9 to 17a2",
-   "result": "Energy, food, starvation and a grid added; 100/100 against 0/100 shuffled.",
+   "result": "Energy, food, starvation and a grid added; 100/100 against 0/100 shuffled; later, discriminators from 2% out-grew neutral markers in 62/100 runs, 0/100 shuffled (level 3).",
    "badges": [
     "assumed 3×"
    ],
@@ -1564,21 +1568,23 @@
     "f0a865"
    ],
    "grade": {
-    "level": "none",
+    "level": "level 3",
     "dilemma": "yes",
-    "arises": "not established",
+    "arises": "passed",
     "lasts": "not established",
     "level1": "not tested",
     "partial": "level 1",
     "missing": [
-     "no repeated rare introductions of named invaders against neutral markers (defectors start at 10% and arise by small-step mutation)",
-     "arises: rung 17b's no-imitation arm was not the registered test of that rung (imitation against none), its shuffled arm ran with imitation on (two changes against that arm), and no neutral markers were introduced; the rung-13 side check from 1-20% failed",
+     "lasts: no repeated rare introductions of named invaders against neutral markers (defectors start at 10% and arise by small-step mutation)",
+     "the level-3 test's own dilemma measure was inconclusive (markers and discriminators both mostly lost with shuffled reputations); the dilemma mark rests on rung 17a2",
+     "arises: neutral markers were lost by drift in 98/100 test runs, so the comparison mostly shows whether discriminators survived and spread; growth from a scattered 2% group, not single lineages",
      "the two parts used different starts: lasts from 80% discriminators with 10% unconditional cooperators, arises from 2% discriminators among defectors only",
      "a 3x benefit is assumed, not produced by the ecology (as a plain transfer cooperation collapsed, rung 16b)",
      "no registered level-1 run",
      "not shown in PredPreyGrass"
     ],
-    "note": "Rung 17a2: from 80% discriminators, 10% ALLC and 10% ALLD, with evolving help genes and mutation, helping was kept in 100/100 runs; with shuffled reputations defectors took over in 100/100 (mean g 0.999 against 0.09). Rungs 9-16a met the same contrast. In rung 17b, in the same model with mutation continuing, 2% discriminators placed at random took over in 73/100 runs without imitation and 71/100 with it, against 0/100 with shuffled reputations (that arm ran with imitation). Relabelled later on 2026-12-19 (owner's decision): this spread is a partial test pointing to level 3. With lasts pointing to level 2 in the same model while defectors keep arising by mutation, both parts passed a weaker comparison, so partial tests point to level 1; level 1 itself is not reached. An earlier side check (rung 13, 4 seeds, three fixed strategies) found no spread from 1-20%. In the PPG port, helping lasted with shuffled reputations too."
+    "note": "Level-3 test (pre-registered, run 2026-12-20) in rung 17b's model without imitation: 40 discriminators and 40 neutral marker defectors placed at random among 1,920 defectors. At state 1,000 discriminators were ahead of markers in 62 of 100 runs (behind in 2, both lost in 36) and took over in exactly those 62; with shuffled reputations, the only difference, ahead in 0 and behind in 3 (Fisher p = 0.0002). A calibration with both groups as defectors found no bias from their position (6 against 3). So arises passed. Earlier, rung 17a2: from 80% discriminators, 10% ALLC and 10% ALLD, with evolving help genes and mutation, helping was kept in 100/100 runs; with shuffled reputations defectors took over in 100/100 (mean g 0.999 against 0.09), the basis of the dilemma mark. With lasts pointing to level 2 in the same model while defectors keep arising by mutation, partial tests still point to level 1; level 1 itself is not reached. In the PPG port, helping lasted with shuffled reputations too.",
+    "updated": "2026-12-21"
    },
    "code": [
     [
@@ -1604,6 +1610,10 @@
     [
      "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/indirect_reciprocity/ladder/rung17b_imitation/RESULTS.md",
      "RESULTS.md"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level3_arises/RESULTS.md",
+     "level3_arises/RESULTS.md"
     ]
    ],
    "site": [

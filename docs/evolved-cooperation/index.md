@@ -242,7 +242,8 @@ controls and caveats.
   costly care for one's own young spread from rare with energy, starvation and limited food on an almost-full grid, and
   costly help spread in a ported empty-site island model where births need free space; it was not shown with agents that
   move in search of food. Both kin lines are closed, the PredPreyGrass line on 2026-12-16 with its goal not reached. By the
-  framework's levels no step reaches a level (steps 2 to 5 are partial tests pointing to level 3). The full account, with
+  framework's levels no step reaches a level (steps 2 to 5 are partial tests pointing to level 3); Kanwal and Gardner's (2022)
+  island model reached level 3 with a dilemma in a later test (2026-12-20). The full account, with
   the external checks of Mitteldorf and Wilson (2000), Kanwal and Gardner (2022) and Taylor-Davies et al. (2024), is on
   [Kin Selection: Definition and Progress](/evolved-cooperation/kin-selection-progress).
 - **No cooperation without feedback.** Across the ecological case studies below, cooperation persists only where

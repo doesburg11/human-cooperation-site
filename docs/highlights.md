@@ -24,7 +24,7 @@ For cooperation these are partial tests: they point to a level of the research f
 
 - **Costly cooperation that lasts in PredPreyGrass when cheating pays.** PredPreyGrass is the project's main world, in which predators stand for humans.
 - Costly cooperation that starts rare in that world and spreads while cheaters keep arising: level 1 among predators in PredPreyGrass, the project's target.
-- Any level by the framework's full test, in any model. Partial tests point to a level in 23 of the 55 cooperation entries of the Experiment Map; the [Experiment Map](/evidence-so-far#experiment-map) can arrange them by level.
+- Level 2 or 1 by the framework's full test, in any model. Two entries reach level 3 (arises), both outside PredPreyGrass ([test of 2026-12-20](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level3_arises/RESULTS.md)); partial tests point to a level in 22 of the 55 cooperation entries of the Experiment Map; the [Experiment Map](/evidence-so-far#experiment-map) can arrange them by level.
 - A finished model of human cooperation. Language, norms and institutions, among other things, are still missing.
 
 Terms used below: *pre-registered* means that the test and its pass mark were written down before the run. A *control* is the same model with the mechanism under test switched off or scrambled. Cooperation results are graded with the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md): *level 3*, cooperation arises from rare; *level 2*, once common it lasts against the defectors tested; *level 1*, both, while defectors keep arising. A *partial test* passed only a weaker comparison than the framework asks for: it points to a level but is not the level. *No dilemma* means cheating did not pay, the easy case. The full list of terms is in [How Results Are Graded](/evidence-so-far#how-to-read-the-evidence).
@@ -121,7 +121,7 @@ A pre-registered sweep of the [Retained Benefit](/evolved-cooperation/retained-b
 
 ## What This Adds Up To
 
-The strongest results are about evolution and learning working together, on survival and on bodies. For cooperation no experiment reaches a level by the framework's full test; the best are partial tests, and in PredPreyGrass none with a dilemma. One reading across the lines, not a test, is this. Where costly cooperation clearly held against its control, the benefit of helping was assumed. Where the ecology had to produce that benefit, cooperation failed at least one registered test. Joining the two is the open problem; [What wore the protection away](/evidence-so-far#what-wore-the-protection-away) compares the lines in detail.
+The strongest results are about evolution and learning working together, on survival and on bodies. For cooperation two models outside PredPreyGrass reach level 3 (arises) by the framework's full test, one of them with a dilemma (Kanwal and Gardner's island model); none reaches level 2 or 1, and in PredPreyGrass the best are partial tests, none with a dilemma. One reading across the lines, not a test, is this. Where costly cooperation clearly held against its control, the benefit of helping was assumed. Where the ecology had to produce that benefit, cooperation failed at least one registered test. Joining the two is the open problem; [What wore the protection away](/evidence-so-far#what-wore-the-protection-away) compares the lines in detail.
 
 ## References
 

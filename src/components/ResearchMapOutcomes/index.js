@@ -28,7 +28,7 @@ const OUTCOMES = [
 
 // The by-level view: every entry in one group, checked in this order (the
 // first match wins). Levels reached by the framework's full test come first;
-// none has an entry yet (re-grade of 2026-12-19), so those groups say so.
+// from 2026-12-21 two entries reach level 3 (re-grade third addendum).
 const PROCESS_NAME = {evo: 'Evolution', learn: 'Learning', both: 'Nature and nurture', goal: 'Goal row'};
 const WORLD_NAME = {s: 'simple world', e: 'ecological world', p: 'PredPreyGrass'};
 const LEVEL_GROUPS = [
@@ -102,7 +102,7 @@ function Grade({g}) {
   const missing = g.missing && g.missing.length > 0 ? g.missing.join('; ') : null;
   return (
     <div className={styles.part}>
-      <h4>Levels (re-grade of 2026-12-19)</h4>
+      <h4>Levels (re-grade of 2026-12-19{g.updated ? `, updated ${g.updated}` : ''})</h4>
       <p>
         <b>{gradeLabel(g)}.</b> Arises: {g.arises}. Lasts: {g.lasts}. Level-1 run: {g.level1}.
         {missing && <> Missing for the framework's test: {missing}.</>}
