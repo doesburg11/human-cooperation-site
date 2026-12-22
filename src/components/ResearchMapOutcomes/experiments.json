@@ -754,6 +754,18 @@
     ]
    ],
    "track": "Searching for emergent cooperation (foraging swarms)"
+  },
+  "c4f1e2": {
+   "src": "From the RESULTS.md of camp_fire_screen in EvolvedCooperation",
+   "status": "Not passed; line closed 2026-12-22 (one screen, hard stop, approved by the owner)",
+   "shows": "Costly fuel for a shared fire lowers the upkeep of everybody in the camp, with living prey; how much fuel to bring and whether to move to warmer camps both evolve. Over a band of four fuel costs (1.7 to 2.3 times the warmth a helper gives itself), helping rose from no helping to 0.36 to 0.50 and stayed from full helping while cheaters arose by mutation, and it was lost when the warmth went to a random camp or newborns started in a random camp. The registered bar asked for a band 1.5 times wide; it spanned 1.36. Below the band, random birth kept helping; above it, helping collapsed. In two arms without following warm camps (reported, not judged; 5 seeds per start), helping stayed at every cost in the own-camp arm, and random birth lost it at every cost.",
+   "limit": "The warmth per unit of fuel, the 30% saving and 14 places per fire are set by hand; the places were added after a first trial. No neutral markers or named invaders. The bars were set after a two-seed trial of the same world.",
+   "links": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/camp_fire_screen/RESULTS.md",
+     "results"
+    ]
+   ]
   }
  },
  "entries": [
@@ -3387,6 +3399,51 @@
     [
      "https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/stag_hunt_forward_view_nature_nurture/eval_comparison_report.md",
      "eval_comparison_report.md"
+    ]
+   ]
+  },
+  {
+   "process": "evo",
+   "world": "e",
+   "outcome": "no",
+   "name": "Camp fire screen, help that saves energy",
+   "result": "Helping arose and lasted over fuel costs 1.36 times apart; 1.5 needed.",
+   "badges": [
+    "one narrow band"
+   ],
+   "rows": [
+    "c4f1e2"
+   ],
+   "grade": {
+    "level": "none",
+    "dilemma": "yes",
+    "arises": "not established",
+    "lasts": "not established",
+    "level1": "not established",
+    "partial": "level 1",
+    "missing": [
+     "no neutral markers: rare helpers' lineages were not compared with markers introduced the same way",
+     "no named invaders introduced rare and repeatedly; cheaters arose by mutation only",
+     "one band of four costs; the registered range of 1.5 was not met (1.36)",
+     "the random-birth control kept helping at low cost; one untested interpretation is that predators following warm camps also bring helpers together",
+     "warmth per unit of fuel set by hand; not shown in PredPreyGrass"
+    ],
+    "note": "Registered screen (2026-12-22), 800 evolving runs. At costs 1.71 to 2.32 all six registered checks held: mean fuel of at least 0.25 in at least 9/10 runs from no helping and from full helping (averages 0.36 to 0.50); at most 0.15 in at least 9/10 runs with warmth to a random camp and with newborns in a random camp; when help is rare, r x b - r_c b exceeded c (1 - r_c) by 2.6 to 4.8 times; in mixed runs with random birth helpers fell below their start share in 10/10, while a world of helpers fed 26 to 27% more predators: a dilemma. Passing costs spanned a factor of 1.36 (1.5 needed). Graded like restrained grazing (owner's decision, 2026-12-22): both parts passed a weaker comparison in one band."
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/camp_fire_screen",
+     "camp_fire_screen"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/camp_fire_screen/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#what-wore-the-protection-away",
+     "Evidence So Far: What wore the protection away"
     ]
    ]
   }
