@@ -1573,7 +1573,7 @@
    "world": "e",
    "outcome": "ok",
    "name": "Indirect reciprocity, rungs 9 to 17a2",
-   "result": "Energy, food, starvation and a grid added; 100/100 against 0/100 shuffled; later, discriminators from 2% out-grew neutral markers in 62/100 runs, 0/100 shuffled (level 3).",
+   "result": "Energy, food, starvation and a grid added; 100/100 against 0/100 shuffled; later, discriminators from 2% out-grew neutral markers in 62/100 runs, 0/100 shuffled; once common, at 320 cells, single defectors and half-helpers never fixed (0 against 46 and 42 marker fixations) and spread with shuffled reputations (level 2).",
    "badges": [
     "assumed 3×"
    ],
@@ -1581,23 +1581,24 @@
     "f0a865"
    ],
    "grade": {
-    "level": "level 3",
+    "level": "level 2",
     "dilemma": "yes",
     "arises": "passed",
-    "lasts": "not established",
+    "lasts": "passed",
     "level1": "not tested",
     "partial": "level 1",
     "missing": [
-     "lasts: no repeated rare introductions of named invaders against neutral markers (defectors start at 10% and arise by small-step mutation)",
+     "level 1: arises passed at 2,000 cells and lasts at 320 cells; no run tested both at one size with defectors arising",
+     "lasts holds against the two named invaders (unconditional defectors and half-helpers); unconditional cooperators were selected against in the intact world, but with no control (partial test); no fake signals exist in this model",
+     "in the lasts test's shuffled control the residents' helping no longer tracks reputation, so it shows invasion while helping no longer protects itself",
      "the level-3 test's own dilemma measure was inconclusive (markers and discriminators both mostly lost with shuffled reputations); the dilemma mark rests on rung 17a2",
      "arises: neutral markers were lost by drift in 98/100 test runs, so the comparison mostly shows whether discriminators survived and spread; growth from a scattered 2% group, not single lineages",
-     "the two parts used different starts: lasts from 80% discriminators with 10% unconditional cooperators, arises from 2% discriminators among defectors only",
      "a 3x benefit is assumed, not produced by the ecology (as a plain transfer cooperation collapsed, rung 16b)",
-     "no registered level-1 run",
+     "a pilot with neutral markers only (no invader) chose the 320-cell size before the lasts test was registered (disclosed)",
      "not shown in PredPreyGrass"
     ],
-    "note": "Level-3 test (pre-registered, run 2026-12-20) in rung 17b's model without imitation: 40 discriminators and 40 neutral marker defectors placed at random among 1,920 defectors. At state 1,000 discriminators were ahead of markers in 62 of 100 runs (behind in 2, both lost in 36) and took over in exactly those 62; with shuffled reputations, the only difference, ahead in 0 and behind in 3 (Fisher p = 0.0002). A calibration with both groups as defectors found no bias from their position (6 against 3). So arises passed. Earlier, rung 17a2: from 80% discriminators, 10% ALLC and 10% ALLD, with evolving help genes and mutation, helping was kept in 100/100 runs; with shuffled reputations defectors took over in 100/100 (mean g 0.999 against 0.09), the basis of the dilemma mark. With lasts pointing to level 2 in the same model while defectors keep arising by mutation, partial tests still point to level 1; level 1 itself is not reached. In the PPG port, helping lasted with shuffled reputations too.",
-    "updated": "2026-12-21"
+    "note": "Level-3 test (pre-registered, run 2026-12-20) in rung 17b's model without imitation: 40 discriminators and 40 neutral marker defectors placed at random among 1,920 defectors. At state 1,000 discriminators were ahead of markers in 62 of 100 runs (behind in 2, both lost in 36) and took over in exactly those 62; with shuffled reputations, the only difference, ahead in 0 and behind in 3 (Fisher p = 0.0002). A calibration with both groups as defectors found no bias from their position (6 against 3). So arises passed. Earlier, rung 17a2: from 80% discriminators, 10% ALLC and 10% ALLD, with evolving help genes and mutation, helping was kept in 100/100 runs; with shuffled reputations defectors took over in 100/100 (mean g 0.999 against 0.09), the basis of the dilemma mark. Lasts test (pre-registered, one attempt, 2026-12-22) in rung 17a2's model shrunk to 320 cells so that neutral lineages can fix: from resident populations in which discriminating helping had evolved, one invader and one neutral marker were placed in each trial, mutation off. Unconditional defectors fixed 0 times in 12,700 trials against 46 marker fixations, half-helpers 0 against 42; their lineages at state 200 were 0.0 and 0.0001 times the markers'. With shuffled reputations both spread (8,415 against 20 fixations, lineages 95 times the markers'; 5,515 against 34, 100 times). Unconditional cooperators: 0 against 43 in the intact world (0.47 times the markers'), a partial test. So the entry reaches level 2 at 320 cells, with a dilemma. Not level 1: arises and lasts were tested at different sizes, and no run had defectors arising; with lasts by rung 17a2's mutation runs, partial tests still point to level 1. In the PPG port, helping lasted with shuffled reputations too.",
+    "updated": "2026-12-22"
    },
    "code": [
     [
@@ -1627,6 +1628,10 @@
     [
      "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level3_arises/RESULTS.md",
      "level3_arises/RESULTS.md"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level2_lasts_ir/RESULTS.md",
+     "level2_lasts_ir/RESULTS.md"
     ]
    ],
    "site": [
