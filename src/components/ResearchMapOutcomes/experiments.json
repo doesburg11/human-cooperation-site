@@ -148,7 +148,7 @@
    "track": "Pair-bonding line (step 1: rebuild of Gavrilets 2012)"
   },
   "43a2c2": {
-   "src": "From Display 6 of Evidence So Far and the RESULTS.md files of the three screens in EvolvedCooperation",
+   "src": "From Display 7 of Evidence So Far and the RESULTS.md files of the three screens in EvolvedCooperation",
    "status": "Not passed (three screens, each closed)",
    "shows": "Payoff screen without prey (joint_harvest_screen, 2026-12-12): at kinship 0.2 with half of competition local (assumed), 0 of 1,350 ecologies were robust (68 needed); where joint work held (513), 481 had no dilemma. With the option to leave a slacker (joint_harvest_partner_choice, choosiness evolving): 0 of 1,296 robust (65 needed). With work that depends on the partner's last act (joint_harvest_reciprocity, 2026-12-13, all traits evolving): 0 of 414 robust (83 needed); work kept in no run.",
    "limit": "Diagnostic: work lasted in 63% of runs when demand and forgiveness were both frozen, in at most 0.2% when either could evolve (241 selected settings). Benefit from the harvest curve 1.5 to 27 times at the best effort for a pair; lower efforts not calculated.",
@@ -269,7 +269,7 @@
    ]
   },
   "3b201a": {
-   "src": "From Display 6 of Evidence So Far and the RESULTS.md of rotting_meat_exchange in EvolvedCooperation",
+   "src": "From Display 7 of Evidence So Far and the RESULTS.md of rotting_meat_exchange in EvolvedCooperation",
    "status": "Not passed (three runs: first, repaired, longer lives); line closed 2026-12-17",
    "shows": "Gifts of meat that rots, between lasting partners who keep count. Benefit 3 to 14 times the cost in a calculation with one fixed type. Giving held by the registered bar in none of 24 settings; it wore down to 2 to 53% of the generous start; never-givers made up 14 to 95%, and givers had become stingy. Giving was higher than with shuffled memory in 22 settings, but memory did not select cheaters out. Longer lives (25 to 43 gifts per life): giving lasted by the registered bar in 0 of 8 settings (4 needed); with partnerships of about 60 days it averaged 94 to 105% of the generous start (1 to 6% with shuffled memory), but came and went and about a third were cheaters (25% allowed).",
    "limit": "In the first run a fault made the never-givers pay back gifts they had received, so true never-givers were not tested; the repaired run is the one reported. Benefit not measured at the levels that evolved.",
@@ -318,7 +318,7 @@
    ]
   },
   "3df389": {
-   "src": "From the line's records in the PredPreyGrass repository and Display 6 of Evidence So Far",
+   "src": "From the line's records in the PredPreyGrass repository and Display 7 of Evidence So Far",
    "status": "Not passed (first PredPreyGrass screen, 2026-12-12)",
    "shows": "Rule-based restraint in grazing on PredPreyGrass grass. Switching to over-grazing cost the over-grazer 0.34 offspring, so there was no dilemma.",
    "limit": "The level 1 and level 2 tests were invalid: neutral trials resolved too slowly.",
@@ -330,7 +330,7 @@
    ]
   },
   "40446e": {
-   "src": "From Display 6 of Evidence So Far and \"Cooperation in PredPreyGrass: Conclusion\" on Evidence So Far",
+   "src": "From Display 7 of Evidence So Far and \"Cooperation in PredPreyGrass: Conclusion\" on Evidence So Far",
    "status": "Not passed; line closed 2026-12-13",
    "shows": "A map of 32 grass layouts with an evolving stop level. In the one layout with restraint and a dilemma, restraint was kept in 18 of 20 runs, against 0 of 20 in the control, as a mixture. Single over-grazers disappeared in all 30,000 trials.",
    "limit": "The registered level 2 test was invalid (neutral trials too slow) and could not have passed: with mutation, four of five over-grazing types held 0.26 to 0.32 on average and were not kept below a quarter in enough runs (1 to 6 of 20, 15 needed).",
@@ -366,7 +366,7 @@
    ]
   },
   "a3257a": {
-   "src": "From the line's records in the PredPreyGrass repository and Display 6 of Evidence So Far",
+   "src": "From the line's records in the PredPreyGrass repository and Display 7 of Evidence So Far",
    "status": "Not passed (2026-12-13); closed",
    "shows": "With shared, fixed food, gifts let the same food support only about 1% more predators: births and deaths waste almost no energy under PPG's rules. A gift was worth 2.3 to 3.1 times its cost when giving is rare, 4.4 to 5.1 when common. Giving only to predators in good, inherited standing: single non-givers were kept out (0.6% took over, neutral 1.9%, shuffled control 9.8%).",
    "limit": "Once non-givers kept arising, giving lasted in 0 of 40 runs; after a repair of a design flaw (standing could not recover once nobody was in good standing) in 1 of 28 runs (14 needed), although non-givers and half-givers held less than with shuffled standing (58% against 83%). With personal standing non-givers took over.",
@@ -1573,31 +1573,31 @@
    "world": "e",
    "outcome": "ok",
    "name": "Indirect reciprocity, rungs 9 to 17a2",
-   "result": "Energy, food, starvation and a grid added; 100/100 against 0/100 shuffled; later, discriminators from 2% out-grew neutral markers in 62/100 runs, 0/100 shuffled; once common, at 320 cells, single defectors and half-helpers never fixed (0 against 46 and 42 marker fixations) and spread with shuffled reputations (level 2).",
+   "result": "Energy, food, starvation and a grid added; 100/100 against 0/100 shuffled; later, discriminators from 2% out-grew neutral markers in 62/100 runs, 0/100 shuffled; once common, at 320 cells, single defectors and half-helpers never fixed (0 against 46 and 42 marker fixations) and spread with shuffled reputations; at 320 cells, from 6 discriminators with defectors arriving, helping rose in 30 of 200 runs and held in all 30, none of 200 shuffled held (level 1 under the owner's reading; strictly 15% of rare starts).",
    "badges": [
-    "assumed 3×"
+    "assumed 3×",
+    "pre-registered"
    ],
    "rows": [
     "f0a865"
    ],
    "grade": {
-    "level": "level 2",
+    "level": "level 1",
     "dilemma": "yes",
     "arises": "passed",
     "lasts": "passed",
-    "level1": "not tested",
-    "partial": "level 1",
+    "level1": "passed",
     "missing": [
-     "level 1: arises passed at 2,000 cells and lasts at 320 cells; no run tested both at one size with defectors arising",
-     "lasts holds against the two named invaders (unconditional defectors and half-helpers); unconditional cooperators were selected against in the intact world, but with no control (partial test); no fake signals exist in this model",
-     "in the lasts test's shuffled control the residents' helping no longer tracks reputation, so it shows invasion while helping no longer protects itself",
-     "the level-3 test's own dilemma measure was inconclusive (markers and discriminators both mostly lost with shuffled reputations); the dilemma mark rests on rung 17a2",
-     "arises: neutral markers were lost by drift in 98/100 test runs, so the comparison mostly shows whether discriminators survived and spread; growth from a scattered 2% group, not single lineages",
+     "level 1 rests on the owner's reading of 'starting rare' (helping that has risen from a rare start must hold): 30 of 30 risen runs held, but helping rose from the 6-discriminator start in only 30 of 200 runs (15%); Kanwal and Gardner's level 1 had 20 of 20",
+     "in 63 more intact runs helping rose later by mutation, some falling back; not a registered test (emergence from defection, rung 17c, never run)",
+     "growth from 6 interacting founders through a population crash at the start, not invasion by single lineages",
+     "level 1 and lasts hold against the two named invaders (unconditional defectors and half-helpers); unconditional cooperators were selected against in the intact world, but with no control (partial test); no fake signals exist in this model",
+     "in the shuffled controls the residents' helping no longer tracks reputation, so they show invasion while helping no longer protects itself",
      "a 3x benefit is assumed, not produced by the ecology (as a plain transfer cooperation collapsed, rung 16b)",
-     "a pilot with neutral markers only (no invader) chose the 320-cell size before the lasts test was registered (disclosed)",
+     "320 cells only; a pilot with neutral markers only chose that size before the lasts test was registered (disclosed); the level-1 analysis summary was written through a wrapper after the registered stage stopped on a JSON type error (no measure changed)",
      "not shown in PredPreyGrass"
     ],
-    "note": "Level-3 test (pre-registered, run 2026-12-20) in rung 17b's model without imitation: 40 discriminators and 40 neutral marker defectors placed at random among 1,920 defectors. At state 1,000 discriminators were ahead of markers in 62 of 100 runs (behind in 2, both lost in 36) and took over in exactly those 62; with shuffled reputations, the only difference, ahead in 0 and behind in 3 (Fisher p = 0.0002). A calibration with both groups as defectors found no bias from their position (6 against 3). So arises passed. Earlier, rung 17a2: from 80% discriminators, 10% ALLC and 10% ALLD, with evolving help genes and mutation, helping was kept in 100/100 runs; with shuffled reputations defectors took over in 100/100 (mean g 0.999 against 0.09), the basis of the dilemma mark. Lasts test (pre-registered, one attempt, 2026-12-22) in rung 17a2's model shrunk to 320 cells so that neutral lineages can fix: from resident populations in which discriminating helping had evolved, one invader and one neutral marker were placed in each trial, mutation off. Unconditional defectors fixed 0 times in 12,700 trials against 46 marker fixations, half-helpers 0 against 42; their lineages at state 200 were 0.0 and 0.0001 times the markers'. With shuffled reputations both spread (8,415 against 20 fixations, lineages 95 times the markers'; 5,515 against 34, 100 times). Unconditional cooperators: 0 against 43 in the intact world (0.47 times the markers'), a partial test. So the entry reaches level 2 at 320 cells, with a dilemma. Not level 1: arises and lasts were tested at different sizes, and no run had defectors arising; with lasts by rung 17a2's mutation runs, partial tests still point to level 1. In the PPG port, helping lasted with shuffled reputations too.",
+    "note": "Level-3 test (pre-registered, run 2026-12-20) in rung 17b's model without imitation: 40 discriminators and 40 neutral marker defectors placed at random among 1,920 defectors. At state 1,000 discriminators were ahead of markers in 62 of 100 runs (behind in 2, both lost in 36) and took over in exactly those 62; with shuffled reputations, the only difference, ahead in 0 and behind in 3 (Fisher p = 0.0002). A calibration with both groups as defectors found no bias from their position (6 against 3). So arises passed. Earlier, rung 17a2: from 80% discriminators, 10% ALLC and 10% ALLD, with evolving help genes and mutation, helping was kept in 100/100 runs; with shuffled reputations defectors took over in 100/100 (mean g 0.999 against 0.09), the basis of the dilemma mark. Lasts test (pre-registered, one attempt, 2026-12-22) in rung 17a2's model shrunk to 320 cells so that neutral lineages can fix: from resident populations in which discriminating helping had evolved, one invader and one neutral marker were placed in each trial, mutation off. Unconditional defectors fixed 0 times in 12,700 trials against 46 marker fixations, half-helpers 0 against 42; their lineages at state 200 were 0.0 and 0.0001 times the markers'. With shuffled reputations both spread (8,415 against 20 fixations, lineages 95 times the markers'; 5,515 against 34, 100 times). Unconditional cooperators: 0 against 43 in the intact world (0.47 times the markers'), a partial test. So the entry reached level 2 at 320 cells, with a dilemma. Level-1 test (pre-registered, one attempt, 2026-12-22) at 320 cells: arises, groups of 6 discriminators placed at random among defectors took over in 413 of 2,500 trials against 36 for groups of 6 neutral marker defectors (none with shuffled reputations, gone by state 200); dilemma, with shuffled reputations discriminators fell from half to none within 200 states while all-discriminator worlds held 320 individuals against 97 for all-defector worlds; run with invaders arising, in 200 runs of 100,000 states from 6 discriminators among 314 defectors, with mutation and an unconditional defector or half-helper every 200 states, helping rose in 30 and held in all 30 (none of 200 shuffled). So the entry reaches level 1 with a dilemma at 320 cells, under the owner's reading (holds once risen); strictly, 15% of rare starts rose and held. In the PPG port, helping lasted with shuffled reputations too.",
     "updated": "2026-12-22"
    },
    "code": [
@@ -1632,9 +1632,17 @@
     [
      "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level2_lasts_ir/RESULTS.md",
      "level2_lasts_ir/RESULTS.md"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level1_ir/RESULTS.md",
+     "level1_ir/RESULTS.md"
     ]
    ],
    "site": [
+    [
+     "/evolved-cooperation/indirect-reciprocity-progress",
+     "Indirect reciprocity progress (Displays 8 and 9)"
+    ],
     [
      "/evidence-so-far#what-wore-the-protection-away",
      "Evidence So Far: What wore the protection away"
