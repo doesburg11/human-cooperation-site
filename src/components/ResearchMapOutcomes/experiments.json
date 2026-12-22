@@ -148,7 +148,7 @@
    "track": "Pair-bonding line (step 1: rebuild of Gavrilets 2012)"
   },
   "43a2c2": {
-   "src": "From Display 5 of Evidence So Far and the RESULTS.md files of the three screens in EvolvedCooperation",
+   "src": "From Display 6 of Evidence So Far and the RESULTS.md files of the three screens in EvolvedCooperation",
    "status": "Not passed (three screens, each closed)",
    "shows": "Payoff screen without prey (joint_harvest_screen, 2026-12-12): at kinship 0.2 with half of competition local (assumed), 0 of 1,350 ecologies were robust (68 needed); where joint work held (513), 481 had no dilemma. With the option to leave a slacker (joint_harvest_partner_choice, choosiness evolving): 0 of 1,296 robust (65 needed). With work that depends on the partner's last act (joint_harvest_reciprocity, 2026-12-13, all traits evolving): 0 of 414 robust (83 needed); work kept in no run.",
    "limit": "Diagnostic: work lasted in 63% of runs when demand and forgiveness were both frozen, in at most 0.2% when either could evolve (241 selected settings). Benefit from the harvest curve 1.5 to 27 times at the best effort for a pair; lower efforts not calculated.",
@@ -269,7 +269,7 @@
    ]
   },
   "3b201a": {
-   "src": "From Display 5 of Evidence So Far and the RESULTS.md of rotting_meat_exchange in EvolvedCooperation",
+   "src": "From Display 6 of Evidence So Far and the RESULTS.md of rotting_meat_exchange in EvolvedCooperation",
    "status": "Not passed (three runs: first, repaired, longer lives); line closed 2026-12-17",
    "shows": "Gifts of meat that rots, between lasting partners who keep count. Benefit 3 to 14 times the cost in a calculation with one fixed type. Giving held by the registered bar in none of 24 settings; it wore down to 2 to 53% of the generous start; never-givers made up 14 to 95%, and givers had become stingy. Giving was higher than with shuffled memory in 22 settings, but memory did not select cheaters out. Longer lives (25 to 43 gifts per life): giving lasted by the registered bar in 0 of 8 settings (4 needed); with partnerships of about 60 days it averaged 94 to 105% of the generous start (1 to 6% with shuffled memory), but came and went and about a third were cheaters (25% allowed).",
    "limit": "In the first run a fault made the never-givers pay back gifts they had received, so true never-givers were not tested; the repaired run is the one reported. Benefit not measured at the levels that evolved.",
@@ -318,7 +318,7 @@
    ]
   },
   "3df389": {
-   "src": "From the line's records in the PredPreyGrass repository and Display 5 of Evidence So Far",
+   "src": "From the line's records in the PredPreyGrass repository and Display 6 of Evidence So Far",
    "status": "Not passed (first PredPreyGrass screen, 2026-12-12)",
    "shows": "Rule-based restraint in grazing on PredPreyGrass grass. Switching to over-grazing cost the over-grazer 0.34 offspring, so there was no dilemma.",
    "limit": "The level 1 and level 2 tests were invalid: neutral trials resolved too slowly.",
@@ -330,7 +330,7 @@
    ]
   },
   "40446e": {
-   "src": "From Display 5 of Evidence So Far and \"Cooperation in PredPreyGrass: Conclusion\" on Evidence So Far",
+   "src": "From Display 6 of Evidence So Far and \"Cooperation in PredPreyGrass: Conclusion\" on Evidence So Far",
    "status": "Not passed; line closed 2026-12-13",
    "shows": "A map of 32 grass layouts with an evolving stop level. In the one layout with restraint and a dilemma, restraint was kept in 18 of 20 runs, against 0 of 20 in the control, as a mixture. Single over-grazers disappeared in all 30,000 trials.",
    "limit": "The registered level 2 test was invalid (neutral trials too slow) and could not have passed: with mutation, four of five over-grazing types held 0.26 to 0.32 on average and were not kept below a quarter in enough runs (1 to 6 of 20, 15 needed).",
@@ -366,7 +366,7 @@
    ]
   },
   "a3257a": {
-   "src": "From the line's records in the PredPreyGrass repository and Display 5 of Evidence So Far",
+   "src": "From the line's records in the PredPreyGrass repository and Display 6 of Evidence So Far",
    "status": "Not passed (2026-12-13); closed",
    "shows": "With shared, fixed food, gifts let the same food support only about 1% more predators: births and deaths waste almost no energy under PPG's rules. A gift was worth 2.3 to 3.1 times its cost when giving is rare, 4.4 to 5.1 when common. Giving only to predators in good, inherited standing: single non-givers were kept out (0.6% took over, neutral 1.9%, shuffled control 9.8%).",
    "limit": "Once non-givers kept arising, giving lasted in 0 of 40 runs; after a repair of a design flaw (standing could not recover once nobody was in good standing) in 1 of 28 runs (14 needed), although non-givers and half-givers held less than with shuffled standing (58% against 83%). With personal standing non-givers took over.",

@@ -83,6 +83,17 @@ Two of the 56 cooperation entries reach a level by the full test, both outside P
 
 **Level 1 reached (one entry, 2026-12-22).** Kanwal and Gardner's island model, at 1,000 breeders with two breeders per patch. A [pre-registered level-1 test](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level1_kg/RESULTS.md), one attempt, added what lasting (below) left open. A single rare helper among non-helpers left 5.9 times as many descendant breeders by generation 50 as a neutral marker and fixed 12,215 times against 47; with juveniles shuffled across patches it left fewer than the marker and never fixed. With the shuffle, helpers lost ground inside mixed groups (from half of the population to 4% in 100 generations), while a patch of helpers survives better: a dilemma. In 20 of 20 runs of 200,000 generations from no helping, with the authors' mutation and an unconditional defector or half-helper arriving every 200 generations, mean helping rose to about 0.38, and its 1,000-generation moving average stayed above the registered floor of 0.24 after generation 5,000; with the shuffle it stayed near 0.10 in 20 of 20. Scope: against these two defectors only, not a general stability claim; one arriving defector per 200 generations plus mutation; with five breeders per patch lasting had failed against half-helpers, so that setting is not level 1. The shuffle changes more than relatedness. The benefit of helping is assumed: help raises a patch-mate's survival by a fixed rule of the model, not through food or energy the ecology produces. So this result belongs to the side of the problem where earlier lines also held ([What wore the protection away](#what-wore-the-protection-away)): it completes that side by the full test, and leaves open the case where the ecology must produce the benefit. The model has a fixed number of breeders, no energy and no movement, so this says nothing yet about predators in PredPreyGrass. The four parts of the test are drawn in [Display 12 of the kin selection progress page](/evolved-cooperation/kin-selection-progress#external-check-kanwal-and-gardner-2022).
 
+<figure style={{ margin: '0 0 1.25rem 0', textAlign: 'center' }}>
+  <a href="/evolved-cooperation/kin-selection-progress#external-check-kanwal-and-gardner-2022">
+    <img
+      src="/img/evolved-cooperation/kin-selection/kanwal_gardner_level1.png"
+      alt="Display 4: The Kanwal and Gardner level-1 test at 1,000 breeders, two per patch, in four panels: a rare helper's lineage outgrows a neutral marker's; with juveniles shuffled, helpers starting at half fall to about 4%; in 20 of 20 runs of 200,000 generations from no helping, with defectors arriving, mean helping stays near 0.38, above the floor of 0.24, against about 0.10 with the shuffle; and the first 5,000 generations of those runs."
+      style={{ display: 'block', width: '100%', maxWidth: '620px', height: 'auto', margin: '0 auto' }}
+    />
+  </a>
+  <figcaption className="site-table-caption"><strong>Display 4:</strong> The one level-1 entry, Kanwal and Gardner's island model (two breeders per patch): arises (A), dilemma (B), and arises and lasts while defectors arrive (C, D). Blue: patch-mates related; red: juveniles shuffled. The benefit of helping is assumed by the model's survival rule. Click for the full-size figure and its caption (Display 12 of the kin selection progress page), and the contrast with five breeders per patch (Display 13).</figcaption>
+</figure>
+
 **Lasting, the level-2 half of that result (2026-12-21).** In Kanwal and Gardner's island model, a [pre-registered lasts test](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level2_lasts_kg/RESULTS.md) at 1,000 breeders started from populations in which helping had evolved, and placed one rare invader and one neutral marker in each of many trials. With two breeders per patch, unconditional defectors fixed 0 times against 64 marker fixations and half-helpers 12 times against 60, and both grew more slowly than the markers; with juveniles shuffled across patches both spread. It passed at the second attempt: the first was stopped at its budget check, and the second was chosen after the first's partial counts pointed the same way (disclosed). With five breeders per patch, half-helpers were not shown to grow more slowly. At that point it was not level 1 (arising had been tested at 50,000 breeders, and no run had defectors arising); the level-1 test above closed that gap. As before, the shuffle changes more than relatedness, and with it helping among the residents declines by itself, so the control shows invasion of a collapsing helping population.
 
 **Level 2 reached (one entry, 2026-12-22).** The indirect-reciprocity ladder's grid model (rung 17a2), shrunk from 2,000 to 320 cells so that neutral lineages can fix in time. A [pre-registered lasts test](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level2_lasts_ir/RESULTS.md), one attempt, started from populations in which helping by reputation had evolved and placed one rare invader and one neutral marker in each of 12,700 trials per invader, mutation off. Unconditional defectors fixed 0 times against 46 marker fixations and half-helpers 0 times against 42, and their lineages stayed far smaller than the markers'. With shuffled reputations (each helper consulting a random other's view) both spread: defectors fixed in about half of the trials. Unconditional cooperators were also selected against with reputations intact (0 against 43), but no control can separate that, so it is a partial test. Not level 1: arising was tested at 2,000 cells and lasting at 320, and no run had defectors arising in this setting. Help is still assumed to be worth three times its cost, and in the shuffled control the residents' helping no longer tracks reputation, so it shows invasion while helping no longer protects itself. The test is drawn in [Display 8 of the indirect reciprocity progress page](/evolved-cooperation/indirect-reciprocity-progress#learning-by-imitation-rung-17b).
@@ -162,7 +173,7 @@ For costly help to last, two things have to be true at once: helping must create
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 4:</strong> What was missing, by group of lines (a reading, 2026-12-12, updated 2026-12-19). Some lines belong in more than one group.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 5:</strong> What was missing, by group of lines (a reading, 2026-12-12, updated 2026-12-19). Some lines belong in more than one group.</figcaption>
 </figure>
 
 Two further readings, each consistent with part of the evidence and not tested as such. **Newborns next to their parent blur the controls**: help goes largely to relatives, so shuffling reputations or memory does not remove it, and kin structure is a likely confound when testing reciprocity in PredPreyGrass. **Regulation by starvation may strengthen selection within groups**: only the punishment line looked at this, through design estimates that were never run.
@@ -177,7 +188,7 @@ No costly gift that only moves energy from one predator to another both passed i
 
 *A comparison of finished lines made after their results, 2026-12-13, updated 2026-12-17; not a test. The lines differ in many ways at once, so no single difference is shown to be the cause.*
 
-In several lines cooperators could keep out a single cheater of one kind, and still lost, or kept a sizeable share of cheaters, in a harder test. Display 5 puts them next to three models in which costly cooperation did last.
+In several lines cooperators could keep out a single cheater of one kind, and still lost, or kept a sizeable share of cheaters, in a harder test. Display 6 puts them next to three models in which costly cooperation did last.
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
@@ -197,10 +208,10 @@ In several lines cooperators could keep out a single cheater of one kind, and st
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 5:</strong> Benefit, cheaters and protection in lines that held and lines that did not (2026-12-13; gifts of rotting meat added 2026-12-17, the camp fire 2026-12-22). "Held" means the line met its own registered test; by the framework's levels these are partial tests (Experiment Map).</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 6:</strong> Benefit, cheaters and protection in lines that held and lines that did not (2026-12-13; gifts of rotting meat added 2026-12-17, the camp fire 2026-12-22). "Held" means the line met its own registered test; by the framework's levels these are partial tests (Experiment Map).</figcaption>
 </figure>
 
-Notes to Display 5: decisions and gifts per life are rough estimates from the reported turnover. The joint-harvest ratio was calculated afterwards: what the partner gains when you work instead of idling, divided by what that costs you. The results of the gifts of rotting meat are those of a second run, after a fault in the first (described in its results).
+Notes to Display 6: decisions and gifts per life are rough estimates from the reported turnover. The joint-harvest ratio was calculated afterwards: what the partner gains when you work instead of idling, divided by what that costs you. The results of the gifts of rotting meat are those of a second run, after a fault in the first (described in its results).
 
 **What the comparison suggests**
 
