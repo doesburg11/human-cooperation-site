@@ -244,3 +244,28 @@
 .site-card { border: 1px solid #D6E4F5; overflow: hidden; }
 .site-card__title { background-color: #0F3368; color: #FFFFFF; padding: 0.5rem 1.25rem; font-weight: bold; }
 .site-card__body { background-color: #EAF2FB; color: #1F2D3D; padding: 0.6rem 1.25rem; }
+
+/* Repository code of an experiment, kept as a small grey tag next to its plain name (2026-12-22). */
+.repo-tag-line {
+  margin: -0.35rem 0 0.9rem 0;
+  font-size: 0.75rem;
+  color: var(--ifm-color-emphasis-600);
+}
+.markdown a.repo-tag, a.repo-tag {
+  display: inline-block;
+  margin: 0 0.3em 0.15em 0;
+  padding: 0 0.4em;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 3px;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.72rem;
+  line-height: 1.5;
+  color: var(--ifm-color-emphasis-600) !important;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.markdown a.repo-tag:hover, a.repo-tag:hover {
+  color: var(--ifm-color-emphasis-800) !important;
+  border-color: var(--ifm-color-emphasis-500);
+  text-decoration: none;
+}
