@@ -80,29 +80,29 @@
   },
   "f0a865": {
    "src": "",
-   "status": "Met through rung 17a2, with some rungs missed on the way; not established in PredPreyGrass; ladder closed 2026-12-02",
-   "shows": "Rungs 2-3b met on the original setting (reputation earned by actions; partial observation; execution and assessment errors; 17-20/20 against 0/20 shuffled). Rung 4a (unconditional cooperators) failed both permitted attempts there (14/20 and 11/20), then met after a separately agreed rebase to q = 0.8 (100/100 against 0/100 shuffled); with mutation (rung 4b) at rate 0.001 on the rebased setting, 96/100 met both endpoints against 0/100 for the shuffled-reputation control over 2,000 generations. With private views (rung 5a), 45/100 test runs met both endpoints against a bar of 80 (shuffled control: 0/100), and the original line ended there, as agreed in advance. Separately registered follow-ups went further. With private views the bar was met when onlookers judged a refusal by the donor's view of the recipient (rung 5b′: 95/100). Energy stores, food, starvation and a grid were then added step by step, and at rung 17a2 helping was kept in 100/100 runs against 0/100 with shuffled reputations.",
-   "limit": "Help is assumed to be worth three times its cost; as a plain transfer of energy, cooperation collapsed (rung 16b, screen only). Maintenance from a cooperative start, not spread from rare; population size fixed up to rung 8; the rebase was chosen after the two failures. In the PredPreyGrass port (a screen) helping also lasted with shuffled reputations, so reputations were not shown to be needed there; in the screen with living prey (rung 18a) it lasted with shuffled reputations in one of two prey settings (corrected 2026-12-18).",
+   "status": "Met through stage 29, with some stages missed on the way; not established in PredPreyGrass; ladder closed 2026-12-02",
+   "shows": "Stages 2-5 met on the original setting (reputation earned by actions; partial observation; execution and assessment errors; 17-20/20 against 0/20 shuffled). Stage 6 (unconditional cooperators) failed both permitted attempts there (14/20 and 11/20), then met after a separately agreed rebase to q = 0.8 (100/100 against 0/100 shuffled); with mutation (stage 7) at rate 0.001 on the rebased setting, 96/100 met both endpoints against 0/100 for the shuffled-reputation control over 2,000 generations. With private views (stage 8), 45/100 test runs met both endpoints against a bar of 80 (shuffled control: 0/100), and the original line ended there, as agreed in advance. Separately registered follow-ups went further. With private views the bar was met when onlookers judged a refusal by the donor's view of the recipient (stage 10: 95/100). Energy stores, food, starvation and a grid were then added step by step, and at stage 29 helping was kept in 100/100 runs against 0/100 with shuffled reputations.",
+   "limit": "Help is assumed to be worth three times its cost; as a plain transfer of energy, cooperation collapsed (the transfer screen, screen only). Maintenance from a cooperative start, not spread from rare; population size fixed up to stage 19; the rebase was chosen after the two failures. In the PredPreyGrass port (a screen) helping also lasted with shuffled reputations, so reputations were not shown to be needed there; in the screen with living prey (the living-prey screen) it lasted with shuffled reputations in one of two prey settings (corrected 2026-12-18).",
    "links": [
     [
      "/evolved-cooperation/indirect-reciprocity-progress",
      "Indirect Reciprocity"
     ]
    ],
-   "track": "Indirect-reciprocity ladder (rungs 2-17a2; rung 1 is a baseline)"
+   "track": "Indirect-reciprocity ladder (stages 2-29; stage 1 is a baseline)"
   },
   "27933c": {
    "src": "",
-   "status": "Met through rung 13d (pre-registered); not established in PredPreyGrass; ladder closed 2026-12-08",
-   "shows": "With partner-specific records, reciprocators kept cooperation against defectors in 100/100 runs at every rung, against 0/100 when each record was read for a random other partner (shuffled memory): with donation payoffs, one-way acts taken in turn, failed help (5%; the forgiving GTFT became dominant) and mutation (0.01 per offspring; unconditional cooperators reached at least 15% in 20 runs; in one, defectors rose to 53%, but reciprocators pushed them back to 6% by the end). The same held at 2,000 individuals (rung 6a: 100/100 against 0/100; ALLC never reached 15%), with a memory of only the 5 most recent partners (rung 6b: 100/100 against 0/100), with reproduction from an energy store averaged over about 100 steps (rung 7a: 100/100 against 0/100), and with births that cost the parent energy (rung 7b: 100/100 against 0/100; a population of only unconditional sharers lost its sharing in 100/100 runs), with food dealt out at random each step in place of the fixed income (rung 8a: 100/100 against 0/100), with the same food arriving as catches of 20 units (rung 8b: 100/100 against 0/100), and with death by starvation below a store of 25 (rung 9a: 100/100 against 0/100; starvation was rare in the test arm: 0.9 deaths per run on average, at most 3). The later rungs were met too, 100/100 against 0/100 each: a population size that follows food (rung 10), a grid with random movement (11a, 11b), food from grass (12), and predators that catch prey which breed, move, eat grass and starve (13a to 13d); from rung 11a on reported as consistent with direct reciprocity. Side rung 11c (slower movement) was not met.",
-   "limit": "Fixed, well-mixed population of 200 (2,000 in rungs 6a to 9a) with imposed payoffs; from rung 10 on a population that follows food, from 11a on a grid; maintenance from a 95% reciprocal start, not spread from rare; the shuffled control also cuts how long a record persists. Every met rung from rung 2 on assumes a gift worth three times its cost (rungs 0 and 1 use the Prisoner's Dilemma payoffs): gifts that only move energy lost to defectors in both pilots that tested them, and the predator-prey-grass implementation was not built. A port into the PredPreyGrass world then stopped at its first screen, and a further rung, gifts tied to a catch (14a), was piloted only: gifts allowed only in the step after a catch or within 3 steps did not hold, a 7-step window held in 3 of 3 runs per arm, and the registered run was not made. Direct reciprocity is not established in the PredPreyGrass world.",
+   "status": "Met through stage 20 (pre-registered); not established in PredPreyGrass; ladder closed 2026-12-08",
+   "shows": "With partner-specific records, reciprocators kept cooperation against defectors in 100/100 runs at every stage, against 0/100 when each record was read for a random other partner (shuffled memory): with donation payoffs, one-way acts taken in turn, failed help (5%; the forgiving GTFT became dominant) and mutation (0.01 per offspring; unconditional cooperators reached at least 15% in 20 runs; in one, defectors rose to 53%, but reciprocators pushed them back to 6% by the end). The same held at 2,000 individuals (stage 6: 100/100 against 0/100; ALLC never reached 15%), with a memory of only the 5 most recent partners (stage 7: 100/100 against 0/100), with reproduction from an energy store averaged over about 100 steps (stage 8: 100/100 against 0/100), and with births that cost the parent energy (stage 9: 100/100 against 0/100; a population of only unconditional sharers lost its sharing in 100/100 runs), with food dealt out at random each step in place of the fixed income (stage 10: 100/100 against 0/100), with the same food arriving as catches of 20 units (stage 11: 100/100 against 0/100), and with death by starvation below a store of 25 (stage 12: 100/100 against 0/100; starvation was rare in the test arm: 0.9 deaths per run on average, at most 3). The later stages were met too, 100/100 against 0/100 each: a population size that follows food (stage 13), a grid with random movement (stages 14, 15), food from grass (12), and predators that catch prey which breed, move, eat grass and starve (stages 17 to 20); from stage 14 on reported as consistent with direct reciprocity. the slow-movement side check (slower movement) was not met.",
+   "limit": "Fixed, well-mixed population of 200 (2,000 in stages 6 to 12) with imposed payoffs; from stage 13 on a population that follows food, from stage 14 on a grid; maintenance from a 95% reciprocal start, not spread from rare; the shuffled control also cuts how long a record persists. Every met stage from stage 2 on assumes a gift worth three times its cost (stages the base model and 1 use the Prisoner's Dilemma payoffs): gifts that only move energy lost to defectors in both pilots that tested them, and the predator-prey-grass implementation was not built. A port into the PredPreyGrass world then stopped at its first screen, and a further stage, gifts tied to a catch (stage 21), was piloted only: gifts allowed only in the step after a catch or within 3 steps did not hold, a 7-step window held in 3 of 3 runs per arm, and the registered run was not made. Direct reciprocity is not established in the PredPreyGrass world.",
    "links": [
     [
      "/evolved-cooperation/direct-reciprocity-progress",
      "Direct Reciprocity"
     ]
    ],
-   "track": "Direct-reciprocity ladder (rungs 1-13d; rung 0 is a baseline)"
+   "track": "Direct-reciprocity ladder (stages 1-20; the base model is a baseline)"
   },
   "f03d21": {
    "src": "",
@@ -859,8 +859,8 @@
    "process": "evo",
    "world": "s",
    "outcome": "ok",
-   "name": "Kin selection, Moran and islands (steps 2 to 5)",
-   "result": "Costly help spread with local settlement; island step 5 met 20/20 in three variants.",
+   "name": "Kin selection, Moran and islands (stages 2 to 5)",
+   "result": "Costly help spread with local settlement; island stage 5 met 20/20 in three variants.",
    "badges": [
     "pre-registered",
     "assumed 14–28×"
@@ -958,11 +958,11 @@
    "process": "evo",
    "world": "s",
    "outcome": "ok",
-   "name": "Indirect reciprocity, rungs 2 to 8",
-   "result": "Rungs 2 to 3b: 17-20/20 against 0/20 shuffled; rung 4a met only after a rebase, rung 5a missed (45/100).",
+   "name": "Indirect reciprocity, fixed population size (stages 2 to 19)",
+   "result": "Stages 2 to 5: 17-20/20 against 0/20 shuffled; stage 6 met only after a rebase, stage 8 missed (45/100).",
    "badges": [
     "assumed 3×",
-    "some rungs missed"
+    "some stages missed"
    ],
    "rows": [
     "f0a865"
@@ -976,11 +976,11 @@
     "partial": "level 2",
     "missing": [
      "lasts: defectors present from the start (10% ALLD) or supplied by mutation, judged by endpoint shares against a shuffled control, not rare repeated introductions compared with neutral markers",
-     "the rebase to q = 0.8 was chosen after two failures of rung 4a",
+     "the rebase to q = 0.8 was chosen after two failures of stage 6",
      "benefit assumed at 3x the cost",
      "no level-1 run"
     ],
-    "note": "Lasts: on the rebased setting with mutation (rung 4b; ALLD and unconditional ALLC arising), 96/100 runs kept cooperators at 0.8 or more, against 0/100 with shuffled reputations. Private assessment (rung 5a) missed its bar (45/100). Arises: from 5% discriminators (rung 2), cooperation took over in 0/20 runs. The later spread from 2% in the ecological rungs is graded under \"Indirect reciprocity, rungs 9 to 17a2\"."
+    "note": "Lasts: on the rebased setting with mutation (stage 7; ALLD and unconditional ALLC arising), 96/100 runs kept cooperators at 0.8 or more, against 0/100 with shuffled reputations. Private assessment (stage 8) missed its bar (45/100). Arises: from 5% discriminators (stage 2), cooperation took over in 0/20 runs. The later spread from 2% in the ecological stages is graded under \"Indirect reciprocity, stages 20 to 29\"."
    },
    "code": [
     [
@@ -997,8 +997,8 @@
    "process": "evo",
    "world": "s",
    "outcome": "ok",
-   "name": "Direct reciprocity, rungs 1 to 9a",
-   "result": "100/100 against 0/100 with shuffled memory at every rung; assumed 3x benefit.",
+   "name": "Direct reciprocity, fixed population size (stages 1 to 12)",
+   "result": "100/100 against 0/100 with shuffled memory at every stage; assumed 3x benefit.",
    "badges": [
     "pre-registered",
     "assumed 3×"
@@ -1017,10 +1017,10 @@
      "maintenance from a 95% reciprocal start: ALLD present from the start or supplied by mutation, judged by endpoints against shuffled memory, not rare repeated introductions with fixation compared with neutral markers",
      "the shuffled control also cuts how long a record persists",
      "benefit assumed at 3x the cost",
-     "spread from rare (side rung S1) never run",
+     "spread from rare (a planned side test) never run",
      "no level-1 run"
     ],
-    "note": "Pre-registered at each rung: reciprocators kept cooperation in 100/100 runs against 0/100 with shuffled memory. From rung 5 on, mutation (0.01) fed ALLD and ALLC (a cheater by drift) into the population; in one run ALLD rose to 0.53 and was pushed back. The same held through energy, food, starvation, a grid and prey (rungs 6a-13d); side rung 11c was not met. A shuffled control in which ALLD takes over is consistent with a dilemma in the donation game (b 1.5, c 0.5). Spread from rare was not tested in the ladder; in the Moran threshold model a rare TFT lost ground in every cell."
+    "note": "Pre-registered at each stage: reciprocators kept cooperation in 100/100 runs against 0/100 with shuffled memory. From stage 5 on, mutation (0.01) fed ALLD and ALLC (a cheater by drift) into the population; in one run ALLD rose to 0.53 and was pushed back. The same held through energy, food, starvation, a grid and prey (stages 6-20); the slow-movement side check was not met. A shuffled control in which ALLD takes over is consistent with a dilemma in the donation game (b 1.5, c 0.5). Spread from rare was not tested in the ladder; in the Moran threshold model a rare TFT lost ground in every cell."
    },
    "code": [
     [
@@ -1382,7 +1382,7 @@
    "process": "evo",
    "world": "e",
    "outcome": "ok",
-   "name": "Kin selection, care for own young (R1 to R4)",
+   "name": "Kin selection, care for own young (stage 4)",
    "result": "Care spread at every ecological step (18-20/20); at the survival step only in a second version, after 0/20.",
    "badges": [
     "pre-registered",
@@ -1572,7 +1572,7 @@
    "process": "evo",
    "world": "e",
    "outcome": "ok",
-   "name": "Indirect reciprocity, rungs 9 to 17a2",
+   "name": "Indirect reciprocity, population that follows food, on a grid (stages 20 to 29)",
    "result": "Energy, food, starvation and a grid added; 100/100 against 0/100 shuffled; later, discriminators from 2% out-grew neutral markers in 62/100 runs, 0/100 shuffled; once common, at 320 cells, single defectors and half-helpers never fixed (0 against 46 and 42 marker fixations) and spread with shuffled reputations; at 320 cells, from 6 discriminators with defectors arriving, helping rose in 30 of 200 runs and held in all 30, none of 200 shuffled held (level 1 under the owner's reading; strictly 15% of rare starts).",
    "badges": [
     "assumed 3×",
@@ -1589,15 +1589,15 @@
     "level1": "passed",
     "missing": [
      "level 1 rests on the owner's reading of 'starting rare' (helping that has risen from a rare start must hold): 30 of 30 risen runs held, but helping rose from the 6-discriminator start in only 30 of 200 runs (15%); Kanwal and Gardner's level 1 had 20 of 20",
-     "in 63 more intact runs helping rose later by mutation, some falling back; not a registered test (emergence from defection, rung 17c, never run)",
+     "in 63 more intact runs helping rose later by mutation, some falling back; not a registered test (emergence from defection, stage 31, not run then)",
      "growth from 6 interacting founders through a population crash at the start, not invasion by single lineages",
      "level 1 and lasts hold against the two named invaders (unconditional defectors and half-helpers); unconditional cooperators were selected against in the intact world, but with no control (partial test); no fake signals exist in this model",
      "in the shuffled controls the residents' helping no longer tracks reputation, so they show invasion while helping no longer protects itself",
-     "a 3x benefit is assumed, not produced by the ecology (as a plain transfer cooperation collapsed, rung 16b)",
+     "a 3x benefit is assumed, not produced by the ecology (as a plain transfer cooperation collapsed, in the transfer screen)",
      "320 cells only; a pilot with neutral markers only chose that size before the lasts test was registered (disclosed); the level-1 analysis summary was written through a wrapper after the registered stage stopped on a JSON type error (no measure changed)",
      "not shown in PredPreyGrass"
     ],
-    "note": "Level-3 test (pre-registered, run 2026-12-20) in rung 17b's model without imitation: 40 discriminators and 40 neutral marker defectors placed at random among 1,920 defectors. At state 1,000 discriminators were ahead of markers in 62 of 100 runs (behind in 2, both lost in 36) and took over in exactly those 62; with shuffled reputations, the only difference, ahead in 0 and behind in 3 (Fisher p = 0.0002). A calibration with both groups as defectors found no bias from their position (6 against 3). So arises passed. Earlier, rung 17a2: from 80% discriminators, 10% ALLC and 10% ALLD, with evolving help genes and mutation, helping was kept in 100/100 runs; with shuffled reputations defectors took over in 100/100 (mean g 0.999 against 0.09), the basis of the dilemma mark. Lasts test (pre-registered, one attempt, 2026-12-22) in rung 17a2's model shrunk to 320 cells so that neutral lineages can fix: from resident populations in which discriminating helping had evolved, one invader and one neutral marker were placed in each trial, mutation off. Unconditional defectors fixed 0 times in 12,700 trials against 46 marker fixations, half-helpers 0 against 42; their lineages at state 200 were 0.0 and 0.0001 times the markers'. With shuffled reputations both spread (8,415 against 20 fixations, lineages 95 times the markers'; 5,515 against 34, 100 times). Unconditional cooperators: 0 against 43 in the intact world (0.47 times the markers'), a partial test. So the entry reached level 2 at 320 cells, with a dilemma. Level-1 test (pre-registered, one attempt, 2026-12-22) at 320 cells: arises, groups of 6 discriminators placed at random among defectors took over in 413 of 2,500 trials against 36 for groups of 6 neutral marker defectors (none with shuffled reputations, gone by state 200); dilemma, with shuffled reputations discriminators fell from half to none within 200 states while all-discriminator worlds held 320 individuals against 97 for all-defector worlds; run with invaders arising, in 200 runs of 100,000 states from 6 discriminators among 314 defectors, with mutation and an unconditional defector or half-helper every 200 states, helping rose in 30 and held in all 30 (none of 200 shuffled). So the entry reaches level 1 with a dilemma at 320 cells, under the owner's reading (holds once risen); strictly, 15% of rare starts rose and held. In the PPG port, helping lasted with shuffled reputations too.",
+    "note": "Level-3 test (pre-registered, run 2026-12-20) in stage 30's model without imitation: 40 discriminators and 40 neutral marker defectors placed at random among 1,920 defectors. At state 1,000 discriminators were ahead of markers in 62 of 100 runs (behind in 2, both lost in 36) and took over in exactly those 62; with shuffled reputations, the only difference, ahead in 0 and behind in 3 (Fisher p = 0.0002). A calibration with both groups as defectors found no bias from their position (6 against 3). So arises passed. Earlier, stage 29: from 80% discriminators, 10% ALLC and 10% ALLD, with evolving help genes and mutation, helping was kept in 100/100 runs; with shuffled reputations defectors took over in 100/100 (mean g 0.999 against 0.09), the basis of the dilemma mark. Lasts test (pre-registered, one attempt, 2026-12-22) in stage 29's model shrunk to 320 cells so that neutral lineages can fix: from resident populations in which discriminating helping had evolved, one invader and one neutral marker were placed in each trial, mutation off. Unconditional defectors fixed 0 times in 12,700 trials against 46 marker fixations, half-helpers 0 against 42; their lineages at state 200 were 0.0 and 0.0001 times the markers'. With shuffled reputations both spread (8,415 against 20 fixations, lineages 95 times the markers'; 5,515 against 34, 100 times). Unconditional cooperators: 0 against 43 in the intact world (0.47 times the markers'), a partial test. So the entry reached level 2 at 320 cells, with a dilemma. Level-1 test (pre-registered, one attempt, 2026-12-22) at 320 cells: arises, groups of 6 discriminators placed at random among defectors took over in 413 of 2,500 trials against 36 for groups of 6 neutral marker defectors (none with shuffled reputations, gone by state 200); dilemma, with shuffled reputations discriminators fell from half to none within 200 states while all-discriminator worlds held 320 individuals against 97 for all-defector worlds; run with invaders arising, in 200 runs of 100,000 states from 6 discriminators among 314 defectors, with mutation and an unconditional defector or half-helper every 200 states, helping rose in 30 and held in all 30 (none of 200 shuffled). So the entry reaches level 1 with a dilemma at 320 cells, under the owner's reading (holds once risen); strictly, 15% of rare starts rose and held. In the PPG port, helping lasted with shuffled reputations too.",
     "updated": "2026-12-22"
    },
    "code": [
@@ -1653,7 +1653,7 @@
    "process": "evo",
    "world": "e",
    "outcome": "ok",
-   "name": "Direct reciprocity, rungs 10 to 13d",
+   "name": "Direct reciprocity, population that follows food, grid and prey (stages 13 to 20)",
    "result": "Grid, grass, breeding prey: 100/100 against 0/100 each; assumed 3x benefit.",
    "badges": [
     "pre-registered",
@@ -1673,10 +1673,10 @@
      "no repeated rare introductions of named invaders against neutral markers (ALLD starts at 5%, others enter by mutation)",
      "a 3x benefit is assumed; gifts that only move energy failed in both pilots that tested them",
      "the shuffled control also shortens how long a record persists",
-     "spread from rare (side rung S1) not run",
+     "spread from rare (a planned side test) not run",
      "no PredPreyGrass implementation"
     ],
-    "note": "From a 95% reciprocal start (ALLD 0.05) with mutation 0.01, reciprocators kept cooperation in 100/100 runs at every rung from 10 to 13d. That held with a population that follows food, a grid, local births, grass and prey that breed, move and starve, while shuffled memory let ALLD take over in 100/100 (e.g. 13d: cooperation 0.84-0.85 against 0.015-0.03). The prey rung was a replication of its pilot, not a blind test. All-ALLC populations lost sharing to ALLD (rung 7b), which is consistent with a dilemma."
+    "note": "From a 95% reciprocal start (ALLD 0.05) with mutation 0.01, reciprocators kept cooperation in 100/100 runs at every stage from 13 to 20. That held with a population that follows food, a grid, local births, grass and prey that breed, move and starve, while shuffled memory let ALLD take over in 100/100 (e.g. stage 20: cooperation 0.84-0.85 against 0.015-0.03). The prey stage was a replication of its pilot, not a blind test. All-ALLC populations lost sharing to ALLD (stage 9), which is consistent with a dilemma."
    },
    "code": [
     [
@@ -1988,7 +1988,7 @@
      "benefit from the ecology (b/c = 3 assumed; modelled benefit about 1.2-1.3x)",
      "dilemma measurement"
     ],
-    "note": "In the PPG port, defectors converted at about 30% were lost in every surviving test (6/6) and shuffled-reputation (7/7) run, and earlier than in the neutral arm (genes not expressed), which lost them in 3 of 4 runs. Because shuffled reputations did just as well, reputation was not shown to matter. With recipients drawn from the whole grid, defectors took over, and local donor-recipient r was 0.88. That is consistent with kin or spatial assortment rather than indirect reciprocity. The neutral comparison is too close and the screen too small to call 'lasts'. The EvolvedCooperation ladder rungs in this row (for example 17a2, 100/100 against 0/100 shuffled, from a cooperative start with b/c assumed) are outside PPG and are not graded here."
+    "note": "In the PPG port, defectors converted at about 30% were lost in every surviving test (6/6) and shuffled-reputation (7/7) run, and earlier than in the neutral arm (genes not expressed), which lost them in 3 of 4 runs. Because shuffled reputations did just as well, reputation was not shown to matter. With recipients drawn from the whole grid, defectors took over, and local donor-recipient r was 0.88. That is consistent with kin or spatial assortment rather than indirect reciprocity. The neutral comparison is too close and the screen too small to call 'lasts'. The EvolvedCooperation ladder stages in this row (for example stage 29, 100/100 against 0/100 shuffled, from a cooperative start with b/c assumed) are outside PPG and are not graded here."
    },
    "code": [
     [
@@ -2032,7 +2032,7 @@
      "separation from kin (about half of donor turns were between relatives)",
      "benefit from the ecology (b/c = 3 assumed)"
     ],
-    "note": "The PPG port stopped at an encounter screen with no strategies or selection, and all four bars failed. Global births gave no viable run in 12. With local births about half of donor turns were between relatives, and the return probability was 0.487 against a bar of 0.50. So neither part was tested in PPG. The ladder rungs in EvolvedCooperation (13d: 100/100 against 0/100 shuffled memory, from a 95% reciprocal start, b/c = 3 assumed) are outside PPG and are not graded here."
+    "note": "The PPG port stopped at an encounter screen with no strategies or selection, and all four bars failed. Global births gave no viable run in 12. With local births about half of donor turns were between relatives, and the return probability was 0.487 against a bar of 0.50. So neither part was tested in PPG. The ladder stages in EvolvedCooperation (stage 20: 100/100 against 0/100 shuffled memory, from a 95% reciprocal start, b/c = 3 assumed) are outside PPG and are not graded here."
    },
    "code": [
     [
@@ -2630,8 +2630,8 @@
    "process": "evo",
    "world": "p",
    "outcome": "no",
-   "name": "Kin selection in PPG (KS line)",
-   "result": "M0 passed, M1 not reached: no gift shown to meet b/c 8.8 (estimates 1.0 to 2.9). Closed.",
+   "name": "Kin selection in PPG, costly help by fertile adults",
+   "result": "A small world where the tests can finish was built; no gift was shown to meet the needed b/c of 8.8 (estimates 1.0 to 2.9), so no help gene was built. Closed.",
    "badges": [],
    "rows": [
     "32bfbb"
@@ -3136,7 +3136,7 @@
    "process": "both",
    "world": "e",
    "outcome": "ok",
-   "name": "Ackley & Littman (1991), Trial 12",
+   "name": "Ackley & Littman (1991), rebuilt (trial 12)",
    "result": "Evolution plus learning beat either alone, p < 0.00001.",
    "badges": [],
    "rows": [
@@ -3167,7 +3167,7 @@
    "process": "both",
    "world": "e",
    "outcome": "ok",
-   "name": "Trial 14, predators that need prey",
+   "name": "Predators that need prey (trial 14)",
    "result": "Prey died out 1/20 against 10/20 with evolution alone.",
    "badges": [],
    "rows": [
@@ -3194,7 +3194,7 @@
    "process": "both",
    "world": "p",
    "outcome": "ok",
-   "name": "Trial 15, learning steers body evolution",
+   "name": "Learning steers body evolution (trial 15)",
    "result": "Learning changed how predator speed evolved; 6/6 above 6/6 at both branch points.",
    "badges": [
     "one training run"
@@ -3217,7 +3217,7 @@
    "process": "both",
    "world": "p",
    "outcome": "no",
-   "name": "Trial 13, inherited rewards",
+   "name": "Inherited rewards (trial 13)",
    "result": "A hand-made reward won, but evolution found one like it in only 3/30.",
    "badges": [],
    "rows": [
@@ -3238,7 +3238,7 @@
    "process": "both",
    "world": "p",
    "outcome": "no",
-   "name": "Trials 1 to 10, shared policy",
+   "name": "Shared policy (trials 1 to 10)",
    "result": "No reliable selection-driven drift.",
    "badges": [],
    "rows": [
