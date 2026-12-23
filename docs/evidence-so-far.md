@@ -109,6 +109,17 @@ Two of the 56 cooperation entries reach a level by the full test, both outside P
   <figcaption className="site-table-caption"><strong>Display 5:</strong> The second level-1 entry, the indirect-reciprocity grid model at 320 cells: arises (A), dilemma (B), and the run with defectors arriving (C, D). Here, level 1 under the owner's reading: 30 of 30 runs that rose held, 15% of all runs. The strict reading passed later, in a separate test from no helping at all (177 of 200 runs). Help is assumed worth three times its cost. Click for the full-size figure and its caption (Display 9 of the indirect reciprocity progress page).</figcaption>
 </figure>
 
+<figure style={{ margin: '0 0 1.25rem 0', textAlign: 'center' }}>
+  <a href="/evolved-cooperation/indirect-reciprocity-progress#stage-31-helping-from-none">
+    <img
+      src="/img/evolved-cooperation/indirect-reciprocity/indirect_reciprocity_emergence.png"
+      alt="Display 6: Stage 31 of the indirect-reciprocity ladder in three panels: from 320 defectors with no helping, helping with reputations intact rises run by run to full helping and stays there, while with reputations shuffled every run stays low; the share of intact runs in which helping is established climbs to 179 of 200 by state 450,000, and stays at zero when shuffled; 177 intact runs held, against none shuffled."
+      style={{ display: 'block', width: '100%', maxWidth: '620px', height: 'auto', margin: '0 auto' }}
+    />
+  </a>
+  <figcaption className="site-table-caption"><strong>Display 6:</strong> The strict reading of the same entry (stage 31): from 320 defectors with no helping at all, with defectors and half-helpers arriving, helping arose and held without a break to the end of 600,000 states in 177 of 200 runs (bar 160), and in none of 200 with reputations shuffled. Help is assumed worth three times its cost. Click for the full-size figure and its caption (Display 13 of the indirect reciprocity progress page).</figcaption>
+</figure>
+
 **Lasting, the level-2 half of that result (2026-12-22).** In the same grid model, shrunk from 2,000 to 320 cells so that neutral lineages can fix in time, A [pre-registered lasts test](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level2_lasts_ir/RESULTS.md) (one attempt) started from populations in which helping by reputation had evolved and placed one rare invader and one neutral marker in each of 12,700 trials per invader, mutation off. Unconditional defectors fixed 0 times against 46 marker fixations and half-helpers 0 times against 42, and their lineages stayed far smaller than the markers'. With shuffled reputations (each helper consulting a random other's view) both spread: defectors fixed in about half of the trials. Unconditional cooperators were also selected against with reputations intact (0 against 43), but no control can separate that, so it is a partial test. At that point it was not level 1 (arising had been tested at 2,000 cells, and no run had defectors arising); the level-1 test above closed that gap. Help is still assumed to be worth three times its cost, and in the shuffled control the residents' helping no longer tracks reputation, so it shows invasion while helping no longer protects itself. The test is drawn in [Display 8 of the indirect reciprocity progress page](/evolved-cooperation/indirect-reciprocity-progress#later-registered-tests).
 
 **Level 3 reached (two tests, 2026-12-20; both since moved to level 1, above).** A [pre-registered test](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level3_arises/RESULTS.md) added the comparisons the framework asks for to two earlier results. In Kanwal and Gardner's (2022) island model, 500 helpers, each alone in its patch of a population without helping, left 64 times as many descendant breeders after 100 generations as 500 neutral markers placed the same way (n = 2), and 7.7 times as many with five breeders per patch; with juveniles shuffled across patches, 1.8 and 1.25 times, not shown above 1. With the shuffle and helpers starting at half the population, helpers lost (to 9-12%), while a patch of helpers survives better: a dilemma. The shuffle changes more than relatedness, and helper outcomes were seen in a pilot before the test was registered (disclosed). In the indirect-reciprocity ladder's grid model, discriminators starting at 2% out-grew neutral marker defectors in 62 of 100 runs, against none with shuffled reputations; the markers were almost always lost to drift, so this mostly shows that discriminators survived and spread, and help is still assumed to be worth three times its cost. Lasts was not tested in either by that test.
@@ -184,7 +195,7 @@ For costly help to last, two things have to be true at once: helping must create
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 6:</strong> What was missing, by group of lines (a reading, 2026-12-12, updated 2026-12-19). Some lines belong in more than one group.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 7:</strong> What was missing, by group of lines (a reading, 2026-12-12, updated 2026-12-19). Some lines belong in more than one group.</figcaption>
 </figure>
 
 Two further readings, each consistent with part of the evidence and not tested as such. **Newborns next to their parent blur the controls**: help goes largely to relatives, so shuffling reputations or memory does not remove it, and kin structure is a likely confound when testing reciprocity in PredPreyGrass. **Regulation by starvation may strengthen selection within groups**: only the punishment line looked at this, through design estimates that were never run.
@@ -199,7 +210,7 @@ No costly gift that only moves energy from one predator to another both passed i
 
 *A comparison of finished lines made after their results, 2026-12-13, updated 2026-12-17; not a test. The lines differ in many ways at once, so no single difference is shown to be the cause.*
 
-In several lines cooperators could keep out a single cheater of one kind, and still lost, or kept a sizeable share of cheaters, in a harder test. Display 7 puts them next to three models in which costly cooperation did last.
+In several lines cooperators could keep out a single cheater of one kind, and still lost, or kept a sizeable share of cheaters, in a harder test. Display 8 puts them next to three models in which costly cooperation did last.
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
@@ -219,10 +230,10 @@ In several lines cooperators could keep out a single cheater of one kind, and st
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 7:</strong> Benefit, cheaters and protection in lines that held and lines that did not (2026-12-13; gifts of rotting meat added 2026-12-17, the camp fire 2026-12-22). "Held" means the line met its own registered test; by the framework's levels these are partial tests (Experiment Map).</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 8:</strong> Benefit, cheaters and protection in lines that held and lines that did not (2026-12-13; gifts of rotting meat added 2026-12-17, the camp fire 2026-12-22). "Held" means the line met its own registered test; by the framework's levels these are partial tests (Experiment Map).</figcaption>
 </figure>
 
-Notes to Display 7: decisions and gifts per life are rough estimates from the reported turnover. The joint-harvest ratio was calculated afterwards: what the partner gains when you work instead of idling, divided by what that costs you. The results of the gifts of rotting meat are those of a second run, after a fault in the first (described in its results).
+Notes to Display 8: decisions and gifts per life are rough estimates from the reported turnover. The joint-harvest ratio was calculated afterwards: what the partner gains when you work instead of idling, divided by what that costs you. The results of the gifts of rotting meat are those of a second run, after a fault in the first (described in its results).
 
 **What the comparison suggests**
 
