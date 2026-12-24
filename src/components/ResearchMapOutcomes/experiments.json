@@ -757,7 +757,7 @@
   },
   "c4f1e2": {
    "src": "From the RESULTS.md of camp_fire_screen in EvolvedCooperation",
-   "status": "Not passed; line closed 2026-12-22 (one screen, hard stop, approved by the owner)",
+   "status": "Not passed; line closed 2026-12-22 (one screen, hard stop, approved by the owner). A follow-up trial with camps that refuse freeloaders (camp_fire_gate, 2026-12-24) stopped at its go rule",
    "shows": "Costly fuel for a shared fire lowers the upkeep of everybody in the camp, with living prey; how much fuel to bring and whether to move to warmer camps both evolve. Over a band of four fuel costs (1.7 to 2.3 times the warmth a helper gives itself), helping rose from no helping to 0.36 to 0.50 and stayed from full helping while cheaters arose by mutation, and it was lost when the warmth went to a random camp or newborns started in a random camp. The registered bar asked for a band 1.5 times wide; it spanned 1.36. Below the band, random birth kept helping; above it, helping collapsed. In two arms without following warm camps (reported, not judged; 5 seeds per start), helping stayed at every cost in the own-camp arm, and random birth lost it at every cost.",
    "limit": "The warmth per unit of fuel, the 30% saving and 14 places per fire are set by hand; the places were added after a first trial. No neutral markers or named invaders. The bars were set after a two-seed trial of the same world.",
    "links": [
