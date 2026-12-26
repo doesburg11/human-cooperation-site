@@ -1,0 +1,142 @@
+---
+id: what-is-nature-what-is-nurture
+title: What is Nature, What is Nurture?
+description: "Nature is what is passed on in the genes; nurture is everything else: learning, culture, upbringing and the world earlier generations leave behind. Which parts this project models, and where its experiments sit."
+sidebar_position: 3
+slug: /what-is-nature-what-is-nurture
+---
+
+The site's title speaks of nature and nurture, but most of its experiments model two narrower processes: **evolution across generations** and **learning within a lifetime**. This page says what the two words mean in the broader sense, which parts of nurture the project models, and where its experiments sit.
+
+## Two Questions, Not One
+
+"Nature versus nurture" is often read as "generations versus a lifetime". That runs together two different questions:
+
+1. **What is passed on?** Genes, or something else (what was learned, what was copied, the world left behind).
+2. **How fast does it change?** Within one life, or across generations.
+
+In the usual sense, **nature** is what is passed on in the genes, and **nurture** is everything else that shapes behaviour. Nurture is therefore not only learning. Culture, for example, is nurture, yet it is passed on and changes across generations, as genes do.
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+  <table className="site-table site-table--striped">
+    <colgroup>
+      <col style={{ width: '22%' }} />
+      <col style={{ width: '39%' }} />
+      <col style={{ width: '39%' }} />
+    </colgroup>
+    <thead>
+      <tr>
+        <th></th>
+        <th>Within a life</th>
+        <th>Across generations</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Passed on in the genes (nature)</strong></td>
+        <td>Development and plasticity: inherited rules that respond to conditions ("cooperate when ...")</td>
+        <td>Genetic evolution: selection changes which genes are common</td>
+      </tr>
+      <tr>
+        <td><strong>Not in the genes (nurture)</strong></td>
+        <td>Individual learning by trial and error; the conditions a body grows up in</td>
+        <td>Culture (copying, teaching, norms); the environment earlier generations leave behind; property; epigenetic marks</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<figcaption className="site-table-caption"><strong>Display 1:</strong> Nature and nurture split by what is passed on (rows) and how fast it changes (columns). The project's two main processes are the top-right cell (evolution) and the first part of the bottom-left cell (learning).</figcaption>
+</figure>
+
+## The Parts of Nurture
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+  <table className="site-table site-table--striped">
+    <colgroup>
+      <col style={{ width: '24%' }} />
+      <col style={{ width: '18%' }} />
+      <col style={{ width: '58%' }} />
+    </colgroup>
+    <thead>
+      <tr>
+        <th>Part of nurture</th>
+        <th>Passed on to the next generation?</th>
+        <th>In this project</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Individual learning (trial and error, reinforcement learning)</td>
+        <td>No: lost at death</td>
+        <td>The main part modelled: the learning agents of PredPreyGrass and the <a href="/learned-cooperation">learned-cooperation</a> pages</td>
+      </tr>
+      <tr>
+        <td>Social and cultural learning (copying, teaching, norms)</td>
+        <td>Yes, without genes</td>
+        <td>A few experiments (next section)</td>
+      </tr>
+      <tr>
+        <td>Upbringing and development (food in childhood, care by parents)</td>
+        <td>Partly, through the parent</td>
+        <td>A little: in PredPreyGrass a parent pays its newborn's starting energy, and in the <a href="/evolved-cooperation/pair-bonding-progress">fathers world</a> food is brought to mothers of dependent children</td>
+      </tr>
+      <tr>
+        <td>The environment earlier generations leave behind (niche construction)</td>
+        <td>Yes, through the world</td>
+        <td>Only implicitly: in the grass worlds each generation finds the grass that earlier grazers left</td>
+      </tr>
+      <tr>
+        <td>Property and wealth (land, stores, bequests)</td>
+        <td>Yes</td>
+        <td>Not modelled</td>
+      </tr>
+      <tr>
+        <td>Epigenetic inheritance (marks on gene expression that outlast a life)</td>
+        <td>Partly</td>
+        <td>Not modelled</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<figcaption className="site-table-caption"><strong>Display 2:</strong> Nurture is more than learning. Only individual learning is modelled throughout; culture appears in a few experiments, upbringing and the inherited environment only in part.</figcaption>
+</figure>
+
+## Where Culture Appears in the Experiments
+
+Copying from others appears in a few experiments, each a different kind:
+
+- **Copying in a grass commons, with punishment.** In the rebuild of [Boyd et al. (2003)](/evidence-so-far#experiment-map) and its port to a grass commons, individuals copy the behaviour of others who do better. Punishment cut the share of defectors from about 0.7 to about 0.2 (neutral drift about 0.33), but the bar for lasting was missed: 9 of 20 runs with copying and 12 of 20 in a variant with births, 15 needed.
+- **Copying a neighbour with more energy.** In [stage 30 of the indirect-reciprocity ladder](/evolved-cooperation/indirect-reciprocity-progress#stage-30-learning-by-imitation), individuals could copy a richer neighbour's tendency to help. Discriminating helpers starting rare took over in 71 of 100 runs with copying and 73 of 100 without, so copying showed no gain.
+- **A trait for social learning in PredPreyGrass.** Trials 9 and 10 of the [Darwin/Baldwin trial log](/learning-selection-interaction/darwin-baldwin-trial-log) gave predators an inherited degree of social learning. In the available results it stayed flat, in a fixed and in a changing environment; trial 9 stopped before its neutral control, and trial 10 completed one seed. This is consistent with Rogers' paradox (Rogers 1988): social learning can spread until social learners do no better than individual learners, so the population as a whole gains nothing.
+- **Culture between groups.** The [Boyd & Richerson (2009) rebuild](/evolved-cooperation/boyd-richerson-2009-culture) shows how cultural copying can keep groups different despite migration. It contains no cooperation, so it tests neither whether cooperation arises nor whether it lasts.
+
+On the [Experiment Map](/evidence-so-far#experiment-map), the copying models of Boyd et al. and the grass commons sit in the **evolution** row. Copying those who do better can resemble selection, because behaviour that pays more is copied more often. The map has no separate row for culture.
+
+## Bridges Between Nature and Nurture
+
+The [Baldwin effect](/learning-selection-interaction/baldwin-effect) is one bridge between the two: learning makes a behaviour easier to reach, and selection may later make it innate. Most models of it come from computer science, and evidence for it in nature is thin ([section 11 of that page](/learning-selection-interaction/baldwin-effect#11-status-in-evolutionary-biology-contested-and-marginal)). For cooperation it also answers a different question: it asks whether a learned behaviour becomes innate, whereas this project asks whether cooperation arises and lasts against defectors. Other bridges ([section 13 of that page](/learning-selection-interaction/baldwin-effect#13-related-but-distinct-other-bridges-between-nature-and-nurture)) each carry cooperation through a different channel:
+
+- **Gene-culture coevolution.** Culture is a second inheritance system, and genes evolve in response to it. Lactase persistence after the spread of dairying is one of the clearest cases in nature. For cooperation, the idea is that copying what is common keeps groups alike inside, so that selection between groups can act.
+- **Evolved preferences.** Genes set what an agent values, and learning finds how to get it. This is the question of [where rewards come from](/learning-selection-interaction/where-do-rewards-come-from): when does selection favour inherited rewards that let agents learn cooperation?
+- **Inherited rules that respond to conditions.** Genes encode a conditional rule, not a fixed behaviour. Evidence for this kind of plasticity in nature is generally considered stronger than for the Baldwin effect.
+- **Evolved ways of learning.** Genes set how and from whom an agent learns: from the majority, from the successful, or by trial and error.
+- **Niche construction.** Behaviour changes the environment, and the changed environment changes what selection favours next.
+
+These are frameworks for thinking about the problem, not results of this project. Apart from the experiments listed above, the project has not tested them for cooperation.
+
+## Where to Go Next
+
+- [How Evolution and Learning Shape Cooperation and Competition](/nature-nurture-human-behavior) for the project's argument about the two processes it models.
+- [Related Research](/learning-selection-interaction/related-research-predpreygrass#mindmap) for a foldable mindmap of nature, nurture and the bridges between them.
+- [Evidence So Far](/evidence-so-far) for what the experiments have shown.
+
+## References
+
+- Boyd, R., Gintis, H., Bowles, S., and Richerson, P. J. (2003). *The evolution of altruistic punishment*. *Proceedings of the National Academy of Sciences*, 100(6), 3531–3535. https://doi.org/10.1073/pnas.0630443100
+- Boyd, R., and Richerson, P. J. (2009). *Culture and the evolution of human cooperation*. *Philosophical Transactions of the Royal Society B*, 364(1533), 3281–3288. https://doi.org/10.1098/rstb.2009.0134
+- Jablonka, E., and Lamb, M. J. (1995). *Epigenetic Inheritance and Evolution: The Lamarckian Dimension*. Oxford University Press.
+- Odling-Smee, F. J., Laland, K. N., and Feldman, M. W. (2003). *Niche Construction: The Neglected Process in Evolution*. Princeton University Press.
+- Rogers, A. R. (1988). *Does biology constrain culture?* *American Anthropologist*, 90(4), 819–831.
+- West-Eberhard, M. J. (2003). *Developmental Plasticity and Evolution*. Oxford University Press.

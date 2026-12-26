@@ -16,7 +16,7 @@ A [replication of a landmark 1991 evolutionary-computation experiment](/learning
 
 - **Nurture** → behavior acquired within a lifetime through learning and experience
 
-Nurture here is shorthand for lifetime learning, the mechanism this project models directly. The broader concept also includes cultural inheritance, developmental/epigenetic inheritance, and material/economic inheritance (property, infrastructure, bequests) — see the [full Nurture taxonomy](/learning-selection-interaction/related-research-predpreygrass#mindmap) for how those fit together.
+Nurture here is shorthand for lifetime learning, the mechanism this project models directly. The broader concept also includes cultural inheritance, developmental/epigenetic inheritance, and material/economic inheritance (property, infrastructure, bequests) — see [What is Nature, What is Nurture?](/what-is-nature-what-is-nurture) for which of them the project models, and the [full Nurture taxonomy](/learning-selection-interaction/related-research-predpreygrass#mindmap) for how they fit together.
 
 Cooperation is this project's flagship case study of that mechanism. It is one of the most distinctively human behavioral patterns — the load-bearing pattern behind families, institutions, and large-scale society — and one of the richest testbeds for watching nature and nurture interact in practice. The rest of this site develops that case study in depth: how cooperative tendencies can evolve, how they can be learned, and how the two timescales combine to produce it.
 
@@ -103,7 +103,7 @@ Rather than prescribing cooperative behavior through direct engineering, this pr
     </tbody>
   </table>
 </div>
-<figcaption className="site-table-caption"><strong>Display 2:</strong> Evolution sets the conditions for cooperation; learning turns those conditions into behavior.</figcaption>
+<figcaption className="site-table-caption"><strong>Display 2:</strong> Evolution sets the conditions for cooperation; learning turns those conditions into behavior. The Nurture column describes lifetime learning only: culture is also nurture but is passed on across generations (see <a href="/what-is-nature-what-is-nurture">What is Nature, What is Nurture?</a>).</figcaption>
 </figure>
 
 Display 2 gives the broad nature-versus-nurture split. The next section shows why that split matters for plasticity.

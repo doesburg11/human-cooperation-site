@@ -26,10 +26,12 @@ slug: /
 
 This site asks how human cooperation and competition can be explained from simpler adaptive processes: how people learn to help, coordinate, reciprocate, punish, compete, and form stable social patterns when individual and collective incentives partly conflict.
 
-The two adaptive processes are:
+*Nature* is what is passed on in the genes; *nurture* is everything else that shapes behavior: learning within a life, culture passed on by copying and teaching, the conditions a body grows up in, and the world earlier generations leave behind. This project models mainly two adaptive processes:
 
 - **evolution across generations**, which changes inherited tendencies through selection
 - **learning within lifetimes**, which changes behavior through experience
+
+Culture appears in only a few experiments, and upbringing and inherited environments only in part; see [What is Nature, What is Nurture?](/what-is-nature-what-is-nurture).
 
 The long-term goal is to show how these processes together give rise to cooperation: evolution shapes inherited tendencies and learning capacities, learning changes the social and ecological environment, and those changed environments alter what selection favors next. That is a distant goal, because it joins two questions that are each hard to answer. The experiments therefore fall into two groups:
 
@@ -87,14 +89,15 @@ Display 1 shows where the experiments belong. Its rows are the two questions, wi
 Read in this order:
 
 1. [How Evolution and Learning Shape Cooperation and Competition](/nature-nurture-human-behavior) for the full conceptual argument.
-2. [Highlights](/highlights) for the strongest results in one short page, before the full audit.
-3. [Evidence So Far](/evidence-so-far) for which tests passed, failed, were inconclusive or were not tested, which levels partial tests point to, and which results on the second question are null.
-4. [What is Cooperation?](/what-is-cooperation) for the definition used across the site.
-5. [Cooperation in Perspective](/cooperation-in-perspective) for where cooperation fits within human behavior more broadly.
-6. [Evolved Cooperation](/evolved-cooperation) for cooperation shaped by selection across generations.
-7. [Learned Cooperation](/learned-cooperation) for cooperation acquired through experience within a lifetime.
-8. [Interaction Evolved-Learned Cooperation](/learning-selection-interaction/theory) for the two-timescale argument connecting both processes.
-9. [Learning Steers Body Evolution](/learning-selection-interaction/predpreygrass-continuous/evolving-bodies) for an example of nature and nurture combined outside cooperation.
+2. [What is Nature, What is Nurture?](/what-is-nature-what-is-nurture) for what the two words cover and which parts the project models.
+3. [Highlights](/highlights) for the strongest results in one short page, before the full audit.
+4. [Evidence So Far](/evidence-so-far) for which tests passed, failed, were inconclusive or were not tested, which levels partial tests point to, and which results on the second question are null.
+5. [What is Cooperation?](/what-is-cooperation) for the definition used across the site.
+6. [Cooperation in Perspective](/cooperation-in-perspective) for where cooperation fits within human behavior more broadly.
+7. [Evolved Cooperation](/evolved-cooperation) for cooperation shaped by selection across generations.
+8. [Learned Cooperation](/learned-cooperation) for cooperation acquired through experience within a lifetime.
+9. [Interaction Evolved-Learned Cooperation](/learning-selection-interaction/theory) for the two-timescale argument connecting both processes.
+10. [Learning Steers Body Evolution](/learning-selection-interaction/predpreygrass-continuous/evolving-bodies) for an example of nature and nurture combined outside cooperation.
 
 ### Evidence First
 
@@ -132,7 +135,7 @@ See the [Model Library](/model-library) for a catalog of the models that have th
 
 The site mixes three kinds of material:
 
-- **Concept pages** define the argument and vocabulary: [How Evolution and Learning Shape Cooperation and Competition](/nature-nurture-human-behavior), [What is Cooperation?](/what-is-cooperation), [What is Adversarial Behavior?](/what-is-adversarial-behavior), [Cooperation in Perspective](/cooperation-in-perspective), [Evolved Cooperation](/evolved-cooperation), [Learned Cooperation](/learned-cooperation), and [Interaction Evolved-Learned Cooperation](/learning-selection-interaction/theory).
+- **Concept pages** define the argument and vocabulary: [How Evolution and Learning Shape Cooperation and Competition](/nature-nurture-human-behavior), [What is Nature, What is Nurture?](/what-is-nature-what-is-nurture), [What is Cooperation?](/what-is-cooperation), [What is Adversarial Behavior?](/what-is-adversarial-behavior), [Cooperation in Perspective](/cooperation-in-perspective), [Evolved Cooperation](/evolved-cooperation), [Learned Cooperation](/learned-cooperation), and [Interaction Evolved-Learned Cooperation](/learning-selection-interaction/theory).
 - **Evidence overview** gives the status of the two questions, grades every experiment with the research framework's levels, and holds the colour map of all experiments: [Evidence So Far](/evidence-so-far).
 - **Model pages** describe simulation systems and what each one is meant to isolate — see the [Model Library](/model-library) for the full catalog: [Nowak Mechanisms](/evolved-cooperation/nowak-mechanisms), [Spatial Altruism](/evolved-cooperation/spatial-altruism), [Cooperative Hunting](/evolved-cooperation/cooperative-hunting), [Spatial Prisoner's Dilemma](/evolved-cooperation/spatial-prisoners-dilemma), [Retained Benefit](/evolved-cooperation/retained-benefit), [PredPreyGrass](/learning-selection-interaction/predpreygrass), and [Two-Timescale Simulations](/learning-selection-interaction/simulations).
 - **Research-log pages** preserve trial history, null results, failures, and open questions: [Darwin/Baldwin Trial Log](/learning-selection-interaction/darwin-baldwin-trial-log) and [Related Research](/learning-selection-interaction/related-research-predpreygrass) (including a foldable Nature/Nurture mindmap).

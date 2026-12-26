@@ -7,6 +7,7 @@ export default {
       collapsed: false,
       items: [
         'nature-nurture-human-behavior',
+        'what-is-nature-what-is-nurture',
         {
           type: 'category',
           label: 'Cooperation in Perspective',
