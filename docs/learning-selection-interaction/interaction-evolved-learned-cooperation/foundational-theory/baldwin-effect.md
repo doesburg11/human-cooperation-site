@@ -194,7 +194,7 @@ That shape recurs across this literature with striking regularity. Arita & Suzuk
 
 The Baldwin effect is far more prominent in computer science than in the field it purports to describe. This is worth stating clearly rather than glossing over.
 
-**In mainstream evolutionary biology it is marginal.** Mayr and Dobzhansky were openly hostile, recommending the concept be discarded altogether. Several influential evolutionary biology textbooks — Ridley, Futuyma, Barton et al. — omit Baldwin entirely. And critically, there is **no clear empirical evidence** for the Baldwin effect specifically. The mechanism is coherent and undisputed as a *possibility*; what is lacking is demonstrated cases in nature.
+**In mainstream evolutionary biology it is marginal.** As Santos, Szathmáry and Fontanari (2015) put it, Simpson (1953) granted it theoretical plausibility, while Mayr (1963) and Dobzhansky (1970) were hostile and recommended discarding the concept altogether; several influential textbooks of the 2000s (Ridley 2004, Futuyma 2005, Barton et al. 2007) do not mention Baldwin at all. And critically, there is **no clear empirical evidence** for the Baldwin effect specifically. The mechanism is coherent and undisputed as a *possibility*; what is lacking is demonstrated cases in nature.
 
 **The surrounding question is very much alive.** Plasticity-led evolution is central to the Extended Evolutionary Synthesis debate — West-Eberhard, Pigliucci and Laland arguing for a larger causal role for plasticity, Futuyma and others pushing back. Whether plasticity and its evolutionary consequences are fully integrated into contemporary evolutionary theory remains genuinely open.
 
@@ -235,6 +235,10 @@ A structural note for anyone modelling these. Cultural transmission is **lossy**
 - Waddington, C. H. (1942). "Canalization of development and the inheritance of acquired characters." *Nature*, 150(3811), 563–565.
 - Simpson, G. G. (1953). "The Baldwin Effect." *Evolution*, 7(2), 110–117.
 - Mayr, E. (1963). *Animal Species and Evolution*. Harvard University Press.
+- Dobzhansky, T. (1970). *Genetics of the Evolutionary Process*. Columbia University Press.
+- Ridley, M. (2004). *Evolution* (3rd ed.). Blackwell. *(With Futuyma 2005 and Barton et al. 2007, cited by Santos et al. 2015 as textbooks that do not mention Baldwin.)*
+- Futuyma, D. J. (2005). *Evolution*. Sinauer.
+- Barton, N. H., Briggs, D. E. G., Eisen, J. A., Goldstein, D. B., & Patel, N. H. (2007). *Evolution*. Cold Spring Harbor Laboratory Press.
 - West-Eberhard, M. J. (2003). *Developmental Plasticity and Evolution*. Oxford University Press.
 - Crispo, E. (2007). "The Baldwin effect and genetic assimilation: revisiting two mechanisms of evolutionary change mediated by phenotypic plasticity." *Evolution*, 61(11), 2469–2479. *(Conceptual review — contains no simulations. The reference for disentangling the Baldwin effect, genetic assimilation and genetic accommodation.)*
 
@@ -262,7 +266,7 @@ A structural note for anyone modelling these. Cultural transmission is **lossy**
 
 **Critical perspectives**
 
-- Santos, M., Szathmáry, E., & Fontanari, J. F. (2015). "Phenotypic plasticity, the Baldwin effect, and the speeding up of evolution: the computational roots of an illusion." *Journal of Theoretical Biology*. Preprint: arXiv:1411.6843.
+- Santos, M., Szathmáry, E., & Fontanari, J. F. (2015). "Phenotypic plasticity, the Baldwin effect, and the speeding up of evolution: the computational roots of an illusion." *Journal of Theoretical Biology*, 371, 127–136. Preprint: arXiv:1411.6843.
 - Futuyma, D. J. (2021). On the Extended Evolutionary Synthesis debate.
 - Harvey, I. (1993). "The puzzle of the persistent question marks: A case study of genetic drift." In S. Forrest (ed.), *Proceedings of the Fifth International Conference on Genetic Algorithms (ICGA-93)*. Morgan Kaufmann.
 - Puentedura, R. R. (2003). "The Baldwin Effect in the Age of Computation." In B. H. Weber & D. J. Depew (eds.), *Evolution and Learning: The Baldwin Effect Reconsidered*, 219–234. MIT Press.
