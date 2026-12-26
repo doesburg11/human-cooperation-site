@@ -13,19 +13,16 @@ This page gives the main results in short form: what was shown, what was not, an
 
 **Shown, in the models tested**
 
-- Evolution and learning together beat either alone ([item 1](#1-evolution-and-learning-together-beat-either-alone)).
+- Evolution and learning together kept populations alive longer than either alone ([item 1](#1-evolution-and-learning-together-beat-either-alone)).
 - Learning changed how a body trait evolved ([item 2](#2-learning-changed-how-a-body-trait-evolved)).
-- Hunters approached prey in pairs where a catch needs two ([item 3](#3-hunters-approached-prey-in-pairs-where-a-catch-needs-two)).
-- Memory and reputation kept costly help going in simpler models ([item 5](#5-memory-and-reputation-kept-costly-help-going-in-simpler-models)).
-- Costly help to relatives spread under narrow conditions ([item 6](#6-costly-help-to-relatives-spread-under-narrow-conditions)).
-- Ethnocentrism fell when colour stopped tracking descent ([item 7](#7-ethnocentrism-fell-when-colour-stopped-tracking-descent)).
-- Help that pays the helper back spread most reliably ([item 8](#8-help-that-pays-the-helper-back-spread-most-reliably)).
+- Learning hunters approached prey with a partner more often than chance, in a hunt that needs two ([item 3](#3-hunters-approached-prey-in-pairs-where-a-catch-needs-two)).
+- In simpler models, costly help lasted or spread when it was assumed to be worth several times its cost and went mostly to other helpers or to relatives (items [5](#5-memory-and-reputation-kept-costly-help-going-in-simpler-models), [6](#6-costly-help-to-relatives-spread-under-narrow-conditions), [7](#7-ethnocentrism-fell-when-colour-stopped-tracking-descent) and [8](#8-help-that-pays-the-helper-back-spread-most-reliably)).
 
 For cooperation most of these are partial tests: they point to a level of the research framework but do not reach it (see below).
 
 **Not shown**
 
-- **Costly cooperation that lasts in PredPreyGrass when cheating pays.** PredPreyGrass is the project's main world, in which predators stand for humans. See [item 4](#4-costly-cooperation-was-not-shown-to-last-in-predpreygrass).
+- **Costly cooperation that lasts in PredPreyGrass when cheating pays.** PredPreyGrass is the project's main world, in which predators stand for humans ([item 4](#4-costly-cooperation-was-not-shown-to-last-in-predpreygrass)).
 - Costly cooperation that starts rare in that world and spreads while cheaters keep arising: level 1 among predators in PredPreyGrass, the project's target.
 - Any level by the framework's full test in PredPreyGrass. Outside PredPreyGrass one entry reaches level 1 (Kanwal and Gardner's island model, at 1,000 breeders, against the two defectors tested, [test of 2026-12-22](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level1_kg/RESULTS.md)) and a second level 1 (the indirect-reciprocity ladder's grid model at 320 cells, against the same two defectors, [test of 2026-12-22](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level1_ir/RESULTS.md); also from no helping at all: helping arose and held in 177 of 200 runs, [test of 2026-12-23](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/indirect_reciprocity/ladder/rung17c_emergence/RESULTS.md)); partial tests point to a level in 22 of the 56 cooperation entries of the Experiment Map; the [Experiment Map](/evidence-so-far#experiment-map) can arrange them by level.
 - A finished model of human cooperation. Language, norms and institutions, among other things, are still missing.
