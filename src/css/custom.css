@@ -290,11 +290,3 @@ td a.repo-tag::before {
   text-decoration: none;
 }
 
-/* Highlights "In Short": whole-line links to the page's own sections, in text colour, underlined on hover */
-.in-short a[href^="#"] {
-  color: inherit;
-  text-decoration: none;
-}
-.in-short a[href^="#"]:hover {
-  text-decoration: underline;
-}
