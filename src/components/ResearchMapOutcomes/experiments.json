@@ -1039,7 +1039,9 @@
    "outcome": "ok",
    "name": "Boyd & Richerson (2009)",
    "result": "Main patterns reproduced, with differences in thresholds.",
-   "badges": [],
+   "badges": [
+    "copying"
+   ],
    "rows": [
     "f03d21"
    ],
@@ -1079,7 +1081,9 @@
    "outcome": "ok",
    "name": "Altruistic punishment, Boyd et al. (2003)",
    "result": "Pattern replicated (levels match at twice the stated conflict rate).",
-   "badges": [],
+   "badges": [
+    "copying"
+   ],
    "rows": [
     "0c9a6b"
    ],
@@ -1698,7 +1702,9 @@
    "outcome": "no",
    "name": "Punishment in a grass commons",
    "result": "Maintenance test 9/20 and 12/20 (15 needed); starvation step stopped for futility.",
-   "badges": [],
+   "badges": [
+    "copying in one arm"
+   ],
    "rows": [
     "0c9a6b"
    ],
@@ -3239,7 +3245,9 @@
    "outcome": "no",
    "name": "Shared policy (trials 1 to 10)",
    "result": "No reliable selection-driven drift.",
-   "badges": [],
+   "badges": [
+    "copying in trials 9 and 10"
+   ],
    "rows": [
     "71a6e7"
    ],
