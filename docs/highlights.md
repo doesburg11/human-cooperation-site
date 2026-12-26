@@ -39,7 +39,7 @@ Terms used below: *pre-registered* means that the test and its pass mark were wr
 
 In [Trial 15](/learning-selection-interaction/predpreygrass-continuous/evolving-bodies), predators in a continuous version of PredPreyGrass inherit their top speed and share one policy. From one branch point, speed rose in all six runs where that policy kept learning and fell in all six where it was frozen. From a second, speed rose in most frozen runs too, but less than in every run with learning. One plausible route is that extra speed paid about twice as much under the learned policies.
 
-**Limits.** Both branch points come from one training run. The learning is shared by the species, not individual, and the learned policies differ from the frozen one in more than their use of speed. No arms race between predator and prey bodies appeared.
+**Limits.** This is learning steering evolution in a broad, Baldwin-style sense, not the classic [Baldwin effect](/learning-selection-interaction/baldwin-effect): the learning is one policy shared by the species, and no animal learns on its own. Both branch points come from one training run, and the learned policies differ from the frozen one in more than their use of speed. No arms race between predator and prey bodies appeared.
 
 ## 3. Hunters Approached Prey in Pairs Where a Catch Needs Two
 
