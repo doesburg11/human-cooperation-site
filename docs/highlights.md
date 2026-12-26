@@ -13,16 +13,17 @@ This page gives the main results in short form: what was shown, what was not, an
 
 **Shown, in the models tested**
 
-- Evolution and learning together kept populations alive longer than either alone.
-- Learning changed how a body trait evolved.
-- Learning hunters approached prey with a partner more often than chance, in a hunt that needs two.
-- In simpler models, costly help lasted or spread when it was assumed to be worth several times its cost and went mostly to other helpers or to relatives.
-
-For cooperation these are partial tests: they point to a level of the research framework but do not reach it (see below).
+- Evolution and learning together kept populations alive longer than either alone: 83 of 100 populations lasted the full run, against 37 with learning alone and 33 with evolution alone ([item 1](#1-evolution-and-learning-together-beat-either-alone)).
+- Learning changed how a body trait evolved: from one branch point, predator speed rose in all six runs with learning and fell in all six without it ([item 2](#2-learning-changed-how-a-body-trait-evolved)).
+- Learning hunters approached prey with a partner 12 to 23% more often than chance, in a hunt that needs two. Both hunters gain, so there is no dilemma; partial tests point to level 3 ([item 3](#3-hunters-approached-prey-in-pairs-where-a-catch-needs-two)).
+- In simpler models, memory of partners and reputation kept costly help going, with help assumed to be worth three times its cost. Reputation reaches level 1, with a dilemma, in a grid model; for memory, partial tests point to level 2 ([item 5](#5-memory-and-reputation-kept-costly-help-going-in-simpler-models)).
+- Costly help to relatives spread under narrow conditions, for example on islands where help was worth 28 times its cost; partial tests point to level 3 ([item 6](#6-costly-help-to-relatives-spread-under-narrow-conditions)).
+- In the Ethnocentrism model, agents that help only their own colour fell from 75.5% to 12.9% of the population when colour stopped being inherited; partial tests point to level 2 ([item 7](#7-ethnocentrism-fell-when-colour-stopped-tracking-descent)).
+- Help spread most reliably when it paid the helper back: in the Retained Benefit model, cooperation ended below neutral when no benefit stayed with the helper and at 0.79 when all did; partial tests point to level 3 ([item 8](#8-help-that-pays-the-helper-back-spread-most-reliably)).
 
 **Not shown**
 
-- **Costly cooperation that lasts in PredPreyGrass when cheating pays.** PredPreyGrass is the project's main world, in which predators stand for humans.
+- **Costly cooperation that lasts in PredPreyGrass when cheating pays.** PredPreyGrass is the project's main world, in which predators stand for humans. Gifts of food were worth only about one to three times their cost, helping by reputation also lasted with reputations shuffled, and restraint in grazing came closest but its registered test was invalid ([item 4](#4-costly-cooperation-was-not-shown-to-last-in-predpreygrass)).
 - Costly cooperation that starts rare in that world and spreads while cheaters keep arising: level 1 among predators in PredPreyGrass, the project's target.
 - Any level by the framework's full test in PredPreyGrass. Outside PredPreyGrass one entry reaches level 1 (Kanwal and Gardner's island model, at 1,000 breeders, against the two defectors tested, [test of 2026-12-22](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level1_kg/RESULTS.md)) and a second level 1 (the indirect-reciprocity ladder's grid model at 320 cells, against the same two defectors, [test of 2026-12-22](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level1_ir/RESULTS.md); also from no helping at all: helping arose and held in 177 of 200 runs, [test of 2026-12-23](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/indirect_reciprocity/ladder/rung17c_emergence/RESULTS.md)); partial tests point to a level in 22 of the 56 cooperation entries of the Experiment Map; the [Experiment Map](/evidence-so-far#experiment-map) can arrange them by level.
 - A finished model of human cooperation. Language, norms and institutions, among other things, are still missing.
