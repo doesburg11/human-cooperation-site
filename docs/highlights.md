@@ -13,13 +13,13 @@ This page gives the main results in short form: what was shown, what was not, an
 
 **Shown, in the models tested**
 
-- Evolution and learning together kept populations alive longer than either alone: 83 of 100 populations lasted the full run, against 37 with learning alone and 33 with evolution alone ([item 1](#1-evolution-and-learning-together-beat-either-alone)).
-- Learning changed how a body trait evolved: from one branch point, predator speed rose in all six runs with learning and fell in all six without it ([item 2](#2-learning-changed-how-a-body-trait-evolved)).
-- Learning hunters approached prey with a partner 12 to 23% more often than chance, in a hunt that needs two. Both hunters gain, so there is no dilemma; partial tests point to level 3 ([item 3](#3-hunters-approached-prey-in-pairs-where-a-catch-needs-two)).
-- In simpler models, memory of partners and reputation kept costly help going, with help assumed to be worth three times its cost. Reputation reaches level 1, with a dilemma, in a grid model; for memory, partial tests point to level 2 ([item 5](#5-memory-and-reputation-kept-costly-help-going-in-simpler-models)).
-- Costly help to relatives spread under narrow conditions, for example on islands where help was worth 28 times its cost; partial tests point to level 3 ([item 6](#6-costly-help-to-relatives-spread-under-narrow-conditions)).
-- In the Ethnocentrism model, agents that help only their own colour fell from 75.5% to 12.9% of the population when colour stopped being inherited; partial tests point to level 2 ([item 7](#7-ethnocentrism-fell-when-colour-stopped-tracking-descent)).
-- Help spread most reliably when it paid the helper back: in the Retained Benefit model, cooperation ended below neutral when no benefit stayed with the helper and at 0.79 when all did; partial tests point to level 3 ([item 8](#8-help-that-pays-the-helper-back-spread-most-reliably)).
+- Evolution and learning together kept 83 of 100 populations alive for the full run, against 37 with learning alone and 33 with evolution alone ([item 1](#1-evolution-and-learning-together-beat-either-alone)).
+- From one branch point, predator speed rose in all six runs with learning and fell in all six without it ([item 2](#2-learning-changed-how-a-body-trait-evolved)).
+- In a hunt that needs two, learning hunters approached prey with a partner 12 to 23% more often than chance (no dilemma; partial tests point to level 3, [item 3](#3-hunters-approached-prey-in-pairs-where-a-catch-needs-two)).
+- In simpler models with help assumed worth three times its cost, reputation kept costly help going at level 1 with a dilemma, and memory of partners kept it going too (for memory, partial tests point to level 2, [item 5](#5-memory-and-reputation-kept-costly-help-going-in-simpler-models)).
+- Costly help to relatives spread under narrow conditions, for example on islands where it was worth 28 times its cost (partial tests point to level 3, [item 6](#6-costly-help-to-relatives-spread-under-narrow-conditions)).
+- In the Ethnocentrism model, agents that help only their own colour fell from 75.5% to 12.9% of the population when colour stopped being inherited (partial tests point to level 2, [item 7](#7-ethnocentrism-fell-when-colour-stopped-tracking-descent)).
+- In the Retained Benefit model, cooperation ended below neutral when no benefit stayed with the helper and at 0.79 when all did (partial tests point to level 3, [item 8](#8-help-that-pays-the-helper-back-spread-most-reliably)).
 
 **Not shown**
 
