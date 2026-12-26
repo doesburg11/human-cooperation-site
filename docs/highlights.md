@@ -11,6 +11,8 @@ This page gives the main results in short form: what was shown, what was not, an
 
 ## In Short
 
+<div className="in-short">
+
 **Shown, in the models tested**
 
 - [Evolution and learning together kept 83 of 100 populations alive for the full run, against 37 with learning alone and 33 with evolution alone.](#1-evolution-and-learning-together-beat-either-alone)
@@ -27,6 +29,8 @@ This page gives the main results in short form: what was shown, what was not, an
 - Costly cooperation that starts rare in that world and spreads while cheaters keep arising: level 1 among predators in PredPreyGrass, the project's target.
 - Any level by the framework's full test in PredPreyGrass. Outside PredPreyGrass one entry reaches level 1 (Kanwal and Gardner's island model, at 1,000 breeders, against the two defectors tested, [test of 2026-12-22](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level1_kg/RESULTS.md)) and a second level 1 (the indirect-reciprocity ladder's grid model at 320 cells, against the same two defectors, [test of 2026-12-22](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level1_ir/RESULTS.md); also from no helping at all: helping arose and held in 177 of 200 runs, [test of 2026-12-23](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/indirect_reciprocity/ladder/rung17c_emergence/RESULTS.md)); partial tests point to a level in 22 of the 56 cooperation entries of the Experiment Map; the [Experiment Map](/evidence-so-far#experiment-map) can arrange them by level.
 - A finished model of human cooperation. Language, norms and institutions, among other things, are still missing.
+
+</div>
 
 Terms used below: *pre-registered* means that the test and its pass mark were written down before the run. A *control* is the same model with the mechanism under test switched off or scrambled. Cooperation results are graded with the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md): *level 3*, cooperation arises from rare; *level 2*, once common it lasts against the defectors tested; *level 1*, both, while defectors keep arising. A *partial test* passed only a weaker comparison than the framework asks for: it points to a level but is not the level. *No dilemma* means cheating did not pay, the easy case. The full list of terms is in [How Results Are Graded](/evidence-so-far#how-to-read-the-evidence).
 
