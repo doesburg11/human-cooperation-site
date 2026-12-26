@@ -26,14 +26,29 @@ slug: /
 
 This site asks how human cooperation and competition can be explained from simpler adaptive processes: how people learn to help, coordinate, reciprocate, punish, compete, and form stable social patterns when individual and collective incentives partly conflict.
 
-*Nature* is what is passed on in the genes; *nurture* is everything else that shapes behavior: learning within a life, culture passed on by copying and teaching, the conditions a body grows up in, and the world earlier generations leave behind. This project models mainly two adaptive processes:
+### Nature and Nurture
 
-- **evolution across generations**, which changes inherited tendencies through selection
-- **learning within lifetimes**, which changes behavior through experience
+*Nature* is what is passed on in the genes; *nurture* is everything else that shapes behavior. Each has several adaptive facets. The lists below name them and say, for each, how far this project has researched it so far; details are in [What is Nature, What is Nurture?](/what-is-nature-what-is-nurture).
 
-Culture appears in only a few experiments, and upbringing and inherited environments only in part; see [What is Nature, What is Nurture?](/what-is-nature-what-is-nurture).
+**Nature** (passed on in the genes)
 
-The long-term goal is to show how these processes together give rise to cooperation: evolution shapes inherited tendencies and learning capacities, learning changes the social and ecological environment, and those changed environments alter what selection favors next. That is a distant goal, because it joins two questions that are each hard to answer. The experiments therefore fall into two groups:
+- **Genetic evolution** across generations: selection changes which inherited tendencies are common. *Researched throughout*: it drives the evolution experiments, apart from the few in which behavior spreads by copying instead.
+- **Inherited rules that respond to conditions** (development and plasticity, "cooperate when ..."). *Researched in part*: inherited conditional strategies, such as helping only those in good standing in the [indirect-reciprocity ladder](/evolved-cooperation/indirect-reciprocity-progress).
+
+**Nurture** (everything else)
+
+- **Individual learning** within a life, by trial and error. *The main facet researched*: the learning agents of PredPreyGrass and the [learned-cooperation](/learned-cooperation) pages.
+- **Social and cultural learning**: copying, teaching and norms, passed on without genes. *Researched in four kinds of experiment*: copying in a grass commons with punishment, copying a richer neighbor, an inherited degree of social learning in PredPreyGrass, and culture between groups ([list](/what-is-nature-what-is-nurture#where-culture-appears-in-the-experiments)).
+- **Upbringing and development**: food in childhood, care by parents. *Researched a little*: in PredPreyGrass a parent pays its newborn's starting energy, and in the [fathers world](/evolved-cooperation/pair-bonding-progress) food is brought to mothers of dependent children.
+- **The environment earlier generations leave behind** (niche construction). *Only implicitly*: in the grass worlds each generation finds the grass that earlier grazers left.
+- **Property and wealth**: land, stores, bequests. *Not modeled yet.*
+- **Epigenetic inheritance**: marks on gene expression that outlast a life. *Not modeled yet.*
+
+So far the experiments join mainly two of these facets: genetic evolution and individual learning.
+
+### Two Groups of Experiments
+
+The long-term goal is to show how nature and nurture together give rise to cooperation: evolution shapes inherited tendencies and learning capacities, learning changes the social and ecological environment, and those changed environments alter what selection favors next. That is a distant goal, because it joins two questions that are each hard to answer. The experiments therefore fall into two groups:
 
 1. **When does cooperation arise, and when does it last?** Here the behavior studied is always cooperation, and it comes from evolution alone or from learning alone. Results on it are graded by its two parts: **level 3** when cooperation arises from rare, **level 2** when it lasts against defectors once common, and **level 1**, the target, when it does both while defectors keep arising. A second label says whether cooperating was a real dilemma or a mutual benefit, the easier case.
 2. **How do nature and nurture combine?** Here evolution and learning act in the same model. Most of these experiments are **not about cooperation**, but about survival or about inherited body traits such as speed and view distance.
