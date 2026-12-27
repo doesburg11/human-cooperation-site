@@ -20,7 +20,7 @@ const NODES = [
     tagPos: { x: 450, y: 275 },
     who: 'West-Eberhard, 2003',
     note:
-      "Generalizes genetic assimilation: selection can fix a learned trait into an instinct, or just as easily increase plasticity, or tune the induced response without ever removing the need to learn it. The Baldwin effect is the special case that drives plasticity to zero.",
+      "Generalizes genetic assimilation: selection can fix a learned trait into an instinct, or just as easily increase plasticity, or tune the induced response without ever removing the need to learn it. Genetic assimilation is the special case that decreases plasticity; in the Baldwin effect plasticity stays the same or increases, and in certain cases could decrease (Crispo 2007).",
   },
   {
     key: 'culture',
