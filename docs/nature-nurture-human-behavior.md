@@ -1,22 +1,22 @@
 ---
 id: nature-nurture-human-behavior
-title: How Evolution and Learning Shape Cooperation and Competition
-description: The full conceptual argument for how evolution across generations and learning within lifetimes jointly shape cooperation and competition.
+title: How Nature and Nurture Shape Cooperation and Competition
+description: The full conceptual argument for how nature and nurture jointly shape cooperation and competition, worked out for the two processes the project models most, evolution across generations and learning within lifetimes.
 sidebar_position: 2
 slug: /nature-nurture-human-behavior
 ---
 
-# How Evolution and Learning Shape Cooperation and Competition
+# How Nature and Nurture Shape Cooperation and Competition
 
-This project studies how natural selection across generations and learning within lifetimes interact to shape human behavior. Its central hypothesis is that inherited predispositions, learning and ecological feedback jointly help explain when cooperation and competition emerge.
+This project studies how nature and nurture interact to shape human behavior, so far mainly through two processes: natural selection across generations and learning within lifetimes. Its central hypothesis is that inherited predispositions, learning and ecological feedback jointly help explain when cooperation and competition emerge.
 
 A [replication of a landmark 1991 evolutionary-computation experiment](/learning-selection-interaction/ackley-littman-1991) provides one model-specific result: combined evolution and lifetime learning improved population survival over evolution alone, learning alone, no adaptation and random behavior in the tested World AL task (p < 0.00001 against each control, n = 100 seeds per condition, a 1,000,000-step ceiling). This supports combining the mechanisms in that model. It does not establish that either process alone is insufficient to explain human cooperation, or directly demonstrate cooperation in humans.
 
-- **Nature** → traits and tendencies shaped across generations by natural selection
+- **Nature** → what is passed on in the genes: traits and tendencies shaped across generations by natural selection, including inherited rules that respond to conditions
 
-- **Nurture** → behavior acquired within a lifetime through learning and experience
+- **Nurture** → what shapes an individual through its surroundings, learned (individual learning, culture) or not (the conditions of growing up, what parents provide, the world earlier generations leave behind, property, epigenetic marks)
 
-Nurture here is shorthand for lifetime learning, the mechanism this project models directly. The broader concept also includes cultural inheritance, developmental/epigenetic inheritance, and material/economic inheritance (property, infrastructure, bequests) — see [What is Nature, What is Nurture?](/what-is-nature-what-is-nurture) for which of them the project models, and the [full Nurture taxonomy](/learning-selection-interaction/related-research-predpreygrass#mindmap) for how they fit together.
+Of nurture, the argument below concentrates on individual learning, the part this project models most. Where it speaks of learning, it means that part, not all of nurture. See [What is Nature, What is Nurture?](/what-is-nature-what-is-nurture) for which other parts the project models, and the [full Nurture taxonomy](/learning-selection-interaction/related-research-predpreygrass#mindmap) for how they fit together.
 
 Cooperation is this project's flagship case study of that mechanism. It is one of the most distinctively human behavioral patterns — the load-bearing pattern behind families, institutions, and large-scale society — and one of the richest testbeds for watching nature and nurture interact in practice. The rest of this site develops that case study in depth: how cooperative tendencies can evolve, how they can be learned, and how the two timescales combine to produce it.
 

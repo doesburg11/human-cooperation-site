@@ -76,7 +76,7 @@ Display 1 places the questions in worlds of rising realism: simple worlds that i
 1. [What is Nature, What is Nurture?](/what-is-nature-what-is-nurture) for what the two words cover.
 2. [What is Cooperation?](/what-is-cooperation) for the definition used across the site.
 3. [Highlights](/highlights) for the strongest results on one short page.
-4. [How Evolution and Learning Shape Cooperation and Competition](/nature-nurture-human-behavior) for the full argument.
+4. [How Nature and Nurture Shape Cooperation and Competition](/nature-nurture-human-behavior) for the full argument.
 
 **Evidence first**
 

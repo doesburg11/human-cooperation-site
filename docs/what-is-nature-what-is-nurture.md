@@ -130,7 +130,7 @@ These are frameworks for thinking about the problem, not results of this project
 
 ## Where to Go Next
 
-- [How Evolution and Learning Shape Cooperation and Competition](/nature-nurture-human-behavior) for the project's argument about the two processes it models.
+- [How Nature and Nurture Shape Cooperation and Competition](/nature-nurture-human-behavior) for the project's argument about the two processes it models.
 - [Related Research](/learning-selection-interaction/related-research-predpreygrass#mindmap) for a foldable mindmap of nature, nurture and the bridges between them.
 - [Evidence So Far](/evidence-so-far) for what the experiments have shown.
 
