@@ -1,7 +1,7 @@
 ---
 id: the-nature-and-nurture-of-cooperation-and-competition
 title: The Nature and Nurture of Cooperation and Competition
-description: "A guided entry point to research on when human cooperation arises and lasts, and how nature (the genes) and nurture (the surroundings, learned or not) shape it."
+description: "A guided entry point to research on when human cooperation arises and lasts, and how nature (the genes) and nurture (learning and circumstances) shape it."
 hide_title: true
 sidebar_position: 1
 slug: /
@@ -33,9 +33,9 @@ Human cooperation is hard to explain when interests partly conflict. In a social
 Human behavior in general and cooperation especially emerges from [nature as well as nurture](/what-is-nature-what-is-nurture), each broader than one process:
 
 - **Nature** is what is passed on in the genes: genetic evolution across generations, and inherited rules that respond to conditions ("cooperate when ...").
-- **Nurture** is what shapes an individual through its surroundings, learned or not:
-  - *learned*: individual learning within a life, and culture (copying, teaching, norms);
-  - *not learned*: the conditions of growing up, what parents provide, the world earlier generations leave behind, property, and epigenetic marks.
+- **Nurture** is what shapes an individual through its surroundings:
+  - *learning*: individual learning within a life, and culture (copying, teaching, norms);
+  - *circumstances*: the conditions of growing up, what parents provide, the world earlier generations leave behind, property, and epigenetic marks.
 
 ## How the Questions Are Studied
 

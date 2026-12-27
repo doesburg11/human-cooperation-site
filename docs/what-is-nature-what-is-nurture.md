@@ -1,7 +1,7 @@
 ---
 id: what-is-nature-what-is-nurture
 title: What is Nature, What is Nurture?
-description: "Nature is what is passed on in the genes; nurture is what shapes an individual through its surroundings, learned (learning, culture) or not (upbringing, what parents provide, the world earlier generations leave behind). Which parts this project models, and where its experiments sit."
+description: "Nature is what is passed on in the genes; nurture is what shapes an individual through its surroundings, through learning (individual learning, culture) and circumstances (upbringing, what parents provide, the world earlier generations leave behind). Which parts this project models, and where its experiments sit."
 sidebar_position: 3
 slug: /what-is-nature-what-is-nurture
 ---
@@ -15,7 +15,7 @@ The site's title speaks of nature and nurture, but most of its experiments model
 1. **What is passed on?** Genes, or something else (what was learned, what was copied, the world left behind).
 2. **How fast does it change?** Within one life, or across generations.
 
-In the usual sense, **nature** is what is passed on in the genes, and **nurture** is what shapes an individual through its surroundings. Nurture is not only learning. Part of it is learned: by trial and error, or from others as culture, which is passed on and changes across generations, as genes do. Much of it is not learned by the individual at all: a poorly fed child grows into a different adult without that difference being learned, and the same holds for what parents provide, the world earlier generations leave behind, property and epigenetic marks.
+In the usual sense, **nature** is what is passed on in the genes, and **nurture** is what shapes an individual through its surroundings. Nurture is not only learning. One part is **learning**: by trial and error, or from others as culture, which is passed on and changes across generations, as genes do. The other part is **circumstances**, which shape an individual without being learned: a poorly fed child grows into a different adult without that difference being learned, and the same holds for what parents provide, the world earlier generations leave behind, property and epigenetic marks.
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
@@ -67,7 +67,7 @@ In the usual sense, **nature** is what is passed on in the genes, and **nurture*
       </tr>
     </thead>
     <tbody>
-      <tr><td colSpan={3} style={{ backgroundColor: '#D6E4F5' }}><strong>Learned</strong></td></tr>
+      <tr><td colSpan={3} style={{ backgroundColor: '#D6E4F5' }}><strong>Learning</strong></td></tr>
       <tr>
         <td>Individual learning (trial and error, reinforcement learning)</td>
         <td>No: lost at death</td>
@@ -78,7 +78,7 @@ In the usual sense, **nature** is what is passed on in the genes, and **nurture*
         <td>Yes, without genes</td>
         <td><strong>Four kinds of experiment</strong> (next section)</td>
       </tr>
-      <tr><td colSpan={3} style={{ backgroundColor: '#D6E4F5' }}><strong>Not learned</strong></td></tr>
+      <tr><td colSpan={3} style={{ backgroundColor: '#D6E4F5' }}><strong>Circumstances</strong></td></tr>
       <tr>
         <td>Upbringing and development (food in childhood, what parents provide)</td>
         <td>Partly, through the parent</td>
@@ -95,14 +95,14 @@ In the usual sense, **nature** is what is passed on in the genes, and **nurture*
         <td><strong>Not modelled yet</strong></td>
       </tr>
       <tr>
-        <td>Epigenetic inheritance (marks on gene expression that outlast a life)</td>
+        <td>Epigenetic inheritance (marks that circumstances leave on gene expression, sometimes outlasting a life)</td>
         <td>Partly</td>
         <td><strong>Not modelled yet</strong></td>
       </tr>
     </tbody>
   </table>
 </div>
-<figcaption className="site-table-caption"><strong>Display 2:</strong> Nurture is more than learning: its six facets, learned and not learned, and how far each is researched here.</figcaption>
+<figcaption className="site-table-caption"><strong>Display 2:</strong> Nurture is more than learning: its six facets, learning and circumstances, and how far each is researched here.</figcaption>
 </figure>
 
 ## Where Culture Appears in the Experiments

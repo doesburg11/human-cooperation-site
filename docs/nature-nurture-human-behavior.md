@@ -14,7 +14,7 @@ A [replication of a landmark 1991 evolutionary-computation experiment](/learning
 
 - **Nature** → what is passed on in the genes: traits and tendencies shaped across generations by natural selection, including inherited rules that respond to conditions
 
-- **Nurture** → what shapes an individual through its surroundings, learned (individual learning, culture) or not (the conditions of growing up, what parents provide, the world earlier generations leave behind, property, epigenetic marks)
+- **Nurture** → what shapes an individual through its surroundings: learning (individual learning, culture) and circumstances (the conditions of growing up, what parents provide, the world earlier generations leave behind, property, epigenetic marks)
 
 Of nurture, the argument below concentrates on individual learning, the part this project models most. Where it speaks of learning, it means that part, not all of nurture. See [What is Nature, What is Nurture?](/what-is-nature-what-is-nurture) for which other parts the project models, and the [full Nurture taxonomy](/learning-selection-interaction/related-research-predpreygrass#mindmap) for how they fit together.
 
