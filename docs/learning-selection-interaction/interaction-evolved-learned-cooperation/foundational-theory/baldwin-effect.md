@@ -32,13 +32,13 @@ One caution before going further, expanded on in §11: this idea is considerably
 
 The idea has been independently proposed several times, which is itself informative — it's the kind of insight that falls out naturally once you take both development and selection seriously.
 
-- **1896 — James Mark Baldwin.** In *"A New Factor in Evolution,"* Baldwin named the phenomenon "organic selection." He was responding to a puzzle in Darwin's own writing: Darwin had used examples like flying squirrels and flightless beetles to argue that *changes in habit* could reshape an organism's anatomy over generations — which looked suspiciously like Lamarckism (the inheritance of acquired characteristics), a mechanism most Darwinists rejected. Baldwin's resolution: the habit itself isn't inherited, but the habit changes which genetic variants are advantageous, and *that* selection pressure is passed down in the ordinary neo-Darwinian way. Conwy Lloyd Morgan published a closely related proposal the same year.
+- **1896 — James Mark Baldwin.** In *"A New Factor in Evolution,"* Baldwin called the process "organic selection": by its accommodations during its own life "the creature is kept alive" (p. 445), and "adaptations become congenital by further progress and refinement of variation in the same lines of function ... But there is no need in either case to assume the Lamarkian factor" (p. 447, quoting his own earlier paper). Read in modern terms, the habit itself isn't inherited, but it changes which genetic variants are advantageous; Baldwin himself, as Mayr (1963) points out, presented organic selection as an alternative to natural selection. Wikipedia places the idea against Darwin's use of *changes in habit*, such as flying squirrels and flightless beetles, which looked like Lamarckism (the inheritance of acquired characteristics); Baldwin's paper does not discuss those examples. Simpson (1953) says the idea was noted "independently and almost simultaneously" by Baldwin, Conwy Lloyd Morgan and Henry Fairfield Osborn; Mayr (1963) says Lloyd Morgan and Osborn "published the same thesis in the same year".
 - **1942 — Julian Huxley** promoted the idea as part of the Modern Synthesis, arguing it had been unfairly neglected.
-- **1953 — George Gaylord Simpson** gave the phenomenon its now-standard name, "the Baldwin effect," while also expressing skepticism that it occurred often or could be proven.
-- **1963 — Ernst Mayr** raised two objections. The first: Baldwin's argument was framed in terms of a single genotype, when what's actually exposed to selection is a phenotypically variable *population*. The second, and more damaging: plasticity may *mask* fitness differences rather than expose them, slowing genetic change rather than accelerating it (see §10).
+- **1953 — George Gaylord Simpson** gave the phenomenon its now-standard name ("I prefer the expression 'Baldwin effect'"), while doubting that it was common: "It probably has occurred, but there is singularly little concrete ground for the view that it is a frequent and important element in adaptation."
+- **1963 — Ernst Mayr** named three assumptions "fatal to the hypothesis" (p. 611): the argument is stated for a single genotype, when what is exposed to selection is a phenotypically and genetically variable *population*; it does not stress enough that the degree of modification is itself genetically controlled; and it tacitly assumes that phenotypic rigidity is superior to flexibility. Elsewhere in the book (p. 147) he argued that plasticity "greatly reduces selection pressure" and so has "a retarding effect on evolution"; later authors describe this as plasticity masking genetic variation (see §10 and §11).
 - **1987 — Geoffrey Hinton and Steven Nowlan**, working in early neural network research rather than biology, built a small computational model (described below) that demonstrated the effect cleanly and connected it explicitly to Baldwin's 1896 proposal — this paper is the reason the Baldwin effect is now a staple reference in evolutionary computation and artificial life research.
-- **2007 — Erica Crispo** disentangled the Baldwin effect from Waddington's genetic assimilation, arguing the two are routinely conflated despite making opposite predictions about plasticity itself.
-- **2009 — Alexander Badyaev** provided empirical evidence from the house finch's colonization of North America — one of the few field-based (not simulated) demonstrations.
+- **2007 — Erica Crispo** separated the Baldwin effect from Waddington's genetic assimilation, which "are often confused with one another", and defined both in terms of genetic accommodation (see §12).
+- **2009 — Alexander Badyaev** argued, in a review, that observations of the house finch's colonization of North America are "consistent with" the process; it is not presented here as an experimental demonstration.
 
 ## 3. The Mechanism, Step by Step
 
@@ -55,7 +55,7 @@ Given all three, here's what happens over generations:
 - Over many generations, selection accumulates in favor of genotypes that make the trait easier to acquire.
 - Eventually the trait can become so easy to acquire that it emerges automatically, with little or no learning required at all — it looks as if it has become "instinctive" or innate.
 
-The philosopher Daniel Dennett summarized the logic memorably: species can be said to "pretest" the value of different designs through individual exploration, and if a winning configuration is found this way, it creates a new selection pressure favoring genotypes closer to that configuration.
+The philosopher Daniel Dennett summarized the logic memorably: "species can be said to pretest the efficacy of particular different designs by phenotypic (individual) exploration of the space of nearby possibilities. If a particularly winning setting is thereby discovered, this discovery will create a new selection pressure: organisms that are closer ..." (Dennett 1991, p. 186, quoted in Dennett 2003).
 
 ### Important: This Is *Not* Lamarckism
 
@@ -80,12 +80,12 @@ Hinton & Nowlan (1987) is the field's standard reference, but it isn't the only 
 
 - **[Ackley & Littman (1991)](/learning-selection-interaction/ackley-littman-1991)** evolved populations of neural-network-controlled agents in an artificial environment, where each agent combined a fixed, genetically-specified network with a reinforcement-learning component. Populations with both learning and evolution together outperformed either mechanism alone. Each agent there has its own network, inherited and then adjusted during its own life — a genome-plus-individual-learning setup, closer to a learning ecology than Hinton & Nowlan's abstract bit-string landscape, but not the shared-policy design used in most of this project.
 - **Mayley (1996)** built a simulation specifically to test when learning speeds up versus dampens genetic assimilation, showing the outcome depends on the balance between the fitness benefit of learning and its cost — a more nuanced result than Hinton & Nowlan's clean-cut demonstration, and directly relevant to the "learning masks selection" caveat in §10 below.
-- **Arita & Suzuki (2000)** used the Iterated Prisoner's Dilemma to show plasticity-driven strategies first spreading through a population and then being replaced by a modest, evolutionarily stabilized level of plasticity — one of the few models in this line to study a *changing* environment rather than the fixed single-optimum landscape Hinton & Nowlan and most successors assume.
-- **Watson & Wiles (2002)** modeled genetic assimilation explicitly, rather than the Baldwin effect in general, in a neural-network setting — useful given Crispo's point (§12 below) that the two are often conflated even though genetic assimilation is only one specific outcome the Baldwin effect can produce.
+- **Arita & Suzuki (2000)** used the Iterated Prisoner's Dilemma to show strategies with enough plasticity first spreading through a population (shifting it from defection to cooperation) and then being replaced by a strategy with a modest amount of plasticity — one of the few models in this line to study a *dynamic* environment, where the best strategy depends on what the other agents do, rather than the fixed single-optimum landscape Hinton & Nowlan and most successors assume.
+- **Watson & Wiles (2002)** modeled genetic assimilation explicitly, rather than the Baldwin effect in general, in a neural-network setting — useful given Crispo's point (§12 below) that the two are often confused.
 - **Dopazo, Gordon, Perazzo & Risau-Gusman (2001)** extended Hinton & Nowlan's model to perceptrons with a mix of rigid (genetically fixed) and learnable synapses, and found a **halting effect**: past a certain point, learning *hindered* rather than stimulated the transcription of environmental information into the genome — the opposite of the standard Baldwin-effect prediction. A useful reminder that the computational literature isn't uniformly supportive of the effect.
 - **[Prosser (2022)](/learning-selection-interaction/prosser-2022)** moved from independent traits to *correlated* ones, with the correlation structure itself evolving, and argued that learning acting on correlated trait groups relaxes the classical prerequisites for genetic assimilation — producing either a hard "Optimizing Effect" (learning that directly re-tests correlated behaviours reliably reaches the global optimum) or a softer "Expediting Effect" (learning that only selects among environments merely accelerates evolution), depending on how directly learning engages the same representation evolution is searching.
 
-A further extension worth noting is **Suzuki & Arita's** later work on spatial locality, which found that cooperative populations emerge more readily through the Baldwin effect as interaction becomes more local rather than random — connecting this line directly to the evolution of cooperation.
+A further extension worth noting is **Suzuki & Arita's (2004)** two-dimensional version, which, as the authors later summarised it, found that "a cooperative population more easily emerged through the interaction between evolution and learning called the Baldwin effect as the degree of the spatial locality became large" (Suzuki, Kato & Arita 2008) — connecting this line directly to the evolution of cooperation.
 
 ## 5. The Genotype–Phenotype Relation
 
@@ -101,7 +101,7 @@ But this is too passive. A genotype doesn't sit in an environment and simply get
 
 The **OE** term is doing real work here. It's not "environment" as a static backdrop — it's the *active, ongoing interaction* between the developing organism and its surroundings. This single term covers an enormous range of processes:
 
-- **Non-agentic developmental plasticity** — no decision-making involved at all. The plant *Hieracium umbellatum* develops bushy growth with broad leaves on rocky Swedish cliffs, but grows prostrate with narrow leaves in sand dunes, from *identical* genotypes — purely a developmental response to habitat.
+- **Non-agentic developmental plasticity** — no decision-making involved at all. Wikipedia's example is the plant *Hieracium umbellatum*, which grows bushy with broad leaves on rocky Swedish sea cliffs but prostrate with narrow leaves in sand dunes, the habitat the seed lands in determining the form.
 - **Physiological acclimation** — UV exposure increasing melanin production, temperature affecting gene expression.
 - **Learned behavior** — an animal acquiring a new foraging strategy, predator-avoidance tactic, or social behavior within its lifetime.
 
@@ -141,7 +141,7 @@ These are habitually conflated, and the distinctions determine whether a given s
 
 It appears only when a genome layer and a learning layer are combined **and kept architecturally distinct** — the learned adjustment must never be written back into the genome. Write it back and you have a memetic or Lamarckian algorithm: often better optimization, but no longer this phenomenon.
 
-Two further observations. NEAT extended with adaptive Hebbian synapses has been built and tested (Stanley, Bryant & Miikkulainen 2003); there, both plastic and non-plastic networks reached maximum fitness on the test domain, and synaptic strengths were inherited — so the study demonstrates that plasticity *can* be carried, not that a Baldwin effect occurred. And there is a real tension in NEAT more generally: complexification solves the multi-gene coadaptation problem by a *different* route, growing the search space incrementally rather than smoothing a fixed one. NEAT may therefore make the Baldwin effect less *necessary* rather than more available.
+Two further observations. NEAT extended with evolved local Hebbian learning rules has been built and tested (Stanley, Bryant & Miikkulainen 2003): the genome specified the initial weights and the learning rules, and synapses were reset to those initial weights before each trial. In a foraging task that required a change of policy within a lifetime, networks with plastic synapses could solve it (3 of 5 runs), but fixed-weight recurrent networks solved it "faster and more reliably" — so the study shows that plasticity *can* be evolved in NEAT, not that a Baldwin effect occurred. And there is a real tension in NEAT more generally: complexification solves the multi-gene coadaptation problem by a *different* route, growing the search space incrementally rather than smoothing a fixed one. NEAT may therefore make the Baldwin effect less *necessary* rather than more available.
 
 ## 8. A Worked Example: Modeling the Baldwin Effect in Multi-Agent RL
 
@@ -180,11 +180,11 @@ Two further practical traps are worth naming. A population founded at its fitnes
 
 Any honest treatment must give the opposing prediction equal weight, because it is not a fringe objection.
 
-Mayr's argument, now sometimes labelled the **Mayr effect**, is that plasticity **masks** genetic variation and therefore *slows* gene-level evolution. If an organism can behaviorally compensate for a suboptimal genotype, then genotypes stop differing in fitness, and selection has nothing to act on. There is no advantage in changing the genotype when the individual can simply adjust itself.
+Mayr's argument, labelled the **Mayr effect** by Lambert et al. (2025), who describe it as plasticity "masking genetic variation", is that plasticity therefore *slows* gene-level evolution: "The ability of the phenotype to respond to demands of the environment without mutation greatly reduces selection pressure. One must assume therefore that easy modifiability of the phenotype has a retarding effect on evolution, contrary to the claims of the adherents of the 'Baldwin effect'" (Mayr 1963, p. 147). The idea: if an organism can compensate for a suboptimal genotype, plasticity can reduce the selection pressure acting on genetic differences.
 
-The logic is sound, and it is the exact mirror image of Baldwin's. Whether plasticity accelerates or retards genetic change is therefore **not settled by principle** — it depends on the balance between how much fitness advantage genetic differences confer and how completely plasticity papers over them. Mayley (1996) made the same point computationally: genetic assimilation requires learning to carry a **cost**. Where plasticity is free, there is no pressure to make anything innate, and the trait stays plastic indefinitely.
+The logic is sound, and it is the exact mirror image of Baldwin's. Whether plasticity accelerates or retards genetic change is therefore **not settled by principle** — it depends on the balance between how much fitness advantage genetic differences confer and how completely plasticity papers over them. Mayley (1996) made a related point computationally: in his models genetic assimilation required learning to carry a **cost** (not checked against the paper for this page).
 
-Recent modelling work putting both hypotheses into a single framework — with genetic drift, variable population size, competition, mutation and demography — finds that *intermediate* levels of plasticity best favour evolutionary rescue. Not maximal plasticity, and not none.
+Recent modelling work putting both hypotheses into a single model (Lambert, Achaz, Le Rouzic & Loison 2025, a preprint), which "combines the minimal number of ingredients to account for extinction, selection, mutation and plasticity", finds that below a threshold level of plasticity more plasticity helps a population escape extinction, while at high levels it slows adaptation: by its title, *intermediate* levels of plasticity favour evolutionary rescue. Not maximal plasticity, and not none.
 
 That shape recurs across this literature with striking regularity. Arita & Suzuki found populations settling on a modest rather than maximal level of plasticity. Cumulative culture requires transmission fidelity in an intermediate band — too lossy and improvements are lost faster than they accumulate, too faithful and there is no selective filter. Adaptation through a second channel appears to have interior optima fairly generally.
 
@@ -218,7 +218,7 @@ Together with the criticism of Hinton & Nowlan's assumptions (section 4) and the
 ## 12. Common Misconceptions, Addressed Directly
 
 - **"The Baldwin effect is just Lamarckism with extra steps."** No — see §3 above. The mechanism is entirely selectionist; nothing acquired is ever transmitted.
-- **"If a trait becomes innate, that proves the Baldwin effect happened."** Not on its own. A trait becoming more heritable and less dependent on learning over generations — a process called **genetic assimilation** — is a strong signature, but the two shouldn't be conflated. Genetic assimilation is one specific type of "genetic accommodation," and per Crispo the two make *opposite* predictions about plasticity itself: the Baldwin effect tends to leave plasticity unchanged or increase it, while genetic assimilation specifically decreases it.
+- **"If a trait becomes innate, that proves the Baldwin effect happened."** Not on its own. A trait becoming more heritable and less dependent on learning over generations — a process called **genetic assimilation** — is a strong signature, but the two shouldn't be conflated. Crispo (2007) notes that the two "are often confused with one another" and defines both in terms of genetic accommodation: genetic accommodation is "a key component of the Baldwin effect", and genetic assimilation is "a type of genetic accommodation" in which an environmentally induced phenotype "becomes canalized". Crispo's definitions do not identify loss of plasticity as a requirement of the Baldwin effect.
 - **"Learning always speeds up evolution."** Not necessarily — see §10. If a policy or developmental system becomes *too* good at compensating for a poor genotype, it masks genetic differences from selection rather than amplifying them.
 - **"A simulation with agents that learn and reproduce demonstrates the effect."** Only if three conditions hold: genome and learning layer are architecturally separate, learned adjustments are genuinely lost at death rather than inherited, and — the hard part — the genome shift can be shown *causally* to have altered subsequent learning outcomes, rather than merely correlating with them. See §9.
 
@@ -231,7 +231,7 @@ The Baldwin effect connects nature and nurture on one specific axis: the evoluti
 - **Niche construction.** Organisms modify their environments, and those modifications become selection pressures on themselves and their descendants — "ecological inheritance" as a third channel alongside genes and culture. Any simulation where agents deplete or reshape a resource they also depend on already contains this.
 - **Evolved inductive biases.** On this view the genome encodes not behavior but a *wiring rule* — a learning architecture with strong priors. Nature is the inductive bias; nurture is the data. Computationally this is meta-learning: an outer loop shaping what the inner loop finds easy to acquire. It has the same two-timescale structure as the Baldwin effect, but the object of selection is the *learning system* rather than a behavioral trait.
 
-Two further mechanisms belong in this family and aren't reflected in the bullets above: **genetic accommodation** (West-Eberhard, 2003), which generalizes genetic assimilation into selection that can just as easily *increase* plasticity as remove it — the Baldwin effect is the special case where it happens to hit zero; and **epigenetic inheritance** (Jablonka & Lamb, 1995), a third timescale of environmentally-induced marks on gene expression that outlive one lifetime without changing the DNA sequence. The diagram below places all six mechanisms — Baldwin included — on one map, showing which generalize it, which run in parallel through a different channel, and which invert its logic outright.
+Two further mechanisms belong in this family and aren't reflected in the bullets above: **genetic accommodation** (West-Eberhard, 2003), which generalizes genetic assimilation into selection that can just as easily *increase* plasticity as remove it — genetic assimilation is the special case where plasticity is lost, and the Baldwin effect, as Crispo puts it, has genetic accommodation as "a key component"; and **epigenetic inheritance** (Jablonka & Lamb, 1995), a third timescale of environmentally-induced marks on gene expression that outlive one lifetime without changing the DNA sequence. The diagram below places all six mechanisms — Baldwin included — on one map, showing which generalize it, which run in parallel through a different channel, and which invert its logic outright.
 
 <BeyondBaldwinDiagram />
 
@@ -243,11 +243,12 @@ A structural note for anyone modelling these. Cultural transmission is **lossy**
 
 - Baldwin, J. M. (1896). "A New Factor in Evolution." *The American Naturalist*, 30(354), 441–451 & 536–553.
 - Morgan, C. L. (1896). "On modification and variation." *Science*, 4(99), 733–740.
+- Darwin, C. (1859). *On the Origin of Species by Means of Natural Selection*. John Murray. *(Flying squirrels and flightless beetles: pp. 134–139, 179–186, as cited by Wikipedia's Baldwin effect article.)*
 - Waddington, C. H. (1942). "Canalization of development and the inheritance of acquired characters." *Nature*, 150(3811), 563–565.
 - Huxley, J. (1942). *Evolution: The Modern Synthesis*. Allen & Unwin. *(Cited here through Simpson 1953.)*
 - Mayr, E. (1951). "Speciation in birds." *Proceedings of the Xth International Ornithological Congress*, 91–131. *(Cited here through Simpson 1953.)*
 - Simpson, G. G. (1953). "The Baldwin Effect." *Evolution*, 7(2), 110–117.
-- Mayr, E. (1963). *Animal Species and Evolution*. Harvard University Press.
+- Mayr, E. (1963). *Animal Species and Evolution*. Harvard University Press. *(Masking: p. 147; section "Baldwin Effect": pp. 610–612.)*
 - Dobzhansky, T. (1951). *Genetics and the Origin of Species* (3rd ed.). Columbia University Press.
 - Dobzhansky, T. (1970). *Genetics of the Evolutionary Process*. Columbia University Press.
 - Lewin, P. D. (1998). *Embryology and the Evolutionary Synthesis: Waddington, Development and Genetics*. PhD thesis, University of Leeds. https://etheses.whiterose.ac.uk/1455/
@@ -269,7 +270,9 @@ A structural note for anyone modelling these. Cultural transmission is **lossy**
 - Watson, R. A., & Wiles, J. (2002). "The Rise and Fall of Learning: A Neural Network Model of the Genetic Assimilation of Acquired Traits." *CEC 2002*, 600–605.
 - Stanley, K. O., & Miikkulainen, R. (2002). "Evolving Neural Networks Through Augmenting Topologies." *Evolutionary Computation*, 10(2), 99–127.
 - Stanley, K. O., Bryant, B. D., & Miikkulainen, R. (2003). "Evolving Adaptive Neural Networks with and without Adaptive Synapses." *CEC 2003*, 2557–2564.
-- Suzuki, R., & Arita, T. (2004). "Interactions between learning and evolution: the outstanding strategy generated by the Baldwin effect." *BioSystems*. *(Extends the IPD work with spatial locality.)*
+- Suzuki, R., & Arita, T. (2004). "Interactions between learning and evolution: the outstanding strategy generated by the Baldwin effect." *BioSystems*, 77(1–3), 57–71. *(Extends the IPD work with spatial locality.)*
+- Suzuki, R., Kato, M., & Arita, T. (2008). "Cyclic coevolution of cooperative behaviors and network structures." *Physical Review E*, 77, 021911. *(Summarises the spatial result of Suzuki & Arita 2004 in its introduction.)*
+- Lambert, A., Achaz, G., Le Rouzic, A., & Loison, L. (2025). "The Baldwin effect reloaded: Intermediate levels of phenotypic plasticity favor evolutionary rescue." bioRxiv 2025.01.17.633614. *(Preprint; names the "Mayr Effect".)*
 - Houghton, C. (2024). "Cooperation as well as learning: A commentary on 'How learning can guide evolution' by Hinton and Nowlan." arXiv:2409.15609. *(Note: contains no learning mechanism — cooperation substitutes for it rather than interacting with it.)*
 - Houghton, C. (2025). "Cooperation guides evolution in a minimal model of biological evolution." arXiv:2504.05096.
 
@@ -284,6 +287,8 @@ A structural note for anyone modelling these. Cultural transmission is **lossy**
 - Santos, M., Szathmáry, E., & Fontanari, J. F. (2015). "Phenotypic plasticity, the Baldwin effect, and the speeding up of evolution: the computational roots of an illusion." *Journal of Theoretical Biology*, 371, 127–136. Preprint: arXiv:1411.6843.
 - Futuyma, D. J. (2021). On the Extended Evolutionary Synthesis debate.
 - Harvey, I. (1993). "The puzzle of the persistent question marks: A case study of genetic drift." In S. Forrest (ed.), *Proceedings of the Fifth International Conference on Genetic Algorithms (ICGA-93)*. Morgan Kaufmann.
+- Dennett, D. C. (1991). *Consciousness Explained*. Little, Brown. *(The "pretest" passage, p. 186.)*
+- Dennett, D. C. (2003). "The Baldwin Effect: A Crane, Not a Skyhook." In B. H. Weber & D. J. Depew (eds.), *Evolution and Learning: The Baldwin Effect Reconsidered*, 69–106. MIT Press.
 - Puentedura, R. R. (2003). "The Baldwin Effect in the Age of Computation." In B. H. Weber & D. J. Depew (eds.), *Evolution and Learning: The Baldwin Effect Reconsidered*, 219–234. MIT Press.
 
 **Bridges between nature and nurture**
@@ -292,6 +297,7 @@ A structural note for anyone modelling these. Cultural transmission is **lossy**
 - Boyd, R., & Richerson, P. J. (1985). *Culture and the Evolutionary Process*. University of Chicago Press.
 - Rogers, A. R. (1988). "Does biology constrain culture?" *American Anthropologist*, 90(4), 819–831.
 - Kirby, S. (2002). "Natural language from artificial life." *Artificial Life*, 8, 185–215.
+- Jablonka, E., & Lamb, M. J. (1995). *Epigenetic Inheritance and Evolution: The Lamarckian Dimension*. Oxford University Press.
 - Odling-Smee, F. J., Laland, K. N., & Feldman, M. W. (2003). *Niche Construction: The Neglected Process in Evolution*. Princeton University Press.
 - Henrich, J. (2016). *The Secret of Our Success*. Princeton University Press.
 - Zador, A. (2019). "A critique of pure learning and what artificial neural networks can learn from animal brains." *Nature Communications*, 10, 3770.
