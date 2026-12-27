@@ -1,7 +1,7 @@
 ---
 id: what-is-nature-what-is-nurture
 title: What is Nature, What is Nurture?
-description: "Nature is what is passed on in the genes; nurture is everything else: learning, culture, upbringing and the world earlier generations leave behind. Which parts this project models, and where its experiments sit."
+description: "Nature is what is passed on in the genes; nurture is what shapes an individual through its surroundings, learned (learning, culture) or not (upbringing, what parents provide, the world earlier generations leave behind). Which parts this project models, and where its experiments sit."
 sidebar_position: 3
 slug: /what-is-nature-what-is-nurture
 ---
@@ -15,7 +15,7 @@ The site's title speaks of nature and nurture, but most of its experiments model
 1. **What is passed on?** Genes, or something else (what was learned, what was copied, the world left behind).
 2. **How fast does it change?** Within one life, or across generations.
 
-In the usual sense, **nature** is what is passed on in the genes, and **nurture** is everything else that shapes behaviour. Nurture is therefore not only learning. Culture, for example, is nurture, yet it is passed on and changes across generations, as genes do.
+In the usual sense, **nature** is what is passed on in the genes, and **nurture** is what shapes an individual through its surroundings. Nurture is not only learning. Part of it is learned: by trial and error, or from others as culture, which is passed on and changes across generations, as genes do. Much of it is not learned by the individual at all: a poorly fed child grows into a different adult without that difference being learned, and the same holds for what parents provide, the world earlier generations leave behind, property and epigenetic marks.
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
@@ -63,44 +63,46 @@ In the usual sense, **nature** is what is passed on in the genes, and **nurture*
       <tr>
         <th>Part of nurture</th>
         <th>Passed on to the next generation?</th>
-        <th>In this project</th>
+        <th>Researched in this project</th>
       </tr>
     </thead>
     <tbody>
+      <tr><td colSpan={3} style={{ backgroundColor: '#D6E4F5' }}><strong>Learned</strong></td></tr>
       <tr>
         <td>Individual learning (trial and error, reinforcement learning)</td>
         <td>No: lost at death</td>
-        <td>The main part modelled: the learning agents of PredPreyGrass and the <a href="/learned-cooperation">learned-cooperation</a> pages</td>
+        <td><strong>The main facet</strong>: the learning agents of PredPreyGrass and the <a href="/learned-cooperation">learned-cooperation</a> pages</td>
       </tr>
       <tr>
         <td>Social and cultural learning (copying, teaching, norms)</td>
         <td>Yes, without genes</td>
-        <td>A few experiments (next section)</td>
+        <td><strong>Four kinds of experiment</strong> (next section)</td>
       </tr>
+      <tr><td colSpan={3} style={{ backgroundColor: '#D6E4F5' }}><strong>Not learned</strong></td></tr>
       <tr>
-        <td>Upbringing and development (food in childhood, care by parents)</td>
+        <td>Upbringing and development (food in childhood, what parents provide)</td>
         <td>Partly, through the parent</td>
-        <td>A little: in PredPreyGrass a parent pays its newborn's starting energy, and in the <a href="/evolved-cooperation/pair-bonding-progress">fathers world</a> food is brought to mothers of dependent children</td>
+        <td><strong>A little</strong>: in PredPreyGrass a parent pays its newborn's starting energy, and in the <a href="/evolved-cooperation/pair-bonding-progress">fathers world</a> food is brought to mothers of dependent children</td>
       </tr>
       <tr>
         <td>The environment earlier generations leave behind (niche construction)</td>
         <td>Yes, through the world</td>
-        <td>Only implicitly: in the grass worlds each generation finds the grass that earlier grazers left</td>
+        <td><strong>Only implicitly</strong>: in the grass worlds each generation finds the grass that earlier grazers left</td>
       </tr>
       <tr>
         <td>Property and wealth (land, stores, bequests)</td>
         <td>Yes</td>
-        <td>Not modelled</td>
+        <td><strong>Not modelled yet</strong></td>
       </tr>
       <tr>
         <td>Epigenetic inheritance (marks on gene expression that outlast a life)</td>
         <td>Partly</td>
-        <td>Not modelled</td>
+        <td><strong>Not modelled yet</strong></td>
       </tr>
     </tbody>
   </table>
 </div>
-<figcaption className="site-table-caption"><strong>Display 2:</strong> Nurture is more than learning. Only individual learning is modelled throughout; culture appears in a few experiments, upbringing and the inherited environment only in part.</figcaption>
+<figcaption className="site-table-caption"><strong>Display 2:</strong> Nurture is more than learning: its six facets, learned and not learned, and how far each is researched here.</figcaption>
 </figure>
 
 ## Where Culture Appears in the Experiments
