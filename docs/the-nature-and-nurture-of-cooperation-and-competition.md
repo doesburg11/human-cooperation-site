@@ -52,12 +52,14 @@ The models test parts of this picture. Their results do not show that any one so
 
 ## The Research Map
 
-Display 1 places the questions in worlds of rising realism: simple worlds that isolate one ingredient, ecological worlds with space and resources, and PredPreyGrass. The bottom-right cell is the goal. The goal counts by any process, so it can also be reached in the evolution or learning row of the PredPreyGrass column. Models in which behavior spreads by copying sit in the evolution row.
+Display 1 places the questions in worlds of rising realism: simple worlds that isolate one ingredient, ecological worlds with space and resources, and PredPreyGrass. The bottom-right cell is the goal. The goal counts by any process, so it can also be reached in the nature or nurture row of the PredPreyGrass column. Models in which behavior spreads by copying, a form of nurture, sit in the nature row, because copying the more successful can spread behavior much as selection does.
+
+The map grades the first question in levels. Cooperation that arises, spreading from a few cooperators more than chance and a control without the protecting mechanism, is level 3. Cooperation that lasts, holding once common because the rare cheaters introduced do not pay or spread, is level 2. Both together, while cheaters keep turning up, is level 1, the highest.
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
   <a href="/evidence-so-far#experiment-map" aria-label="Open the colour map of all experiments"><img
     src="/img/the-nature-and-nurture-of-cooperation-and-competition/research-map.svg"
-    alt="Display 1: Research map with two questions and one goal as rows, and simple worlds, ecological worlds and PredPreyGrass as columns"
+    alt="Display 1: Research map with two questions and one goal as rows (the first split into nature and nurture), and simple worlds, ecological worlds and PredPreyGrass as columns"
     style={{ width: '100%' }}
   /></a>
   <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> The research map: two questions and the goal that joins them, each studied in worlds of rising realism. Click it for the <a href="/evidence-so-far#experiment-map">colour map of all experiments</a>, coloured by outcome, with each experiment's level.</figcaption>
@@ -65,7 +67,7 @@ Display 1 places the questions in worlds of rising realism: simple worlds that i
 
 ### Where Each Question Stands
 
-**1. Arises and lasts: partly answered.** Two entries reach the highest grade, cooperation that both arises and lasts where cheating pays, against the two kinds of defector tested, both outside PredPreyGrass: [Kanwal and Gardner's island model](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level1_kg/RESULTS.md) (1,000 breeders) and the [indirect-reciprocity grid model](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level1_ir/RESULTS.md) (320 cells; from no helping at all, helping arose and held in 177 of 200 runs; from a rare start it rose in only 30 of 200, but then held in all 30). In PredPreyGrass, costly cooperation that lasts when cheating pays [has not been shown](/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion).
+**1. Arises and lasts: partly answered.** Two entries reach level 1, cooperation that both arises and lasts where cheating pays, against the two kinds of defector tested, both outside PredPreyGrass: [Kanwal and Gardner's island model](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level1_kg/RESULTS.md) (1,000 breeders) and the [indirect-reciprocity grid model](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level1_ir/RESULTS.md) (320 cells; from no helping at all, helping arose and held in 177 of 200 runs; from a rare start it rose in only 30 of 200, but then held in all 30). In PredPreyGrass, costly cooperation that lasts when cheating pays [has not been shown](/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion).
 
 **2. Nature and nurture combined: shown outside cooperation.** In a rebuild of [Ackley and Littman (1991)](/learning-selection-interaction/ackley-littman-1991), 83 of 100 populations with evolution and learning lasted the full run, against 37 with learning alone and 33 with evolution alone. In PredPreyGrass, learning [changed how the speed of predators evolved](/learning-selection-interaction/predpreygrass-continuous/evolving-bodies); most [earlier trials](/learning-selection-interaction/darwin-baldwin-trial-log) found no reliable effect.
 
