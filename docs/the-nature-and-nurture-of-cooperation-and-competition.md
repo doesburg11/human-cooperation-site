@@ -37,6 +37,10 @@ Human behavior in general and cooperation especially emerges from [nature as wel
   - *learning*: individual learning within a life, and culture (copying, teaching, norms);
   - *circumstances*: the conditions of growing up, what parents provide, the world earlier generations leave behind, property, and epigenetic marks.
 
+## Cooperation
+
+[Cooperation](/what-is-cooperation) is meant broadly here: behavior that accommodates, supports or coordinates with others rather than opposing them. It ranges from making room for one another and coordinating toward a shared goal to helping others and keeping to shared norms. The hard case, and the one the questions above are about, is cooperation that costs the cooperator something while a cheater who holds back would do better.
+
 ## How the Questions Are Studied
 
 1. **When does cooperation arise, and when does it last?** Here the cooperation studied comes from one process: genetic evolution, or one part of nurture (individual learning, or copying in a few models). The question has two parts: does cooperation *arise*, spreading from a rare start, and does it *last*, holding once common while cheaters keep appearing? A full answer needs both. It also matters whether cheating pays. If cooperating simply pays everyone, the case is easier; the hard case, a dilemma, is when a cheater does better than the cooperators around it.
