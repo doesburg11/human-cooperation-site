@@ -43,8 +43,8 @@ Human behavior in general and cooperation especially emerges from [nature as wel
 
 ## How the Questions Are Studied
 
-1. **When does cooperation arise, and when does it last?** Here the cooperation studied comes from one process: genetic evolution, or one part of nurture (individual learning, or copying in a few models). The question has two parts: does cooperation *arise*, spreading from a rare start, and does it *last*, holding once common while cheaters keep appearing? A full answer needs both. It also matters whether cheating pays. If cooperating simply pays everyone, the case is easier; the hard case, a dilemma, is when a cheater does better than the cooperators around it.
-2. **How do nature and nurture combine?** Here both act in the same model. So far this is tested as genetic evolution together with individual learning, and mostly on survival and body traits, not on cooperation.
+1. **When does cooperation arise, and when does it last?** Can cooperation spread when only a few individuals cooperate? And once most do, can it hold, even while new cheaters keep turning up? These questions are modeled from a nature as well as from a nurture perspective.
+2. **How do nature and nurture combine?** This is studied with both in one model: genes and learning act together, and the question is what each contributes.
 
 **Goal: cooperation from nature and nurture together**, among the predators of PredPreyGrass, that both arises and lasts where cheating pays. One question on the way: when does selection favor inherited rewards that let agents learn to cooperate? Evolution can shape what agents find rewarding, and learning how they pursue it.
 
