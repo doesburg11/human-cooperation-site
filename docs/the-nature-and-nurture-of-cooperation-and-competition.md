@@ -54,7 +54,7 @@ The models test parts of this picture. Their results do not show that any one so
 
 Display 1 places the questions in worlds of rising realism: simple worlds that isolate one ingredient, ecological worlds with space and resources, and PredPreyGrass. The bottom-right cell is the goal. The goal counts by any process, so it can also be reached in the nature or nurture row of the PredPreyGrass column. Models in which behavior spreads by copying, a form of nurture, sit in the nature row, because copying the more successful can spread behavior much as selection does.
 
-The map grades the first question in levels. Cooperation that arises, spreading from a few cooperators more than chance and a control without the protecting mechanism, is level 3. Cooperation that lasts, holding once common because the rare cheaters introduced do not pay or spread, is level 2. Both together, while cheaters keep turning up, is level 1, the highest.
+The map grades the first question in levels. Cooperation that arises, spreading from a few cooperators faster than chance would allow and faster than without the protecting mechanism, is level 3. Cooperation that lasts, holding once common because the rare cheaters introduced do not pay or spread, is level 2. Both together, while cheaters keep turning up, is level 1, the highest.
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
   <a href="/evidence-so-far#experiment-map" aria-label="Open the colour map of all experiments"><img
