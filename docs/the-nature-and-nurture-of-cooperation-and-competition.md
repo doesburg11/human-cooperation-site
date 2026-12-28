@@ -28,6 +28,10 @@ slug: /
 
 Human cooperation is hard to explain when interests partly conflict. In a social dilemma a group of cooperators does better than a group of cheaters, yet inside a mixed group the cheaters do better. Something must counter that advantage: kinship, reciprocity, reputation, group structure, or the way the ecology pays out. This site tests such protections in models, from simple ones to PredPreyGrass, the project's main world, in which predators stand for humans.
 
+## Cooperation
+
+[Cooperation](/what-is-cooperation) is meant broadly here: behavior that accommodates, supports or coordinates with others rather than opposing them. It ranges from making room for one another and coordinating toward a shared goal to helping others and keeping to shared norms. The hard case, and the one the questions above are about, is cooperation that costs the cooperator something while a cheater who holds back would do better.
+
 ## Nature and Nurture
 
 Human behavior in general and cooperation especially emerges from [nature as well as nurture](/what-is-nature-what-is-nurture), each broader than one process:
@@ -36,10 +40,6 @@ Human behavior in general and cooperation especially emerges from [nature as wel
 - **Nurture** is what shapes an individual through its surroundings:
   - *learning*: individual learning within a life, and culture (copying, teaching, norms);
   - *circumstances*: the conditions of growing up, what parents provide, the world earlier generations leave behind, property, and epigenetic marks.
-
-## Cooperation
-
-[Cooperation](/what-is-cooperation) is meant broadly here: behavior that accommodates, supports or coordinates with others rather than opposing them. It ranges from making room for one another and coordinating toward a shared goal to helping others and keeping to shared norms. The hard case, and the one the questions above are about, is cooperation that costs the cooperator something while a cheater who holds back would do better.
 
 ## How the Questions Are Studied
 
