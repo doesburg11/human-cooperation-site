@@ -93,9 +93,3 @@ Where each question stands is on two pages: [Highlights](/highlights) gives the 
 ## How the Site Is Organized
 
 **Concept pages** define the argument and its words, the **evidence page** grades every experiment, **model pages** describe what each model isolates (catalog: [Model Library](/model-library)), and **research logs** keep trial history and failures ([Darwin/Baldwin Trial Log](/learning-selection-interaction/darwin-baldwin-trial-log), [Related Research](/learning-selection-interaction/related-research-predpreygrass)). Read concept pages first; the logs are closer to lab notes than to the argument.
-
-## References
-
-- Ackley, D. H., and Littman, M. L. (1991). *Interactions between learning and evolution*. In C. G. Langton, C. Taylor, J. D. Farmer, and S. Rasmussen (Eds.), *Artificial Life II*, 487–509. Addison-Wesley.
-- Hinton, G. E., and Nowlan, S. J. (1987). *How learning can guide evolution*. *Complex Systems*, 1(3), 495–502.
-- Nowak, M. A. (2006). *Five rules for the evolution of cooperation*. *Science*, 314(5805), 1560–1563. https://doi.org/10.1126/science.1133755
