@@ -454,7 +454,7 @@ Models in which cooperation is both learned within a lifetime and shaped by sele
   <figcaption className="site-table-caption"><strong>Display 8:</strong> The two-timescale simulations, in which cooperation is learned and selected.</figcaption>
 </figure>
 
-Two more models combine both processes but have no page here: a [model of households](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/kin_selection/learning/README.md) in which care for kin is learned, and a [hunt](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/stag_hunt_forward_view_nature_nurture/README.md) in PredPreyGrass with a learned choice to join and an inherited tendency to cooperate. The front page says [where they stand](/#where-each-question-stands).
+Two more models combine both processes but have no page here: a [model of households](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/nowak_mechanisms/kin_selection/learning/README.md) in which care for kin is learned, and a [hunt](https://github.com/doesburg11/PredPreyGrass/blob/main/predpreygrass/evolutionary/discrete_space/stag_hunt_forward_view_nature_nurture/README.md) in PredPreyGrass with a learned choice to join and an inherited tendency to cooperate. [Evidence So Far](/evidence-so-far#bottom-line) says where they stand.
 
 ## References
 

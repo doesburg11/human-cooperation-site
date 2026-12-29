@@ -65,15 +65,7 @@ The map grades the first question in levels. Cooperation that arises, spreading 
   <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> The research map: two questions and the goal that joins them, each studied in worlds of rising realism. Click it for the <a href="/evidence-so-far#experiment-map">colour map of all experiments</a>, coloured by outcome, with each experiment's level.</figcaption>
 </figure>
 
-### Where Each Question Stands
-
-**1. Arises and lasts: partly answered.** Two entries reach level 1, cooperation that both arises and lasts where cheating pays, against the two kinds of defector tested, both outside PredPreyGrass: [Kanwal and Gardner's island model](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level1_kg/RESULTS.md) (1,000 breeders) and the [indirect-reciprocity grid model](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/level1_ir/RESULTS.md) (320 cells; from no helping at all, helping arose and held in 177 of 200 runs; from a rare start it rose in only 30 of 200, but then held in all 30). In PredPreyGrass, costly cooperation that lasts when cheating pays [has not been shown](/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion).
-
-**2. Nature and nurture combined: shown outside cooperation.** In a rebuild of [Ackley and Littman (1991)](/learning-selection-interaction/ackley-littman-1991), 83 of 100 populations with evolution and learning lasted the full run, against 37 with learning alone and 33 with evolution alone. In PredPreyGrass, learning [changed how the speed of predators evolved](/learning-selection-interaction/predpreygrass-continuous/evolving-bodies); most [earlier trials](/learning-selection-interaction/darwin-baldwin-trial-log) found no reliable effect.
-
-**Goal: not reached.** Where evolution and learning act together on cooperation, as in the [two-timescale simulations](/learning-selection-interaction/simulations), they were not compared with either alone, and cooperation did not start rare.
-
-[Evidence So Far](/evidence-so-far) gives the details and the grade of every experiment.
+Where each question stands is on two pages: [Highlights](/highlights) gives the main results in short, shown and not shown, and [Evidence So Far](/evidence-so-far#bottom-line) gives the status of both questions and the grade of every experiment. The goal has not been reached.
 
 ## Where to Start
 
