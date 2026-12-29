@@ -65,7 +65,7 @@ The map grades the first question in levels. Cooperation that arises, spreading 
   <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> The research map: two questions and the goal that joins them, each studied in worlds of rising realism. Click it for the <a href="/evidence-so-far#experiment-map">colour map of all experiments</a>, coloured by outcome, with each experiment's level.</figcaption>
 </figure>
 
-Where each question stands is on two pages: [Highlights](/highlights) gives the main results in short, shown and not shown, and [Evidence So Far](/evidence-so-far#bottom-line) gives the status of both questions and the grade of every experiment. The goal has not been reached.
+Where each question stands is on two pages: [Highlights](/highlights) gives the main results in short, shown and not shown, and [Evidence So Far](/evidence-so-far#bottom-line) gives the status of both questions and the grade of every experiment.
 
 ## Where to Start
 
