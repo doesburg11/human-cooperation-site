@@ -3,7 +3,7 @@ id: kin-selection-progress
 title: "Kin Selection: Definition and Progress"
 description: "What this site counts as kin selection, and a step-by-step record of how far the experiments came towards establishing it in a full ecological setting; both kin lines are closed."
 sidebar_label: "Kin Selection: Definition and Progress"
-sidebar_position: 5.1
+sidebar_position: 1.1
 slug: /evolved-cooperation/kin-selection-progress
 ---
 

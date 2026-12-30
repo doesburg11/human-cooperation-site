@@ -15,7 +15,7 @@ The items follow the two questions of the [front page](/#the-questions): coopera
 
 **Shown, in the models tested**
 
-- In two models outside PredPreyGrass, costly help reached level 1, the highest level of the research framework, against the two kinds of defector tested and with the benefit of helping assumed: it arose, and it lasted while those defectors kept arriving. In the island model it arose from a single rare helper and held in 20 of 20 long runs. In the reputation model it arose and held in 177 of 200 runs from no helping at all, and from a rare start in only 30 of 200 ([item 1](#1-costly-help-arose-and-lasted-in-two-models-outside-predpreygrass)).
+- In two models outside PredPreyGrass, costly help reached level 1, the highest level of the research framework, against the two kinds of defector tested and with the benefit of helping assumed: it arose, and it lasted while those defectors kept arriving. In the island model it arose from a single rare helper and held in 20 of 20 long runs. In the reputation model it arose and held in 177 of 200 runs from no helping at all, and from a rare start in only 30 of 200 ([item 1](#level-1-results)).
 - In other simpler models, costly help lasted or spread when it was assumed to be worth several times its cost and went mostly to other helpers or to relatives (items [4](#4-memory-and-reputation-kept-costly-help-going-in-simpler-models), [5](#5-costly-help-to-relatives-spread-under-narrow-conditions), [6](#6-ethnocentrism-fell-when-colour-stopped-tracking-descent) and [7](#7-help-that-pays-the-helper-back-spread-most-reliably)).
 - Learning hunters approached prey with a partner more often than chance, in a hunt that needs two ([item 3](#3-hunters-approached-prey-in-pairs-where-a-catch-needs-two)).
 - Evolution and learning together kept populations alive longer than either alone ([item 8](#8-evolution-and-learning-together-beat-either-alone)).
@@ -35,7 +35,7 @@ Terms used below: *pre-registered* means that the test and its pass mark were wr
 
 ## Question 1: When Does Cooperation Arise, and When Does It Last? {/* #question-1 */}
 
-### 1. Costly Help Arose and Lasted in Two Models Outside PredPreyGrass
+### 1. Costly Help Arose and Lasted in Two Models Outside PredPreyGrass {/* #level-1-results */}
 
 Two models reach level 1 of the research framework, with a dilemma. Level 1 asks three things: that costly help can spread from a rare start, that once common it holds against the defectors tested, and that it keeps holding while those defectors keep arriving. How often a rare start succeeded differs between the two models (below). In both, helping was lost in the control: with juveniles shuffled across patches, or with reputations shuffled. Neither model is PredPreyGrass.
 
@@ -112,7 +112,7 @@ In [Trial 15](/learning-selection-interaction/predpreygrass-continuous/evolving-
 
 ## Rebuilt Models and Lessons
 
-### 10. Published Results Rebuilt Here
+### 10. Published Models Rebuilt Here
 
 **Reproduced**
 

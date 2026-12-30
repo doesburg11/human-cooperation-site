@@ -281,7 +281,7 @@ Multi-agent settings add something single-agent reinforcement learning does not 
 
 - [**Learned Cooperation:**](/learned-cooperation) asks how cooperative behavior can be acquired within a lifetime through adaptation and experience.
 
-- [**Interaction Evolved-Learned Cooperation:**](/learning-selection-interaction/theory) connects those two timescales and explores how evolution and learning interact.
+- [**Nature and Nurture Combined: the Theory:**](/learning-selection-interaction/theory) connects those two timescales and explores how evolution and learning interact.
 
 ---
 

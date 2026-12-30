@@ -11,7 +11,7 @@ import GithubLink from '@site/src/components/GithubLink';
 
 <GithubLink href="https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/spatial_altruism" />
 
-<div className="site-box">Spatial Altruism is this site's foundational replication of Mitteldorf & Wilson's (2000) population-viscosity model. It asks a deceptively simple question: **how can an altruistic inherited trait survive when selfish competitors enjoy the same local benefit without paying the altruist cost?**</div>
+<div className="site-box">Spatial Altruism is this site's rebuild of Mitteldorf & Wilson's (2000) population-viscosity model. It asks a deceptively simple question: **how can an altruistic inherited trait survive when selfish competitors enjoy the same local benefit without paying the altruist cost?**</div>
 
 The page is easiest to read as a sequence: first the baseline case in which selfishness wins, then the local update rule that produces that result, then the harsher setting in which altruist clusters can survive better.
 
@@ -264,9 +264,9 @@ Both still figures on this page and the replay use that same plain `steady_state
 
 The culling figures later on the page describe an extension of the model, not the mechanism shown in these steady-state displays.
 
-## Why This Is A Foundational Replication, Not An Ecological Models Case Study
+## Why This Is a Published Model Rebuilt, Not an Ecological Models Case Study {/* #why-this-is-a-foundational-replication-not-an-ecological-models-case-study */}
 
-This model belongs under Evolved Cooperation because it studies cooperation through inherited variation and selection across generations, same as [Cooperative Hunting](/evolved-cooperation/cooperative-hunting), [Spatial Prisoner's Dilemma](/evolved-cooperation/spatial-prisoners-dilemma), and [Retained Benefit](/evolved-cooperation/retained-benefit) in the site's Ecological Models set. But it is filed separately, under Foundational Replications, alongside [Ackley & Littman (1994)](/evolved-cooperation/ackley-littman-1994), rather than grouped with those three.
+This model belongs under Evolved Cooperation because it studies cooperation through inherited variation and selection across generations, same as [Cooperative Hunting](/evolved-cooperation/cooperative-hunting), [Spatial Prisoner's Dilemma](/evolved-cooperation/spatial-prisoners-dilemma), and [Retained Benefit](/evolved-cooperation/retained-benefit) in the site's Ecological Models set. But it is filed separately, under Published Models Rebuilt, alongside [Ackley & Littman (1994)](/evolved-cooperation/ackley-littman-1994), rather than grouped with those three.
 
 The distinction is what the page is actually doing:
 
@@ -275,7 +275,7 @@ The distinction is what the page is actually doing:
 
 **How well it matches the paper.** The paper's Table 2 lists, for fifteen settings with empty sites, the benefit at which neither altruists nor selfish individuals win. A check on 2026-12-17 ran the model around those values, from equal numbers of both types ([details](https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/spatial_altruism/README.md#check-against-the-paper-2026-12-17)). At 0.9 times the paper's benefit, selfish individuals were the larger group after 4,000 generations in 117 of 120 runs. At 1.1 times, altruists were the larger group in all 120. So the advantage changes sides close to the paper's value in all fifteen settings. The settings of Displays 1 and 2 on this page are the site's own demo settings, not the paper's.
 
-There is no material model addition here beyond what the paper itself already specifies. The "Culling Variants" and "Culling Experiment" sections below extend the site's own analysis of the paper's own disturbance variants; they do not add a new mechanism the paper didn't already describe. That is precisely what "foundational replication" means on this site, and why this page moved out of Ecological Models once that became clear.
+There is no material model addition here beyond what the paper itself already specifies. The "Culling Variants" and "Culling Experiment" sections below extend the site's own analysis of the paper's own disturbance variants; they do not add a new mechanism the paper didn't already describe. That is precisely what "published model rebuilt" means on this site, and why this page moved out of Ecological Models once that became clear.
 
 ## Culling Variants
 

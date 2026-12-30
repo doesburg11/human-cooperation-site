@@ -1,12 +1,12 @@
 ---
 id: interaction-evolved-learned-cooperation
-title: Interaction Evolved-Learned Cooperation
+title: "Nature and Nurture Combined: the Theory"
 description: "The two-timescale theory behind this section: within-lifetime learning (nurture) and selection across generations (nature), and how simulations study the two together."
 sidebar_position: 1
 slug: /learning-selection-interaction/theory
 ---
 
-# Interaction Evolved-Learned Cooperation
+# Nature and Nurture Combined: the Theory
 
 ## A Two-Timescale Theory of Cooperation
 

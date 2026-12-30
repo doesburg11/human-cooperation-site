@@ -21,7 +21,7 @@ export default {
         },
         {
           type: 'category',
-          label: 'Interaction Evolved-Learned Cooperation',
+          label: 'Nature and Nurture Combined: the Theory',
           link: { type: 'doc', id: 'learning-selection-interaction/interaction-evolved-learned-cooperation/interaction-evolved-learned-cooperation' },
           collapsed: false,
           items: [
@@ -50,10 +50,9 @@ export default {
             {
               type: 'category',
               label: 'PredPreyGrass',
-              link: { type: 'generated-index' },
+              link: { type: 'doc', id: 'learning-selection-interaction/interaction-evolved-learned-cooperation/predpreygrass/predpreygrass' },
               collapsed: true,
               items: [
-                'learning-selection-interaction/interaction-evolved-learned-cooperation/predpreygrass/predpreygrass',
                 'learning-selection-interaction/interaction-evolved-learned-cooperation/predpreygrass/predpreygrass-energy-entropy',
                 'learning-selection-interaction/interaction-evolved-learned-cooperation/predpreygrass/evolution-boundary-predpreygrass',
                 'learning-selection-interaction/interaction-evolved-learned-cooperation/predpreygrass/marl-challenges-predpreygrass',
@@ -64,7 +63,7 @@ export default {
         },
         {
           type: 'category',
-          label: '1a. Cooperation Through Evolution',
+          label: '1a. Evolved Cooperation',
           link: { type: 'doc', id: 'evolved-cooperation/evolved-cooperation' },
           collapsed: false,
           items: [
@@ -73,7 +72,7 @@ export default {
         },
         {
           type: 'category',
-          label: '1b. Cooperation Through Learning',
+          label: '1b. Learned Cooperation',
           link: { type: 'doc', id: 'learned-cooperation/learned-cooperation' },
           collapsed: false,
           items: [
@@ -95,7 +94,7 @@ export default {
             },
             {
               type: 'category',
-              label: 'Foundational Replications',
+              label: 'Published Models Rebuilt',
               collapsed: true,
               items: [
                 'learned-cooperation/foundational-replications/foerster2018',
@@ -129,7 +128,7 @@ export default {
         },
         {
           type: 'category',
-          label: 'Goal: Cooperation From Both',
+          label: 'Goal: Cooperation From Both Together',
           collapsed: false,
           items: [
             {
@@ -151,7 +150,7 @@ export default {
     },
     {
       type: 'category',
-      label: 'Research Log & Archive',
+      label: 'Trial Log and Related Research',
       collapsed: false,
       items: [
         'learning-selection-interaction/interaction-evolved-learned-cooperation/research-log/darwin-baldwin-trial-log',

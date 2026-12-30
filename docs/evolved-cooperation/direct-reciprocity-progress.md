@@ -3,7 +3,7 @@ id: direct-reciprocity-progress
 title: "Direct Reciprocity: Definition and Progress"
 description: "What this site counts as direct reciprocity, and a stage-by-stage record of a ladder from a Moran model towards reciprocal sharing in a PredPreyGrass-style ecology, now closed."
 sidebar_label: "Direct Reciprocity: Definition and Progress"
-sidebar_position: 5.2
+sidebar_position: 1.2
 slug: /evolved-cooperation/direct-reciprocity-progress
 ---
 

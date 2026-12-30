@@ -1,8 +1,9 @@
 {
-  "label": "Foundational Replications",
+  "label": "Published Models Rebuilt",
   "position": 4,
   "link": {
-    "type": "generated-index"
+    "type": "generated-index",
+    "slug": "/category/foundational-replications"
   },
   "collapsed": true
 }

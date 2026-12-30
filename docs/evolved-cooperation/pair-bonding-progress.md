@@ -3,7 +3,7 @@ id: pair-bonding-progress
 title: "Pair Bonding: Definition and Progress"
 description: "What this site counts as pair bonding, and a step-by-step record of a line asking when males provide food for the mothers of their children, from a Gavrilets (2012) rebuild onwards."
 sidebar_label: "Pair Bonding: Definition and Progress"
-sidebar_position: 5.4
+sidebar_position: 1.4
 slug: /evolved-cooperation/pair-bonding-progress
 ---
 

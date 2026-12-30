@@ -3,7 +3,7 @@ id: indirect-reciprocity-progress
 title: "Indirect Reciprocity: Definition and Progress"
 description: "What this site counts as indirect reciprocity, and a stage-by-stage record of a ladder from Nowak's threshold model towards an ecological setting, closed on 2026-12-02."
 sidebar_label: "Indirect Reciprocity: Definition and Progress"
-sidebar_position: 5.3
+sidebar_position: 1.3
 slug: /evolved-cooperation/indirect-reciprocity-progress
 ---
 

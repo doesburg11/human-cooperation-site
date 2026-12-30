@@ -24,7 +24,7 @@ Each table has a **Process** column that says how behavior changes in the model:
 - **Learning**: within-lifetime adaptation only, with no evolutionary component.
 - **Evolution + Learning**: both act in the same model. That the two can work better together than either alone is the site's central two-timescale claim.
 
-For the cooperation models, "met" in a row means the model met its own registered test. By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md) (level 3: cooperation arises from rare; level 2: once common it lasts against the defectors tested; level 1: both, while defectors keep arising) two models reach a level, both level 1, both outside PredPreyGrass, both against unconditional defectors and half-helpers only, and both with the benefit of helping assumed: the island model of Kanwal and Gardner at 1,000 breeders with two per patch (Display 4), and the grid model of the indirect-reciprocity ladder at 320 cells (Display 2), where helping arose and held in 177 of 200 runs from no helping at all, and from a rare start rose in only 30 of 200 runs and then held in all 30. For some others, partial tests point to a level. The grades are in the [Experiment Map](/evidence-so-far#experiment-map), which can also arrange them by level.
+For the cooperation models, "met" in a row means the model met its own registered test. That is not a grade. This page gives no grades: the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md) (level 3: cooperation arises from rare; level 2: once common it lasts against the defectors tested; level 1: both, while defectors keep arising) are given in the [Experiment Map](/evidence-so-far#experiment-map), which can arrange the models by level, and the models that reach a level are described in [Highlights](/highlights#level-1-results).
 
 Some tables list **published models rebuilt here** from scratch. Not every one of them reproduces its paper's main claim, and some did not test it; where that is so, the row says it.
 
@@ -68,7 +68,7 @@ The two versions of the project's main world. Experiments on both questions run 
   <figcaption className="site-table-caption"><strong>Display 1:</strong> The PredPreyGrass worlds, on a grid and in continuous space.</figcaption>
 </figure>
 
-## 1a. Cooperation Through Evolution {/* #1-cooperation-through-evolution */}
+## 1a. Evolved Cooperation {/* #1-cooperation-through-evolution */}
 
 ### Nowak Mechanisms {/* #nowak-mechanisms */}
 
@@ -101,13 +101,13 @@ Five models built on shared Moran-process code, one per classical mechanism for 
         <tr>
           <td>Direct Reciprocity</td>
           <td>Evolution</td>
-          <td>Cooperation sustained by repeated encounters: a cooperator can reward or punish the same partner next round, but only if they meet again. A stepwise ladder towards a predator-prey-grass ecology, each stage against a shuffled-memory control, is on <a href="/evolved-cooperation/direct-reciprocity-progress">Direct Reciprocity: Definition and Progress</a> (all main stages through stage 20 met their own tests, assuming a gift worth three times its cost, partial tests pointing to level 2; closed 2026-12-08 after gifts that only move energy failed in three pilots; a port into the PredPreyGrass world stopped at its first screen, so direct reciprocity is not established there).</td>
+          <td>Cooperation sustained by repeated encounters: a cooperator can reward or punish the same partner next round, but only if they meet again. A stepwise ladder towards a predator-prey-grass ecology, each stage against a shuffled-memory control, is on <a href="/evolved-cooperation/direct-reciprocity-progress">Direct Reciprocity: Definition and Progress</a> (all main stages through stage 20 met their own tests, assuming a gift worth three times its cost; closed 2026-12-08 after gifts that only move energy failed in three pilots; a port into the PredPreyGrass world stopped at its first screen, so direct reciprocity is not established there).</td>
           <td><a href="/evolved-cooperation/direct-reciprocity">Direct Reciprocity</a></td>
         </tr>
         <tr>
           <td>Indirect Reciprocity</td>
           <td>Evolution</td>
-          <td>Cooperation sustained by reputation: agents help others whose public reputation signals they are good cooperators, without needing repeated encounters. A stepwise ladder, with shuffled reputations as the control, is on <a href="/evolved-cooperation/indirect-reciprocity-progress">Indirect Reciprocity: Definition and Progress</a> (met its own tests through stage 29, a grid with energy, food and starvation, assuming a gift worth three times its cost; the stages of the ladder are partial tests; later registered tests in that grid model, at 320 cells, reach level 1, with a dilemma, against unconditional defectors and half-helpers: from no helping at all, helping arose and held in 177 of 200 runs, and from a rare start in only 30 of 200, where it then held in all 30; some stages were missed on the way, among them the first with private opinions; closed 2026-12-02 for the path to PredPreyGrass, after helping also lasted with shuffled reputations in a screen in the PredPreyGrass world and in one of two prey settings of a screen with living prey, so indirect reciprocity is not established there).</td>
+          <td>Cooperation sustained by reputation: agents help others whose public reputation signals they are good cooperators, without needing repeated encounters. A stepwise ladder, with shuffled reputations as the control, is on <a href="/evolved-cooperation/indirect-reciprocity-progress">Indirect Reciprocity: Definition and Progress</a> (met its own tests through stage 29, a grid with energy, food and starvation, assuming a gift worth three times its cost; later registered tests in that grid model are described in <a href="/highlights#level-1-results">Highlights, item 1</a>; some stages were missed on the way, among them the first with private opinions; closed 2026-12-02 for the path to PredPreyGrass, after helping also lasted with shuffled reputations in a screen in the PredPreyGrass world and in one of two prey settings of a screen with living prey, so indirect reciprocity is not established there).</td>
           <td><a href="/evolved-cooperation/indirect-reciprocity">Indirect Reciprocity</a></td>
         </tr>
         <tr>
@@ -171,7 +171,7 @@ Three case studies that embed a cooperation problem inside a spatial, ecological
         <tr>
           <td>Kin Selection Ladder</td>
           <td>Evolution</td>
-          <td>A stepwise programme that rebuilds the kin-selection Moran model towards an ecological one, adding one pre-registered ingredient at a time (overlapping generations, costly help, parental care, survival, ages, energy, limited food, empty space; the empty-space step, step 5, did not meet its test on the lattice, and was later met three times in a ported empty-site island model: help to patch-mates, help among non-offspring relatives, and help to own offspring after they settle; the steps with costly help are partial tests pointing to level 3; the ladder ended there, 2026-11-26) and testing at each step whether helping spreads from rare under the tested settings. Movement in search of food, part of the stated goal, was never added; a later attempt in PredPreyGrass was closed on 2026-12-16 before a help gene was built. Its steps appear in the <a href="/evolved-cooperation/kin-selection-progress">stepwise table</a> on Kin Selection: Definition and Progress.</td>
+          <td>A stepwise programme that rebuilds the kin-selection Moran model towards an ecological one, adding one pre-registered ingredient at a time (overlapping generations, costly help, parental care, survival, ages, energy, limited food, empty space; the empty-space step, step 5, did not meet its test on the lattice, and was later met three times in a ported empty-site island model: help to patch-mates, help among non-offspring relatives, and help to own offspring after they settle; the ladder ended there, 2026-11-26) and testing at each step whether helping spreads from rare under the tested settings. Movement in search of food, part of the stated goal, was never added; a later attempt in PredPreyGrass was closed on 2026-12-16 before a help gene was built. Its steps appear in the <a href="/evolved-cooperation/kin-selection-progress">stepwise table</a> on Kin Selection: Definition and Progress.</td>
           <td><a href="/evolved-cooperation/kin-selection-progress#the-ladder-in-detail">Kin Selection Ladder</a></td>
         </tr>
       </tbody>
@@ -205,7 +205,7 @@ From-scratch rebuilds of named papers in which cooperation, or behavior close to
         <tr>
           <td>Kanwal &amp; Gardner (2022) — Viscosity and Altruism</td>
           <td>Evolution</td>
-          <td>Whether costly help to patch-mates can evolve when juveniles leave crowded patches more often, which relieves competition among relatives. The authors' code, run unchanged on their full grid, met all criteria set in advance. In later pre-registered tests with a port of that code, the model reaches level 1, with a dilemma, at 1,000 breeders with two per patch, against unconditional defectors and half-helpers: helping arises from a single rare helper, lasts once common, and held in 20 of 20 long runs while these defectors kept arriving. The benefit of helping is assumed by the model's survival rule; the model has a fixed number of breeders, no energy and no movement. With five breeders per patch it is not level 1.</td>
+          <td>Whether costly help to patch-mates can evolve when juveniles leave crowded patches more often, which relieves competition among relatives. The authors' code, run unchanged on their full grid, met all criteria set in advance. Later pre-registered tests with a port of that code, at 1,000 breeders with two and with five breeders per patch, asked whether helping arises from a single rare helper, lasts once common, and holds while defectors keep arriving; the outcomes, which differ between the two settings, are described in <a href="/highlights#level-1-results">Highlights, item 1</a>. The benefit of helping is assumed by the model's survival rule; the model has a fixed number of breeders, no energy and no movement.</td>
           <td><a href="/evolved-cooperation/kin-selection-progress#external-check-kanwal-and-gardner-2022">Kanwal &amp; Gardner (2022)</a></td>
         </tr>
         <tr>
@@ -250,7 +250,7 @@ From-scratch rebuilds of named papers in which cooperation, or behavior close to
   <figcaption className="site-table-caption"><strong>Display 4:</strong> Published models of evolved cooperation, rebuilt from scratch (Kanwal and Gardner: the authors' code and a port of it).</figcaption>
 </figure>
 
-## 1b. Cooperation Through Learning {/* #1-cooperation-through-learning */}
+## 1b. Learned Cooperation {/* #1-cooperation-through-learning */}
 
 ### Models Built for This Site
 
@@ -289,13 +289,13 @@ The [Prisoner's Dilemma](/learned-cooperation/prisoners-dilemma) and [Repeated P
         <tr>
           <td>Stag Hunt and Restraint</td>
           <td>Learning</td>
-          <td>Whether hunters learn to hunt together and to leave enough prey for later. Group hunting was learned where it paid, above chance (a partial test pointing to level 3); restraint never was.</td>
+          <td>Whether hunters learn to hunt together and to leave enough prey for later. Group hunting was learned where it paid, above chance; restraint never was.</td>
           <td><a href="/learning-selection-interaction/predpreygrass-continuous/stag-hunt">The Stag Hunt and Restraint</a></td>
         </tr>
         <tr>
           <td>Deer Stag Hunt</td>
           <td>Learning</td>
-          <td>A repeat, set in advance, of the one world above where cooperation and coexistence went together: an adult deer can be caught only by two hunters. In six pre-registered training runs, hunters approached adult deer with a partner near more often than chance. Both hunters gain, so this is mutual benefit, not a test against cheaters: a partial test pointing to level 3, no dilemma.</td>
+          <td>A repeat, set in advance, of the one world above where cooperation and coexistence went together: an adult deer can be caught only by two hunters. In six pre-registered training runs, hunters approached adult deer with a partner near more often than chance. Both hunters gain, so this is mutual benefit, not a test against cheaters.</td>
           <td><a href="/learning-selection-interaction/predpreygrass-continuous/deer-stag-hunt">A Replicated Stag Hunt</a></td>
         </tr>
       </tbody>
