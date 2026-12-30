@@ -24,7 +24,7 @@ Each table has a **Process** column that says how behavior changes in the model:
 - **Learning**: within-lifetime adaptation only, with no evolutionary component.
 - **Evolution + Learning**: both act in the same model. That the two can work better together than either alone is the site's central two-timescale claim.
 
-For the cooperation models, "met" in a row means the model met its own registered test. By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md) (level 3: cooperation arises from rare; level 2: once common it lasts against the defectors tested; level 1: both, while defectors keep arising) no model graded on 2026-12-19 reaches a level; for some, partial tests point to one. The grades are in the [Experiment Map](/evidence-so-far#experiment-map), which can also arrange them by level.
+For the cooperation models, "met" in a row means the model met its own registered test. By the levels of the [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md) (level 3: cooperation arises from rare; level 2: once common it lasts against the defectors tested; level 1: both, while defectors keep arising) two models reach a level, both level 1, both outside PredPreyGrass, both against unconditional defectors and half-helpers only, and both with the benefit of helping assumed: the island model of Kanwal and Gardner at 1,000 breeders with two per patch (Display 4), and the grid model of the indirect-reciprocity ladder at 320 cells (Display 2), where helping arose and held in 177 of 200 runs from no helping at all, and from a rare start rose in only 30 of 200 runs and then held in all 30. For some others, partial tests point to a level. The grades are in the [Experiment Map](/evidence-so-far#experiment-map), which can also arrange them by level.
 
 Some tables list **published models rebuilt here** from scratch. Not every one of them reproduces its paper's main claim, and some did not test it; where that is so, the row says it.
 
@@ -107,7 +107,7 @@ Five models built on shared Moran-process code, one per classical mechanism for 
         <tr>
           <td>Indirect Reciprocity</td>
           <td>Evolution</td>
-          <td>Cooperation sustained by reputation: agents help others whose public reputation signals they are good cooperators, without needing repeated encounters. A stepwise ladder, with shuffled reputations as the control, is on <a href="/evolved-cooperation/indirect-reciprocity-progress">Indirect Reciprocity: Definition and Progress</a> (met its own tests through stage 29, a grid with energy, food and starvation, assuming a gift worth three times its cost; partial tests point to level 2 for stages 2 to 19 and to level 1 for stages 20 to 29 with the spread of stage 30; some stages were missed on the way, among them the first with private opinions; closed 2026-12-02, after helping also lasted with shuffled reputations in a screen in the PredPreyGrass world and in one of two prey settings of a screen with living prey, so indirect reciprocity is not established there).</td>
+          <td>Cooperation sustained by reputation: agents help others whose public reputation signals they are good cooperators, without needing repeated encounters. A stepwise ladder, with shuffled reputations as the control, is on <a href="/evolved-cooperation/indirect-reciprocity-progress">Indirect Reciprocity: Definition and Progress</a> (met its own tests through stage 29, a grid with energy, food and starvation, assuming a gift worth three times its cost; the stages of the ladder are partial tests; later registered tests in that grid model, at 320 cells, reach level 1, with a dilemma, against unconditional defectors and half-helpers: from no helping at all, helping arose and held in 177 of 200 runs, and from a rare start in only 30 of 200, where it then held in all 30; some stages were missed on the way, among them the first with private opinions; closed 2026-12-02 for the path to PredPreyGrass, after helping also lasted with shuffled reputations in a screen in the PredPreyGrass world and in one of two prey settings of a screen with living prey, so indirect reciprocity is not established there).</td>
           <td><a href="/evolved-cooperation/indirect-reciprocity">Indirect Reciprocity</a></td>
         </tr>
         <tr>
@@ -182,7 +182,7 @@ Three case studies that embed a cooperation problem inside a spatial, ecological
 
 ### Published Models Rebuilt: Evolution
 
-From-scratch rebuilds of named papers in which cooperation, or behavior close to it, changes by selection on inherited or cultural variants.
+From-scratch rebuilds of named papers in which cooperation, or behavior close to it, changes by selection on inherited or cultural variants. One row is not a rebuild: for Kanwal and Gardner (2022) the authors' own code was run, and then a port of it checked against their runs.
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
@@ -202,6 +202,12 @@ From-scratch rebuilds of named papers in which cooperation, or behavior close to
         </tr>
       </thead>
       <tbody>
+        <tr>
+          <td>Kanwal &amp; Gardner (2022) — Viscosity and Altruism</td>
+          <td>Evolution</td>
+          <td>Whether costly help to patch-mates can evolve when juveniles leave crowded patches more often, which relieves competition among relatives. The authors' code, run unchanged on their full grid, met all criteria set in advance. In later pre-registered tests with a port of that code, the model reaches level 1, with a dilemma, at 1,000 breeders with two per patch, against unconditional defectors and half-helpers: helping arises from a single rare helper, lasts once common, and held in 20 of 20 long runs while these defectors kept arriving. The benefit of helping is assumed by the model's survival rule; the model has a fixed number of breeders, no energy and no movement. With five breeders per patch it is not level 1.</td>
+          <td><a href="/evolved-cooperation/kin-selection-progress#external-check-kanwal-and-gardner-2022">Kanwal &amp; Gardner (2022)</a></td>
+        </tr>
         <tr>
           <td>Ackley &amp; Littman (1994)</td>
           <td>Evolution</td>
@@ -241,7 +247,7 @@ From-scratch rebuilds of named papers in which cooperation, or behavior close to
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 4:</strong> Published models of evolved cooperation, rebuilt from scratch.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 4:</strong> Published models of evolved cooperation, rebuilt from scratch (Kanwal and Gardner: the authors' code and a port of it).</figcaption>
 </figure>
 
 ## 1b. Cooperation Through Learning {/* #1-cooperation-through-learning */}
