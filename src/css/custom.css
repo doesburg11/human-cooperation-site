@@ -238,7 +238,8 @@
   background-color: #F8D7DA;
   border-color: #E8B4B8;
 }
-.site-box > :last-child { margin-bottom: 0; }
+/* !important: the theme's paragraph margin outranks this rule in the built CSS (cascade-layer polyfill). */
+.site-box > :last-child { margin-bottom: 0 !important; }
 
 /* Cards with a navy title bar (evidence boxes on the Nowak overview). */
 .site-card { border: 1px solid #D6E4F5; overflow: hidden; }
