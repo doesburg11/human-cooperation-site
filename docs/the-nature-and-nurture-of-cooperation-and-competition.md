@@ -6,6 +6,8 @@ hide_title: true
 sidebar_position: 1
 slug: /
 ---
+import ResearchMapOverview from '@site/src/components/ResearchMapOutcomes/Overview';
+
 <figure className="home-hero-banner">
   <img
     src="/img/the-nature-and-nurture-of-cooperation-and-competition/display-0.svg"
@@ -57,12 +59,8 @@ Display 1 places the questions in worlds of rising realism: simple worlds that i
 The map grades the first question in levels. Cooperation that arises, spreading from a few cooperators faster than chance would allow and faster than without the protecting mechanism, is level 3. Cooperation that lasts, holding once common because the rare cheaters introduced do not pay or spread, is level 2. Both together, while cheaters keep turning up, is level 1, the highest.
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
-  <a href="/evidence-so-far#experiment-map" aria-label="Open the colour map of all experiments"><img
-    src="/img/the-nature-and-nurture-of-cooperation-and-competition/research-map.svg"
-    alt="Display 1: Research map with two questions and one goal as rows (the first split into nature and nurture), and simple worlds, ecological worlds and PredPreyGrass as columns"
-    style={{ width: '100%' }}
-  /></a>
-  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> The research map: two questions and the goal that joins them, each studied in worlds of rising realism. Click it for the <a href="/evidence-so-far#experiment-map">colour map of all experiments</a>, coloured by outcome, with each experiment's level.</figcaption>
+  <ResearchMapOverview />
+  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> The research map: two questions and the goal that joins them, each studied in worlds of rising realism. Each square is one entry of the <a href="/evidence-so-far#experiment-map">Experiment Map</a> (not always a single experiment), coloured by outcome. Green does not mean that a level was reached: a ring marks the entries that reached one. Click a cell for its entries.</figcaption>
 </figure>
 
 Where each question stands is on two pages: [Highlights](/highlights) gives the main results in short, shown and not shown, and [Evidence So Far](/evidence-so-far#bottom-line) gives the status of both questions and the grade of every experiment.

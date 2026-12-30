@@ -10,6 +10,7 @@
   --rm-no-bg: #fbe7e5;
   --rm-na: #6b7684;
   --rm-na-bg: #eef0f3;
+  --rm-target: #0f3368;
   font-size: 15px;
   line-height: 1.45;
   text-align: left;
@@ -27,6 +28,7 @@
   --rm-no-bg: #3a1714;
   --rm-na: #9aa4b1;
   --rm-na-bg: #1d2532;
+  --rm-target: #cfe0f7;
 }
 
 .totals {
@@ -115,6 +117,16 @@
 .goal {
   outline: 3px dashed var(--rm-no);
   outline-offset: -3px;
+}
+
+/* A cell is an anchor (cells.js): a link from the front page's research map
+   stops with the row's header still in view, and outlines the cell. */
+.cell {
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 56px);
+}
+
+.target {
+  box-shadow: 0 0 0 3px var(--rm-target);
 }
 
 .world { font-size: 14px; }

@@ -1,6 +1,9 @@
-import React, {useState} from 'react';
+import React, {useEffect, useState} from 'react';
 import Link from '@docusaurus/Link';
+import {useLocation} from '@docusaurus/router';
+import useBrokenLinks from '@docusaurus/useBrokenLinks';
 import data from './experiments.json';
+import {cellId} from './cells';
 import styles from './styles.module.css';
 
 // The research map of the front page (Display 1 there), with every experiment
@@ -186,6 +189,18 @@ export default function ResearchMapOutcomes() {
   const [openAll, setOpenAll] = useState(false);
   const [view, setView] = useState('map');
   const all = data.entries;
+  // Each cell of the map has an anchor (cells.js), which the front page's
+  // research map links to. The anchors are registered for the build's link
+  // check, and the cell a link points at is outlined. The hash is read
+  // after mounting, because the prerendered page does not know it, and is
+  // compared as written: the anchors are plain ASCII, so nothing is decoded.
+  const brokenLinks = useBrokenLinks();
+  PROCESSES.forEach(([p]) => WORLDS.forEach(([w]) => brokenLinks.collectAnchor(cellId(p, w))));
+  const {hash} = useLocation();
+  const [target, setTarget] = useState(null);
+  useEffect(() => {
+    setTarget(hash ? hash.slice(1) : null);
+  }, [hash]);
   return (
     <div className={styles.wrap}>
       <div className={styles.totals}>
@@ -268,7 +283,10 @@ export default function ResearchMapOutcomes() {
               return (
                 <div
                   key={w}
-                  className={`${styles.cell} ${p === 'goal' && w === 'p' ? styles.goal : ''}`}>
+                  id={cellId(p, w)}
+                  className={`${styles.cell} ${p === 'goal' && w === 'p' ? styles.goal : ''} ${
+                    target === cellId(p, w) ? styles.target : ''
+                  }`}>
                   <div className={styles.world}>
                     <b>{world}</b> <span>{sub}</span>
                   </div>
