@@ -252,3 +252,8 @@ After this section, there are three natural directions:
 1. **Toward broader social cooperation**: [Cooperation](/cooperation-in-perspective)
 2. **Toward inherited cooperation (nature)**: [Evolved Cooperation Theory](/evolved-cooperation)
 3. **Toward the bridge between both**: [Nature and Nurture Combined: the Theory](/learning-selection-interaction/theory)
+
+## References
+
+- Foerster, J., Chen, R. Y., Al-Shedivat, M., Whiteson, S., Abbeel, P., and Mordatch, I. (2018). *Learning with opponent-learning awareness*. *Proceedings of AAMAS 2018*, 122–130.
+- Leibo, J. Z., Zambaldi, V., Lanctot, M., Marecki, J., and Graepel, T. (2017). *Multi-agent reinforcement learning in sequential social dilemmas*. *Proceedings of AAMAS 2017*, 464–473. arXiv:1702.03037

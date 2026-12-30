@@ -145,3 +145,6 @@ With 80 rounds per generation, cooperation reached about 98% within about 10 gen
 
 **One reading is that the two timescales reinforce each other in the repeated case** (not tested: no run switches learning or evolution off). Learning makes cooperation individually rational *within* a lifetime. Evolution then favors the inherited traits (`trust_prior`, `responsiveness`) that make that learning work most effectively. In the one-shot case, the fast timescale provides no useful signal, so evolution strips away cooperative predispositions entirely.
 
+## References
+
+- No external references cited.

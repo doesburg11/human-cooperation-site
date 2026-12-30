@@ -140,3 +140,6 @@ Agents inherit and mutate four RL parameters:
 
 For the broader interpretation, see [Appendix: Strategic and psychological interpretation](./appendices#strategic-and-psychological-interpretation).
 
+## References
+
+- No external references cited.

@@ -160,3 +160,7 @@ The [theory page](/learning-selection-interaction/theory) sets out a broader con
 	</div>
 	<figcaption className="site-table-caption"><strong>Display 2:</strong> Theory–simulation correspondence. "Shown in the runs" means seen in the simulations, which were not tests set in advance (one seed). By the levels of the <a href="https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md">research framework</a> these models are demonstrations and reach no level: cooperation did not start rare, and no named defectors were introduced (<a href="/evidence-so-far#experiment-map">Experiment Map</a>).</figcaption>
 </figure>
+
+## References
+
+- No external references cited.

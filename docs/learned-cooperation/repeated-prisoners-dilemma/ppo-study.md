@@ -105,3 +105,8 @@ If you want to continue from this MARL bridge toward broader cooperation questio
 2. [Evolved Cooperation Theory](/evolved-cooperation) for inherited, across-generation dynamics.
 3. [Nature and Nurture Combined: the Theory](/learning-selection-interaction/theory) for the full nature-nurture coupling.
 4. [Cooperation](/cooperation-in-perspective) for a broader behavioral framing.
+
+## References
+
+- Foerster, J., Chen, R. Y., Al-Shedivat, M., Whiteson, S., Abbeel, P., and Mordatch, I. (2018). *Learning with opponent-learning awareness*. *Proceedings of AAMAS 2018*, 122–130.
+- Schulman, J., Wolski, F., Dhariwal, P., Radford, A., & Klimov, O. (2017). *Proximal policy optimization algorithms*. arXiv:1707.06347. https://arxiv.org/abs/1707.06347

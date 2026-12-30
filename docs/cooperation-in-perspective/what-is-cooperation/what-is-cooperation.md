@@ -300,7 +300,7 @@ So the figure above should be read as a **rough working estimate**, informed by 
 
 If cooperation is divided into these four forms, a rough approximation is that **shared coordination** occupies the largest portion of cooperative time in modern adult life, **norm-sustaining cooperation** forms the next largest share, and **active support** and **mutual accommodation** each occupy smaller but still important portions.
 
-### References
+## References
 
 - [U.S. Bureau of Labor Statistics, American Time Use Survey 2024 Table 2](https://www.bls.gov/news.release/atus.t02.htm)
 - [U.S. Bureau of Labor Statistics, Daily time use in households with young children in 2024](https://www.bls.gov/opub/ted/2025/daily-time-use-in-households-with-young-children-in-2024.htm)

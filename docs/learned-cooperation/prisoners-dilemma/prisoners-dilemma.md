@@ -41,3 +41,7 @@ If defection is the local optimum, then cooperation cannot be assumed. It needs 
 That mechanism often comes from repeated interaction, memory, and contingent responses.
 
 Next step: [Theory](/learned-cooperation/repeated-prisoners-dilemma)
+
+## References
+
+- No external references cited.

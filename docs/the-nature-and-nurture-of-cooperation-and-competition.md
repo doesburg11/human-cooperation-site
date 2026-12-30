@@ -91,3 +91,7 @@ Where each question stands is on two pages: [Highlights](/highlights) gives the 
 ## How the Site Is Organized
 
 The menu follows the order of reading. **Core Argument** defines the argument and its words. [**Highlights**](/highlights) gives the main results in short, [**Evidence So Far**](/evidence-so-far) grades every experiment, and [**Costly Cooperation in PredPreyGrass**](/costly-cooperation-in-predpreygrass) holds the conclusion for the project's main world. The [**Model Library**](/model-library) describes what each model isolates. **Trial Log and Related Research** keeps trial history and failures ([Darwin/Baldwin Trial Log](/learning-selection-interaction/darwin-baldwin-trial-log)) and shows where PredPreyGrass sits among related models ([Related Research](/learning-selection-interaction/related-research-predpreygrass)). Read Core Argument first; the trial log is closer to lab notes than to the argument.
+
+## References
+
+- No external references cited.

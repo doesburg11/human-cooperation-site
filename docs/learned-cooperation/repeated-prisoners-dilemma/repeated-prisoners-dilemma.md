@@ -32,3 +32,7 @@ They learn from interaction.
 Multi-Agent Reinforcement Learning (MARL) lets us test whether cooperative conventions can emerge from repeated play under bounded learning dynamics, exploration, and non-stationarity.
 
 Next step: [PPO Study](/learned-cooperation/repeated-prisoners-dilemma/ppo-study)
+
+## References
+
+- No external references cited.

@@ -54,3 +54,7 @@ Examples:
 - two firms competing may begin litigation
 - a political rivalry may escalate into open confrontation
 - a protest movement may conflict with authorities even when the issue is not a simple contest for a scarce prize
+
+## References
+
+- No external references cited.

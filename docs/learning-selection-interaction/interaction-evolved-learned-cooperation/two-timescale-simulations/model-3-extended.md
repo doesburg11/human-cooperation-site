@@ -175,3 +175,6 @@ The intended design is a social-cognitive system: *assess strangers by reputatio
 
 **The payoff (288 in repeated play) is lower than basic Q-learning's 403** after Model 2's code was fixed (2026-12-19); the two models schedule the same number of encounters and count payoffs the same way (one seed each). Refused interactions yield zero for both parties, which is one plausible reason. No run tests whether the mechanisms make cooperation more robust or exclude defectors early. One reading, not tested here, is that the three mechanisms resemble how human cooperation scales beyond small trusted groups.
 
+## References
+
+- No external references cited.

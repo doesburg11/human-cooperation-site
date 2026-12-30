@@ -275,7 +275,7 @@ These are abstract models. Read this as a tentative pointer, not a settled law.
 ## Current Case Studies
 
 The table below lists three ecological evolved-cooperation case studies; the spatial altruism lattice, the fourth
-website-facing model, is described under [Foundational Theory](/evolved-cooperation/spatial-altruism):
+website-facing model, is described under [Published Models Rebuilt](/evolved-cooperation/spatial-altruism):
 
 <EvolvedCooperationCaseStudiesTable displayNumber="2" />
 

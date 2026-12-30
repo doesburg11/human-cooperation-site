@@ -73,3 +73,12 @@ Which mechanism PredPreyGrass stands for depends on what is passed on across gen
 - **Baldwinian**: best fit for the base eco-evolutionary speed-genome experiments, where the inherited speed genome changes movement mechanics, while learned policy weights are not inherited.
 - **Lamarckian**: closest fit for variants with policy cloning, continued weights, or PBT-style copying, where learned state is copied forward.
 - **Darwinian selection without learning**: the baseline when speed affects movement and fitness, but policy behavior is blind to the genome.
+
+## References
+
+- Lindeman, R. L. (1942). The trophic-dynamic aspect of ecology. *Ecology*, 23(4), 399–417. [DOI](https://doi.org/10.2307/1930126).
+- Schulman, J., Wolski, F., Dhariwal, P., Radford, A., & Klimov, O. (2017). *Proximal policy optimization algorithms*. arXiv:1707.06347. https://arxiv.org/abs/1707.06347
+- Wikipedia contributors. ["Ecological efficiency."](https://en.wikipedia.org/wiki/Ecological_efficiency) *Wikipedia, The Free Encyclopedia*.
+- Wikipedia contributors. ["Lotka–Volterra equations."](https://en.wikipedia.org/wiki/Lotka%E2%80%93Volterra_equations) *Wikipedia, The Free Encyclopedia*.
+- Wikipedia contributors. ["Multi-agent reinforcement learning."](https://en.wikipedia.org/wiki/Multi-agent_reinforcement_learning) *Wikipedia, The Free Encyclopedia*.
+- Wikipedia contributors. ["Proximal policy optimization."](https://en.wikipedia.org/wiki/Proximal_policy_optimization) *Wikipedia, The Free Encyclopedia*.

@@ -139,3 +139,6 @@ The manipulated variable is `stranger_fraction`: the probability that each inter
 
 **One reading, not tested here: this resembles the transition in human evolutionary history.** Small stable bands (~50 people, same faces for life) → direct reciprocity and trust learning suffice. Villages, trading networks, cities (many strangers) → reputation systems, social exclusion, and forgiveness become necessary. Modern anonymous markets (completely novel partners) → reputation infrastructure (reviews, credit scores, brands, legal systems) is what makes cooperation possible at all. The simulation, with one seed per setting, is consistent with these mechanisms being adaptations to the problem of cooperating with strangers, but it does not separate evolved from cultural origins.
 
+## References
+
+- No external references cited.
