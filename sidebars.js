@@ -35,6 +35,7 @@ export default {
     },
     'highlights',
     'evidence-so-far',
+    'costly-cooperation-in-predpreygrass',
     {
       type: 'category',
       label: 'Model Library',

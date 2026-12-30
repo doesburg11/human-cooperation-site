@@ -78,7 +78,7 @@ Where each question stands is on two pages: [Highlights](/highlights) gives the 
 
 1. [Evidence So Far](/evidence-so-far) and its [colour map of all experiments](/evidence-so-far#experiment-map).
 2. [Kin Selection](/evolved-cooperation/kin-selection-progress), [Direct Reciprocity](/evolved-cooperation/direct-reciprocity-progress) and [Indirect Reciprocity](/evolved-cooperation/indirect-reciprocity-progress): three mechanisms followed step by step, including the steps that failed.
-3. [Costly Cooperation in PredPreyGrass](/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion) for what was not shown there.
+3. [Costly Cooperation in PredPreyGrass](/costly-cooperation-in-predpreygrass#conclusion) for what was not shown there.
 4. [Darwin/Baldwin Trial Log](/learning-selection-interaction/darwin-baldwin-trial-log) for the history of nature and nurture combined.
 
 **Models first**

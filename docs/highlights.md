@@ -48,7 +48,7 @@ Two models reach level 1 of the research framework, with a dilemma. Level 1 asks
 
 ### 2. Costly Cooperation Was Not Shown to Last in PredPreyGrass
 
-The hard case is cooperation when cheating pays. In [every line tried in PredPreyGrass](/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion), cheating did not pay (no dilemma), cooperation did not last (failed), or the test could not tell (inconclusive); where help was worth too little, the test was not reached. No PredPreyGrass experiment reaches a level; partial tests point to one in five, none with a dilemma shown for the part that passed.
+The hard case is cooperation when cheating pays. In [every line tried in PredPreyGrass](/costly-cooperation-in-predpreygrass#conclusion), cheating did not pay (no dilemma), cooperation did not last (failed), or the test could not tell (inconclusive); where help was worth too little, the test was not reached. No PredPreyGrass experiment reaches a level; partial tests point to one in five, none with a dilemma shown for the part that passed.
 
 - **Gifts of food** were worth only about one to three times their cost in several screens. Where they were worth more, they fell short in another way.
 - **Reputation:** helping also lasted when reputations were shuffled.
@@ -142,7 +142,7 @@ In [Trial 15](/learning-selection-interaction/predpreygrass-continuous/evolving-
 
 ## What This Adds Up To
 
-The strongest results are about evolution and learning working together, on survival and on bodies. For cooperation two models outside PredPreyGrass reach a level by the framework's full test: Kanwal and Gardner's island model level 1 (at 1,000 breeders, against the two defectors tested), with a dilemma, and the indirect-reciprocity ladder level 1 (at 320 cells, arising from no helping at all in 177 of 200 runs, with help assumed worth three times its cost), with a dilemma; in PredPreyGrass the best are partial tests, none with a dilemma. One reading across the lines, not a test, is this. Where costly cooperation clearly held against its control, the benefit of helping was assumed. Where the ecology had to produce that benefit, cooperation failed at least one registered test. Joining the two is the open problem; [What wore the protection away](/evidence-so-far#what-wore-the-protection-away) compares the lines in detail.
+The strongest results are about evolution and learning working together, on survival and on bodies. For cooperation two models outside PredPreyGrass reach a level by the framework's full test: Kanwal and Gardner's island model level 1 (at 1,000 breeders, against the two defectors tested), with a dilemma, and the indirect-reciprocity ladder level 1 (at 320 cells, arising from no helping at all in 177 of 200 runs, with help assumed worth three times its cost), with a dilemma; in PredPreyGrass the best are partial tests, none with a dilemma. One reading across the lines, not a test, is this. Where costly cooperation clearly held against its control, the benefit of helping was assumed. Where the ecology had to produce that benefit, cooperation failed at least one registered test. Joining the two is the open problem; [What wore the protection away](/costly-cooperation-in-predpreygrass#what-wore-the-protection-away) compares the lines in detail.
 
 ## References
 

@@ -53,7 +53,7 @@ The two versions of the project's main world. Experiments on both questions run 
         <tr>
           <td>PredPreyGrass</td>
           <td>Evolution + Learning</td>
-          <td>A predator-prey-grass ecology on a grid, the project's main world, in which predators stand for humans. Used to test whether the genome needs a direct channel into individual behavior for selection-driven behavioral evolution to become visible, and later whether costly cooperation can last there, which has <a href="/evidence-so-far#costly-cooperation-in-predpreygrass-conclusion">not been shown</a>.</td>
+          <td>A predator-prey-grass ecology on a grid, the project's main world, in which predators stand for humans. Used to test whether the genome needs a direct channel into individual behavior for selection-driven behavioral evolution to become visible, and later whether costly cooperation can last there, which has <a href="/costly-cooperation-in-predpreygrass#conclusion">not been shown</a>.</td>
           <td><a href="/learning-selection-interaction/predpreygrass">PredPreyGrass</a></td>
         </tr>
         <tr>
