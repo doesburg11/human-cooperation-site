@@ -756,10 +756,10 @@
    "track": "Searching for emergent cooperation (foraging swarms)"
   },
   "c4f1e2": {
-   "src": "From the RESULTS.md of camp_fire_screen and of camp_fire_level_test in EvolvedCooperation",
-   "status": "Screen not passed, line closed 2026-12-22 (one screen, hard stop, approved by the owner). A follow-up trial with camps that refuse freeloaders (camp_fire_gate, 2026-12-24) stopped at its go rule. Level test at one fuel cost passed 2026-12-31 (one attempt, hard stop, approved by the owner): level 1, with a dilemma, at that cost",
+   "src": "From the RESULTS.md of camp_fire_screen, of camp_fire_level_test and of camp_fire_hunting_range in EvolvedCooperation",
+   "status": "Screen not passed, line closed 2026-12-22 (one screen, hard stop, approved by the owner). A follow-up trial with camps that refuse freeloaders (camp_fire_gate, 2026-12-24) stopped at its go rule. Level test at one fuel cost passed 2026-12-31 (one attempt, hard stop, approved by the owner): level 1, with a dilemma, at that cost. A step with hunting closer to home (2026-12-31, one attempt, hard stop) did not pass: the screen's checks held with hunting on 25 grounds and not on 9",
    "shows": "Costly fuel for a shared fire lowers the upkeep of everybody in the camp, with living prey; how much fuel to bring and whether to move to warmer camps both evolve. Over a band of four fuel costs (1.7 to 2.3 times the warmth a helper gives itself), helping rose from no helping to 0.36 to 0.50 and stayed from full helping while cheaters arose by mutation, and it was lost when the warmth went to a random camp or newborns started in a random camp. The registered bar asked for a band 1.5 times wide; it spanned 1.36. Below the band, random birth kept helping; above it, helping collapsed. In two arms without following warm camps (reported, not judged; 5 seeds per start), helping stayed at every cost in the own-camp arm, and random birth lost it at every cost. In the level test at one cost in that band (1.90), single never-helpers and half-helpers placed among helpers never took over in 100,000 trials each, while neutral markers did 78 and 80 times; in both controls they out-grew the markers. A single helper among non-helpers that follow warm camps took over 902 times in 100,000 trials, a neutral marker 115 times, and never in the controls. From no helping, with mutation and cheaters arriving, mean fuel rose and held to the end of 1,000,000 steps in 100 of 100 runs, and in none of 100 in each control.",
-   "limit": "The warmth per unit of fuel, the 30% saving and 14 places per fire are set by hand; the places were added after a first trial. The screen had no neutral markers or named invaders, and its bars were set after a two-seed trial of the same world. The level test covers one fuel cost, two kinds of cheater and one size of world; in its test of lasting all helpers brought the same fuel; kinship is not separated from following warm camps.",
+   "limit": "The warmth per unit of fuel, the 30% saving and 14 places per fire are set by hand; the places were added after a first trial. The screen had no neutral markers or named invaders, and its bars were set after a two-seed trial of the same world. The level test covers one fuel cost, two kinds of cheater and one size of world; in its test of lasting all helpers brought the same fuel; kinship is not separated from following warm camps. The level was shown with hunting on the 49 grounds around a camp; with 9 grounds the screen's checks were not met, and with the own ground only helping was lost.",
    "links": [
     [
      "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/camp_fire_screen/RESULTS.md",
@@ -768,6 +768,10 @@
     [
      "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/camp_fire_level_test/RESULTS.md",
      "results of the level test"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/camp_fire_hunting_range/RESULTS.md",
+     "results of the hunting range step"
     ]
    ]
   }
@@ -3448,6 +3452,7 @@
     "level1": "passed",
     "missing": [
      "one fuel cost (1.90 times the warmth a helper gives itself) inside a narrow band: the screen met all its checks only over costs 1.36 times apart (1.71 to 2.32), short of the 1.5 required",
+     "shown with hunting on the 49 grounds around a camp: in a later step (2026-12-31) the screen's four checks held with 25 grounds and not with 9 (helping arose in 11 of 20 runs and stayed in 17 of 20, 18 needed), and helping was lost with hunting on the camp's own ground only; the level test was not run there",
      "level 1 and lasts hold against the two named invaders (never-helpers and half-helpers) and for one helper type; nobody can refuse or signal in this model",
      "in the lasts trials every helper brought its population's mean fuel and mutation was off; invaders among helpers that differ were tested only in the long runs",
      "the control trials start from populations saved in the intact world, so they show invasion in the time after the mechanism is switched off",
@@ -3455,7 +3460,7 @@
      "warmth per unit of fuel, the 30% saving and the 14 places per fire are set by hand",
      "144 camps only; not shown in PredPreyGrass"
     ],
-    "note": "Level test (pre-registered, one attempt, 2026-12-31) at fuel cost 1.90 in the screen's world of 144 camps; each tested lineage was placed beside a neutral marker, mutation off. Lasts: among about 1,420 helpers, a single never-helper fixed 0 times in 100,000 trials against 78 marker fixations (lineages at step 15,000: 0.007 times the markers'), a single half-helper 0 against 80 (0.11 times); with the warmth for others sent to a random camp both spread (1,086 against 14 in 20,000 trials, lineages 49 times the markers'; 535 against 8, 17 times), and with newborns started in a random camp too (299 against 16, 8.5 times; 126 against 15, 3.2 times). Arises: a single helper among about 1,160 non-helpers that follow warm camps fixed 902 times in 100,000 trials against 115 for the marker (lineages 9.9 times the marker's) and never in either control (0 against 21 and 20); among non-helpers that stay in their camp (reported beside the label) 6,722 against 64. Dilemma: with random birth helpers fell from 4 of 7 to none in 20 of 20 mixed runs, while a world of helpers held 1,438 predators against 1,159. Run with invaders arising: from no helping, 1,000,000 steps with mutation and 499 never-helper and half-helper immigrants per run; mean fuel rose (by step 20,000 at the latest) and held in 100 of 100 runs (lowest single reading after step 200,000: 0.26; floor 0.25), and in none of 100 in each control (mean fuel over the last 200,000 steps at most 0.11). So the entry reached level 1 with a dilemma at this cost. The forecast registered before the run gave level 1 about 10%. Earlier: registered screen (2026-12-22), 800 evolving runs. At costs 1.71 to 2.32 all six registered checks held: mean fuel of at least 0.25 in at least 9/10 runs from no helping and from full helping (averages 0.36 to 0.50); at most 0.15 in at least 9/10 runs with warmth to a random camp and with newborns in a random camp; when help is rare, r x b - r_c b exceeded c (1 - r_c) by 2.6 to 4.8 times; in mixed runs with random birth helpers fell below their start share in 10/10, while a world of helpers fed 26 to 27% more predators: a dilemma. Passing costs spanned a factor of 1.36 (1.5 needed). The screen itself did not pass; until the level test the entry was graded \"partial tests point to level 1\" (owner's decision, 2026-12-22).",
+    "note": "Level test (pre-registered, one attempt, 2026-12-31) at fuel cost 1.90 in the screen's world of 144 camps; each tested lineage was placed beside a neutral marker, mutation off. Lasts: among about 1,420 helpers, a single never-helper fixed 0 times in 100,000 trials against 78 marker fixations (lineages at step 15,000: 0.007 times the markers'), a single half-helper 0 against 80 (0.11 times); with the warmth for others sent to a random camp both spread (1,086 against 14 in 20,000 trials, lineages 49 times the markers'; 535 against 8, 17 times), and with newborns started in a random camp too (299 against 16, 8.5 times; 126 against 15, 3.2 times). Arises: a single helper among about 1,160 non-helpers that follow warm camps fixed 902 times in 100,000 trials against 115 for the marker (lineages 9.9 times the marker's) and never in either control (0 against 21 and 20); among non-helpers that stay in their camp (reported beside the label) 6,722 against 64. Dilemma: with random birth helpers fell from 4 of 7 to none in 20 of 20 mixed runs, while a world of helpers held 1,438 predators against 1,159. Run with invaders arising: from no helping, 1,000,000 steps with mutation and 499 never-helper and half-helper immigrants per run; mean fuel rose (by step 20,000 at the latest) and held in 100 of 100 runs (lowest single reading after step 200,000: 0.26; floor 0.25), and in none of 100 in each control (mean fuel over the last 200,000 steps at most 0.11). So the entry reached level 1 with a dilemma at this cost. The forecast registered before the run gave level 1 about 10%. Earlier: registered screen (2026-12-22), 800 evolving runs. At costs 1.71 to 2.32 all six registered checks held: mean fuel of at least 0.25 in at least 9/10 runs from no helping and from full helping (averages 0.36 to 0.50); at most 0.15 in at least 9/10 runs with warmth to a random camp and with newborns in a random camp; when help is rare, r x b - r_c b exceeded c (1 - r_c) by 2.6 to 4.8 times; in mixed runs with random birth helpers fell below their start share in 10/10, while a world of helpers fed 26 to 27% more predators: a dilemma. Passing costs spanned a factor of 1.36 (1.5 needed). The screen itself did not pass; until the level test the entry was graded \"partial tests point to level 1\" (owner's decision, 2026-12-22). Later step, hunting closer to home (pre-registered, one attempt, 2026-12-31; no level claimed): at cost 1.90 the screen's four checks held with the hunting ground drawn among 49 and among 25, and not among 9 (mean fuel 0.29 to 0.36 against 0.47; both controls lost helping in every run); with the own ground only, helping was lost (0.006). In reported arms without following warm camps, helping stayed at every hunting range (0.52 to 0.55).",
     "updated": "2026-12-31"
    },
    "code": [
@@ -3473,6 +3478,14 @@
     ],
     [
      "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/camp_fire_level_test/RESULTS.md",
+     "RESULTS.md"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/camp_fire_hunting_range",
+     "camp_fire_hunting_range"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/camp_fire_hunting_range/RESULTS.md",
      "RESULTS.md"
     ]
    ],
