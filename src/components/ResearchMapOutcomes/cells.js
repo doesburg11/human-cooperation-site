@@ -8,32 +8,32 @@ export const WORLDS = [
 ];
 
 export const PROCESSES = [
-  {id: 'evo', label: 'Genetic evolution', topics: {
+  {id: 'evo', category: 'Nature', label: 'Genetic evolution', topics: {
     s: ['Moran models', 'Nowak mechanisms'],
     e: ['Spatial models', 'Helping, hunting'],
     p: ['Evolved cooperation', 'Food gifts, grazing restraint'],
   }},
-  {id: 'learn', label: 'Individual learning', topics: {
+  {id: 'learn', category: 'Nurture', label: 'Individual learning', topics: {
     s: ['Dilemma games', 'Prisoner’s Dilemma'],
     e: ['Grid dilemmas', 'Cleanup, Harvest'],
     p: ['Learned cooperation', 'Deer, stag hunt'],
   }},
-  {id: 'culture', label: 'Cultural learning', topics: {
+  {id: 'culture', category: 'Nurture', label: 'Cultural learning', topics: {
     s: ['Cultural transmission', 'Boyd models, copying'],
     e: ['Cultural cooperation', 'Grass commons, imitation'],
     p: ['Social learning', 'Transfer of acquired behavior'],
   }},
-  {id: 'both', label: 'Genetic evolution + individual learning', topics: {
+  {id: 'both', category: 'Nature + Nurture', label: 'Genetic evolution + individual learning', topics: {
     s: ['Search and cooperation', 'Hinton and Nowlan'],
     e: ['Survival and care', 'Ackley and Littman'],
     p: ['Nature and nurture', 'Body traits, cooperation'],
   }},
-  {id: 'learnculture', label: 'Individual learning + cultural learning', topics: {
+  {id: 'learnculture', category: 'Nurture', label: 'Individual learning + cultural learning', topics: {
     s: ['Cultural accumulation', 'Innovation and imitation'],
     e: ['Cumulative strategies', 'Social and individual learning'],
     p: ['Cumulative cooperation', 'Fixed biological architecture'],
   }},
-  {id: 'combined', label: 'Genetic evolution + individual learning + cultural learning', topics: {
+  {id: 'combined', category: 'Nature + Nurture', label: 'Genetic evolution + individual learning + cultural learning', topics: {
     s: ['Gene–culture interaction', 'Three-process models'],
     e: ['Adaptive organization', 'Genes, learning and culture'],
     p: ['Main goal', 'Stable and increasingly complex cooperation'],

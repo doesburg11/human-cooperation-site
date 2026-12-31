@@ -38,10 +38,12 @@ Human cooperation is hard to explain when interests partly conflict. In a social
 
 Human behavior in general and cooperation especially emerges from [nature as well as nurture](/what-is-nature-what-is-nurture), each broader than one process:
 
-- **Nature** is what is passed on in the genes: genetic evolution across generations, and inherited rules that respond to conditions ("cooperate when ...").
-- **Nurture** is what shapes an individual through its surroundings:
-  - *learning*: individual learning within a life, and culture (copying, teaching, norms);
-  - *circumstances*: the conditions of growing up, what parents provide, the world earlier generations leave behind, property, and epigenetic marks.
+- **Nature:** biological inheritance and genetic evolution, including inherited behavioral dispositions and learning capacities.
+- **Nurture:** non-genetic influences on behavior.
+  - **Learning**
+    - *Individual learning:* learning from one's own experience within a lifetime.
+    - *Cultural learning:* learning from others through imitation, teaching and communication.
+  - **Circumstances:** ecological and social conditions, upbringing, parental provisioning, material inheritance, property and the environment shaped by previous generations. Environmental influences on epigenetic marks can also shape development; not all epigenetic inheritance falls exclusively under nurture.
 
 ## How the Questions Are Studied
 
@@ -56,7 +58,7 @@ The models test parts of this picture. Their results do not show that any one so
 
 ## The Research Map
 
-Display 1 places six research directions in three worlds of rising realism: simple worlds, ecological worlds and PredPreyGrass. Each of the 18 cells represents a research objective: 17 sub-goals and the main goal in the bottom-right cell. The three basic processes are genetic evolution, individual learning and cultural learning. Their combinations are studied separately before all three are considered together.
+Display 1 places six research directions in three worlds of rising realism: simple worlds, ecological worlds and PredPreyGrass. Each of the 18 cells represents a research objective: 17 sub-goals and the main goal in the bottom-right cell. The research matrix focuses on three adaptive processes: genetic evolution, individual learning and cultural learning. Circumstances are the ecological and social conditions under which these processes operate. The three processes are studied separately and in combination.
 
 The squares retain the recorded outcomes of earlier experiments. Earlier work from the former goal row combined genetic evolution and individual learning, so it is now shown in that sub-goal. The Boyd and Richerson cultural models, Boyd et al.’s imitation-based punishment replication and the cultural grass-commons arm now sit in the cultural-learning row. The grass-commons birth-based arm stays under genetic evolution. Existing mixed-process PPG trials retain their historical placement and copying badges; no new experiments or levels are claimed. Empty cells indicate research directions without a dedicated entry, not failures.
 

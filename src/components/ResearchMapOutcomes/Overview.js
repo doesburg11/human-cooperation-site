@@ -120,6 +120,9 @@ export default function ResearchMapOverview() {
       <div className={styles.map}>
         <div className={clsx(styles.band, styles.headBand)}>
           <div className={clsx(styles.head, styles.wideOnly)}>
+            <b>Category</b>
+          </div>
+          <div className={clsx(styles.head, styles.wideOnly)}>
             <b>Process</b>
           </div>
           {WORLDS.map(([w, name, sub]) => (
@@ -131,6 +134,9 @@ export default function ResearchMapOverview() {
         </div>
         {PROCESSES.map((row) => (
           <div key={row.id} className={styles.band}>
+            <div className={clsx(styles.block, styles.category)}>
+              <b>{row.category}</b>
+            </div>
             <div className={clsx(styles.block, styles.process)}>
               <b>{row.label}</b>
             </div>
@@ -140,7 +146,7 @@ export default function ResearchMapOverview() {
                 process={row.id}
                 world={w}
                 worldName={worldName}
-                rowName={row.label}
+                rowName={`${row.category}: ${row.label}`}
                 topic={row.topics[w]}
                 arrow={i < WORLDS.length - 1}
               />
