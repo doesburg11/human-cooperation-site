@@ -16,7 +16,7 @@ This audit covered bundled scholarly PDFs, which were the dominant unclear third
 - Source: IBM's package `@ibm/plex-sans` 2.0.0 on npm (https://www.npmjs.com/package/@ibm/plex-sans; project https://github.com/IBM/plex), folder `fonts/split/woff2`. The font files are unchanged. The rules in `static/fonts/fonts.css` are made from IBM's style sheets in that folder: the same character ranges, with `local()` left out and `font-display: swap` added.
 - License: SIL Open Font License 1.1 (Copyright 2017 IBM Corp. with Reserved Font Name "Plex"). The license text is served next to the files.
 - Why linking externally is not enough: a font fetched from another server adds a request to a third party on every page view, and the page then depends on that server. With no font served at all, each reader got their own system's font, so line breaks and page breaks differed per machine.
-- Where used: the text font of every page (`--ifm-font-family-base` in `src/css/custom.css`), loaded through `stylesheets` and `headTags` in `docusaurus.config.js`.
+- Where used: the text font of every page (`--ifm-font-family-base` in `src/css/custom.css`), loaded through `stylesheets` and `headTags` in `docusaurus.config.js`. Also the title in the front page's banner (`static/img/the-nature-and-nurture-of-cooperation-and-competition/display-0.svg`): it is drawn as outlines of the Bold style, made by `scripts/svg_text_to_outlines.mjs` from the complete Bold file of the same package (`fonts/complete/woff/IBMPlexSans-Bold.woff`), because a figure shown as an image cannot use the served font.
 
 ## 2026-12-31 Monospace Font (IBM Plex Mono)
 

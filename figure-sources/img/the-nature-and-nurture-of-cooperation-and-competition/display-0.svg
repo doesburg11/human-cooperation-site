@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="200" viewBox="0 0 1600 200" role="img" aria-labelledby="title desc">
+  <title id="title">The Nature and Nurture of Cooperation and Competition</title>
+  <desc id="desc">Blue banner with white text reading The Nature and Nurture of Cooperation and Competition.</desc>
+
+  <rect width="1600" height="200" fill="#0f3368"/>
+
+  <!-- The title runs from x 156 to 1556: clear of the archer (the left 7% of the banner) and 44 from the right edge.
+       In IBM Plex Sans Bold that takes a font size of 53.3. y is the line the letters stand on; it puts the middle
+       of the small letters at half the banner's height. -->
+  <text
+    x="156"
+    y="114"
+    fill="#ffffff"
+    font-family="IBM Plex Sans"
+    font-size="53.3"
+    font-weight="700">The Nature and Nurture of Cooperation and Competition</text>
+</svg>

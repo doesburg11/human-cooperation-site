@@ -70,6 +70,25 @@ Keep `static/` for assets the site actually renders, such as diagrams, generated
 
 Do not vendor scholarly papers as local PDFs. Link to canonical DOI, arXiv, publisher, proceedings, or author/institution pages instead. If a third-party asset must be bundled, record its source, license/reuse basis, reason for bundling, and site usage in `ASSET_PROVENANCE.md`.
 
+## Figures With Text
+
+A figure the site shows as an SVG image (`<img src="....svg">`) cannot use the fonts the site serves. Its text is drawn in a font of the reader's own machine, so the letters and their widths differ per machine. On 2026-12-31 this held for all 14 SVG figures on the site. One is repaired so far: the front page's banner (Display 0).
+
+The repair draws the text as outlines (shapes), which look the same for every reader:
+
+- The figure with its text is kept under `figure-sources/`, at the same path as under `static/`. That is the file to edit. It names only IBM Plex Sans or IBM Plex Mono as its font.
+- `scripts/svg_text_to_outlines.mjs` writes the figure with outlines to `static/`. Do not edit that file by hand.
+
+```bash
+# IBM's font files, once. The site itself has only WOFF2 files, which Inkscape cannot read.
+mkdir -p /tmp/plex && npm pack @ibm/plex-sans@2.0.0 --pack-destination /tmp/plex && tar -xzf /tmp/plex/ibm-plex-sans-2.0.0.tgz -C /tmp/plex
+
+# every figure under figure-sources/
+node scripts/svg_text_to_outlines.mjs --fonts /tmp/plex/package/fonts/complete/woff
+```
+
+The script needs Inkscape. It stops when a figure names a font that is not among those given, so a figure is never quietly drawn in another font. After running it, look at the figure on its page, then commit the file in `figure-sources/` and the one in `static/` together.
+
 ## Print Check (the two maps)
 
 The research map on the front page and the Experiment Map on the evidence page have print styles. After a change to `src/components/ResearchMapOutcomes/` (markup or styles), to print styles elsewhere, or to the fonts (`static/fonts`), check how both print:

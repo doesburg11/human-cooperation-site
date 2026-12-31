@@ -308,6 +308,7 @@ For GitHub README pages:
 - The text font is IBM Plex Sans, served by the site itself (`static/fonts/ibm-plex-sans`), so that every reader gets the same letters and the same line breaks. Docusaurus's default list of system fonts follows it as the fallback.
 - Interactive figures that set labels, numbers and buttons in a monospace font use IBM Plex Mono, also served by the site (`static/fonts/ibm-plex-mono`). Code blocks keep the theme's own list of system monospace fonts.
 - The rules for both fonts are in `static/fonts/fonts.css`. A figure that writes text on a canvas in a served font uses `src/components/useCanvasFont.js`, so that the text is drawn again once the font has arrived.
+- A figure shown as an SVG image (`<img src="....svg">`) cannot use the served fonts: its text is drawn in a font of the reader's own machine. Where the text must look the same for every reader, the figure with its text is kept in `figure-sources/` and `scripts/svg_text_to_outlines.mjs` writes the figure the site shows, with the text as outlines of IBM Plex Sans (`DEV_WORKFLOW.md`, section "Figures With Text"). Done so far for the front page's banner (Display 0).
 - Keep typography plain, readable, and professional rather than expressive.
 - Headings should use the blue palette, preferably the primary blue for major headings.
 - Body text should remain dark and neutral for long-form reading.
