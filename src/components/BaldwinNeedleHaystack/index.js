@@ -598,7 +598,7 @@ export default function BaldwinNeedleHaystack() {
         </div>
         <p className={styles.formulaCap}>
           expected fitness(x) = 1 + 19 × P(remaining 20−x loci all guessed correctly within 1,000 random lifetime
-          trials), where each trial has probability 2⁻⁽²⁰⁻ˣ⁾ of hitting them all at once
+          trials), where each trial has probability 2<sup>−(20−x)</sup> of hitting them all at once
         </p>
         <details className={styles.dataToggle}>
           <summary>View data table</summary>

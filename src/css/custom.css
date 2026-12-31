@@ -20,6 +20,15 @@
     sans-serif, BlinkMacSystemFont, Helvetica, Arial, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol' !important;
 }
 
+/* A superscript or subscript (10<sup>−5</sup>) does not push its line away
+   from the lines around it. Write exponents and indices with these elements,
+   not with Unicode characters such as ⁻ or ₊: the site's fonts lack several of
+   those, and a reader's system font then fills in. */
+sub,
+sup {
+  line-height: 0;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;

@@ -64,7 +64,7 @@ The agent learns within its lifetime via ε-greedy Q-learning; the paper searche
 
 Two more findings from this experiment are worth carrying forward:
 
-- **Many reward functions beat the fitness-based ones** (rewarding only the literal fitness event) in mean cumulative fitness over the whole lifetime, and the best simple fitness-based reward did very poorly; the 2009 paper reports these comparisons as significant at p < 10⁻⁵ (paired t tests).
+- **Many reward functions beat the fitness-based ones** (rewarding only the literal fitness event) in mean cumulative fitness over the whole lifetime, and the best simple fitness-based reward did very poorly; the 2009 paper reports these comparisons as significant at p < 10<sup>−5</sup> (paired t tests).
 - Fitness as a function of the *size* of the thirst penalty is **sharply peaked**: a zero penalty (ignore thirst entirely) performs far worse, but so does too large a penalty. Only a narrow band of penalty magnitudes actually helps.
 
 ## 5. Boxes Domain: An Emergent Drive for Exploration and Manipulation
@@ -142,7 +142,7 @@ Put more sharply: 1991 is an early **existence proof** that an evolved reward di
       <tr>
         <td><strong>Scale</strong></td>
         <td>This site's own replication: 500 runs, full statistical comparative study</td>
-        <td>Original paper: mean cumulative fitness estimated over many sampled environments per candidate reward (best over a coarse grid of learning parameters); comparisons reported significant at p &lt; 10⁻⁵ (paired t tests, 2009)</td>
+        <td>Original paper: mean cumulative fitness estimated over many sampled environments per candidate reward (best over a coarse grid of learning parameters); comparisons reported significant at p &lt; 10<sup>−5</sup> (paired t tests, 2009)</td>
       </tr>
     </tbody>
   </table>

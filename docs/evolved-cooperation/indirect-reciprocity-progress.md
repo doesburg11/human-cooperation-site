@@ -473,7 +473,7 @@ Stage 30 added learning within a lifetime: each step, an individual has a 20% ch
   <tbody>
     <tr><td>Reputations intact: runs in which helping arose and held</td><td>at least 160 of 200</td><td><strong>177</strong></td></tr>
     <tr><td>Reputations shuffled: runs that ended low</td><td>at least 180 of 200</td><td><strong>200</strong> (no run ever reached the floor)</td></tr>
-    <tr><td>Intact against shuffled (one-sided Fisher test)</td><td>p below 0.01</td><td>p about 10⁻⁸⁸</td></tr>
+    <tr><td>Intact against shuffled (one-sided Fisher test)</td><td>p below 0.01</td><td>p about 10<sup>−88</sup></td></tr>
   </tbody>
 </table>
   </div>
