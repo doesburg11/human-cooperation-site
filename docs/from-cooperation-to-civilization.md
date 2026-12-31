@@ -13,6 +13,8 @@ To what extent is the emergence of complex, socially organized cooperation a pre
 
 The working hypothesis is that complex cooperation can emerge repeatedly under conditions in which interdependence, specialization and coordinated resource use offer persistent advantages, provided that these advantages can outweigh the costs of coordination, conflict and exploitation. This is a hypothesis about the conditions and probability of emergence, not a claim that civilization is inevitable.
 
+A second, related hypothesis concerns the timescale of change: **the dramatic increase in the scale, diversity and complexity of human cooperation over roughly the past 10,000 years may be explained primarily by cumulative cultural evolution operating on a largely established biological and cognitive architecture, rather than by fundamental genetic changes during that period.** Ecological and demographic changes may have enabled or accelerated that process. This does not imply that cooperation itself originated recently, that genetic evolution ceased, or that culture was the only cause.
+
 It extends the framework developed in [How Nature and Nurture Shape Cooperation and Competition](/nature-nurture-human-behavior). The question is no longer only how individuals acquire cooperative behavior, but how their interactions could produce enduring organizational structures: divisions of labor, institutions and cooperation among people who need not know one another. The [historical background](/history-of-human-cooperation-and-competition) describes the changing forms of human social life; this page asks which mechanisms might explain recurring patterns across those changes.
 
 ## The Independent Emergence of Early Civilizations
@@ -42,6 +44,47 @@ These cases suggest convergent cultural evolution: similar organizational patter
 
 Turchin et al. (2018) analyzed long-term historical data from many regions and identified a common dimension along which several measures of social complexity tend to vary together. Their later study (2022), using 35 geographical areas, examined 17 candidate predictors and more than 100,000 predictor combinations. Agricultural productivity together with military technological change provided the strongest explanation in their tested model. These results concern sociopolitical complexity over long historical periods; they do not establish that the same mechanism caused every initial state, nor that higher complexity is equivalent to greater mutually beneficial cooperation.
 
+## A Biological Substrate Much Older Than Civilization
+
+The contrast in timescales is striking. The earliest known *Homo sapiens* date to approximately 300,000 years ago. The comparative study of fossil endocasts by Neubauer, Hublin and Gunz (2018) found that brain sizes in early *Homo sapiens* were already within the range of present-day humans, while brain shape gradually approached the present-day range between approximately 100,000 and 35,000 years ago. Even the later end of that interval substantially predates the Holocene expansion of agriculture and large-scale settled societies.
+
+<figure style={{ margin: '1.5rem 0' }}>
+  <svg viewBox="0 0 720 232" role="img" aria-label="Linear timeline from 300,000 years ago to the present. The interval from 100,000 to 35,000 years ago marks the emergence of modern human brain shape. The last 10,000 years occupy about 3.3 percent of the timeline." style={{ width: '100%', height: 'auto', display: 'block' }}>
+    <rect x="36" y="12" width="648" height="208" rx="8" fill="#EAF2FB" />
+    <text x="52" y="36" fontSize="15" fontWeight="bold" fill="#0F3368">A long biological history; a short period of rapid social change</text>
+    <line x1="52" y1="110" x2="668" y2="110" stroke="#64748b" strokeWidth="2" />
+    <rect x="462.7" y="98" width="133.4" height="24" rx="3" fill="#567BA9" />
+    <rect x="647.5" y="98" width="20.5" height="24" rx="2" fill="#B56B27" />
+    <g fill="#0F3368" fontSize="12">
+      <text x="52" y="77" fontWeight="bold">Early Homo sapiens</text>
+      <text x="529" y="65" textAnchor="middle" fontWeight="bold">Modern brain shape</text>
+      <text x="529" y="81" textAnchor="middle">emerges within this interval</text>
+      <text x="668" y="150" textAnchor="end" fontWeight="bold" fill="#854C1B">Last 10,000 years</text>
+      <text x="668" y="166" textAnchor="end" fill="#854C1B">≈ 3.3% of the timeline</text>
+      <text x="52" y="137" textAnchor="start">300,000</text>
+      <text x="462.7" y="137" textAnchor="middle">100,000</text>
+      <text x="596.1" y="137" textAnchor="middle">35,000</text>
+      <text x="668" y="92" textAnchor="end">Present</text>
+      <text x="52" y="192">Years before present · linear scale · approximate dates</text>
+      <text x="52" y="209">Bands indicate time intervals, not measured rates of evolution.</text>
+    </g>
+    <g stroke="#64748b" strokeWidth="1">
+      <line x1="52" y1="103" x2="52" y2="117" />
+      <line x1="462.7" y1="91" x2="462.7" y2="126" />
+      <line x1="596.1" y1="91" x2="596.1" y2="126" />
+      <line x1="668" y1="95" x2="668" y2="126" />
+    </g>
+    <line x1="658" y1="123" x2="658" y2="138" stroke="#B56B27" strokeWidth="1.5" />
+  </svg>
+  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 2:</strong> Approximate timescales of the emergence of <em>Homo sapiens</em>, modern-range brain shape and the recent expansion of large-scale social organization. Brain-shape interval: Neubauer et al. (2018). The last 10,000 years are a comparative window, not a universal date for agriculture or civilization.</figcaption>
+</figure>
+
+Fossil brain size and shape are evidence about gross anatomy, not direct measurements of neural circuitry, language, cognition or social behavior. We cannot conclude that the minds or genomes of early humans were identical to those of people today. Nevertheless, the evidence is consistent with the proposition that much of the biological capacity necessary for later developments was already present long before early civilizations.
+
+Genetic evolution continued throughout the Holocene. Ancient-DNA research on 230 ancient West Eurasians (Mathieson et al., 2015), for example, identified selection signals involving diet, pigmentation and immunity. Gene–culture coevolution is also possible: culturally created environments change selection pressures. These findings do not establish that fundamental new cognitive adaptations were required for the rise of civilization, nor do they rule out a contribution from genetic change.
+
+The explanatory burden is therefore different from that of explaining the origin of the human capacity for cooperation. The question is whether an already evolved capacity for social learning, flexible coordination and communication could produce radically different aggregate outcomes as cultural knowledge, population networks and ecological opportunities changed. Human cooperation is not unique in its scale alone; eusocial organisms also coordinate on very large scales. The proposed distinctive feature is the flexibility and cumulative, culturally transmitted organization of human cooperation across many domains.
+
 ## Ecological Preconditions for Cooperation
 
 The relevant conditions are not simply the presence of food or a high population. The structure of resources and the opportunities for interaction determine which behaviors can improve individual and collective outcomes.
@@ -61,7 +104,7 @@ The relevant conditions are not simply the presence of food or a high population
       </tbody>
     </table>
   </div>
-  <figcaption className="site-table-caption"><strong>Display 2:</strong> Candidate conditions and mechanisms to investigate, not an empirically established list of necessary or sufficient conditions.</figcaption>
+  <figcaption className="site-table-caption"><strong>Display 3:</strong> Candidate conditions and mechanisms to investigate, not an empirically established list of necessary or sufficient conditions.</figcaption>
 </figure>
 
 Agriculture is an important enabling condition for very large societies, but it is not necessary for all forms of complex organization. The hunter-fisher-gatherer societies of the Northwest Coast of North America, for example, developed permanent settlements, specialized activities and hereditary social ranking without depending on agriculture (Maschner, 1991). Productive and storable resources can support complexity through more than one ecological route.
@@ -104,10 +147,10 @@ An ecological account starts with usable resources. Cooperation can increase the
       <text x="24" y="333" fill="#1F2D3D" fontSize="13">Each link is conditional; larger groups do not necessarily increase individual fitness.</text>
     </svg>
   </div>
-  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 3:</strong> A possible feedback loop linking cooperation, resource gains and fitness, constrained by costs and ecological limits.</figcaption>
+  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 4:</strong> A possible feedback loop linking cooperation, resource gains and fitness, constrained by costs and ecological limits.</figcaption>
 </figure>
 
-The loop in Display 3 is a proposed mechanism, not a thermodynamic law. Energy is a resource; fitness concerns reproductive success relative to competing heritable variants. Collective productivity can rise without improving the fitness of workers if others capture the surplus. Greater reproductive success can also deplete resources rather than generate further gains. The [energy and entropy account in PredPreyGrass](/learning-selection-interaction/predpreygrass-energy-entropy) clarifies the distinction between the energy available to an agent, its metabolic costs and reproduction. Thermodynamics constrains the feasible outcomes, but it does not by itself predict the evolution of cooperation.
+The loop in Display 4 is a proposed mechanism, not a thermodynamic law. Energy is a resource; fitness concerns reproductive success relative to competing heritable variants. Collective productivity can rise without improving the fitness of workers if others capture the surplus. Greater reproductive success can also deplete resources rather than generate further gains. The [energy and entropy account in PredPreyGrass](/learning-selection-interaction/predpreygrass-energy-entropy) clarifies the distinction between the energy available to an agent, its metabolic costs and reproduction. Thermodynamics constrains the feasible outcomes, but it does not by itself predict the evolution of cooperation.
 
 ## Cooperation, Competition and Institutions
 
@@ -122,6 +165,16 @@ Institutions need not arise exclusively from central authority. Ostrom (2009) de
 The site's [distinction between nature and nurture](/what-is-nature-what-is-nurture) separates what is inherited from the timescale on which it changes. Genetic evolution, individual learning and cultural evolution are distinct processes even when interacting.
 
 Individual learning can improve behavior during a lifetime. Cultural evolution requires social information to be transmitted, with variation and differential transmission or retention. Practices that persist across generations can build on earlier innovations: individuals need not rediscover a collectively learned solution each time. Material inheritance and niche construction can preserve the consequences of earlier behavior without transmitting the behavior itself.
+
+A useful distinction is between three interacting processes:
+
+- **Genetic evolution:** changes in the distribution of inherited biological variation across generations.
+- **Individual learning:** behavioral adaptation within a lifetime through experience.
+- **Cumulative cultural evolution:** socially transmitted practices, knowledge or institutions that are retained and modified across successive cohorts so that later individuals can build on earlier achievements.
+
+An individual's capacity to learn need not grow for the stock of collective knowledge to grow. Division of labor allows different individuals to master different tasks; teaching, language, material records and institutions can preserve and coordinate their contributions beyond any one lifetime. Larger or differently connected populations may offer more opportunities to retain and recombine innovations, although the importance of population size and structure depends on the transmission process and remains an active research question (Derex & Mesoudi, 2020).
+
+This suggests a mechanism for increasing organizational complexity without a corresponding increase in individual biological cognitive capacity. The relevant unit of accumulation is the socially connected population, not just the individual brain. The mechanism also depends on ecology: resource productivity, population density and the benefits and costs of interdependence can change even when individual cognitive architecture remains fixed.
 
 These processes could support increasingly sophisticated institutions, but cultural transmission is not necessarily cumulative, beneficial or aligned with genetic fitness. Cultural practices may also spread through conformity, prestige, coercion or institutional constraints. A model that equates copying with reproductive advantage alone would miss this possibility.
 
@@ -147,6 +200,35 @@ The following are proposed experimental directions, not results from an implemen
 
 Define cooperative behavior relative to an explicit individual alternative: who acts, what it costs, who benefits and over which timescale. Measure net energy after action and coordination costs, reproductive output per agent or lineage over matched horizons, persistence of cooperative behavior, differentiation and stability of roles, and the distribution of gains. Count extinctions as outcomes, not as missing runs. Control for density and resource access so that a larger population or a higher training return cannot alone be interpreted as more cooperation.
 
+### Is genetic change necessary in the model?
+
+The biological-timescale hypothesis motivates a controlled comparison in which the initial learning architecture and ecological parameters are matched, while heritable genetic variation and cultural transmission are independently enabled or disabled. Individual learning remains available in all four main conditions.
+
+<figure className="site-table-figure">
+  <div className="site-table-scroll">
+    <table className="site-table site-table--striped">
+      <thead>
+        <tr><th>Condition</th><th>Genetic evolution</th><th>Individual learning</th><th>Cross-generational cultural transmission</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>A — Learning alone</td><td>Off</td><td>On</td><td>Off</td></tr>
+        <tr><td>B — Culture on a fixed biological substrate</td><td>Off</td><td>On</td><td>On</td></tr>
+        <tr><td>C — Genetic evolution and learning</td><td>On</td><td>On</td><td>Off</td></tr>
+        <tr><td>D — Gene–culture interaction</td><td>On</td><td>On</td><td>On</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption className="site-table-caption"><strong>Display 5:</strong> Proposed factorial experiment isolating cultural transmission and genetic evolution while keeping individual learning available. These are experimental conditions, not measured outcomes.</figcaption>
+</figure>
+
+In the fixed-biological conditions, agents begin with the same fixed inherited architecture and traits; reproduction does not transmit new genetic variation or learned internal state. In the no-transmission conditions, newborn agents do not inherit learned strategies, nor receive them indirectly through a globally updated shared policy. Individual learning must still be possible. In cultural conditions, specify an explicit, observable channel for transmitting acquired behavior (for example, teaching or copying strategies), distinct from genetic inheritance. Match exposure, starting conditions, ecological rules and computational resources as far as practicable. If material traces of previous behavior persist, hold this environmental inheritance constant or manipulate it separately.
+
+The crucial comparison is B versus A. If complex cooperation grows and persists over successive cohorts in B but not A, without prescribing roles or directly rewarding cooperation, that would support the sufficiency of cultural transmission together with individual learning under a fixed biological substrate **in that model and ecology**. C versus A estimates the effect of genetic evolution alone in the absence of cultural inheritance; D allows their interaction to be investigated. Additional no-learning controls can separate learning from coordination produced by fixed rules.
+
+Increasing group size or training returns alone would not demonstrate cumulative cultural evolution. The evidence would need to include retention and improvement of transmitted innovations across generational turnover; complementary, stable roles; measurable costs and benefits relative to individual alternatives; and resilience under perturbation. Record the energy and reproductive outcomes for participants and non-participants, including those exploited or displaced. Compare across ecological regimes and independent seeds.
+
+A negative B-versus-A result would limit the proposed mechanism under the tested assumptions, not establish that genetic change was necessary in human history. A positive result would demonstrate a possible mechanism, not show that culture was historically the primary cause of civilization.
+
 The strongest result would be reproducible convergence across initial conditions and recovery after perturbation, with the mechanism isolated through appropriate ablations. Predefine the emergence and persistence criteria rather than choosing a threshold after observing the outcomes. Link the findings to the project's [evidence framework](/evidence-so-far) only when the relevant tests are actually completed.
 
 ## Limitations and Falsifiability
@@ -159,13 +241,16 @@ The research objective is therefore to identify conditions that make increasingl
 
 ## References
 
+- Derex, M., & Mesoudi, A. (2020). Cumulative cultural evolution within evolving population structures. *Trends in Cognitive Sciences*, 24(8), 654–667. https://doi.org/10.1016/j.tics.2020.04.005
 - Department of Ancient Near Eastern Art. (2003). *Uruk: The First City*. The Metropolitan Museum of Art. https://www.metmuseum.org/essays/uruk-the-first-city
 - Egyptian Ministry of Tourism and Antiquities. *Early Dynastic Period*. https://egymonuments.gov.eg/en/historical-periods/early-dynastic-period
 - Henrich, J., & Henrich, N. (2006). Culture, evolution and the puzzle of human cooperation. *Cognitive Systems Research*, 7(2–3), 220–245. https://doi.org/10.1016/j.cogsys.2005.11.010
 - Instituto Nacional de Antropología e Historia (INAH). *Olmec culture*. https://lugares.inah.gob.mx/en/pagina-de-elemento/1682
 - Kenoyer, J. M. (2010). Measuring the Harappan world: insights into the Indus order and cosmology. In I. Morley & C. Renfrew (Eds.), *The Archaeology of Measurement*. Cambridge University Press. https://doi.org/10.1017/CBO9780511760822.013
 - Maschner, H. D. G. (1991). The emergence of cultural complexity on the northern Northwest Coast. *Antiquity*, 65(249), 924–934. https://doi.org/10.1017/S0003598X00080728
+- Mathieson, I., et al. (2015). Genome-wide patterns of selection in 230 ancient Eurasians. *Nature*, 528, 499–503. https://doi.org/10.1038/nature16152
 - Mayshar, J., Moav, O., & Pascali, L. (2022). The origin of the state: land productivity or appropriability? *Journal of Political Economy*, 130(4), 1091–1144. https://doi.org/10.1086/718372
+- Neubauer, S., Hublin, J.-J., & Gunz, P. (2018). The evolution of modern human brain shape. *Science Advances*, 4(1), eaao5961. https://doi.org/10.1126/sciadv.aao5961
 - Ostrom, E. (2009). A general framework for analyzing sustainability of social-ecological systems. *Science*, 325(5939), 419–422. https://doi.org/10.1126/science.1172133
 - Renfrew, C., & Liu, B. (2018). The emergence of complex society in China: the case of Liangzhu. *Antiquity*, 92(364), 975–990. https://doi.org/10.15184/aqy.2018.60
 - Smith, D. (2020). Cultural group selection and human cooperation: a conceptual and empirical review. *Evolutionary Human Sciences*, 2, e2. https://doi.org/10.1017/ehs.2020.2
