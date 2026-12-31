@@ -369,11 +369,12 @@
      The tail of a section heading has room for the top of a cell and a first
      entry; the tail of a cell's top (the world label) for the bar, the count
      line and a first entry. Measured on 2026-12-31 at the width of an A4
-     page: under a section heading the first entry needs up to 237px on the
-     research map and up to 190px by level (in one column; side by side the
-     two entries under "Level 1 reached" needed about 400px), under a world
-     label up to 202px. A first entry taller than the tail can still leave
-     its heading behind; the print check (npm run print-check) reports that. */
+     page, in the site's own font: under a section heading the first entry
+     needs up to 220px on the research map and up to 172px by level (in one
+     column; side by side the two entries under "Level 1 reached" needed
+     about 400px), under a world label up to 184px. A first entry taller than
+     the tail can still leave its heading behind; the print check
+     (npm run print-check) reports that. */
   .processHead {
     display: block;
     /* The fill ends where the tail starts. */

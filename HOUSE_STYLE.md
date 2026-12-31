@@ -305,7 +305,7 @@ For GitHub README pages:
 
 ## Typography
 
-- Use a clean sans-serif stack consistent with the current site and Docusaurus defaults.
+- The text font is IBM Plex Sans, served by the site itself (`static/fonts/ibm-plex-sans`), so that every reader gets the same letters and the same line breaks. Docusaurus's default list of system fonts follows it as the fallback.
 - Keep typography plain, readable, and professional rather than expressive.
 - Headings should use the blue palette, preferably the primary blue for major headings.
 - Body text should remain dark and neutral for long-form reading.
