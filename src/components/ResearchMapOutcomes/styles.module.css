@@ -338,3 +338,18 @@
 .levelList > :first-child {
   break-before: avoid;
 }
+
+/* In print the three worlds of a row are stacked as plain blocks. Laid out as
+   a grid of column flexboxes, Firefox printed the entries of one world on top
+   of the next wherever a row ran over a page, and cut entries in two. */
+@media print {
+  .cells,
+  .cell {
+    display: block;
+  }
+
+  .cells > * + *,
+  .cell > * + * {
+    margin-top: 6px;
+  }
+}
