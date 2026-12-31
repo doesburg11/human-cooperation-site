@@ -8,6 +8,30 @@
   --ov-goal-ink: #0f3368;
   --ov-ring: #0f3368;
   container-type: inline-size;
+  /* In print the map is one figure: it stays on one page, together with its
+     caption, and keeps its fills. A browser prints no backgrounds by default,
+     which left the header row as pale text on white and dropped the filled
+     squares while it kept the framed ones. */
+  break-inside: avoid;
+  break-after: avoid;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* If the map is taller than a page, it breaks between rows, not through one,
+   and a question or a process label stays with the cells below it. (The
+   header row is left free: tied to the first rows as well, the whole became
+   too tall to keep together and a row was cut again.) */
+.head,
+.block,
+a.cell,
+.key {
+  break-inside: avoid;
+}
+
+.question,
+.process {
+  break-after: avoid;
 }
 
 [data-theme='dark'] .overview {
@@ -153,16 +177,14 @@ a.cell:focus-visible {
   padding: 4px 3px;
 }
 
-/* The last three lines keep the squares' own colours in print and in forced
-   colours (high contrast). Without them a browser drops the fills and keeps
-   the borders, so only the failures would show. */
+/* The last line keeps the squares' own colours in forced colours (high
+   contrast). Without it a browser drops the fills and keeps the borders, so
+   only the failures would show. In print the same is arranged on .overview. */
 .sq {
   display: block;
   flex: none;
   width: 11px;
   height: 11px;
-  -webkit-print-color-adjust: exact;
-  print-color-adjust: exact;
   forced-color-adjust: none;
 }
 
