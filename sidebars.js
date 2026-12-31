@@ -34,8 +34,15 @@ export default {
       ],
     },
     'highlights',
-    'evidence-so-far',
-    'costly-cooperation-in-predpreygrass',
+    {
+      type: 'category',
+      label: 'Evidence So Far',
+      link: { type: 'doc', id: 'evidence-so-far' },
+      collapsed: false,
+      items: [
+        'costly-cooperation-in-predpreygrass',
+      ],
+    },
     {
       type: 'category',
       label: 'Model Library',
