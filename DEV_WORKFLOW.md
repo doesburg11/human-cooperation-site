@@ -70,6 +70,34 @@ Keep `static/` for assets the site actually renders, such as diagrams, generated
 
 Do not vendor scholarly papers as local PDFs. Link to canonical DOI, arXiv, publisher, proceedings, or author/institution pages instead. If a third-party asset must be bundled, record its source, license/reuse basis, reason for bundling, and site usage in `ASSET_PROVENANCE.md`.
 
+## Print Check (the two maps)
+
+The research map on the front page and the Experiment Map on the evidence page have print styles. After a change to `src/components/ResearchMapOutcomes/` (markup or styles), or to print styles elsewhere, check how both print:
+
+```bash
+npm run build
+npm run print-check
+```
+
+The script (`scripts/print_check.mjs`) prints the front page and the evidence page to PDF in headless Chrome and headless Firefox (A4, backgrounds off, as a reader would print them) and tests the PDFs:
+- the squares and the navy headings keep their fills;
+- the research map is on one page, with its caption;
+- no heading, world label or count line is left at the foot of a page;
+- no entry summary is cut in two;
+- no text is printed on top of other text.
+
+It takes under a minute and names the folder with the PDFs. After a change of layout, look at the PDFs too: the checks read text and colours, not the whole picture. To check the live site instead of `build/`, add its address:
+
+```bash
+npm run print-check -- https://humanbehaviorpatterns.org
+```
+
+Notes:
+- It needs Node 22 or later, `poppler-utils` (`pdftotext`, `pdftoppm`) and Chrome or Firefox. A browser that is not installed is skipped.
+- It is not part of `npm run build` or of the deploy.
+- Result on 2026-12-31: everything passes in Chrome. In Firefox one check fails in two views: headings left at the foot of a page (three in "By level", two with all entries open). Firefox does not apply `break-after: avoid`, the rule that keeps a heading with what follows it.
+- Safari is not covered.
+
 ## Publish (Recommended: automatic)
 
 To publish changes:
