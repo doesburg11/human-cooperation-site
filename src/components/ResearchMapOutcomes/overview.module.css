@@ -153,11 +153,17 @@ a.cell:focus-visible {
   padding: 4px 3px;
 }
 
+/* The last three lines keep the squares' own colours in print and in forced
+   colours (high contrast). Without them a browser drops the fills and keeps
+   the borders, so only the failures would show. */
 .sq {
   display: block;
   flex: none;
   width: 11px;
   height: 11px;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  forced-color-adjust: none;
 }
 
 .ok { background: var(--rm-ok); }
