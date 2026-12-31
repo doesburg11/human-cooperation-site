@@ -303,3 +303,38 @@
   font-size: 12px;
   color: var(--rm-muted);
 }
+
+/* Print (the Experiment Map). A browser prints no backgrounds by default.
+   Every entry keeps its outcome in words and its coloured border, so no
+   outcome is lost. These rules keep what was lost or hard to read: the
+   section headings and the pressed buttons (white text on a fill), the
+   outcome bars and the key's colour samples. */
+.processHead,
+.tools button[aria-pressed='true'],
+.bar,
+.key i {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* A closed entry, and the summary of an open one, is not cut in two at a page
+   break, and a heading stays with what follows it. The goal cell stays whole,
+   because its dashed outline would otherwise print as an empty box at the
+   foot of a page. */
+.entry:not([open]),
+.entry summary,
+.processHead,
+.goal {
+  break-inside: avoid;
+}
+
+.processHead,
+.world,
+.bar,
+.counts {
+  break-after: avoid;
+}
+
+.levelList > :first-child {
+  break-before: avoid;
+}
