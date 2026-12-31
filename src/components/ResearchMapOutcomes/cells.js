@@ -19,8 +19,8 @@ export const PROCESSES = [
     p: ['Learned cooperation', 'Deer, stag hunt'],
   }},
   {id: 'culture', label: 'Cultural learning', topics: {
-    s: ['Cultural transmission', 'Copying strategies'],
-    e: ['Cultural diffusion', 'Local social transmission'],
+    s: ['Cultural transmission', 'Boyd models, copying'],
+    e: ['Cultural cooperation', 'Grass commons, imitation'],
     p: ['Social learning', 'Transfer of acquired behavior'],
   }},
   {id: 'both', label: 'Genetic evolution + individual learning', topics: {

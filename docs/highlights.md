@@ -27,7 +27,7 @@ For cooperation, items 3 to 7 are partial tests: they point to a level of the re
 
 - **Costly cooperation that lasts in PredPreyGrass when cheating pays.** PredPreyGrass is the project's main world, in which predators stand for humans ([item 2](#2-costly-cooperation-was-not-shown-to-last-in-predpreygrass)).
 - Costly cooperation that starts rare in that world and spreads while cheaters keep arising: level 1 among predators in PredPreyGrass, the project's target.
-- Any level by the framework's full test in PredPreyGrass. The three entries that reach a level are outside it (item 1). Partial tests point to a level in 21 of the 56 cooperation entries of the Experiment Map; the [Experiment Map](/evidence-so-far#experiment-map) can arrange them by level.
+- Any level by the framework's full test in PredPreyGrass. The three entries that reach a level are outside it (item 1). Partial tests point to a level in 21 of the 57 cooperation entries of the Experiment Map; the [Experiment Map](/evidence-so-far#experiment-map) can arrange them by level.
 - The goal, cooperation from nature and nurture together. Where evolution and learning act together on cooperation, as in the [two-timescale simulations](/learning-selection-interaction/simulations), they were not compared with either alone, and cooperation did not start rare.
 - A finished model of human cooperation. Language, norms and institutions, among other things, are still missing.
 

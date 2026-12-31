@@ -1042,7 +1042,7 @@
    ]
   },
   {
-   "process": "evo",
+   "process": "culture",
    "world": "s",
    "outcome": "ok",
    "name": "Boyd & Richerson (2009)",
@@ -1084,7 +1084,7 @@
    ]
   },
   {
-   "process": "evo",
+   "process": "culture",
    "world": "s",
    "outcome": "ok",
    "name": "Altruistic punishment, Boyd et al. (2003)",
@@ -1708,10 +1708,11 @@
    "process": "evo",
    "world": "e",
    "outcome": "no",
-   "name": "Punishment in a grass commons",
-   "result": "Maintenance test 9/20 and 12/20 (15 needed); starvation step stopped for futility.",
+   "name": "Punishment in a grass commons — births (step 3)",
+   "result": "Maintenance test 12/20 (15 needed); spread from a foothold 16/20; starvation step stopped for futility.",
    "badges": [
-    "copying in one arm"
+    "birth-based transmission",
+    "paired with cultural arm"
    ],
    "rows": [
     "0c9a6b"
@@ -1729,7 +1730,55 @@
      "only unconditional defectors as invaders",
      "not tested in PredPreyGrass"
     ],
-    "note": "Lasts failed at the registered bar: defectors were kept 0.1 below neutral, with punishment kept, in 9/20 runs (imitation) and 12/20 (births), with 15 needed. All seeds were still below neutral (arm means D 0.19 and 0.23, seeds 0.15-0.26, against 0.33), and with punishment off defectors reached 0.70-0.76. Spread from one punisher group among 127 defector groups met its bar with births (16/20, control 0/20), a foothold. From all-defector groups with mutation only, defectors fell from 0.99 to about 0.19 (19/20 by the same bar), reported descriptively. Punishment off lets defectors win inside groups while better-grassed groups win conflicts, which is consistent with a dilemma."
+    "note": "Step 3 replaced cultural imitation with birth-based transmission. Lasts failed at the registered bar: 12/20 runs (15 needed). Mean defector share was 0.193 with punishment and 0.759 without it, against a neutral reference of 0.339 (common start). Spread from one punisher group among 127 defector groups met its bar (16/20, control 0/20), a foothold. From all-defector groups with mutation only, defectors fell to about 0.19 (19/20 by the same bar), reported descriptively. Punishment off lets defectors win inside groups while better-grassed groups win conflicts, consistent with a dilemma. The original partial level-3 indication is retained; no level was reached."
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/altruistic_punishment",
+     "altruistic_punishment"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/altruistic_punishment/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#question-1-cooperation-by-level",
+     "Evidence So Far: Question 1, by level"
+    ],
+    [
+     "/costly-cooperation-in-predpreygrass#what-wore-the-protection-away",
+     "Costly Cooperation in PredPreyGrass: what wore the protection away"
+    ]
+   ]
+  },
+  {
+   "process": "culture",
+   "world": "e",
+   "outcome": "no",
+   "name": "Punishment in a grass commons — cultural imitation (step 2)",
+   "result": "Maintenance test 9/20 (15 needed); spread from a foothold 11/20 (15 needed). Both registered tests missed.",
+   "badges": [
+    "copying",
+    "paired with birth-based arm"
+   ],
+   "rows": [
+    "0c9a6b"
+   ],
+   "grade": {
+    "level": "none",
+    "dilemma": "yes",
+    "arises": "not tested",
+    "lasts": "failed",
+    "level1": "not tested",
+    "missing": [
+     "the registered spread test used a seeded punisher group, not a rare start; its own bar was missed",
+     "fixed group size, no births or starvation, whole groups replaced",
+     "only unconditional defectors as invaders",
+     "not tested in PredPreyGrass"
+    ],
+    "note": "Step 2 transmitted behavior through payoff-biased imitation without births. The existing preregistered maintenance test missed its bar at n=32 (9/20, 15 needed); the foothold test also missed (11/20, 15 needed; control 0/20). In common-start runs mean defector share was 0.230 with punishment and 0.702 without, against 0.334 in the neutral reference. From all-defector groups the population reached similar outcomes (11/20 by the same bar), a descriptive comparison only. Punishment off lets defectors win inside groups while better-grassed groups win conflicts, consistent with a dilemma. This arm is separated from the birth-based step for classification only; no new run or level is claimed."
    },
    "code": [
     [
