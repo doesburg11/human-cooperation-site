@@ -168,7 +168,7 @@ The conclusion in full and the readings across the lines have their own page, [C
 - [why the lines fell short](/costly-cooperation-in-predpreygrass#why-the-lines-fell-short), by what was missing in each group of lines;
 - [moved energy](/costly-cooperation-in-predpreygrass#moved-energy): gifts that only move energy from one predator to another;
 - [what wore the protection away](/costly-cooperation-in-predpreygrass#what-wore-the-protection-away), a comparison with the models in which costly cooperation did last, and the [proposed entry checks](/costly-cooperation-in-predpreygrass#entry-checks) for a next line;
-- [what a design would need](/costly-cooperation-in-predpreygrass#what-a-design-would-need), a reading of registered tests in the grid model of indirect reciprocity and of paper notes; nothing in it was tested in PredPreyGrass.
+- [what a design would need](/costly-cooperation-in-predpreygrass#what-a-design-would-need), a reading of tests, pilots and probes in the grid model of indirect reciprocity and of paper notes; in PredPreyGrass no helping was tested, only the relatedness of predators' neighbours was measured.
 
 ## Replications Without a Fair Test {/* #non-replications */}
 

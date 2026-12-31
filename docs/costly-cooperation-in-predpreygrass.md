@@ -112,7 +112,7 @@ Each item comes from something that went wrong, or was missing, in an earlier li
 
 ## What a Design Would Need {/* #what-a-design-would-need */}
 
-*A reading of three tests in one grid model and three paper notes, 2026-12-24; nothing here was tested in PredPreyGrass.*
+*A reading of tests, pilots and probes in the grid model of indirect reciprocity and of paper notes, written from 2026-12-24 to 2026-12-28. In PredPreyGrass no helping was tested; only the relatedness of predators' neighbours was measured there.*
 
 ### Value of Help and Gain to the Population
 
