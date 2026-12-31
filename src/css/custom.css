@@ -4,42 +4,20 @@
  * work well for content-centric websites.
  */
 
-/* You can override the default Infima variables here. */
-:root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
-  --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
-}
+/* Overriding one of the theme's own variables (--ifm-..., --docusaurus-...)
+   here needs !important: the build gives the theme's selectors more weight
+   than a plain :root, so the theme's value wins otherwise. For that reason the
+   template's green palette, which stood here until 2026-12-31, had no effect
+   in the built site, in light or in dark mode: the site's colours are the
+   theme's defaults (primary colour #3578e5). */
 
 /* The text font is IBM Plex Sans, served by the site itself
    (static/fonts/ibm-plex-sans), so that every reader gets the same letters and
    the same line breaks. What follows it is Infima's own list of system fonts:
-   used until the font has loaded, and for characters it lacks.
-   It is marked !important because the theme's own value wins otherwise: the
-   build gives the theme's selectors more weight than a plain :root. (Checked
-   on 2026-12-31: for the same reason the values in the block above have no
-   effect, e.g. the primary colour shown is the theme's #3578e5.) */
+   used until the font has loaded, and for characters it lacks. */
 :root {
   --ifm-font-family-base: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', Roboto, Ubuntu, Cantarell, 'Noto Sans',
     sans-serif, BlinkMacSystemFont, Helvetica, Arial, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol' !important;
-}
-
-/* For readability concerns, you should choose a lighter palette in dark mode. */
-[data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
 
 .sr-only {
