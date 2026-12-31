@@ -12,11 +12,19 @@ This audit covered bundled scholarly PDFs, which were the dominant unclear third
 
 ## 2026-12-31 Text Font (IBM Plex Sans)
 
-- Asset: `static/fonts/ibm-plex-sans/`: 20 font files, about 300 kB (five styles: 400, 400 italic, 500, 600 and 700; four groups of characters each: Latin1, Latin2, Pi and Greek), with `ibm-plex-sans.css` (the font rules) and `LICENSE.txt`.
-- Source: IBM's package `@ibm/plex-sans` 2.0.0 on npm (https://www.npmjs.com/package/@ibm/plex-sans; project https://github.com/IBM/plex), folder `fonts/split/woff2`. The font files are unchanged. `ibm-plex-sans.css` is made from IBM's style sheets in that folder: the same character ranges, with `local()` left out and `font-display: swap` added.
+- Asset: `static/fonts/ibm-plex-sans/`: 20 font files, about 300 kB (five styles: 400, 400 italic, 500, 600 and 700; four groups of characters each: Latin1, Latin2, Pi and Greek), with `LICENSE.txt`. The font rules are in `static/fonts/fonts.css`.
+- Source: IBM's package `@ibm/plex-sans` 2.0.0 on npm (https://www.npmjs.com/package/@ibm/plex-sans; project https://github.com/IBM/plex), folder `fonts/split/woff2`. The font files are unchanged. The rules in `static/fonts/fonts.css` are made from IBM's style sheets in that folder: the same character ranges, with `local()` left out and `font-display: swap` added.
 - License: SIL Open Font License 1.1 (Copyright 2017 IBM Corp. with Reserved Font Name "Plex"). The license text is served next to the files.
 - Why linking externally is not enough: a font fetched from another server adds a request to a third party on every page view, and the page then depends on that server. With no font served at all, each reader got their own system's font, so line breaks and page breaks differed per machine.
 - Where used: the text font of every page (`--ifm-font-family-base` in `src/css/custom.css`), loaded through `stylesheets` and `headTags` in `docusaurus.config.js`.
+
+## 2026-12-31 Monospace Font (IBM Plex Mono)
+
+- Asset: `static/fonts/ibm-plex-mono/`: 12 font files, about 180 kB (four weights: 400, 500, 600 and 700, no italics; three groups of characters each: Latin1, Latin2 and Pi), with `LICENSE.txt`. The font rules are in `static/fonts/fonts.css`, together with those of the text font.
+- Source: IBM's package `@ibm/plex-mono` 2.5.0 on npm (https://www.npmjs.com/package/@ibm/plex-mono; project https://github.com/IBM/plex), folder `fonts/split/woff2`. The font files are unchanged. The rules are made from IBM's style sheets in that folder: the same character ranges, with `local()` left out and `font-display: swap` added.
+- License: SIL Open Font License 1.1 (Copyright 2017 IBM Corp. with Reserved Font Name "Plex"). The license text is served next to the files.
+- Why linking externally is not enough: the same reasons as for the text font. Eight interactive figures named this font first without the site serving it, so each reader saw their own system's monospace font instead (on the machine it was checked on: DejaVu Sans Mono or Liberation Mono).
+- Where used: labels, numbers and buttons of the interactive figures whose styles name it: `BaldwinNeedleHaystack`, `CooperativeHuntingReplay`, `FounderEffectReplay`, `KinSelectionComparison`, `KinSelectionLiveGrid`, `RetainedBenefitReplay`, `SpatialAltruismReplay` and `SpatialPrisonersDilemmaReplay` in `src/components/`, on seven pages. Five of them also write chart labels on a canvas in this font; `src/components/useCanvasFont.js` has those drawn again once the font has arrived. Code blocks do not use it.
 
 ## Policy
 

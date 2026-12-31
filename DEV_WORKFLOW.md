@@ -66,7 +66,7 @@ npm run start
 
 ## Static Assets
 
-Keep `static/` for assets the site actually renders, such as diagrams, generated figures, replay data, videos, the text font (`static/fonts/ibm-plex-sans`), favicon/logo files, and `CNAME`.
+Keep `static/` for assets the site actually renders, such as diagrams, generated figures, replay data, videos, the site's two fonts (`static/fonts`), favicon/logo files, and `CNAME`.
 
 Do not vendor scholarly papers as local PDFs. Link to canonical DOI, arXiv, publisher, proceedings, or author/institution pages instead. If a third-party asset must be bundled, record its source, license/reuse basis, reason for bundling, and site usage in `ASSET_PROVENANCE.md`.
 

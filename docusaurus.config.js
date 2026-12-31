@@ -38,10 +38,11 @@ const config = {
   baseUrl: '/',
   stylesheets: [
     'https://cdn.jsdelivr.net/npm/katex@0.16.33/dist/katex.min.css',
-    // The text font, IBM Plex Sans, served by the site itself. Its rules are in
+    // The site's own fonts: IBM Plex Sans (the text font) and IBM Plex Mono
+    // (labels and numbers in the interactive figures). Their rules are in
     // static/ and not in src/css/custom.css, so that the font files keep their
     // names and the two below can be fetched early.
-    '/fonts/ibm-plex-sans/ibm-plex-sans.css',
+    '/fonts/fonts.css',
   ],
   // The two font files nearly every page needs (text and headings) are fetched
   // while the page loads, so the text seldom shows in the fallback font first.

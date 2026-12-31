@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import useBaseUrl from '@docusaurus/useBaseUrl';
+import useCanvasFont from '../useCanvasFont';
 import styles from './styles.module.css';
 
 const CHART_PADDING = { left: 56, right: 18, top: 16, bottom: 34 };
@@ -214,6 +215,8 @@ export default function CooperativeHuntingReplay() {
   const [playing, setPlaying] = useState(false);
   const [framesPerSecond, setFramesPerSecond] = useState(8);
   const [errorText, setErrorText] = useState('');
+  // The chart's labels are drawn again once the site's monospace font has arrived.
+  const chartFontReady = useCanvasFont('12px "IBM Plex Mono"');
 
   useEffect(() => {
     let cancelled = false;
@@ -291,7 +294,7 @@ export default function CooperativeHuntingReplay() {
 
     drawWorld(worldCanvasRef.current, manifest, currentFrame);
     drawChartMarker(chartCanvasRef.current, summary, currentFrame.step);
-  }, [currentFrameIndex, frames, manifest, summary]);
+  }, [currentFrameIndex, frames, manifest, summary, chartFontReady]);
 
   const currentFrame = frames[currentFrameIndex];
   const frameCount = frames.length;

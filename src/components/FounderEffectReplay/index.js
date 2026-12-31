@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import useBaseUrl from '@docusaurus/useBaseUrl';
+import useCanvasFont from '../useCanvasFont';
 import styles from './styles.module.css';
 
 const CHART_PADDING = { left: 40, right: 14, top: 14, bottom: 30 };
@@ -146,6 +147,8 @@ export default function FounderEffectReplay() {
   const [playing, setPlaying] = useState(false);
   const [framesPerSecond, setFramesPerSecond] = useState(12);
   const [errorText, setErrorText] = useState('');
+  // The chart's labels are drawn again once the site's monospace font has arrived.
+  const chartFontReady = useCanvasFont('12px "IBM Plex Mono"');
 
   useEffect(() => {
     let cancelled = false;
@@ -211,7 +214,7 @@ export default function FounderEffectReplay() {
       return;
     }
     drawChart(chartCanvasRef.current, population, frames[currentFrameIndex][0]);
-  }, [currentFrameIndex, population, frames]);
+  }, [currentFrameIndex, population, frames, chartFontReady]);
 
   const currentFrame = frames[currentFrameIndex];
   const currentStep = currentFrame ? currentFrame[0] : 0;
