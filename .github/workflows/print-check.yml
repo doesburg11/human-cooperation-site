@@ -1,0 +1,60 @@
+name: Print Check (the two maps)
+
+# Prints the front page and the evidence page in headless Chrome and Firefox
+# and tests the PDFs (scripts/print_check.mjs; DEV_WORKFLOW.md, "Print Check").
+# It runs only when the maps, their data, the site's styles or the check itself
+# change. It is separate from the deploy: a failure here is reported, but the
+# site is published all the same. The PDFs are kept with the run for 14 days.
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - src/components/ResearchMapOutcomes/**
+      - src/css/**
+      - scripts/print_check.mjs
+      - .github/workflows/print-check.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: print-check
+  cancel-in-progress: true
+
+jobs:
+  print-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout source repo
+        uses: actions/checkout@v5
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install poppler (pdftotext, pdftoppm)
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build Docusaurus site
+        run: npm run build
+
+      - name: Print check
+        run: npm run print-check -- --out print-check-pdfs
+
+      - name: Keep the PDFs
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: print-check-pdfs
+          path: print-check-pdfs
+          if-no-files-found: ignore
+          retention-days: 14
