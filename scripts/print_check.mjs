@@ -14,9 +14,13 @@
 //   4. The summary of an entry cut in two by a page break.
 //   5. Text printed on top of other text (Firefox did this to a grid of
 //      column flexboxes that ran over a page).
+//   6. Text printed in a system font instead of the site's own. A font that
+//      does not load is replaced without any notice, and then lines and pages
+//      break elsewhere than for a reader (as they did on every machine before
+//      the site served its font).
 //
 // Run it after a change to src/components/ResearchMapOutcomes/ (markup or
-// styles) or to print styles elsewhere:
+// styles), to print styles elsewhere, or to the fonts (static/fonts):
 //
 //   npm run build
 //   npm run print-check                                # serves build/ itself
@@ -33,7 +37,8 @@
 // from the PDFs; after a change of layout, also look at the PDFs.
 //
 // Needs Node 22 or later (built-in WebSocket), poppler-utils (pdftotext,
-// pdftoppm) and Chrome or Firefox. Other binaries: CHROME_BIN, FIREFOX_BIN.
+// pdftoppm, pdftohtml) and Chrome or Firefox. Other binaries: CHROME_BIN,
+// FIREFOX_BIN.
 //
 // The page elements are found by the class names of the two CSS modules
 // (overview_, sq_, processHead_, cell_, world_, counts_, entry_). If one is
@@ -67,6 +72,10 @@ const FILL_SHARE = 0.3;
 // A page is reported if at least this many pairs of words lie on top of each
 // other (the Firefox fault gave 7 to 91 on a page; a correct page gives 0).
 const OVERLAP_PAIRS = 3;
+// The text counts as printed in the site's font if at least this share of the
+// printed characters is in it (measured: 98.9% or more). The rest is in system
+// fonts: characters the served files lack, and text inside images.
+const FONT_SHARE = 0.9;
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -115,9 +124,9 @@ function pageAddCss(css) {
   return true;
 }
 
-// What the checks need to know about the page: the texts of the research map
-// and its caption, the colours and areas of its squares, and the headings,
-// cell tops and entry summaries of the Experiment Map.
+// What the checks need to know about the page: its text font, the texts of
+// the research map and its caption, the colours and areas of its squares, and
+// the headings, cell tops and entry summaries of the Experiment Map.
 function pageInfo() {
   const clean = (text) => text.replace(/\s+/g, ' ').trim();
   const shown = (el) => el.getClientRects().length > 0;
@@ -141,6 +150,12 @@ function pageInfo() {
     return el ? clean(el.textContent) : '';
   };
   const info = {};
+
+  // The text font: the first family the page asks for, and whether the site
+  // serves it (the page declares font files for that family).
+  const bare = (name) => name.trim().replace(/^["']|["']$/g, '');
+  const family = bare(getComputedStyle(document.body).fontFamily.split(',')[0]);
+  info.font = {family, served: [...document.fonts].some((face) => bare(face.family) === family)};
 
   const overview = document.querySelector('[class*="overview_"]');
   if (overview) {
@@ -542,6 +557,22 @@ function overlappingPairs(words) {
   return pairs;
 }
 
+// The printed characters of a PDF by font: for each font name in the file, the
+// number of characters set in it (white space left out). pdftohtml lists the
+// fonts and gives the font of every run of text.
+function fontUse(file) {
+  const xml = poppler('pdftohtml', ['-xml', '-i', '-stdout', file]);
+  const names = new Map([...xml.matchAll(/<fontspec\b[^>]*>/g)].map(([spec]) => [(spec.match(/\bid="([^"]*)"/) || [])[1], (spec.match(/\bfamily="([^"]*)"/) || [])[1] || '']));
+  const use = new Map();
+  for (const [, tag, body] of xml.matchAll(/<text\b([^>]*)>([\s\S]*?)<\/text>/g)) {
+    const name = names.get((tag.match(/\bfont="([^"]*)"/) || [])[1]) || 'unnamed font';
+    // Tags inside the run go; an entity such as &amp; is one character.
+    const characters = body.replace(/<[^>]*>/g, '').replace(/&[#\w]+;/g, 'x').replace(/\s+/g, '').length;
+    use.set(name, (use.get(name) || 0) + characters);
+  }
+  return use;
+}
+
 // The number of pixels of one page that have (nearly) each of the colours. The
 // page is drawn at 96 dots per inch, so a pixel is a CSS pixel at full size.
 function colouredPixels(file, page, colours, dir) {
@@ -580,6 +611,29 @@ function checkOverlap(pages) {
   return bad.length === 0
     ? {ok: true, text: 'no text on top of other text'}
     : {ok: false, text: `text on top of other text on ${pageList(bad)}`};
+}
+
+// The text is printed in the site's own font: the page asks first for a font
+// the site serves, and the PDF has its text in that font. Characters are
+// counted, because one style that did load (bold, say) would otherwise stand
+// for the others. A font name in a PDF has a prefix and often a style at the
+// end ("ABCDEF+IBMPlexSans-Bold"), so the family is looked for inside it.
+function checkFont(file, font) {
+  if (!font.family || !font.served) {
+    return {ok: false, text: `the font the page asks for first (${font.family || 'none'}) is not one the site serves`};
+  }
+  const use = [...fontUse(file)].sort((a, b) => b[1] - a[1]);
+  const total = use.reduce((sum, [, n]) => sum + n, 0);
+  const wanted = squash(font.family);
+  const own = use.filter(([name]) => squash(name).includes(wanted)).reduce((sum, [, n]) => sum + n, 0);
+  if (total > 0 && own >= FONT_SHARE * total) {
+    return {ok: true, text: `text printed in the site's own font (${font.family}, ${((100 * own) / total).toFixed(1)}% of the characters)`};
+  }
+  const others = [...new Set(use.filter(([name]) => !squash(name).includes(wanted)).map(([name]) => name.replace(/^[A-Z]{6}\+/, '')))].slice(0, 3);
+  return {
+    ok: false,
+    text: `${total > 0 ? ((100 * own) / total).toFixed(1) : 0}% of the printed characters are in the site's font (${font.family}), ${100 * FONT_SHARE}% needed${others.length ? `; printed in ${others.join(', ')}` : ''}`,
+  };
 }
 
 // The fills, given as colour and area on screen, are on the page. Of the
@@ -689,6 +743,7 @@ function checkView(view, info, file, dir) {
     results.push(checkSummaries(pages, info.map));
   }
   results.push(checkOverlap(pages));
+  results.push(checkFont(file, info.font || {}));
   return {pages: pages.length, results};
 }
 
@@ -721,7 +776,7 @@ async function main() {
     return 0;
   }
   if (typeof WebSocket === 'undefined') throw new Error('Node 22 or later is needed (built-in WebSocket)');
-  for (const tool of ['pdftotext', 'pdftoppm']) {
+  for (const tool of ['pdftotext', 'pdftoppm', 'pdftohtml']) {
     if (!findBinary('', [tool])) throw new Error(`${tool} not found: install poppler-utils`);
   }
 

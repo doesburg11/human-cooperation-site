@@ -2,8 +2,8 @@ name: Print Check (the two maps)
 
 # Prints the front page and the evidence page in headless Chrome and Firefox
 # and tests the PDFs (scripts/print_check.mjs; DEV_WORKFLOW.md, "Print Check").
-# It runs only when the maps, their data, the site's styles or the check itself
-# change. It is separate from the deploy: a failure here is reported, but the
+# It runs only when the maps, their data, the site's styles, its fonts or the
+# check itself change. It is separate from the deploy: a failure here is reported, but the
 # site is published all the same. The PDFs are kept with the run for 14 days.
 
 on:
@@ -13,6 +13,8 @@ on:
     paths:
       - src/components/ResearchMapOutcomes/**
       - src/css/**
+      - static/fonts/**
+      - docusaurus.config.js
       - scripts/print_check.mjs
       - .github/workflows/print-check.yml
   workflow_dispatch:

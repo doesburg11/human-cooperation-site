@@ -72,7 +72,7 @@ Do not vendor scholarly papers as local PDFs. Link to canonical DOI, arXiv, publ
 
 ## Print Check (the two maps)
 
-The research map on the front page and the Experiment Map on the evidence page have print styles. After a change to `src/components/ResearchMapOutcomes/` (markup or styles), or to print styles elsewhere, check how both print:
+The research map on the front page and the Experiment Map on the evidence page have print styles. After a change to `src/components/ResearchMapOutcomes/` (markup or styles), to print styles elsewhere, or to the fonts (`static/fonts`), check how both print:
 
 ```bash
 npm run build
@@ -84,7 +84,8 @@ The script (`scripts/print_check.mjs`) prints the front page and the evidence pa
 - the research map is on one page, with its caption;
 - no heading, world label or count line is left at the foot of a page;
 - no entry summary is cut in two;
-- no text is printed on top of other text.
+- no text is printed on top of other text;
+- the text is printed in the site's own font (at least 90% of the printed characters; a font that does not load is replaced by a system font without any notice, and lines and pages then break elsewhere).
 
 It takes under a minute and names the folder with the PDFs. After a change of layout, look at the PDFs too: the checks read text and colours, not the whole picture. To check the live site instead of `build/`, add its address:
 
@@ -93,8 +94,8 @@ npm run print-check -- https://humanbehaviorpatterns.org
 ```
 
 Notes:
-- It needs Node 22 or later, `poppler-utils` (`pdftotext`, `pdftoppm`) and Chrome or Firefox. A browser that is not installed is skipped.
-- It is not part of `npm run build` or of the deploy. A separate workflow (`.github/workflows/print-check.yml`, shown in GitHub under `Actions` -> `Print Check (the two maps)`) runs it when the maps, their data, the site's styles or the check itself change. A failure there is reported by GitHub but does not stop the deploy; the PDFs are kept with the run for 14 days.
+- It needs Node 22 or later, `poppler-utils` (`pdftotext`, `pdftoppm`, `pdftohtml`) and Chrome or Firefox. A browser that is not installed is skipped.
+- It is not part of `npm run build` or of the deploy. A separate workflow (`.github/workflows/print-check.yml`, shown in GitHub under `Actions` -> `Print Check (the two maps)`) runs it when the maps, their data, the site's styles, its fonts or the check itself change. A failure there is reported by GitHub but does not stop the deploy; the PDFs are kept with the run for 14 days.
 - Result on 2026-12-31: everything passes in Chrome and in Firefox. Firefox does not apply `break-after: avoid`, the rule that keeps a heading with what follows it. There a heading stays with its entries through an invisible tail (the print rules at the end of `src/components/ResearchMapOutcomes/styles.module.css`). A first entry taller than the tail can still leave its heading behind; the check reports that.
 - Safari is not covered.
 
