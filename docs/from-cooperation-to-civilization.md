@@ -13,7 +13,7 @@ To what extent is the emergence of complex, socially organized cooperation a pre
 
 The working hypothesis is that complex cooperation can emerge repeatedly under conditions in which interdependence, specialization and coordinated resource use offer persistent advantages, provided that these advantages can outweigh the costs of coordination, conflict and exploitation. This is a hypothesis about the conditions and probability of emergence, not a claim that civilization is inevitable.
 
-A second, related hypothesis concerns the timescale of change: **the dramatic increase in the scale, diversity and complexity of human cooperation over roughly the past 10,000 years may be explained primarily by cumulative cultural evolution operating on a largely established biological and cognitive architecture, rather than by fundamental genetic changes during that period.** Ecological and demographic changes may have enabled or accelerated that process. This does not imply that cooperation itself originated recently, that genetic evolution ceased, or that culture was the only cause.
+A second, related hypothesis concerns the timescale of change: **the dramatic increase in the scale, diversity and complexity of human cooperation over roughly the past 10,000 years may be explained primarily by cumulative cultural evolution operating on a largely established biological and cognitive architecture, rather than by fundamental genetic changes during that period.** Ecological and demographic changes may have enabled or accelerated that process. This does not imply that cooperation itself originated recently, that genetic evolution ceased, or that culture was the only cause. In particular, the hypothesis concerns whether further genetic changes were necessary for increasing organizational complexity, not whether genetic variation changed during this period.
 
 It extends the framework developed in [How Nature and Nurture Shape Cooperation and Competition](/nature-nurture-human-behavior). The question is no longer only how individuals acquire cooperative behavior, but how their interactions could produce enduring organizational structures: divisions of labor, institutions and cooperation among people who need not know one another. The [historical background](/history-of-human-cooperation-and-competition) describes the changing forms of human social life; this page asks which mechanisms might explain recurring patterns across those changes.
 
@@ -81,7 +81,32 @@ The contrast in timescales is striking. The earliest known *Homo sapiens* date t
 
 Fossil brain size and shape are evidence about gross anatomy, not direct measurements of neural circuitry, language, cognition or social behavior. We cannot conclude that the minds or genomes of early humans were identical to those of people today. Nevertheless, the evidence is consistent with the proposition that much of the biological capacity necessary for later developments was already present long before early civilizations.
 
-Genetic evolution continued throughout the Holocene. Ancient-DNA research on 230 ancient West Eurasians (Mathieson et al., 2015), for example, identified selection signals involving diet, pigmentation and immunity. Gene–culture coevolution is also possible: culturally created environments change selection pressures. These findings do not establish that fundamental new cognitive adaptations were required for the rise of civilization, nor do they rule out a contribution from genetic change.
+### What ancient DNA reveals about genetic evolution over the past 10,000 years
+
+Genetic evolution continued throughout the Holocene. Ancient DNA allows researchers to reconstruct changes in the frequency of inherited genetic variants (alleles) over time, rather than inferring them only from living populations. However, changes in allele frequency can also arise through migration, population mixing and genetic drift; detecting adaptation requires distinguishing these processes from selection.
+
+Mathieson et al. (2015) studied 230 ancient West Eurasians and identified evidence of selection related to diet, pigmentation and immunity. Irving-Pease et al. (2024), using more than 1,600 imputed ancient genomes, identified further selection signals linked to metabolism and immune function during the transition to farming and pastoralism.
+
+Akbari et al. (2026) substantially expanded the evidence base by analyzing 15,836 ancient individuals from West Eurasia, including 10,016 with newly reported data. Their time-series method identified 479 independent genomic loci with an estimated probability of directional selection greater than 99% under their statistical model. The number of detected signals is much larger than in earlier studies, partly reflecting increased statistical power and improved methods. The authors also found increased selection intensity on immune and cardiometabolic traits in the Bronze Age compared with the pre-agricultural period.
+
+In the same study, directional selection was estimated to account for an average of 2.16% of the variance in allele frequencies on the logit scale across 1,000 randomly sampled independent variants. This is a model-based measure of variation attributable to directional selection, not the percentage of the human genome that changed, and not an estimate of the genetic contribution to any behavioral trait. Taken together, these findings demonstrate substantial recent adaptation without implying wholesale changes to human biological architecture.
+
+### What the genetic evidence does and does not establish about cognition
+
+Akbari et al. also found changes in combinations of variants associated today with complex traits, including measures of cognitive performance and educational attainment. These associations were estimated in present-day industrialized populations. The traits that conferred an advantage in earlier societies are not known: a variant can affect multiple traits, and its effects may depend on the environment. The study found no significant general enrichment of strong selection signals among variants associated with broad behavioral or mental, psychiatric and nervous-system trait categories, although its separate polygenic analyses did detect signals for particular modern traits.
+
+These observations neither demonstrate that ancient humans had lower cognitive or cooperative capacities nor establish that those capacities remained unchanged. Skoglund and Mathieson (2026) review advances in reconstructing recent human adaptation and emphasize unresolved methodological challenges in identifying and interpreting selection. Moreover, the large ancient-DNA studies discussed here are concentrated in West Eurasia; their findings cannot automatically be generalized to the independent development of complex societies elsewhere.
+
+### Genetic change as cause, consequence, or both
+
+Two non-exclusive causal pathways should be distinguished:
+
+- **Genetic change as a prerequisite:** selection alters inherited cognitive or social traits, making increasingly complex cooperation possible.
+- **Cultural accumulation on an established biological substrate:** ecological change and socially transmitted innovations enable more complex organization using existing cognitive capacities. New diets, settlement patterns, institutions and social environments can subsequently alter genetic selection pressures.
+
+The latter pathway is compatible with gene–culture coevolution: cultural evolution can itself change the selective environment, and ensuing genetic adaptations may feed back into cultural development. Consequently, evidence of Holocene genetic adaptation is not in itself evidence that new genetic adaptations caused the rise of civilization. The timing, functional effects and causal relevance of the changes must be established independently.
+
+The revised hypothesis is therefore not that recent genetic evolution was negligible, but that large gains in the complexity of cooperation might be possible without further genetically driven increases in cognitive or cooperative capacity. Existing ancient-DNA evidence does not settle whether this mechanism was sufficient or dominant in human history.
 
 The explanatory burden is therefore different from that of explaining the origin of the human capacity for cooperation. The question is whether an already evolved capacity for social learning, flexible coordination and communication could produce radically different aggregate outcomes as cultural knowledge, population networks and ecological opportunities changed. Human cooperation is not unique in its scale alone; eusocial organisms also coordinate on very large scales. The proposed distinctive feature is the flexibility and cumulative, culturally transmitted organization of human cooperation across many domains.
 
@@ -202,7 +227,7 @@ Define cooperative behavior relative to an explicit individual alternative: who 
 
 ### Is genetic change necessary in the model?
 
-The biological-timescale hypothesis motivates a controlled comparison in which the initial learning architecture and ecological parameters are matched, while heritable genetic variation and cultural transmission are independently enabled or disabled. Individual learning remains available in all four main conditions.
+The distinction between genetic adaptation occurring and genetic adaptation being necessary motivates a controlled comparison in which the initial learning architecture and ecological parameters are matched, while heritable genetic variation and cultural transmission are independently enabled or disabled. Individual learning remains available in all four main conditions.
 
 <figure className="site-table-figure">
   <div className="site-table-scroll">
@@ -227,7 +252,7 @@ The crucial comparison is B versus A. If complex cooperation grows and persists 
 
 Increasing group size or training returns alone would not demonstrate cumulative cultural evolution. The evidence would need to include retention and improvement of transmitted innovations across generational turnover; complementary, stable roles; measurable costs and benefits relative to individual alternatives; and resilience under perturbation. Record the energy and reproductive outcomes for participants and non-participants, including those exploited or displaced. Compare across ecological regimes and independent seeds.
 
-A negative B-versus-A result would limit the proposed mechanism under the tested assumptions, not establish that genetic change was necessary in human history. A positive result would demonstrate a possible mechanism, not show that culture was historically the primary cause of civilization.
+A negative B-versus-A result would limit the proposed mechanism under the tested assumptions, not establish that genetic change was necessary in human history. A positive result would demonstrate a possible mechanism, not show that culture was historically the primary cause of civilization. Condition D can also investigate reciprocal feedback: whether the emergence of culturally transmitted practices changes the reproductive success of genetically different agents, and whether those inherited changes subsequently influence cultural development. Establishing temporal precedence and measuring trait-specific selection would be necessary to distinguish such feedback from parallel changes in culture and genotype.
 
 The strongest result would be reproducible convergence across initial conditions and recovery after perturbation, with the mechanism isolated through appropriate ablations. Predefine the emergence and persistence criteria rather than choosing a threshold after observing the outcomes. Link the findings to the project's [evidence framework](/evidence-so-far) only when the relevant tests are actually completed.
 
@@ -241,11 +266,13 @@ The research objective is therefore to identify conditions that make increasingl
 
 ## References
 
+- Akbari, A., et al. (2026). Ancient DNA reveals pervasive directional selection across West Eurasia. *Nature*, 654, 419–428. https://doi.org/10.1038/s41586-026-10358-1
 - Derex, M., & Mesoudi, A. (2020). Cumulative cultural evolution within evolving population structures. *Trends in Cognitive Sciences*, 24(8), 654–667. https://doi.org/10.1016/j.tics.2020.04.005
 - Department of Ancient Near Eastern Art. (2003). *Uruk: The First City*. The Metropolitan Museum of Art. https://www.metmuseum.org/essays/uruk-the-first-city
 - Egyptian Ministry of Tourism and Antiquities. *Early Dynastic Period*. https://egymonuments.gov.eg/en/historical-periods/early-dynastic-period
 - Henrich, J., & Henrich, N. (2006). Culture, evolution and the puzzle of human cooperation. *Cognitive Systems Research*, 7(2–3), 220–245. https://doi.org/10.1016/j.cogsys.2005.11.010
 - Instituto Nacional de Antropología e Historia (INAH). *Olmec culture*. https://lugares.inah.gob.mx/en/pagina-de-elemento/1682
+- Irving-Pease, E. K., et al. (2024). The selection landscape and genetic legacy of ancient Eurasians. *Nature*, 625, 312–320. https://doi.org/10.1038/s41586-023-06705-1
 - Kenoyer, J. M. (2010). Measuring the Harappan world: insights into the Indus order and cosmology. In I. Morley & C. Renfrew (Eds.), *The Archaeology of Measurement*. Cambridge University Press. https://doi.org/10.1017/CBO9780511760822.013
 - Maschner, H. D. G. (1991). The emergence of cultural complexity on the northern Northwest Coast. *Antiquity*, 65(249), 924–934. https://doi.org/10.1017/S0003598X00080728
 - Mathieson, I., et al. (2015). Genome-wide patterns of selection in 230 ancient Eurasians. *Nature*, 528, 499–503. https://doi.org/10.1038/nature16152
@@ -253,6 +280,7 @@ The research objective is therefore to identify conditions that make increasingl
 - Neubauer, S., Hublin, J.-J., & Gunz, P. (2018). The evolution of modern human brain shape. *Science Advances*, 4(1), eaao5961. https://doi.org/10.1126/sciadv.aao5961
 - Ostrom, E. (2009). A general framework for analyzing sustainability of social-ecological systems. *Science*, 325(5939), 419–422. https://doi.org/10.1126/science.1172133
 - Renfrew, C., & Liu, B. (2018). The emergence of complex society in China: the case of Liangzhu. *Antiquity*, 92(364), 975–990. https://doi.org/10.15184/aqy.2018.60
+- Skoglund, P., & Mathieson, I. (2026). Genomic insights into natural selection in recent human history. *Nature Reviews Genetics*, 27, 935–947. https://doi.org/10.1038/s41576-026-01010-9
 - Smith, D. (2020). Cultural group selection and human cooperation: a conceptual and empirical review. *Evolutionary Human Sciences*, 2, e2. https://doi.org/10.1017/ehs.2020.2
 - Turchin, P., et al. (2018). Quantitative historical analysis uncovers a single dimension of complexity that structures global variation in human social organization. *Proceedings of the National Academy of Sciences*, 115(2), E144–E151. https://doi.org/10.1073/pnas.1708800115
 - Turchin, P., et al. (2022). Disentangling the evolutionary drivers of social complexity: a comprehensive test of hypotheses. *Science Advances*, 8(25), eabn3517. https://doi.org/10.1126/sciadv.abn3517
