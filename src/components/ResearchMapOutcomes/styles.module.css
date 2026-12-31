@@ -341,15 +341,20 @@
 
 /* In print the three worlds of a row are stacked as plain blocks. Laid out as
    a grid of column flexboxes, Firefox printed the entries of one world on top
-   of the next wherever a row ran over a page, and cut entries in two. */
+   of the next wherever a row ran over a page, and cut entries in two.
+   The entries of a level group ("By level") are one column in print as well:
+   side by side, two long entries can need more room under their heading than
+   the heading's tail keeps free (see below). */
 @media print {
   .cells,
-  .cell {
+  .cell,
+  .levelList {
     display: block;
   }
 
   .cells > * + *,
-  .cell > * + * {
+  .cell > * + *,
+  .levelList > * + * {
     margin-top: 6px;
   }
 
@@ -364,11 +369,11 @@
      The tail of a section heading has room for the top of a cell and a first
      entry; the tail of a cell's top (the world label) for the bar, the count
      line and a first entry. Measured on 2026-12-31 at the width of an A4
-     page: under a section heading the first entry needs up to 237px, under a
-     world label up to 202px. A first entry taller than the tail can still
-     leave its heading behind: by level, the two entries under "Level 1
-     reached" need about 400px. The print check (npm run print-check) reports
-     a heading that is left behind. */
+     page: under a section heading the first entry needs up to 237px on the
+     research map and up to 190px by level (in one column; side by side the
+     two entries under "Level 1 reached" needed about 400px), under a world
+     label up to 202px. A first entry taller than the tail can still leave
+     its heading behind; the print check (npm run print-check) reports that. */
   .processHead {
     display: block;
     /* The fill ends where the tail starts. */
