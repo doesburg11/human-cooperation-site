@@ -95,7 +95,7 @@ npm run print-check -- https://humanbehaviorpatterns.org
 Notes:
 - It needs Node 22 or later, `poppler-utils` (`pdftotext`, `pdftoppm`) and Chrome or Firefox. A browser that is not installed is skipped.
 - It is not part of `npm run build` or of the deploy.
-- Result on 2026-12-31: everything passes in Chrome. In Firefox one check fails in two views: headings left at the foot of a page (three in "By level", two with all entries open). Firefox does not apply `break-after: avoid`, the rule that keeps a heading with what follows it.
+- Result on 2026-12-31: everything passes in Chrome and in Firefox. Firefox does not apply `break-after: avoid`, the rule that keeps a heading with what follows it. There a heading stays with its entries through an invisible tail (the print rules at the end of `src/components/ResearchMapOutcomes/styles.module.css`). A first entry taller than the tail can still leave its heading behind; the check reports that.
 - Safari is not covered.
 
 ## Publish (Recommended: automatic)

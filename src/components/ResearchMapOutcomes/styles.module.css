@@ -352,4 +352,56 @@
   .cell > * + * {
     margin-top: 6px;
   }
+
+  /* Firefox does not apply break-after: avoid, so there a heading could be the
+     last thing on a page, with its entries on the next. In print a heading
+     therefore carries an invisible tail: empty content inside the heading's
+     own box. That box is not cut in two (break-inside: avoid), so the heading
+     is only put on a page that also has room for the tail. The negative margin
+     lets what follows start right under the heading, in the room the tail kept
+     free. (A transparent border as tail did not work: Firefox cut the border
+     at the page break and left the heading behind.)
+     The tail of a section heading has room for the top of a cell and a first
+     entry; the tail of a cell's top (the world label) for the bar, the count
+     line and a first entry. Measured on 2026-12-31 at the width of an A4
+     page: under a section heading the first entry needs up to 237px, under a
+     world label up to 202px. A first entry taller than the tail can still
+     leave its heading behind: by level, the two entries under "Level 1
+     reached" need about 400px. The print check (npm run print-check) reports
+     a heading that is left behind. */
+  .processHead {
+    display: block;
+    /* The fill ends where the tail starts. */
+    background: linear-gradient(var(--rm-navy), var(--rm-navy)) top / 100% calc(100% - 250px) no-repeat;
+    margin-bottom: -250px;
+  }
+
+  /* As on screen: the line after the label keeps its distance, and moves down
+     as a whole if it does not fit beside the label. */
+  .processHead b {
+    margin-right: 12px;
+  }
+
+  .processHead span {
+    display: inline-block;
+  }
+
+  .world {
+    break-inside: avoid;
+    margin-bottom: -210px;
+  }
+
+  .processHead::after,
+  .world::after {
+    content: '';
+    display: block;
+  }
+
+  .processHead::after {
+    height: 250px;
+  }
+
+  .world::after {
+    height: 210px;
+  }
 }
