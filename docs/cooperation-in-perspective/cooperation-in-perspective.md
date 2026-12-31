@@ -258,6 +258,8 @@ Most of the mechanisms discussed on this site — reciprocity, reputation, punis
 
 ### What Follows
 
+[From Cooperation to Civilization](/from-cooperation-to-civilization) extends this perspective to the emergence of societal organization and asks whether its recurring features are predictable under specified ecological conditions.
+
 For a more explicit definition of the cooperative side, see [What is Cooperation?](/what-is-cooperation). For the opposing side of the same broader interaction space, see [What is Adversarial Behavior?](/what-is-adversarial-behavior). For the two-timescale explanation of how cooperation may emerge through evolution and learning, see [How Nature and Nurture Shape Cooperation and Competition](/nature-nurture-human-behavior); for an overview of the site, return to [The Nature and Nurture of Cooperation and Competition](/).
 
 ---

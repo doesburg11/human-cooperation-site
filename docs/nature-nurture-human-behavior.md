@@ -277,6 +277,8 @@ Multi-agent settings add something single-agent reinforcement learning does not 
 
 - [**Cooperation in Perspective:**](/cooperation-in-perspective) places cooperation within the broader landscape of human behavior and clarifies what makes it a distinct behavioral pattern.
 
+- [**From Cooperation to Civilization:**](/from-cooperation-to-civilization) asks whether complex social organization is a recurrent outcome of cultural evolution under particular ecological conditions.
+
 - [**Evolved Cooperation:**](/evolved-cooperation) asks how cooperative tendencies can spread across generations through evolution.
 
 - [**Learned Cooperation:**](/learned-cooperation) asks how cooperative behavior can be acquired within a lifetime through adaptation and experience.

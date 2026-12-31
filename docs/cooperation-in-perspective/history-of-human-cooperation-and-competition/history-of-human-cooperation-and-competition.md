@@ -196,6 +196,8 @@ The role of the behaviorally anchored model is not to prove how cooperation orig
 
 In that sense, the two approaches should discipline each other. The behaviorally anchored model keeps the project close to recognizable human behavior. The minimal generative model keeps the project honest about what has actually been explained.
 
+For the comparative question of why complex societies emerge repeatedly, and how this might be investigated through computational experiments, see [From Cooperation to Civilization](/from-cooperation-to-civilization).
+
 ## References
 
 - Boehm, C. (1999). *Hierarchy in the Forest: The Evolution of Egalitarian Behavior*. Harvard University Press.
