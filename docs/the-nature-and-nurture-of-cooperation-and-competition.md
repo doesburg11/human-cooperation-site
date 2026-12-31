@@ -26,7 +26,7 @@ import ResearchMapOverview from '@site/src/components/ResearchMapOutcomes/Overvi
 
 ## The Questions
 
-**When does cooperation among humans arise, and when does it last? And how do nature and nurture combine to shape it?**
+**When does cooperation among humans arise, and when does it last? How do nature and nurture combine to shape it? How can it become increasingly complex through cultural evolution?**
 
 Human cooperation is hard to explain when interests partly conflict. In a social dilemma a group of cooperators does better than a group of cheaters, yet inside a mixed group the cheaters do better. Something must counter that advantage: kinship, reciprocity, reputation, group structure, or the way the ecology pays out. This site tests such protections in models, from simple ones to PredPreyGrass, the project's main world, in which predators stand for humans.
 
@@ -48,22 +48,26 @@ Human behavior in general and cooperation especially emerges from [nature as wel
 1. **When does cooperation arise, and when does it last?** Can cooperation spread when only a few individuals cooperate? And once most do, can it hold, even while new cheaters keep turning up? These questions are modeled from a nature as well as from a nurture perspective.
 2. **How do nature and nurture combine?** This is studied with both in one model: genes and learning act together, and the question is what each contributes.
 
-**Goal: cooperation from nature and nurture together**, among the predators of PredPreyGrass, that both arises and lasts where cheating pays. One question on the way: when does selection favor inherited rewards that let agents learn to cooperate? Evolution can shape what agents find rewarding, and learning how they pursue it.
+3. **How can cooperation become increasingly complex through cumulative cultural evolution?** Individual innovation and social transmission can allow generations to build on earlier achievements without genetic change. This is a new research direction, not an established result. See [From Cooperation to Civilization](/from-cooperation-to-civilization).
+
+**Main goal:** understand stable and increasingly complex cooperation among the predators of PredPreyGrass through the combined study of genetic evolution, individual learning and cultural learning. The existing level-1 target (cooperation that both arises and lasts where cheating pays) remains valid regardless of which process achieves it. One question on the way: when does selection favor inherited rewards that let agents learn to cooperate? Evolution can shape what agents find rewarding, and learning how they pursue it.
 
 The models test parts of this picture. Their results do not show that any one source alone is insufficient to explain human cooperation.
 
 ## The Research Map
 
-Display 1 places the questions in worlds of rising realism: simple worlds that isolate one ingredient, ecological worlds with space and resources, and PredPreyGrass. The bottom-right cell is the goal. The goal counts by any process, so it can also be reached in the nature or nurture row of the PredPreyGrass column. Models in which behavior spreads by copying, a form of nurture, sit in the nature row, because copying the more successful can spread behavior much as selection does.
+Display 1 places six research directions in three worlds of rising realism: simple worlds, ecological worlds and PredPreyGrass. Each of the 18 cells represents a research objective: 17 sub-goals and the main goal in the bottom-right cell. The three basic processes are genetic evolution, individual learning and cultural learning. Their combinations are studied separately before all three are considered together.
+
+The squares retain the recorded outcomes of earlier experiments. Earlier work from the former goal row combined genetic evolution and individual learning, so it is now shown in that sub-goal. Historical copying experiments are still identified by their copying badges in the Experiment Map; their placement in older rows is retained pending a separate classification review. Empty cells indicate research directions without a dedicated entry, not failures.
 
 The map grades the first question in levels. Cooperation that arises, spreading from a few cooperators faster than chance would allow and faster than without the protecting mechanism, is level 3. Cooperation that lasts, holding once common because the rare cheaters introduced do not pay or spread, is level 2. Both together, while cheaters keep turning up, is level 1, the highest.
 
 <figure style={{ width: '100%', margin: '0 0 1.25rem 0', textAlign: 'center' }}>
   <ResearchMapOverview />
-  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> The research map: two questions and the goal that joins them, each studied in worlds of rising realism. Each square is one entry of the <a href="/evidence-so-far#experiment-map">Experiment Map</a> (not always a single experiment), coloured by outcome. Green does not mean that a level was reached: a ring marks the entries that reached one. Click a cell for its entries.</figcaption>
+  <figcaption style={{ marginTop: '0.6rem', textAlign: 'center' }}><strong>Display 1:</strong> The research matrix: six directions across three worlds, with 17 sub-goals and one main goal. Each square is one entry of the <a href="/evidence-so-far#experiment-map">Experiment Map</a> (not always a single experiment), coloured by outcome. Green does not mean that a level was reached: a ring marks the entries that reached one. Click a cell for its entries.</figcaption>
 </figure>
 
-Where each question stands is on two pages: [Highlights](/highlights) gives the main results in short, shown and not shown, and [Evidence So Far](/evidence-so-far#bottom-line) gives the status of both questions and the grade of every experiment.
+Where each question stands is on two pages: [Highlights](/highlights) gives the main results in short, shown and not shown, and [Evidence So Far](/evidence-so-far#bottom-line) gives the status of the established research questions and the grade of every experiment.
 
 ## Where to Start
 

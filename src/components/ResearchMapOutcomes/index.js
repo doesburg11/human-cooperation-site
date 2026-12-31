@@ -3,7 +3,7 @@ import Link from '@docusaurus/Link';
 import {useLocation} from '@docusaurus/router';
 import useBrokenLinks from '@docusaurus/useBrokenLinks';
 import data from './experiments.json';
-import {cellId} from './cells';
+import {cellId, processForEntry, PROCESSES, WORLDS} from './cells';
 import styles from './styles.module.css';
 
 // The research map of the front page (Display 1 there), with every experiment
@@ -12,17 +12,6 @@ import styles from './styles.module.css';
 // ("rows" holds the texts, "entries" places them on the map; one row can
 // serve several entries, e.g. a ladder split by the world its rungs reached).
 
-const PROCESSES = [
-  ['evo', 'Through evolution', '1. When does cooperation arise, and when does it last?'],
-  ['learn', 'Through learning', '1. When does cooperation arise, and when does it last?'],
-  ['both', 'Both; not only cooperation', '2. How do nature and nurture combine?'],
-  ['goal', 'Cooperation from both', 'Goal: 1 and 2 together'],
-];
-const WORLDS = [
-  ['s', 'Simple worlds', 'Moran, matrix games'],
-  ['e', 'Ecological', 'Space, resources'],
-  ['p', 'PredPreyGrass', 'Main world'],
-];
 const OUTCOMES = [
   ['ok', 'Success'],
   ['no', 'Failure'],
@@ -32,7 +21,7 @@ const OUTCOMES = [
 // The by-level view: every entry in one group, checked in this order (the
 // first match wins). Levels reached by the framework's full test come first;
 // from 2026-12-31 three entries reach level 1 (re-grade eleventh addendum).
-const PROCESS_NAME = {evo: 'Evolution', learn: 'Learning', both: 'Nature and nurture', goal: 'Goal row'};
+const PROCESS_NAME = Object.fromEntries(PROCESSES.map(({id, label}) => [id, label]));
 const WORLD_NAME = {s: 'simple world', e: 'ecological world', p: 'PredPreyGrass'};
 const LEVEL_GROUPS = [
   ['full1', 'Level 1 reached', 'Cooperation arises and lasts while defectors keep arising, by the full test (the target).', (g) => g && g.level === 'level 1'],
@@ -124,7 +113,7 @@ function Entry({entry, open, place}) {
         <b>{entry.name}</b>
         {place && (
           <span className={styles.place}>
-            {PROCESS_NAME[entry.process]} · {WORLD_NAME[entry.world]}
+            {PROCESS_NAME[processForEntry(entry)]} · {WORLD_NAME[entry.world]}
           </span>
         )}
         <span className={styles.result}>{entry.result}</span>
@@ -195,7 +184,8 @@ export default function ResearchMapOutcomes() {
   // after mounting, because the prerendered page does not know it, and is
   // compared as written: the anchors are plain ASCII, so nothing is decoded.
   const brokenLinks = useBrokenLinks();
-  PROCESSES.forEach(([p]) => WORLDS.forEach(([w]) => brokenLinks.collectAnchor(cellId(p, w))));
+  PROCESSES.forEach(({id}) => WORLDS.forEach(([w]) => brokenLinks.collectAnchor(cellId(id, w))));
+  WORLDS.forEach(([w]) => brokenLinks.collectAnchor(cellId('goal', w)));
   const {hash} = useLocation();
   const [target, setTarget] = useState(null);
   useEffect(() => {
@@ -265,15 +255,15 @@ export default function ResearchMapOutcomes() {
           </section>
         );
       })}
-      {view === 'map' && PROCESSES.map(([p, label, question]) => (
+      {view === 'map' && PROCESSES.map(({id: p, label}) => (
         <section key={p} className={styles.process}>
           <div className={styles.processHead}>
             <b>{label}</b>
-            <span>{question}</span>
+            <span>{p === 'combined' ? 'All three processes; main goal in PredPreyGrass' : 'Research sub-goals'}</span>
           </div>
           <div className={styles.cells}>
             {WORLDS.map(([w, world, sub]) => {
-              const list = all.filter((e) => e.process === p && e.world === w);
+              const list = all.filter((e) => processForEntry(e) === p && e.world === w);
               const shown = list.filter((e) => filter === 'all' || e.outcome === filter);
               const pct = (k) => (list.length ? (100 * count(list, k)) / list.length : 0);
               const counts = OUTCOMES.map(([k, l]) => [count(list, k), l.toLowerCase()])
@@ -284,9 +274,10 @@ export default function ResearchMapOutcomes() {
                 <div
                   key={w}
                   id={cellId(p, w)}
-                  className={`${styles.cell} ${p === 'goal' && w === 'p' ? styles.goal : ''} ${
-                    target === cellId(p, w) ? styles.target : ''
+                  className={`${styles.cell} ${p === 'combined' && w === 'p' ? styles.goal : ''} ${
+                    (target === cellId(p, w) || (p === 'both' && target === cellId('goal', w))) ? styles.target : ''
                   }`}>
+                  {p === 'both' && <span id={cellId('goal', w)} />}
                   <div className={styles.world}>
                     <b>{world}</b> <span>{sub}</span>
                   </div>
@@ -295,7 +286,7 @@ export default function ResearchMapOutcomes() {
                     <i className={styles.noBar} style={{width: `${pct('no')}%`}} />
                     <i className={styles.naBar} style={{width: `${pct('na')}%`}} />
                   </div>
-                  <p className={styles.counts}>{counts}</p>
+                  <p className={styles.counts}>{counts || 'No entry yet — not tested as a separate research direction.'}</p>
                   {shown.map((e) => (
                     <Entry key={`${e.name}-${openAll}`} entry={e} open={openAll} />
                   ))}

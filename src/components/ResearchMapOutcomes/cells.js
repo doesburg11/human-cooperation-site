@@ -1,6 +1,49 @@
-// The anchor of one cell of the Experiment Map (process row x world column).
-// The front page's research map links each of its cells to this anchor, and
-// the Experiment Map puts it on the matching cell.
+// Both maps share the research directions and their world axes. The legacy
+// goal row studied genetic evolution plus individual learning; it belongs to
+// that sub-goal now, not to the new three-process main goal.
+export const WORLDS = [
+  ['s', 'Simple worlds', 'Moran, matrix games'],
+  ['e', 'Ecological worlds', 'Space, resources'],
+  ['p', 'PredPreyGrass', 'Main world'],
+];
+
+export const PROCESSES = [
+  {id: 'evo', label: 'Genetic evolution', topics: {
+    s: ['Moran models', 'Nowak mechanisms'],
+    e: ['Spatial models', 'Helping, hunting'],
+    p: ['Evolved cooperation', 'Food gifts, grazing restraint'],
+  }},
+  {id: 'learn', label: 'Individual learning', topics: {
+    s: ['Dilemma games', 'Prisoner’s Dilemma'],
+    e: ['Grid dilemmas', 'Cleanup, Harvest'],
+    p: ['Learned cooperation', 'Deer, stag hunt'],
+  }},
+  {id: 'culture', label: 'Cultural learning', topics: {
+    s: ['Cultural transmission', 'Copying strategies'],
+    e: ['Cultural diffusion', 'Local social transmission'],
+    p: ['Social learning', 'Transfer of acquired behavior'],
+  }},
+  {id: 'both', label: 'Genetic evolution + individual learning', topics: {
+    s: ['Search and cooperation', 'Hinton and Nowlan'],
+    e: ['Survival and care', 'Ackley and Littman'],
+    p: ['Nature and nurture', 'Body traits, cooperation'],
+  }},
+  {id: 'learnculture', label: 'Individual learning + cultural learning', topics: {
+    s: ['Cultural accumulation', 'Innovation and imitation'],
+    e: ['Cumulative strategies', 'Social and individual learning'],
+    p: ['Cumulative cooperation', 'Fixed biological architecture'],
+  }},
+  {id: 'combined', label: 'Genetic evolution + individual learning + cultural learning', topics: {
+    s: ['Gene–culture interaction', 'Three-process models'],
+    e: ['Adaptive organization', 'Genes, learning and culture'],
+    p: ['Main goal', 'Stable and increasingly complex cooperation'],
+  }},
+];
+
+export function processForEntry(entry) {
+  return entry.process === 'goal' ? 'both' : entry.process;
+}
+
 export function cellId(process, world) {
   return `map-${process}-${world}`;
 }

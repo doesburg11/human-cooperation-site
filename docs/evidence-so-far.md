@@ -31,7 +31,7 @@ This page gives the status of the site's two questions. The record of each exper
 
 In plain terms: the site has strong computational evidence that evolution across generations and learning within lifetimes can work better together than either alone. For cooperation it has model results that reciprocity, reputation, kinship, partner choice and spatial structure can help cooperation spread or last under defined conditions. Three models outside PredPreyGrass passed the framework's full test for level 1: Kanwal and Gardner's kin model, the indirect-reciprocity grid model (also from no helping at all, in 177 of 200 runs), both with the benefit of helping assumed, and the camp fire model, in which help saves energy at a rate set by hand, at one fuel cost. The other results of this kind on these mechanisms passed only a weaker comparison than the framework asks for, or none. In PredPreyGrass, costly cooperation that lasts when cheating pays has not been shown ([conclusion](/costly-cooperation-in-predpreygrass)).
 
-The site does not have a human-specific model of cooperation and competition. The evidence concerns mechanisms that are relevant to human behaviour, not language, norms, institutions, moral psychology, culture or identity.
+The expanded research matrix adds cultural learning, cumulative cultural cooperation and three-process models as research objectives. No dedicated experiments in these new rows have been completed. The established results and their level grades remain unchanged. The site does not have a human-specific model of cooperation and competition. The evidence concerns mechanisms that are relevant to human behaviour, not language, norms, institutions, moral psychology, culture or identity.
 
 ## How Results Are Graded {/* #how-to-read-the-evidence */}
 
@@ -63,13 +63,14 @@ Every experiment carries its own verdict, and every cooperation experiment also 
 
 Display 3 holds every experiment of the site. Two arrangements are offered:
 
-- **On the research map** (the front page's [research map](/#the-research-map)): rows are the two questions and the goal, columns are worlds of rising realism, from simple worlds to PredPreyGrass.
+- **On the research map** (the front page's [research map](/#the-research-map)): six research directions form the rows, and three worlds of rising realism form the columns. The bottom-right cell is the main goal; the other 17 are sub-goals. The new cultural directions have no dedicated entries yet.
 - **By level**: the cooperation entries grouped by the highest level their tests point to, then by what happened where no level is in sight (a part failed, inconclusive, not tested), each group sorted by dilemma.
 
 Open an entry for its grade, what it shows, its main limitation, and links to the pages and the code and results behind it. Some notes:
 
 - In the learning row nothing evolves; the family screens there used fixed rules of giving, to decide whether a training run was worthwhile.
-- The nature-and-nurture row is mostly about survival and bodies, not about cooperation; the [trial log](/learning-selection-interaction/darwin-baldwin-trial-log) covers all fifteen trials. In the goal row the two-timescale simulations are the main models in which cooperation is both learned and selected; two smaller models (learned care for kin in households, and a hunt with a learned choice to join and an inherited tendency to cooperate) also combine both.
+- The nature-and-nurture row is mostly about survival and bodies, not about cooperation; the [trial log](/learning-selection-interaction/darwin-baldwin-trial-log) covers all fifteen trials. In that same genetic-evolution-plus-individual-learning row, the two-timescale simulations (formerly in the goal row) are the main models in which cooperation is both learned and selected; two smaller models (learned care for kin in households, and a hunt with a learned choice to join and an inherited tendency to cooperate) also combine both.
+- Historical copying entries retain their original placements and badges pending a separate classification review; the new rows do not imply any new results or changes to grades.
 - A ladder is split by the world its stages reached, so one text can serve several entries; an entry is a place on the map, not always one experiment.
 
 <figure className="site-table-figure">

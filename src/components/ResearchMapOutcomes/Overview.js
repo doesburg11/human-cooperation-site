@@ -2,7 +2,7 @@ import React from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import data from './experiments.json';
-import {cellId} from './cells';
+import {cellId, processForEntry, PROCESSES, WORLDS} from './cells';
 import mapStyles from './styles.module.css';
 import styles from './overview.module.css';
 
@@ -12,74 +12,6 @@ import styles from './overview.module.css';
 // ones). Each cell links to the same cell of the Experiment Map. The squares
 // come from experiments.json, the file the Experiment Map reads, so the two
 // displays cannot disagree.
-
-const WORLDS = [
-  ['s', 'Simple worlds', 'Moran, matrix games'],
-  ['e', 'Ecological', 'Space, resources'],
-  ['p', 'PredPreyGrass', 'Main world'],
-];
-
-// One band per question; a band has one row per process. "cells" gives each
-// cell's topic and a line of examples (the wording of the earlier picture).
-const BANDS = [
-  {
-    question: '1. When does cooperation arise, and when does it last?',
-    notes: ['arises = level 3', 'lasts = level 2', 'both = level 1'],
-    rows: [
-      {
-        process: 'evo',
-        label: 'Nature',
-        sub: '(evolution)',
-        cells: {
-          s: ['Moran models', 'Nowak mechanisms'],
-          e: ['Spatial models', 'Helping, hunting'],
-          p: ['Food gifts', 'Grazing restraint'],
-        },
-      },
-      {
-        process: 'learn',
-        label: 'Nurture',
-        sub: '(learning)',
-        cells: {
-          s: ['Dilemma games', 'Prisoner’s Dilemma'],
-          e: ['Grid dilemmas', 'Cleanup, Harvest'],
-          p: ['Hunting together', 'Deer, stag hunt'],
-        },
-      },
-    ],
-  },
-  {
-    question: '2. How do nature and nurture combine?',
-    notes: ['Not only cooperation'],
-    rows: [
-      {
-        process: 'both',
-        label: 'Both',
-        cells: {
-          s: ['Search tasks', 'Hinton and Nowlan'],
-          e: ['Survival', 'Ackley and Littman'],
-          p: ['Body traits', 'Speed, vision'],
-        },
-      },
-    ],
-  },
-  {
-    question: 'Goal: 1 and 2 together',
-    notes: ['Cooperation from both', 'levels as in 1'],
-    goal: true,
-    rows: [
-      {
-        process: 'goal',
-        label: 'Both',
-        cells: {
-          s: ['Repeated helping', 'Two-timescale models'],
-          e: ['Care for kin', 'Households'],
-          p: ['Goal: level 1', 'Not reached yet'],
-        },
-      },
-    ],
-  },
-];
 
 const OUTCOME_ORDER = {ok: 0, no: 1, na: 2};
 // The count under the squares, worded as in the Experiment Map's cells.
@@ -106,7 +38,7 @@ const LEVELS_REACHED = [...new Set(data.entries.map(levelReached).filter(Boolean
 // file's order.
 function cellEntries(process, world) {
   return data.entries
-    .filter((e) => e.process === process && e.world === world)
+    .filter((e) => processForEntry(e) === process && e.world === world)
     .map((e, i) => [e, i])
     .sort(
       ([a, i], [b, j]) =>
@@ -142,7 +74,7 @@ function cellSummary(list, n) {
 function Cell({process, world, worldName, rowName, topic, arrow}) {
   const list = cellEntries(process, world);
   const n = (k) => list.filter((e) => e.outcome === k).length;
-  const goal = process === 'goal' && world === 'p';
+  const goal = process === 'combined' && world === 'p';
   return (
     <Link
       className={clsx(styles.cell, goal && styles.goalCell, arrow && styles.arrow)}
@@ -171,7 +103,7 @@ function Cell({process, world, worldName, rowName, topic, arrow}) {
       </span>
       <span className={styles.count} aria-hidden="true">
         {list.length === 0
-          ? 'No entry yet'
+          ? 'No dedicated entry yet'
           : Object.keys(COUNT_WORD)
               .filter((k) => n(k) > 0)
               .map((k) => `${n(k)}\u00a0${COUNT_WORD[k]}`)
@@ -188,9 +120,6 @@ export default function ResearchMapOverview() {
       <div className={styles.map}>
         <div className={clsx(styles.band, styles.headBand)}>
           <div className={clsx(styles.head, styles.wideOnly)}>
-            <b>Question</b>
-          </div>
-          <div className={clsx(styles.head, styles.wideOnly)}>
             <b>Process</b>
           </div>
           {WORLDS.map(([w, name, sub]) => (
@@ -200,34 +129,21 @@ export default function ResearchMapOverview() {
             </div>
           ))}
         </div>
-        {BANDS.map((band) => (
-          <div key={band.question} className={styles.band}>
-            <div
-              className={clsx(styles.block, styles.question, band.goal && styles.goalBlock)}
-              style={band.rows.length > 1 ? {gridRow: `span ${band.rows.length}`} : undefined}>
-              <b>{band.question}</b>
-              {band.notes.map((note) => (
-                <span key={note}>{note}</span>
-              ))}
+        {PROCESSES.map((row) => (
+          <div key={row.id} className={styles.band}>
+            <div className={clsx(styles.block, styles.process)}>
+              <b>{row.label}</b>
             </div>
-            {band.rows.map((row) => (
-              <React.Fragment key={row.process}>
-                <div className={clsx(styles.block, styles.process)}>
-                  <b>{row.label}</b>
-                  {row.sub && <span>{row.sub}</span>}
-                </div>
-                {WORLDS.map(([w, worldName], i) => (
-                  <Cell
-                    key={w}
-                    process={row.process}
-                    world={w}
-                    worldName={worldName}
-                    rowName={row.sub ? `${row.label} ${row.sub}` : band.goal ? 'Goal row' : 'Nature and nurture'}
-                    topic={row.cells[w]}
-                    arrow={i < WORLDS.length - 1}
-                  />
-                ))}
-              </React.Fragment>
+            {WORLDS.map(([w, worldName], i) => (
+              <Cell
+                key={w}
+                process={row.id}
+                world={w}
+                worldName={worldName}
+                rowName={row.label}
+                topic={row.topics[w]}
+                arrow={i < WORLDS.length - 1}
+              />
             ))}
           </div>
         ))}
