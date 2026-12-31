@@ -161,8 +161,15 @@ a.cell:focus-visible {
 }
 
 .ok { background: var(--rm-ok); }
-.no { background: var(--rm-no); }
 .na { background: var(--rm-na); }
+
+/* A failure is a frame with an open centre, so that success and failure also
+   differ in shape: their colours are hard to tell apart with red-green
+   colour blindness. */
+.no {
+  box-sizing: border-box;
+  border: 3px solid var(--rm-no);
+}
 
 /* Reached a level by the full test: a ring around the square. */
 .level {
