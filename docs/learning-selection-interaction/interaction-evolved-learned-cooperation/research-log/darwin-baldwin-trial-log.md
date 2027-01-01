@@ -128,9 +128,9 @@ Each trial's number links to its note below the table, which holds the detail.
       <tr>
         <td><a href="#trial-10-seasonal-cultural-plasticity">10</a></td>
         <td><a href="https://github.com/doesburg11/PredPreyGrass-archive/tree/main/eco_evolutionary_cultural_plasticity_seasonal"><code>eco_evolutionary_cultural_plasticity_seasonal</code></a></td>
-        <td>Same trait, cyclical target dialect (Rogers'-Paradox follow-up)</td>
+        <td>Same trait, cyclical target dialect</td>
         <td><strong>Null</strong></td>
-        <td>The same flat result as Trial 9 in a changing environment, consistent with Rogers' Paradox.</td>
+        <td>The same flat result as Trial 9 in a changing environment (one seed).</td>
       </tr>
       <tr>
         <td><a href="#trial-11-metabolic-rate-positive-control">11</a></td>
@@ -219,7 +219,7 @@ Flat across all 3 real seeds (plasticity stayed within ~1 founder-std of its sta
 
 ### Trial 10: Seasonal Cultural Plasticity
 
-Tested whether a *changing* environment — rather than Trial 9's static local-majority game — gives social learning a real fitness advantage, per Rogers (1988). The completed seed (1000/1000 iterations) showed the same flat result as Trial 9, consistent with Rogers' Paradox explaining both nulls; closed without further seeds.
+Tested whether a *changing* environment — rather than Trial 9's static local-majority game — gives social learning a real fitness advantage. The completed seed (1000/1000 iterations) showed the same flat result as Trial 9, and the trial was closed without further seeds. Rogers' paradox (Rogers 1988) was given earlier as the explanation; that was a misreading, corrected on 2027-01-01. In his model copying does spread, until copiers do no better than individual learners. Neither trial let agents find anything out for themselves, so neither tests it.
 
 ### Trial 11: Metabolic-Rate Positive Control
 
