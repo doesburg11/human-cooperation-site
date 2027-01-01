@@ -17,6 +17,7 @@ const graticule = geoGraticule10();
 const clamp = (v, min, max) => Math.max(min, Math.min(max, v));
 const percent = year => (4000 - year) / 40;
 const dates = p => `${p.start}–${p.end} BCE`;
+const wikiUrl = p => `https://en.wikipedia.org/wiki/${p.wikipedia}`;
 
 // Spread neighboring pins just enough to keep their numbers separately readable;
 // short leader lines retain the geographic location.
@@ -112,25 +113,27 @@ export default function EarlyCivilizations() {
               {visiblePins(projection, mode, center, width, height).map(({p,i,x,y,px,py}) => (
                 <React.Fragment key={p.site}>
                   {Math.hypot(px-x, py-y) > 1 && <line x1={x} y1={y} x2={px} y2={py} stroke="white" strokeWidth="1.5"/>}
-                  <g data-pin="" className={styles.pin} transform={`translate(${px},${py})`}
-                    role="button" tabIndex={0} aria-label={`${p.name}, ${p.site}, ${dates(p)}`} aria-pressed={selected === i}
-                    onClick={() => select(i)} onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); select(i); } }}>
-                    <title>{p.name} — {p.site}</title>
-                    <circle r={selected === i ? 13 : 10} fill={selected === i ? '#0f3368' : '#ac4b2d'} stroke="#fff" strokeWidth={selected === i ? 3 : 1.5}/>
-                    <text fill="white" textAnchor="middle" dy=".35em" fontSize="11" fontWeight="700">{i+1}</text>
-                  </g>
+                  <a data-pin="" data-selected={selected === i} className={styles.pin} href={wikiUrl(p)}
+                    target="_blank" rel="noopener noreferrer" tabIndex={0} aria-label={`${p.name} — ${p.site} on Wikipedia (opens in a new tab)`}>
+                    <g transform={`translate(${px},${py})`}>
+                      <title>{p.name} — {p.site}</title>
+                      <circle r={selected === i ? 13 : 10} fill={selected === i ? '#0f3368' : '#ac4b2d'} stroke="#fff" strokeWidth={selected === i ? 3 : 1.5}/>
+                      <text fill="white" textAnchor="middle" dy=".35em" fontSize="11" fontWeight="700">{i+1}</text>
+                    </g>
+                  </a>
                 </React.Fragment>
               ))}
             </svg>
           </div>
-          <p className={styles.note}>Drag to rotate the globe or pan the flat map. The flat map shows all six sites at once; select a site to center it on the globe.</p>
+          <p className={styles.note}>Drag to rotate the globe or pan the flat map. Select a number in the legend to center the globe. Click a map marker or civilization name to open its article.</p>
         </div>
         <div className={styles.legend} aria-label="Civilizations in chronological order">
           {places.map((p,i) => <div className={styles.placeCard} key={p.site} data-selected={selected === i}>
-            <button type="button" className={styles.place} aria-pressed={selected === i} onClick={() => select(i)}>
-              <span className={styles.number}>{i+1}</span><span><strong>{p.name} — {p.site}</strong><small>{dates(p)}</small><small>{p.region}</small></span>
-            </button>
-            <a className={styles.wikiLink} href={`https://en.wikipedia.org/wiki/${p.wikipedia}`} target="_blank" rel="noopener noreferrer" aria-label={`Wikipedia: ${p.site} (opens in a new tab)`}>Wikipedia ↗</a>
+            <button type="button" className={styles.number} aria-label={`Center globe on ${p.name} — ${p.site}`} title={`Center globe on ${p.site}`} aria-pressed={selected === i} onClick={() => select(i)}>{i+1}</button>
+            <div className={styles.place}>
+              <a className={styles.wikiLink} href={wikiUrl(p)} target="_blank" rel="noopener noreferrer" aria-label={`${p.name} — ${p.site} on Wikipedia (opens in a new tab)`}><strong>{p.name} — {p.site}</strong></a>
+              <small>{dates(p)}</small><small>{p.region}</small>
+            </div>
           </div>)}
         </div>
       </div>

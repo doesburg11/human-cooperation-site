@@ -10,7 +10,7 @@ import EarlyCivilizations from '@site/src/components/EarlyCivilizations';
 
 # The Earliest Civilizations
 
-Compare six early centers of complex social organization in space and time. Select a location or timeline row to explore its geography and chronology. These are representative sites, not the boundaries of entire civilizations.
+Compare six early centers of complex social organization in space and time. Select a legend number or timeline row to explore its geography and chronology. These are representative sites, not the boundaries of entire civilizations.
 
 <EarlyCivilizations />
 
