@@ -793,16 +793,20 @@
   },
   "7e3d10": {
    "src": "",
-   "status": "Level 2 passed (once common, the tested cheaters do not spread); whether cooperation arises was assumed, not tested",
-   "shows": "The grass commons with punishment, in which 30% of the places in every group always copy the group's majority. With cheaters arising by mutation, cooperation held in 60 of 60 runs (45 needed), against 34 with random copying in the same places and 0 with the mechanism off. Single defectors and half over-grazers never took over (0 against 47 and 53 takeovers by neutral markers in 200,000 trials each) and spread with the mechanism off.",
-   "limit": "Cooperation also held in 60 of 60 runs without punishment, and when cheating brought no gain; from all defectors the bar was met in 0 of 60 runs. So majority copying kept whatever was common at the start. Cheaters came one at a time. Fixed group size; whole groups are replaced after conflicts; not tested in PredPreyGrass.",
+   "status": "Level 1 passed (cooperation starting rare spreads, and lasts while cheaters keep arising), in one setting; an earlier test with cooperation common at the start passed level 2",
+   "shows": "A grass commons with punishment and conflict between groups, started from cheaters only; punishers and majority copiers arise by mutation. Cooperation rose and held in 59 of 60 long runs (45 needed), in 0 of 60 with random copying and 0 of 60 with the mechanism off. A lone punisher took over 1,507 times against 21 for a neutral marker in 100,000 trials; lone cheaters among the cooperators never did (0 against 75 and 80 in 200,000 trials each). Earlier, with 30% majority copiers and cooperation common at the start, it held in 60 of 60 runs, against 34 with random copying.",
+   "limit": "One setting, after pilots in the same world. A defector was not shown to be kept out more strongly than a harmless newcomer, so lasting may be mostly habit. Without punishment 44 of 60 long runs held, one short of the bar. Cheaters came one at a time. Fixed group size; whole groups are replaced after conflicts; not tested in PredPreyGrass.",
    "links": [
     [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/conformity_after_cooperation/RESULTS.md",
+     "results, from cheaters only"
+    ],
+    [
      "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/conformist_punishment/RESULTS.md",
-     "results"
+     "results, cooperation common at the start"
     ]
    ],
-   "track": "Copying the majority on top of punishment (2027-01-01)"
+   "track": "Copying the majority, after punishment (2027-01-01)"
   }
  },
  "entries": [
@@ -1834,34 +1838,45 @@
    "process": "culture",
    "world": "e",
    "outcome": "ok",
-   "name": "Copying the majority, on top of punishment in a grass commons",
-   "result": "Started cooperative, it stayed cooperative in 60 of 60 runs (34 with random copying, 0 with the mechanism off); single cheaters never took over (level 2; arises assumed). It also held in 60 of 60 without punishment, and in 0 of 60 from all defectors: copying the majority keeps what is common.",
+   "name": "Copying the majority, after punishment in a grass commons",
+   "result": "From cheaters only, cooperation rose and held in 59 of 60 long runs (0 with random copying, 0 with the mechanism off); a lone punisher took over far more often than a neutral marker, lone cheaters never did (level 1, one setting). Keeping cheaters out may be mostly habit. Earlier, with cooperation common at the start: 60 of 60 (level 2).",
    "badges": [
     "copying",
-    "starts cooperative",
+    "one setting",
     "pre-registered"
    ],
    "rows": [
     "7e3d10"
    ],
    "grade": {
-    "level": "level 2",
+    "level": "level 1",
     "dilemma": "yes",
-    "arises": "not tested",
+    "arises": "passed",
     "lasts": "passed",
-    "level1": "not tested",
+    "level1": "passed",
     "updated": "2027-01-01",
     "missing": [
-     "arises was assumed on purpose, not tested; the reported start from all defectors met the bar in 0 of 60 runs",
-     "cooperation also held without punishment and with all payoffs equal, so the pass shows a norm that stays in place, not a mechanism that favours cooperation",
-     "single cheaters were kept out without majority copying too; the credit to majority copying rests on the runs with mutation",
-     "cheaters came one at a time (defectors and half over-grazers); the share of majority copiers was fixed",
+     "one setting of punishment, conflict, mutation and group size; cheaters (defectors and half over-grazers) tested one at a time",
+     "pilots in the same world had shown nearly all of it; the 200-period mark, the window and the control were chosen after them (disclosed)",
+     "a defector was not shown to be kept out more strongly than a harmless newcomer (ratio of growth 0.38 to 1.11), so lasting may be mostly habit",
+     "without punishment 44 of 60 long runs held, one short of the bar for \"punishment not needed\"",
+     "arises was measured before the habit exists and lasts after it; only the long runs join them",
+     "single cheaters were also kept down with random copying; the credit to majority copying rests on the long runs",
+     "the control switches off punishment and shuffles the copying at once, and group conflict stays on",
      "fixed group size, no starvation, whole groups replaced by an assumed rule",
      "not tested in PredPreyGrass"
     ],
-    "note": "Registered test, one attempt (2027-01-01). Groups of 32 share regrowing grass; 30% of the places in every group always copy the commonest behaviour of their group, the others copy by payoff. With mutation going on, cooperation held in 60 of 60 runs (bar 45), mean defector share 0.011 against 0.222 with random copying in the same places (34 of 60) and 0.636 with the mechanism off (0 of 60). One defector among cooperators took over 0 times against 47 for a neutral marker in 200,000 trials, a half over-grazer 0 against 53; with the mechanism off 4,814 against 15 and 2,342 against 22 in 100,000. With the mechanism off a defector gains inside its group while restrained groups harvest more: a dilemma."
+    "note": "Level-1 test (pre-registered, one attempt, 2027-01-01): all start as defectors; punishers, contributors, half over-grazers and majority copiers arise by mutation, and the learning rule is inherited. One punisher among defectors took over 1,507 times against 21 for a neutral marker in 100,000 trials, with punishment off 0 against 28. Among the cooperators that evolved, one defector took over 0 times against 75 and one half over-grazer 0 against 80 in 200,000 trials; with punishment off and random copying 561 against 161 and 766 against 150 in 400,000. In long runs cheaters stayed at or below half the neutral share from period 10,000 to 20,000 in 59 of 60 runs (bar 45), 0 of 60 with random copying, 0 of 60 with the mechanism off, 44 of 60 without punishment. Mean cheater share 0.02. Earlier test, cooperation common at the start (level 2, arises assumed): Groups of 32 share regrowing grass; 30% of the places in every group always copy the commonest behaviour of their group, the others copy by payoff. With mutation going on, cooperation held in 60 of 60 runs (bar 45), mean defector share 0.011 against 0.222 with random copying in the same places (34 of 60) and 0.636 with the mechanism off (0 of 60). One defector among cooperators took over 0 times against 47 for a neutral marker in 200,000 trials, a half over-grazer 0 against 53; with the mechanism off 4,814 against 15 and 2,342 against 22 in 100,000. With the mechanism off a defector gains inside its group while restrained groups harvest more: a dilemma."
    },
    "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/conformity_after_cooperation",
+     "conformity_after_cooperation"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/conformity_after_cooperation/RESULTS.md",
+     "RESULTS.md (from cheaters only)"
+    ],
     [
      "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/conformist_punishment",
      "conformist_punishment"
