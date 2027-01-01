@@ -2,9 +2,7 @@
 .figure { margin: 0 0 1.5rem; }
 .layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(195px, 30%); gap: 1rem; align-items: start; }
 .mapColumn { min-width: 0; }
-.controls, .position { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin-bottom: .6rem; }
-.position { margin: .6rem 0; }
-.position input { flex: 1; min-width: 55px; accent-color: #1c4b8f; }
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin-bottom: .6rem; }
 .exhibit button { font: inherit; color: var(--ifm-font-color-base); background: var(--ifm-background-surface-color); border: 1px solid #9db8d9; padding: .35rem .55rem; cursor: pointer; }
 .exhibit button[aria-pressed=true] { border-color: #1c4b8f; background: #eaf2fb; color: #0f3368; }
 .exhibit button:focus-visible, .pin:focus-visible { outline: 3px solid #78aae6; outline-offset: 2px; }
@@ -13,7 +11,12 @@
 .stage svg:active { cursor: grabbing; }
 .pin { cursor: pointer; }
 .legend { display: grid; gap: .4rem; }
-.exhibit .place { text-align: left; display: flex; align-items: center; gap: .55rem; line-height: 1.25; padding: .55rem; width: 100%; }
+.placeCard { border: 1px solid #9db8d9; background: var(--ifm-background-surface-color); min-width: 0; }
+.placeCard[data-selected=true] { border-color: #1c4b8f; background: #eaf2fb; color: #0f3368; }
+.exhibit .place { text-align: left; display: flex; align-items: center; gap: .55rem; line-height: 1.25; padding: .45rem .55rem .1rem; width: 100%; border: 0; background: transparent; }
+.exhibit .place[aria-pressed=true] { background: transparent; }
+.wikiLink { display: block; width: fit-content; margin: .05rem .55rem .4rem 2.6rem; font-size: .78rem; line-height: 1.25; }
+.placeCard[data-selected=true] .wikiLink { color: #1c4b8f; }
 .number { background: #ac4b2d; color: white; border-radius: 50%; width: 1.5rem; height: 1.5rem; flex: none; display: grid; place-items: center; font-weight: 700; }
 .place[aria-pressed=true] .number { background: #0f3368; }
 .place small, .timeLabel small { display: block; font-size: .78rem; margin-top: .2rem; }

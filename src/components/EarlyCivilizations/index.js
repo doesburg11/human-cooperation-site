@@ -5,12 +5,12 @@ import styles from './styles.module.css';
 
 // Representative locations and approximate phases, not territorial boundaries.
 const places = [
-  {name: 'Mesopotamia', site: 'Uruk', region: 'Iraq · Tigris–Euphrates', xy: [45.64, 31.32], start: 4000, end: 3000, mature: 3500, phase: 'Uruk culture and urban expansion'},
-  {name: 'China', site: 'Liangzhu', region: 'China · Lower Yangtze', xy: [119.98, 30.4], start: 3300, end: 2300, phase: 'Liangzhu regional state'},
-  {name: 'Egypt', site: 'Memphis', region: 'Egypt · Nile Valley', xy: [31.25, 29.85], start: 3100, end: 2686, phase: 'Early Dynastic period'},
-  {name: 'Andes', site: 'Caral', region: 'Peru · Supe Valley', xy: [-77.52, -10.89], start: 3000, end: 1800, phase: 'Caral-Supe urban settlements'},
-  {name: 'Indus Valley', site: 'Harappa', region: 'Pakistan · Indus basin', xy: [72.86, 30.63], start: 2600, end: 1900, phase: 'Mature Harappan phase'},
-  {name: 'Mesoamerica', site: 'San Lorenzo', region: 'Mexico · Gulf Coast', xy: [-94.79, 17.78], start: 1200, end: 850, phase: 'San Lorenzo Olmec growth'},
+  {name: 'Mesopotamia', site: 'Uruk', wikipedia: 'Uruk', region: 'Iraq · Tigris–Euphrates', xy: [45.64, 31.32], start: 4000, end: 3000, mature: 3500, phase: 'Uruk culture and urban expansion'},
+  {name: 'China', site: 'Liangzhu', wikipedia: 'Liangzhu_culture', region: 'China · Lower Yangtze', xy: [119.98, 30.4], start: 3300, end: 2300, phase: 'Liangzhu regional state'},
+  {name: 'Egypt', site: 'Memphis', wikipedia: 'Memphis,_Egypt', region: 'Egypt · Nile Valley', xy: [31.25, 29.85], start: 3100, end: 2686, phase: 'Early Dynastic period'},
+  {name: 'Andes', site: 'Caral', wikipedia: 'Caral', region: 'Peru · Supe Valley', xy: [-77.52, -10.89], start: 3000, end: 1800, phase: 'Caral-Supe urban settlements'},
+  {name: 'Indus Valley', site: 'Harappa', wikipedia: 'Harappa', region: 'Pakistan · Indus basin', xy: [72.86, 30.63], start: 2600, end: 1900, phase: 'Mature Harappan phase'},
+  {name: 'Mesoamerica', site: 'San Lorenzo', wikipedia: 'San_Lorenzo_Tenochtitl%C3%A1n', region: 'Mexico · Gulf Coast', xy: [-94.79, 17.78], start: 1200, end: 850, phase: 'San Lorenzo Olmec growth'},
 ];
 const sphere = {type: 'Sphere'};
 const graticule = geoGraticule10();
@@ -51,7 +51,7 @@ export default function EarlyCivilizations() {
   const [mode, setMode] = useState('globe');
   const [center, setCenter] = useState([12, 15]);
   const [zoom, setZoom] = useState(1);
-  const [shift, setShift] = useState(-20);
+  const [flatPan, setFlatPan] = useState(0);
   const [selected, setSelected] = useState(null);
 
   useEffect(() => {
@@ -63,9 +63,9 @@ export default function EarlyCivilizations() {
   }, []);
 
   const height = Math.max(290, Math.min(width * 0.9, 475));
-  // At normal zoom the whole globe fits even when moved left or right.
+  // Keep the globe slightly left of center, entirely inside its own panel at normal zoom.
   const radius = Math.min(width * 0.39, height * 0.44);
-  const offset = shift / 100 * Math.max(0, width / 2 - radius - 5);
+  const offset = (mode === 'globe' ? -20 : flatPan) / 100 * Math.max(0, width / 2 - radius - 5);
   const projection = useMemo(() => {
     if (mode === 'globe') return geoOrthographic().rotate([-center[0], -center[1]])
       .scale(radius * zoom).translate([width / 2 + offset, height / 2]).clipAngle(90);
@@ -74,12 +74,12 @@ export default function EarlyCivilizations() {
   }, [mode, center, radius, zoom, width, offset, height]);
   const path = geoPath(projection);
   const select = i => { setSelected(i); setCenter(places[i].xy); };
-  const reset = () => { setMode('globe'); setCenter([12,15]); setZoom(1); setShift(-20); setSelected(null); };
-  const switchMode = m => { setMode(m); setZoom(1); setShift(m === 'flat' ? 0 : -20); };
+  const reset = () => { setMode('globe'); setCenter([12,15]); setZoom(1); setFlatPan(0); setSelected(null); };
+  const switchMode = m => { setMode(m); setZoom(1); setFlatPan(0); };
 
   function startDrag(e) {
     if (e.button !== 0 || e.target.closest('[data-pin]')) return;
-    drag.current = {x: e.clientX, y: e.clientY, center, shift};
+    drag.current = {x: e.clientX, y: e.clientY, center, flatPan};
     e.currentTarget.setPointerCapture(e.pointerId);
   }
   function moveDrag(e) {
@@ -88,7 +88,7 @@ export default function EarlyCivilizations() {
     if (mode === 'globe') {
       setCenter([d.center[0] - (e.clientX - d.x) * .5 / zoom,
         clamp(d.center[1] + (e.clientY - d.y) * .5 / zoom, -85, 85)]);
-    } else setShift(clamp(d.shift + (e.clientX - d.x), -100, 100));
+    } else setFlatPan(clamp(d.flatPan + (e.clientX - d.x), -100, 100));
   }
 
   return <div className={styles.exhibit}>
@@ -123,17 +123,15 @@ export default function EarlyCivilizations() {
               ))}
             </svg>
           </div>
-          <div className={styles.position}>
-            <button type="button" aria-label="Move map left" onClick={() => setShift(v => clamp(v-20,-100,100))}>← Left</button>
-            <input type="range" min="-100" max="100" value={shift} onChange={e => setShift(Number(e.target.value))} aria-label="Horizontal map position"/>
-            <button type="button" aria-label="Move map right" onClick={() => setShift(v => clamp(v+20,-100,100))}>Right →</button>
-          </div>
-          <p className={styles.note}>Drag to rotate the globe. Use the slider or arrows to move it horizontally. The flat map shows all six sites at once; select a site to center it on the globe.</p>
+          <p className={styles.note}>Drag to rotate the globe or pan the flat map. The flat map shows all six sites at once; select a site to center it on the globe.</p>
         </div>
         <div className={styles.legend} aria-label="Civilizations in chronological order">
-          {places.map((p,i) => <button type="button" className={styles.place} key={p.site} aria-pressed={selected === i} onClick={() => select(i)}>
-            <span className={styles.number}>{i+1}</span><span><strong>{p.name} — {p.site}</strong><small>{dates(p)}</small><small>{p.region}</small></span>
-          </button>)}
+          {places.map((p,i) => <div className={styles.placeCard} key={p.site} data-selected={selected === i}>
+            <button type="button" className={styles.place} aria-pressed={selected === i} onClick={() => select(i)}>
+              <span className={styles.number}>{i+1}</span><span><strong>{p.name} — {p.site}</strong><small>{dates(p)}</small><small>{p.region}</small></span>
+            </button>
+            <a className={styles.wikiLink} href={`https://en.wikipedia.org/wiki/${p.wikipedia}`} target="_blank" rel="noopener noreferrer" aria-label={`Wikipedia: ${p.site} (opens in a new tab)`}>Wikipedia ↗</a>
+          </div>)}
         </div>
       </div>
       <figcaption className="site-table-caption"><strong>Display 1:</strong> Six early centers of complex social organization. Modern coastlines: Natural Earth (1:110 million); site coordinates approximate.</figcaption>
