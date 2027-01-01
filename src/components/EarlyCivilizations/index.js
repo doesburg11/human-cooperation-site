@@ -152,9 +152,8 @@ export default function EarlyCivilizations() {
             <span className={styles.bar} style={{left:percent(p.mature || p.start)+'%',width:(percent(p.end)-percent(p.mature || p.start))+'%'}}/>
           </span>
         </button>)}
-        <p className={styles.note}>All dates are BCE; 1 CE marks the era boundary. The pale segment represents early Uruk culture (4000–3500 BCE), preceding major urban expansion. The bars show selected phases, not the entire lifespan of a civilization.</p>
       </div>
-      <figcaption className="site-table-caption"><strong>Display 2:</strong> Parallel chronology on a common linear timescale. Select a row to highlight its corresponding location.</figcaption>
+      <figcaption className="site-table-caption"><strong>Display 2:</strong> Parallel chronology on a common linear timescale. Select a row to highlight its corresponding location. All dates are BCE; 1 CE marks the era boundary. The pale segment represents early Uruk culture (4000–3500 BCE), preceding major urban expansion. The bars show selected phases, not the entire lifespan of a civilization.</figcaption>
     </figure>
   </div>;
 }
