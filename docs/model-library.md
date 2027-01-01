@@ -251,7 +251,7 @@ From-scratch rebuilds of named papers in which cooperation, or behavior close to
         <tr>
           <td>Cohen et al. (2021) — Copying Your Partner</td>
           <td>Evolution</td>
-          <td>Whether costly help spreads when individuals copy the behavior of the one they just interacted with. The rebuild agrees with the paper's equations, its three lattice maps and its example of a lasting mixture of helpers and defectors. As in the paper, where the two live side by side, individuals who copy their partner less do better, and helping then declines. Everybody copies at the same fixed rate, and the lattice starts with half helpers, so the rebuild does not show that helping arises from rare or lasts against individuals who refuse to copy.</td>
+          <td>Whether costly help spreads when individuals copy the behavior of the one they just interacted with. The rebuild agrees with the paper's equations, its three lattice maps and its example of a lasting mixture of helpers and defectors. As in the paper, where the two live side by side, individuals who copy their partner less do better, and helping then declines. Everybody copies at the same fixed rate, and the lattice starts with half helpers, so the rebuild does not show that helping arises from rare or lasts against individuals who refuse to copy. A <a href="https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/evolving_willingness_to_copy/RESULTS.md">follow-up in which individuals may refuse to copy</a> tested both, and both passed in one setting with very cheap help.</td>
           <td><a href="https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/copying_your_partner">Code and results (GitHub)</a></td>
         </tr>
       </tbody>
