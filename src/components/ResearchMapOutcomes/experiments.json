@@ -790,6 +790,19 @@
      "results of the travel cost test"
     ]
    ]
+  },
+  "7e3d10": {
+   "src": "",
+   "status": "Level 2 passed (once common, the tested cheaters do not spread); whether cooperation arises was assumed, not tested",
+   "shows": "The grass commons with punishment, in which 30% of the places in every group always copy the group's majority. With cheaters arising by mutation, cooperation held in 60 of 60 runs (45 needed), against 34 with random copying in the same places and 0 with the mechanism off. Single defectors and half over-grazers never took over (0 against 47 and 53 takeovers by neutral markers in 200,000 trials each) and spread with the mechanism off.",
+   "limit": "Cooperation also held in 60 of 60 runs without punishment, and when cheating brought no gain; from all defectors the bar was met in 0 of 60 runs. So majority copying kept whatever was common at the start. Cheaters came one at a time. Fixed group size; whole groups are replaced after conflicts; not tested in PredPreyGrass.",
+   "links": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/conformist_punishment/RESULTS.md",
+     "results"
+    ]
+   ],
+   "track": "Copying the majority on top of punishment (2027-01-01)"
   }
  },
  "entries": [
@@ -1814,6 +1827,54 @@
     [
      "/costly-cooperation-in-predpreygrass#what-wore-the-protection-away",
      "Costly Cooperation in PredPreyGrass: what wore the protection away"
+    ]
+   ]
+  },
+  {
+   "process": "culture",
+   "world": "e",
+   "outcome": "ok",
+   "name": "Copying the majority, on top of punishment in a grass commons",
+   "result": "Started cooperative, it stayed cooperative in 60 of 60 runs (34 with random copying, 0 with the mechanism off); single cheaters never took over (level 2; arises assumed). It also held in 60 of 60 without punishment, and in 0 of 60 from all defectors: copying the majority keeps what is common.",
+   "badges": [
+    "copying",
+    "starts cooperative",
+    "pre-registered"
+   ],
+   "rows": [
+    "7e3d10"
+   ],
+   "grade": {
+    "level": "level 2",
+    "dilemma": "yes",
+    "arises": "not tested",
+    "lasts": "passed",
+    "level1": "not tested",
+    "updated": "2027-01-01",
+    "missing": [
+     "arises was assumed on purpose, not tested; the reported start from all defectors met the bar in 0 of 60 runs",
+     "cooperation also held without punishment and with all payoffs equal, so the pass shows a norm that stays in place, not a mechanism that favours cooperation",
+     "single cheaters were kept out without majority copying too; the credit to majority copying rests on the runs with mutation",
+     "cheaters came one at a time (defectors and half over-grazers); the share of majority copiers was fixed",
+     "fixed group size, no starvation, whole groups replaced by an assumed rule",
+     "not tested in PredPreyGrass"
+    ],
+    "note": "Registered test, one attempt (2027-01-01). Groups of 32 share regrowing grass; 30% of the places in every group always copy the commonest behaviour of their group, the others copy by payoff. With mutation going on, cooperation held in 60 of 60 runs (bar 45), mean defector share 0.011 against 0.222 with random copying in the same places (34 of 60) and 0.636 with the mechanism off (0 of 60). One defector among cooperators took over 0 times against 47 for a neutral marker in 200,000 trials, a half over-grazer 0 against 53; with the mechanism off 4,814 against 15 and 2,342 against 22 in 100,000. With the mechanism off a defector gains inside its group while restrained groups harvest more: a dilemma."
+   },
+   "code": [
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/conformist_punishment",
+     "conformist_punishment"
+    ],
+    [
+     "https://github.com/doesburg11/EvolvedCooperation/blob/main/ecological_models/conformist_punishment/RESULTS.md",
+     "RESULTS.md"
+    ]
+   ],
+   "site": [
+    [
+     "/evidence-so-far#question-1-cooperation-by-level",
+     "Evidence So Far: Question 1, by level"
     ]
    ]
   },

@@ -20,7 +20,8 @@ const OUTCOMES = [
 
 // The by-level view: every entry in one group, checked in this order (the
 // first match wins). Levels reached by the framework's full test come first;
-// from 2026-12-31 three entries reach level 1 (re-grade eleventh addendum).
+// from 2026-12-31 three entries reach level 1 (re-grade eleventh addendum), from
+// 2027-01-01 one reaches level 2 (twelfth addendum).
 const PROCESS_NAME = Object.fromEntries(PROCESSES.map(({id, label}) => [id, label]));
 const WORLD_NAME = {s: 'simple world', e: 'ecological world', p: 'PredPreyGrass'};
 const LEVEL_GROUPS = [
