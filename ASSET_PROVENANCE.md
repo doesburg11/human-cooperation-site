@@ -26,6 +26,14 @@ This audit covered bundled scholarly PDFs, which were the dominant unclear third
 - Why linking externally is not enough: the same reasons as for the text font. Eight interactive figures named this font first without the site serving it, so each reader saw their own system's monospace font instead (on the machine it was checked on: DejaVu Sans Mono or Liberation Mono).
 - Where used: labels, numbers and buttons of the interactive figures whose styles name it: `BaldwinNeedleHaystack`, `CooperativeHuntingReplay`, `FounderEffectReplay`, `KinSelectionComparison`, `KinSelectionLiveGrid`, `RetainedBenefitReplay`, `SpatialAltruismReplay` and `SpatialPrisonersDilemmaReplay` in `src/components/`, on seven pages. Five of them also write chart labels on a canvas in this font; `src/components/useCanvasFont.js` has those drawn again once the font has arrived. Code blocks do not use it.
 
+## 2027-01-01 Early Civilizations Globe
+
+- Asset: `src/components/EarlyCivilizations/land.json`, land geometry extracted from the original globe HTML created for the project (`Vroege_beschavingen_wereldkaart.html`), converting its quantized TopoJSON arcs to GeoJSON.
+- Source: Natural Earth 1:110m land, via the world-atlas topology in that HTML (https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/).
+- Reuse basis: Natural Earth map data is public domain (https://www.naturalearthdata.com/about/terms-of-use/).
+- Why bundled: both map projections use identical local geometry and do not depend on map tiles, third-party requests, or API keys. The interactive projection uses the site's existing D3 dependency.
+- Where used: `/early-civilizations`, Display 1, modern coastlines for geographic orientation.
+
 ## Policy
 
 Keep `static/` for assets the site actually renders: site diagrams, generated figures, replay data, videos, favicon/logo files, and `CNAME`.

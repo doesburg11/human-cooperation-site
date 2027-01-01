@@ -19,7 +19,13 @@ export default {
             'cooperation-in-perspective/history-of-human-cooperation-and-competition/history-of-human-cooperation-and-competition',
           ],
         },
-        'from-cooperation-to-civilization',
+        {
+          type: 'category',
+          label: 'From Cooperation to Civilization',
+          link: { type: 'doc', id: 'from-cooperation-to-civilization' },
+          collapsed: false,
+          items: ['early-civilizations'],
+        },
         {
           type: 'category',
           label: 'Nature and Nurture Combined: the Theory',

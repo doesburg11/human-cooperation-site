@@ -19,6 +19,8 @@ It extends the framework developed in [How Nature and Nurture Shape Cooperation 
 
 ## The Independent Emergence of Early Civilizations
 
+Explore the [interactive globe and parallel chronology of the six early civilizations](/early-civilizations).
+
 Spatially separated societies provide a comparative opportunity. Early urban and state-level organization developed in several regions, including the Americas, independently of the early Old World states. Similar solutions to coordination problems arose in very different environments: specialized producers, large settlements, collective construction, administration and differentiated social roles.
 
 <figure className="site-table-figure">
