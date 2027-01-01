@@ -248,6 +248,12 @@ From-scratch rebuilds of named papers in which cooperation, or behavior close to
           <td>Whether payoff-biased migration reliably spreads group-beneficial behavior. The paper's main result was reproduced: with little migration the group-beneficial behavior becomes the more common one, and the other survives unless one society starts extremely small. Above a threshold one behavior takes over, depending on both its quality and the starting sizes. The threshold matches one of the paper's two figures, not the other. In the one setting checked, average payoff below the threshold did not rise along with the behavior.</td>
           <td><a href="/evolved-cooperation/boyd-richerson-2009-voting-with-feet">Voting With Your Feet</a></td>
         </tr>
+        <tr>
+          <td>Cohen et al. (2021) — Copying Your Partner</td>
+          <td>Evolution</td>
+          <td>Whether costly help spreads when individuals copy the behavior of the one they just interacted with. The rebuild agrees with the paper's equations, its three lattice maps and its example of a lasting mixture of helpers and defectors. As in the paper, where the two live side by side, individuals who copy their partner less do better, and helping then declines. Everybody copies at the same fixed rate, and the lattice starts with half helpers, so the rebuild does not show that helping arises from rare or lasts against individuals who refuse to copy.</td>
+          <td><a href="https://github.com/doesburg11/EvolvedCooperation/tree/main/ecological_models/copying_your_partner">Code and results (GitHub)</a></td>
+        </tr>
       </tbody>
     </table>
   </div>
