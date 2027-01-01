@@ -125,7 +125,6 @@ export default function EarlyCivilizations() {
               ))}
             </svg>
           </div>
-          <p className={styles.note}>Drag to rotate the globe or pan the flat map. Select a number in the legend to center the globe. Click a map marker or civilization name to open its article.</p>
         </div>
         <div className={styles.legend} aria-label="Civilizations in chronological order">
           {places.map((p,i) => <div className={styles.placeCard} key={p.site} data-selected={selected === i}>
@@ -137,7 +136,7 @@ export default function EarlyCivilizations() {
           </div>)}
         </div>
       </div>
-      <figcaption className="site-table-caption"><strong>Display 1:</strong> Six early centers of complex social organization. Modern coastlines: Natural Earth (1:110 million); site coordinates approximate.</figcaption>
+      <figcaption className="site-table-caption"><strong>Display 1:</strong> Six early centers of complex social organization. Modern coastlines: Natural Earth (1:110 million); site coordinates approximate. Drag to rotate the globe or pan the flat map. Select a number in the legend to center the globe. Click a map marker or civilization name to open its article.</figcaption>
     </figure>
 
     <figure className={styles.figure}>
