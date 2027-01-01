@@ -17,7 +17,7 @@ Before focusing on cooperation itself, it helps to clarify the broader frame. Hu
 
 The fuller definition of broad cooperation is developed in [What is Cooperation?](/what-is-cooperation). The adversarial side of the same interaction space is developed in [What is Adversarial Behavior?](/what-is-adversarial-behavior).
 
-### Why Behavior Is Needed at All
+### The Evolutionary Purpose of Behavior {/* #why-behavior-is-needed-at-all */}
 
 Before classifying behavior, it helps to ask what behavior is for. Maslow's hierarchy of needs offers one useful ordering: physiological survival needs sit at the base, and only once they are met does behavior tend to climb toward social needs such as belonging, esteem, and cooperation with others, as shown in Display 1.
 
