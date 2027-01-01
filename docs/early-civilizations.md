@@ -35,6 +35,8 @@ Compare six early centers of complex social organization in space and time. Sele
   <figcaption className="site-table-caption"><strong>Display 3:</strong> Approximate dates and examples of organizational complexity in six early societies. Sources: Metropolitan Museum of Art; UNESCO; Egyptian Ministry of Tourism and Antiquities; Kenoyer (2010); INAH.</figcaption>
 </figure>
 
+For material examples and an interactive mechanism-by-mechanism comparison, see [Archaeological Evidence of Complex Cooperation](/archaeological-evidence).
+
 ## What the comparison can tell us
 
 These six cases provide historical context for the [hypothesis that complex cooperation can arise repeatedly through cultural evolution](/from-cooperation-to-civilization). They are not a definitive list of the world’s first societies.

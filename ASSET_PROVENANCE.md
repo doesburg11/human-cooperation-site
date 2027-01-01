@@ -44,3 +44,14 @@ Before adding a third-party asset directly to `static/`, document:
 - license or reuse basis
 - why linking externally is not enough
 - where the asset is used on the site
+
+## Archaeological evidence photographs
+
+Used on the Archaeological Evidence of Complex Cooperation page; unaltered Wikimedia thumbnail files, with attribution on the page.
+
+- `static/img/early-civilizations/evidence/uruk.jpg`: [Osama Shukir Muhammed Amin](https://commons.wikimedia.org/wiki/File:Clay_tablet%2C_late_Uruk_period%2C_3300-3100_BCE._Proto-cuneiform_signs%2C_food_issue_list_%22_rations%22_written_by_combining_a_human_head_and_a_bowl._Purchased_via_Christie%27s_in_1989%2C_with_contribution_from_the_British_Museum_Friends.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); illustrates the comparative archaeological case.
+- `static/img/early-civilizations/evidence/liangzhu.jpg`: [Vassil](https://commons.wikimedia.org/wiki/File:British_Museum_Chinese_jade_Neolithic_period_Liangzhu_culture_Cong_11022019_1433.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/); illustrates the comparative archaeological case.
+- `static/img/early-civilizations/evidence/egypt.jpg`: [CaptMondo](https://commons.wikimedia.org/wiki/File:IvoryLabelOfDen-BritishMuseum-August19-08.jpg), [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/); illustrates the comparative archaeological case.
+- `static/img/early-civilizations/evidence/caral.jpg`: [Javier Fernandez](https://commons.wikimedia.org/wiki/File:Piramide_de_Caral.jpg), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/); illustrates the comparative archaeological case.
+- `static/img/early-civilizations/evidence/harappa.jpg`: [Geni](https://commons.wikimedia.org/wiki/File:AHOTW_Indus_stamp-seal.JPG), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); illustrates the comparative archaeological case.
+- `static/img/early-civilizations/evidence/olmec.jpg`: [Akubra~commonswiki (attributed)](https://commons.wikimedia.org/wiki/File:Olmecfigurine.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); illustrates the comparative archaeological case.

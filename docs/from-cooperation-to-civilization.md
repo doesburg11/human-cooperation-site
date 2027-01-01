@@ -21,6 +21,8 @@ It extends the framework developed in [How Nature and Nurture Shape Cooperation 
 
 The [comparative history of six early civilizations](/early-civilizations) provides the geographical, chronological and archaeological evidence for the recurrent appearance of complex organization. These cases motivate the hypothesis, but do not establish that civilization is inevitable or that all complex organization is mutually beneficial cooperation.
 
+The [archaeological evidence matrix](/archaeological-evidence) compares specific organizational mechanisms across these cases, distinguishing material evidence from interpretation and illustrating them with museum objects and site evidence.
+
 ## A Biological Substrate Much Older Than Civilization
 
 The [evidence on biological continuity and genetic evolution](/biological-continuity-and-genetic-evolution) distinguishes the much older emergence of human biological capacities from recent cultural and genetic change. It examines three related questions:

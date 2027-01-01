@@ -29,6 +29,7 @@ export default {
                   collapsed: false,
                   items: [
                     'early-civilizations',
+                    'archaeological-evidence',
                     'biological-continuity-and-genetic-evolution',
                     'testing-the-cultural-evolution-hypothesis',
                   ],
