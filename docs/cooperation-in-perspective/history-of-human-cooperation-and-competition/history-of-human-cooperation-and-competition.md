@@ -1,13 +1,13 @@
 ---
 title: The History of Human Cooperation and Competition
-description: "Historical background for the behaviorally anchored model: recurring features of human cooperation and competition, from the primate baseline to human social life."
+description: "Historical development of human cooperation and competition, from primate sociality to complex institutions."
 sidebar_position: 4
 slug: /history-of-human-cooperation-and-competition
 ---
 
 # The History of Human Cooperation and Competition
 
-This page gives the historical background for the **behaviorally anchored model** introduced on the page [How Nature and Nurture Shape Cooperation and Competition](/nature-nurture-human-behavior#a-dual-modeling-strategy). The aim is not to reconstruct a single linear story of human origins. The evidence does not support that level of certainty. The aim is more modest: identify the recurring features of human social life that a realistic model of cooperation and competition should be able to reproduce.
+This page traces the historical development of human cooperation and competition, from inherited primate sociality to cooperation among strangers. It also provides the historical background for the [behaviorally anchored model](/behaviorally-anchored-model) introduced in [How Nature and Nurture Shape Cooperation and Competition](/nature-nurture-human-behavior#a-dual-modeling-strategy). The aim is not to reconstruct a single linear story of human origins. The evidence does not support that level of certainty. The aim is more modest: identify the recurring features of human social life that a realistic model of cooperation and competition should be able to reproduce.
 
 The central claim is that human cooperation did not evolve as pure altruism. It evolved as conditional, plastic, reputation-sensitive, norm-governed, group-bounded cooperation under ecological pressure. Competition evolved alongside it, not outside it. Humans cooperate, but often within groups, coalitions, families, alliances, institutions, and moral communities that also compete with other actors.
 
@@ -114,89 +114,15 @@ This is not simply a larger version of small-group cooperation. It depends on cu
 
 These mechanisms extend cooperation beyond face-to-face relationships. They also introduce new forms of competition: class conflict, market rivalry, political competition, bureaucratic power struggles, and large-scale war.
 
-## What the Behaviorally Anchored Model Should Capture
+## From Cooperation to Civilization
 
-The behaviorally anchored model should therefore begin from a historically informed picture of human social life. It should not assume that humans are simply cooperative, selfish, peaceful, violent, egalitarian, hierarchical, altruistic, or competitive. Human social behavior contains all of these tendencies, expressed conditionally.
+The comparative and theoretical investigation continues in [From Cooperation to Civilization](/from-cooperation-to-civilization). It examines why complex organization may emerge repeatedly, bringing together [archaeological evidence](/early-civilizations), [biological and genetic evidence](/biological-continuity-and-genetic-evolution), and [proposed computational tests](/testing-the-cultural-evolution-hypothesis).
 
-A useful model should include at least some of the following capacities:
+## Implications for Modeling {/* #what-the-behaviorally-anchored-model-should-capture */}
 
-<figure className="site-table-figure">
-  <div className="site-table-scroll">
-  <table className="site-table site-table--striped">
-    <colgroup>
-      <col style={{ width: '30%' }} />
-      <col style={{ width: '38%' }} />
-      <col style={{ width: '32%' }} />
-    </colgroup>
-    <thead>
-      <tr>
-        <th>Capacity</th>
-        <th>Why it matters historically</th>
-        <th>Modeling implication</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>Repeated interaction</td>
-        <td>Small-scale social life often involved known partners and remembered histories.</td>
-        <td>Agents should update expectations from past encounters.</td>
-      </tr>
-      <tr>
-        <td>Reputation</td>
-        <td>Language and memory allow information about behavior to travel beyond direct interaction.</td>
-        <td>Agents should respond to observed and reported reliability.</td>
-      </tr>
-      <tr>
-        <td>Norm enforcement</td>
-        <td>Groups stabilize cooperation by sanctioning cheats, free riders, and rule-breakers.</td>
-        <td>Punishment and exclusion should be possible, even when costly.</td>
-      </tr>
-      <tr>
-        <td>Group boundaries</td>
-        <td>Cooperation often expands within social boundaries and weakens across them.</td>
-        <td>Agents should distinguish partners, allies, strangers, and rivals.</td>
-      </tr>
-      <tr>
-        <td>Social learning</td>
-        <td>Human behavior is transmitted culturally as well as learned individually.</td>
-        <td>Agents should learn from others, not only from private reward.</td>
-      </tr>
-      <tr>
-        <td>Ecological pressure</td>
-        <td>Scarcity, risk, mobility, and resource distribution change the payoff of cooperation.</td>
-        <td>Cooperation should vary with environmental conditions.</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
-<figcaption className="site-table-caption"><strong>Display 1:</strong> Historically important capacities for a behaviorally anchored model of cooperation and competition.</figcaption>
-</figure>
+These historical observations provide target capacities for the [behaviorally anchored model](/behaviorally-anchored-model), especially the small-scale family and foraging-band layer. That model explores which historically motivated assumptions are necessary for recognizable human cooperative and competitive behavior; it does not explain the origin of the capacities it assumes.
 
-## Python Implementation
-
-The corresponding Python implementation lives in the [`EvolvedCooperation`](https://github.com/doesburg11/EvolvedCooperation)
-repository:
-
-- package: [`behaviorally_anchored_model/`](https://github.com/doesburg11/EvolvedCooperation/tree/main/behaviorally_anchored_model)
-- runtime: [`behaviorally_anchored_model/behaviorally_anchored_model.py`](https://github.com/doesburg11/EvolvedCooperation/blob/main/behaviorally_anchored_model/behaviorally_anchored_model.py)
-- config and proof scenarios: [`behaviorally_anchored_model/config/behaviorally_anchored_config.py`](https://github.com/doesburg11/EvolvedCooperation/blob/main/behaviorally_anchored_model/config/behaviorally_anchored_config.py)
-
-That model implements the small-scale family and foraging-band layer of this
-page: repeated interaction, reputation, norm enforcement, group boundaries,
-kin/household child care, ecological pressure, and social learning. It does not
-try to model the later institutional layers discussed above, such as
-agriculture, states, law, money, writing, bureaucracy, markets, or formal
-education.
-
-## Methodological Role
-
-This page supports the richer side of the dual modeling strategy. The minimal generative model asks how far cooperation can emerge from sparse assumptions. The behaviorally anchored model asks what happens when agents are given capacities that human social history suggests are important.
-
-The role of the behaviorally anchored model is not to prove how cooperation originally evolved. Its role is to generate realistic cooperative and competitive behavior, then test which assumptions are actually necessary. If reputation, norm enforcement, group boundaries, or social learning can be removed without changing the results, they are not load-bearing in that model. If removing them destroys cooperation, they become candidates for deeper investigation in the minimal model.
-
-In that sense, the two approaches should discipline each other. The behaviorally anchored model keeps the project close to recognizable human behavior. The minimal generative model keeps the project honest about what has actually been explained.
-
-For the comparative question of why complex societies emerge repeatedly, and how this might be investigated through computational experiments, see [From Cooperation to Civilization](/from-cooperation-to-civilization).
+The Model Library contains the <a id="python-implementation" href="/behaviorally-anchored-model#python-implementation">Python implementation</a>, the [table of target capacities](/behaviorally-anchored-model#what-the-behaviorally-anchored-model-should-capture) and the <a id="methodological-role" href="/behaviorally-anchored-model#methodological-role">methodological role</a> of the model.
 
 ## References
 

@@ -28,6 +28,10 @@ For the cooperation models, "met" in a row means the model met its own registere
 
 Some tables list **published models rebuilt here** from scratch. Not every one of them reproduces its paper's main claim, and some did not test it; where that is so, the row says it.
 
+## Behaviorally Anchored Model
+
+The [Behaviorally Anchored Model](/behaviorally-anchored-model) is the historically informed companion to the minimal generative approaches catalogued below. Its small-scale family and foraging-band simulation tests which assumed social capacities are load-bearing. It has a Python implementation; the page documents its assumptions and scope rather than reporting a new research-matrix result.
+
 ## The PredPreyGrass Worlds
 
 The two versions of the project's main world. Experiments on both questions run in them: the hunts in Display 5 and the evolving bodies in Display 7 use the continuous version.

@@ -16,15 +16,26 @@ export default {
           items: [
             'cooperation-in-perspective/what-is-cooperation/what-is-cooperation',
             'cooperation-in-perspective/what-is-adversarial-behavior/what-is-adversarial-behavior',
-            'cooperation-in-perspective/history-of-human-cooperation-and-competition/history-of-human-cooperation-and-competition',
+            {
+              type: 'category',
+              label: 'The History of Human Cooperation and Competition',
+              link: { type: 'doc', id: 'cooperation-in-perspective/history-of-human-cooperation-and-competition/history-of-human-cooperation-and-competition' },
+              collapsed: false,
+              items: [
+                {
+                  type: 'category',
+                  label: 'From Cooperation to Civilization',
+                  link: { type: 'doc', id: 'from-cooperation-to-civilization' },
+                  collapsed: false,
+                  items: [
+                    'early-civilizations',
+                    'biological-continuity-and-genetic-evolution',
+                    'testing-the-cultural-evolution-hypothesis',
+                  ],
+                },
+              ],
+            },
           ],
-        },
-        {
-          type: 'category',
-          label: 'From Cooperation to Civilization',
-          link: { type: 'doc', id: 'from-cooperation-to-civilization' },
-          collapsed: false,
-          items: ['early-civilizations'],
         },
         {
           type: 'category',
@@ -56,6 +67,7 @@ export default {
       link: { type: 'doc', id: 'model-library' },
       collapsed: false,
       items: [
+        'behaviorally-anchored-model',
         {
           type: 'category',
           label: 'The PredPreyGrass Worlds',
