@@ -60,6 +60,7 @@ export default {
       collapsed: false,
       items: [
         'costly-cooperation-in-predpreygrass',
+        'what-cultural-learning-did-for-cooperation',
       ],
     },
     {

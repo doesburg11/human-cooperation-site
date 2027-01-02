@@ -107,7 +107,7 @@ In the usual sense, **nature** is what is passed on in the genes, and **nurture*
 
 ## Where Culture Appears in the Experiments
 
-Copying from others appears in a few experiments, each a different kind:
+Copying from others appears in several experiments, each a different kind. What they add up to for cooperation is on [What Cultural Learning Did for Cooperation](/what-cultural-learning-did-for-cooperation).
 
 - **Copying in a grass commons, with punishment.** In the rebuild of [Boyd et al. (2003)](/evidence-so-far#experiment-map) and its port to a grass commons, individuals copy the behaviour of others who do better. Punishment cut the share of defectors from about 0.7 to about 0.2 (neutral drift about 0.33), but the bar for lasting was missed: 9 of 20 runs with copying and 12 of 20 in a variant with births, 15 needed.
 - **Copying a neighbour with more energy.** In [stage 30 of the indirect-reciprocity ladder](/evolved-cooperation/indirect-reciprocity-progress#stage-30-learning-by-imitation), individuals could copy a richer neighbour's tendency to help. Discriminating helpers starting rare took over in 71 of 100 runs with copying and 73 of 100 without, so copying showed no gain.
